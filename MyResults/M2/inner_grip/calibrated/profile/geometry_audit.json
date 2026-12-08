@@ -1,0 +1,74 @@
+{
+  "active_convex_parts": 144,
+  "profiles": [
+    {
+      "source_height_mm": 30.85000067949295,
+      "outer_source_radius_range_mm": [
+        5.92999968229904,
+        5.930000215972282
+      ],
+      "previous_max_abs_error_mm": 7.993605777301127e-15,
+      "profile_max_abs_error_mm": 2.0936643352342799e-07
+    },
+    {
+      "source_height_mm": 31.50000050663948,
+      "outer_source_radius_range_mm": [
+        6.049999842660483,
+        6.0500003210881586
+      ],
+      "previous_max_abs_error_mm": 1.7763568394002505e-15,
+      "profile_max_abs_error_mm": 4.916080174055537e-07
+    },
+    {
+      "source_height_mm": 32.00000151991844,
+      "outer_source_radius_range_mm": [
+        5.829999698761863,
+        6.050000016388631
+      ],
+      "previous_max_abs_error_mm": 0.19884153651405345,
+      "profile_max_abs_error_mm": 2.6509952189002206e-07
+    },
+    {
+      "source_height_mm": 38.40000182390213,
+      "outer_source_radius_range_mm": [
+        5.559999743211489,
+        5.780000133007515
+      ],
+      "previous_max_abs_error_mm": 0.1980057296680533,
+      "profile_max_abs_error_mm": 5.249060270884343e-07
+    },
+    {
+      "source_height_mm": 39.20000046491623,
+      "outer_source_radius_range_mm": [
+        4.789999869975235,
+        5.0100001036778155
+      ],
+      "previous_max_abs_error_mm": 0.8068631189641433,
+      "profile_max_abs_error_mm": 5.408459404776522e-07
+    },
+    {
+      "source_height_mm": 42.95000061392784,
+      "outer_source_radius_range_mm": [
+        4.6399998946694705,
+        4.860000219196081
+      ],
+      "previous_max_abs_error_mm": 0.2015063876363623,
+      "profile_max_abs_error_mm": 2.2422934797816652e-07
+    },
+    {
+      "source_height_mm": 43.60000044107437,
+      "outer_source_radius_range_mm": [
+        4.499999786411552,
+        4.500000167460146
+      ],
+      "previous_max_abs_error_mm": 2.6645352591003757e-15,
+      "profile_max_abs_error_mm": 1.2457477005511919e-06
+    }
+  ],
+  "central_socket_open": true,
+  "socket_floor_supported": true,
+  "external_lip_solid": true,
+  "material_paths": [
+    "/World/Tubes/Rack_A_R01_C01/Materials/Cap"
+  ]
+}

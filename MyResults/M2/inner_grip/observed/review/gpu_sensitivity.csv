@@ -1,0 +1,5 @@
+parameter,scale,addresses,nominal_fixture_retained,varied_fixture_retained,nominal_lift_and_endpoint,varied_lift_and_endpoint,retained_lift_and_endpoint,interpretation
+pd_scale,0.75,8,2,1,0,0,0,"Matched fresh native runs, same GPU, lane, address and route. Local discrete endpoints. No full-task training interval established."
+pd_scale,1.25,8,2,2,0,0,0,"Matched fresh native runs, same GPU, lane, address and route. Local discrete endpoints. No full-task training interval established."
+friction_scale,0.75,8,1,2,0,0,0,"Matched fresh native runs, same GPU, lane, address and route. Local discrete endpoints. No full-task training interval established."
+friction_scale,1.25,8,1,1,0,0,0,"Matched fresh native runs, same GPU, lane, address and route. Local discrete endpoints. No full-task training interval established."

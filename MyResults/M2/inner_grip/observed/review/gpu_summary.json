@@ -1,0 +1,54 @@
+{
+  "scope": "Free hinged boxes, one free target and up to eight neighboring tubes in each physically independent GPU lane. Native 3840 Hz, discrete contacts. Bounds can reject an impossible grasp but do not establish pad force or continuous collision acceptance.",
+  "nominal_addresses": 200,
+  "total_cases": 232,
+  "same_registered_slot_all_samples": 26,
+  "nominal_cleared_within_fingers": 1,
+  "nominal_lift_and_endpoint": 0,
+  "raw_unfiltered_control_records": 174,
+  "raw_unfiltered_nominal_records": 150,
+  "archived_control_shards": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    6
+  ],
+  "raw_unfiltered_max_abs_lift_mm": 725693.6645507812,
+  "raw_unfiltered_min_lift_mm": -725693.6645507812,
+  "raw_unfiltered_max_lift_mm": 638085.5102539062,
+  "one_lane_control": {
+    "rack": "A",
+    "slot": "F5",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 0,
+    "paired_parameter": "nominal",
+    "paired_value": 0.0,
+    "tip_error_mm": [
+      -0.02144384700536858,
+      0.04291080298653963,
+      0.04459007659106214
+    ],
+    "endpoint_candidate": true,
+    "gravity_feedforward": true,
+    "arm_gravity_control": true,
+    "hold_s": 0.5,
+    "grasp_trajectory_tested": true,
+    "lift_mm": 12.000024318695068,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": 0.03454771637916565,
+    "padded_jaw": {
+      "command_width_mm": 7.0,
+      "motor_torque_limit_nm": 1.5,
+      "pad_thickness_mm": 0.85,
+      "width_drive_limit_n": 30.0,
+      "simulated_slider_effort_limit_n": 6.0,
+      "drive_mode": "opposed physical sliders",
+      "torque_conversion": "inherited simulation force limit",
+      "effective_width_travel_m_per_rad": null
+    }
+  },
+  "baseline_routes_sha256": "45eae5566036c3baaf97acd5aa0ed5a9602d81bb13749b86c1ccf17112ee9a69"
+}

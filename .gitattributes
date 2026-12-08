@@ -1,2 +1,19 @@
 /env.sh text eol=lf
 /bin/* text eol=lf
+outputs/automatic_sorting_station/runs/goal-pick-ppo/rgb_lk_pose_videos_01/ten_locations.mp4 filter=lfs diff=lfs merge=lfs -text
+real2sim/sessions/automatic_sorting_station/cad_revision_06/automatic_sorting_station.usdz filter=lfs diff=lfs merge=lfs -text
+real2sim/sessions/automatic_sorting_station/photo_revision_03/automatic_sorting_station.usdz filter=lfs diff=lfs merge=lfs -text
+RealScene/20261205完善/TubesSortingSim-scenes-2026-12-05/assets/baseline/cad_revision_06/automatic_sorting_station.usdz filter=lfs diff=lfs merge=lfs -text
+real2sim/sessions/automatic_sorting_station/photo_revision_01/automatic_sorting_station.usdz filter=lfs diff=lfs merge=lfs -text
+real2sim/sessions/automatic_sorting_station/cad_revision_06/piper_x.usdc filter=lfs diff=lfs merge=lfs -text
+real2sim/sessions/automatic_sorting_station/photo_revision_01/piper_x.usdc filter=lfs diff=lfs merge=lfs -text
+real2sim/sessions/automatic_sorting_station/photo_revision_02/automatic_sorting_station.usdz filter=lfs diff=lfs merge=lfs -text
+real2sim/sessions/automatic_sorting_station/photo_revision_03/piper_x.usdc filter=lfs diff=lfs merge=lfs -text
+MyResults/M2/refinement/evidence.zip filter=lfs diff=lfs merge=lfs -text
+real2sim/sessions/automatic_sorting_station/cad_revision_04/automatic_sorting_station.usdz filter=lfs diff=lfs merge=lfs -text
+real2sim/sessions/automatic_sorting_station/cad_revision_05/automatic_sorting_station.usdz filter=lfs diff=lfs merge=lfs -text
+real2sim/sessions/automatic_sorting_station/cad_revision_05/piper_x.usdc filter=lfs diff=lfs merge=lfs -text
+real2sim/sessions/automatic_sorting_station/piper_x_urdf_import/configuration/robot_base.usd filter=lfs diff=lfs merge=lfs -text
+outputs/automatic_sorting_station/runs/goal-pick-ppo/rgb_lk_pose_videos_01/ten_clips.zip filter=lfs diff=lfs merge=lfs -text
+real2sim/sessions/automatic_sorting_station/cad_revision_04/piper_x.usdc filter=lfs diff=lfs merge=lfs -text
+real2sim/sessions/automatic_sorting_station/photo_revision_02/piper_x.usdc filter=lfs diff=lfs merge=lfs -text

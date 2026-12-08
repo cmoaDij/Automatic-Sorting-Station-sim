@@ -1,0 +1,819 @@
+{
+  "A1 archived arm motion": {
+    "rack": "A",
+    "slot": "A1",
+    "jaw_cycle": {
+      "gravity_feedforward": true,
+      "arm_gravity_control": false,
+      "applied_pad_effort_N": [
+        0.0,
+        0.0
+      ],
+      "lift_mm": -0.02181529998779297,
+      "at_close": {
+        "tube_z_m": 0.8500474691390991,
+        "bottom_over_mouth_m": -0.024954501485806715,
+        "contact_fingers": [
+          "gripper_link1"
+        ],
+        "target_touching_finger_shapes": [
+          "/World/Workstation/Robot/gripper_link1/FingerCAD/Surface"
+        ],
+        "q_rad": [
+          0.5704978704452515,
+          1.772113561630249,
+          -1.2273610830307007,
+          0.5376190543174744,
+          0.5786205530166626,
+          -2.015037775039673
+        ],
+        "jaw_positions_m": [
+          0.007133122533559799,
+          0.0065971058793365955,
+          -0.004397198092192411
+        ],
+        "slider_width_mm": 10.994303971529007,
+        "flange_error_mm": [
+          0.17021138294009974,
+          -0.32961838158032664,
+          -0.7270885685823902
+        ]
+      },
+      "at_apex": {
+        "tube_z_m": 0.8500256538391113,
+        "bottom_over_mouth_m": -0.02497631661234377,
+        "contact_fingers": [],
+        "target_touching_finger_shapes": [],
+        "q_rad": [
+          0.571381688117981,
+          1.735577940940857,
+          -1.3162684440612793,
+          0.6638602614402771,
+          0.5791394114494324,
+          -2.014137029647827
+        ],
+        "jaw_positions_m": [
+          0.006857563275843859,
+          0.006357925478368998,
+          -0.004843269474804401
+        ],
+        "slider_width_mm": 11.201195418834686,
+        "flange_error_mm": [
+          0.16239892510749865,
+          -0.272739143860834,
+          -0.8689098839700371
+        ]
+      },
+      "cleared_mouth_while_gripped": false,
+      "padded_jaw": {
+        "command_width_mm": 7.0,
+        "motor_torque_limit_nm": 1.5,
+        "pad_thickness_mm": 0.85,
+        "width_drive_limit_n": 30.0,
+        "torque_conversion": "inherited simulation force limit",
+        "effective_width_travel_m_per_rad": null
+      },
+      "unintended_finger_contacts": [
+        "/World/Tubes/Rack_A_R02_C01/Cap",
+        "/World/Tubes/Rack_A_R02_C02/Cap",
+        "/World/Workstation/Box_A/HandlingCollisions/XLow"
+      ]
+    },
+    "local_pick_lift_pass": false
+  },
+  "F5 replanned": {
+    "rack": "A",
+    "slot": "F5",
+    "jaw_cycle": {
+      "gravity_feedforward": true,
+      "arm_gravity_control": false,
+      "applied_pad_effort_N": [
+        0.0,
+        0.0
+      ],
+      "lift_mm": 0.0002384185791015625,
+      "at_close": {
+        "tube_z_m": 0.8500193953514099,
+        "bottom_over_mouth_m": -0.024982662224801822,
+        "contact_fingers": [
+          "gripper_link1",
+          "gripper_link2"
+        ],
+        "target_touching_finger_shapes": [
+          "/World/Workstation/Robot/gripper_link1/FingerCAD/InnerPad_0_1",
+          "/World/Workstation/Robot/gripper_link1/FingerCAD/InnerPad_0_2",
+          "/World/Workstation/Robot/gripper_link2/FingerCAD/InnerPad_0_0",
+          "/World/Workstation/Robot/gripper_link2/FingerCAD/InnerPad_0_1",
+          "/World/Workstation/Robot/gripper_link2/FingerCAD/InnerPad_0_2",
+          "/World/Workstation/Robot/gripper_link2/FingerCAD/InnerPad_0_3",
+          "/World/Workstation/Robot/gripper_link2/FingerCAD/InnerPad_1_0",
+          "/World/Workstation/Robot/gripper_link2/FingerCAD/InnerPad_1_1",
+          "/World/Workstation/Robot/gripper_link2/FingerCAD/Surface"
+        ],
+        "q_rad": [
+          0.31528329849243164,
+          1.8770880699157715,
+          -1.571201205253601,
+          1.367846965789795,
+          0.014246161095798016,
+          0.3290470242500305
+        ],
+        "jaw_positions_m": [
+          0.006994486786425114,
+          0.0040077148005366325,
+          -0.003737712511792779
+        ],
+        "slider_width_mm": 7.745427079498768,
+        "flange_error_mm": [
+          0.03692087139686717,
+          -0.1339560227553091,
+          -0.5873868987080755
+        ]
+      },
+      "at_apex": {
+        "tube_z_m": 0.850019633769989,
+        "bottom_over_mouth_m": -0.024982353414863177,
+        "contact_fingers": [],
+        "target_touching_finger_shapes": [],
+        "q_rad": [
+          0.3165513575077057,
+          1.8692399263381958,
+          -1.6916782855987549,
+          1.4962899684906006,
+          0.014194998890161514,
+          0.3302927315235138
+        ],
+        "jaw_positions_m": [
+          0.006695706397294998,
+          0.004237750545144081,
+          -0.004053717013448477
+        ],
+        "slider_width_mm": 8.291468024253845,
+        "flange_error_mm": [
+          0.029033391558241917,
+          -0.07256788283786786,
+          -0.6356295287253122
+        ]
+      },
+      "cleared_mouth_while_gripped": false,
+      "padded_jaw": {
+        "command_width_mm": 7.0,
+        "motor_torque_limit_nm": 1.5,
+        "pad_thickness_mm": 0.85,
+        "width_drive_limit_n": 30.0,
+        "torque_conversion": "inherited simulation force limit",
+        "effective_width_travel_m_per_rad": null
+      },
+      "unintended_finger_contacts": [
+        "/World/Tubes/Rack_A_R06_C04/Cap",
+        "/World/Tubes/Rack_A_R06_C06/Cap"
+      ]
+    },
+    "local_pick_lift_pass": false
+  },
+  "A1 finger coupling control": {
+    "rack": "A",
+    "slot": "A1",
+    "jaw_cycle": {
+      "gravity_feedforward": true,
+      "arm_gravity_control": false,
+      "applied_pad_effort_N": [
+        0.0,
+        0.0
+      ],
+      "lift_mm": 0.005066394805908203,
+      "at_close": {
+        "tube_z_m": 0.8500190377235413,
+        "bottom_over_mouth_m": -0.024982931783905694,
+        "contact_fingers": [
+          "gripper_link1"
+        ],
+        "target_touching_finger_shapes": [
+          "/World/Workstation/Robot/gripper_link1/FingerCAD/Surface"
+        ],
+        "q_rad": [
+          0.5704981088638306,
+          1.7720963954925537,
+          -1.227418303489685,
+          0.5374776721000671,
+          0.578763484954834,
+          -2.014932870864868
+        ],
+        "jaw_positions_m": [
+          0.007281764410436153,
+          0.006609078962355852,
+          -0.004295546095818281
+        ],
+        "slider_width_mm": 10.904625058174133,
+        "flange_error_mm": [
+          0.16312149104484586,
+          -0.31076201135527004,
+          -0.6917027037403045
+        ]
+      },
+      "at_apex": {
+        "tube_z_m": 0.8500241041183472,
+        "bottom_over_mouth_m": -0.02497786536407452,
+        "contact_fingers": [],
+        "target_touching_finger_shapes": [],
+        "q_rad": [
+          0.5713818073272705,
+          1.7355780601501465,
+          -1.3162684440612793,
+          0.663860023021698,
+          0.579140305519104,
+          -2.0141355991363525
+        ],
+        "jaw_positions_m": [
+          0.006857570726424456,
+          0.005609809886664152,
+          -0.0044561950489878654
+        ],
+        "slider_width_mm": 10.06600446999073,
+        "flange_error_mm": [
+          0.16236492337364655,
+          -0.2727280578717489,
+          -0.8689296064210428
+        ]
+      },
+      "cleared_mouth_while_gripped": false,
+      "padded_jaw": {
+        "command_width_mm": 7.0,
+        "motor_torque_limit_nm": 1.5,
+        "pad_thickness_mm": 0.85,
+        "width_drive_limit_n": 30.0,
+        "torque_conversion": "inherited simulation force limit",
+        "effective_width_travel_m_per_rad": null
+      },
+      "unintended_finger_contacts": [
+        "/World/Tubes/Rack_A_R02_C01/Cap",
+        "/World/Tubes/Rack_A_R02_C02/Cap",
+        "/World/Workstation/Box_A/HandlingCollisions/XLow"
+      ]
+    },
+    "local_pick_lift_pass": false
+  },
+  "F5 finger coupling control": {
+    "rack": "A",
+    "slot": "F5",
+    "jaw_cycle": {
+      "gravity_feedforward": true,
+      "arm_gravity_control": false,
+      "applied_pad_effort_N": [
+        0.0,
+        0.0
+      ],
+      "lift_mm": -5.9604644775390625e-05,
+      "at_close": {
+        "tube_z_m": 0.8500194549560547,
+        "bottom_over_mouth_m": -0.024982558779225547,
+        "contact_fingers": [
+          "gripper_link1",
+          "gripper_link2"
+        ],
+        "target_touching_finger_shapes": [
+          "/World/Workstation/Robot/gripper_link1/FingerCAD/InnerPad_0_0",
+          "/World/Workstation/Robot/gripper_link1/FingerCAD/InnerPad_0_1",
+          "/World/Workstation/Robot/gripper_link1/FingerCAD/InnerPad_0_2",
+          "/World/Workstation/Robot/gripper_link2/FingerCAD/InnerPad_0_0",
+          "/World/Workstation/Robot/gripper_link2/FingerCAD/InnerPad_0_1",
+          "/World/Workstation/Robot/gripper_link2/FingerCAD/InnerPad_0_2",
+          "/World/Workstation/Robot/gripper_link2/FingerCAD/InnerPad_0_3",
+          "/World/Workstation/Robot/gripper_link2/FingerCAD/InnerPad_1_0",
+          "/World/Workstation/Robot/gripper_link2/FingerCAD/InnerPad_1_1",
+          "/World/Workstation/Robot/gripper_link2/FingerCAD/Surface"
+        ],
+        "q_rad": [
+          0.31528177857398987,
+          1.8770906925201416,
+          -1.5712010860443115,
+          1.3678555488586426,
+          0.014263882301747799,
+          0.3290470242500305
+        ],
+        "jaw_positions_m": [
+          0.0070215072482824326,
+          0.003959130961447954,
+          -0.0037476029247045517
+        ],
+        "slider_width_mm": 7.706733886152506,
+        "flange_error_mm": [
+          0.038273543944811195,
+          -0.1341901214245919,
+          -0.5884475891357877
+        ]
+      },
+      "at_apex": {
+        "tube_z_m": 0.8500193953514099,
+        "bottom_over_mouth_m": -0.02498260639373064,
+        "contact_fingers": [],
+        "target_touching_finger_shapes": [],
+        "q_rad": [
+          0.3165513575077057,
+          1.8692399263381958,
+          -1.6916784048080444,
+          1.4962902069091797,
+          0.014194861054420471,
+          0.33029279112815857
+        ],
+        "jaw_positions_m": [
+          0.006695691030472517,
+          0.004041479434818029,
+          -0.00393862696364522
+        ],
+        "slider_width_mm": 7.980106398463249,
+        "flange_error_mm": [
+          0.029033524096305774,
+          -0.0725818259730282,
+          -0.6355968834661496
+        ]
+      },
+      "cleared_mouth_while_gripped": false,
+      "padded_jaw": {
+        "command_width_mm": 7.0,
+        "motor_torque_limit_nm": 1.5,
+        "pad_thickness_mm": 0.85,
+        "width_drive_limit_n": 30.0,
+        "torque_conversion": "inherited simulation force limit",
+        "effective_width_travel_m_per_rad": null
+      },
+      "unintended_finger_contacts": [
+        "/World/Tubes/Rack_A_R06_C04/Cap",
+        "/World/Tubes/Rack_A_R06_C06/Cap"
+      ]
+    },
+    "local_pick_lift_pass": false
+  },
+  "F5 isolated target": {
+    "rack": "A",
+    "slot": "F5",
+    "jaw_cycle": {
+      "gravity_feedforward": true,
+      "arm_gravity_control": false,
+      "lift_mm": 5.9604644775390625e-05,
+      "at_close": {
+        "tube_z_m": 0.8500190377235413,
+        "bottom_over_mouth_m": -0.02498296569754011,
+        "contact_fingers": [
+          "gripper_link1",
+          "gripper_link2"
+        ],
+        "contact_pad_fingers": [
+          "gripper_link1",
+          "gripper_link2"
+        ],
+        "target_touching_finger_shapes": [
+          "/World/Workstation/Robot/gripper_link1/FingerCAD/InnerPad_0_1",
+          "/World/Workstation/Robot/gripper_link2/FingerCAD/InnerPad_0_1"
+        ],
+        "q_rad": [
+          0.31530147790908813,
+          1.8771324157714844,
+          -1.5711660385131836,
+          1.3678827285766602,
+          0.014211894944310188,
+          0.32904791831970215
+        ],
+        "jaw_positions_m": [
+          0.0070847030729055405,
+          0.004307370632886887,
+          -0.00432823970913887
+        ],
+        "slider_width_mm": 8.635610342025757,
+        "flange_error_mm": [
+          0.029935127437014097,
+          -0.14042361729758174,
+          -0.6140959946983049
+        ]
+      },
+      "at_apex": {
+        "tube_z_m": 0.850019097328186,
+        "bottom_over_mouth_m": -0.024982916937362758,
+        "contact_fingers": [],
+        "contact_pad_fingers": [],
+        "target_touching_finger_shapes": [],
+        "q_rad": [
+          0.3165513575077057,
+          1.8692399263381958,
+          -1.6916782855987549,
+          1.4962900876998901,
+          0.01419521402567625,
+          0.3302927613258362
+        ],
+        "jaw_positions_m": [
+          0.006695709656924009,
+          0.004593969322741032,
+          -0.004646883346140385
+        ],
+        "slider_width_mm": 9.240852668881416,
+        "flange_error_mm": [
+          0.029044817063644812,
+          -0.07257758065179476,
+          -0.6356298547194328
+        ]
+      },
+      "cleared_mouth_while_gripped": false,
+      "padded_jaw": {
+        "command_width_mm": 7.0,
+        "motor_torque_limit_nm": 1.5,
+        "pad_thickness_mm": 0.85,
+        "width_drive_limit_n": 30.0,
+        "torque_conversion": "inherited simulation force limit",
+        "effective_width_travel_m_per_rad": null
+      },
+      "supplemental_slider_effort_N": [
+        0.0,
+        0.0
+      ],
+      "unintended_finger_contacts": [],
+      "rack_inventory": "isolated target control"
+    },
+    "local_pick_lift_pass": false
+  },
+  "F5 deeper full rack": {
+    "rack": "A",
+    "slot": "F5",
+    "jaw_cycle": {
+      "gravity_feedforward": true,
+      "arm_gravity_control": false,
+      "lift_mm": -0.0025033950805664062,
+      "at_close": {
+        "tube_z_m": 0.8500217795372009,
+        "bottom_over_mouth_m": -0.02498020551624779,
+        "contact_fingers": [
+          "gripper_link1",
+          "gripper_link2"
+        ],
+        "contact_pad_fingers": [
+          "gripper_link1",
+          "gripper_link2"
+        ],
+        "target_touching_finger_shapes": [
+          "/World/Workstation/Robot/gripper_link1/FingerCAD/InnerPad_0_0",
+          "/World/Workstation/Robot/gripper_link1/FingerCAD/InnerPad_0_1",
+          "/World/Workstation/Robot/gripper_link1/FingerCAD/InnerPad_0_2",
+          "/World/Workstation/Robot/gripper_link1/FingerCAD/InnerPad_0_3",
+          "/World/Workstation/Robot/gripper_link1/FingerCAD/InnerPad_1_0",
+          "/World/Workstation/Robot/gripper_link1/FingerCAD/InnerPad_1_1",
+          "/World/Workstation/Robot/gripper_link1/FingerCAD/InnerPad_1_2",
+          "/World/Workstation/Robot/gripper_link1/FingerCAD/InnerPad_1_3",
+          "/World/Workstation/Robot/gripper_link1/FingerCAD/Surface",
+          "/World/Workstation/Robot/gripper_link2/FingerCAD/InnerPad_0_0",
+          "/World/Workstation/Robot/gripper_link2/FingerCAD/InnerPad_0_1",
+          "/World/Workstation/Robot/gripper_link2/FingerCAD/InnerPad_0_2",
+          "/World/Workstation/Robot/gripper_link2/FingerCAD/InnerPad_1_0",
+          "/World/Workstation/Robot/gripper_link2/FingerCAD/InnerPad_1_1",
+          "/World/Workstation/Robot/gripper_link2/FingerCAD/InnerPad_1_2",
+          "/World/Workstation/Robot/gripper_link2/FingerCAD/InnerPad_1_3",
+          "/World/Workstation/Robot/gripper_link2/FingerCAD/Surface"
+        ],
+        "q_rad": [
+          0.31511977314949036,
+          1.87895667552948,
+          -1.5585377216339111,
+          1.3520601987838745,
+          0.014087874442338943,
+          0.3305932879447937
+        ],
+        "jaw_positions_m": [
+          0.006850892212241888,
+          0.0037163919769227505,
+          -0.003731466829776764
+        ],
+        "slider_width_mm": 7.447858806699514,
+        "flange_error_mm": [
+          0.003821060148012645,
+          -0.039447625133921804,
+          -0.2518508946811604
+        ]
+      },
+      "at_apex": {
+        "tube_z_m": 0.8500192761421204,
+        "bottom_over_mouth_m": -0.02498270771668925,
+        "contact_fingers": [],
+        "contact_pad_fingers": [],
+        "target_touching_finger_shapes": [],
+        "q_rad": [
+          0.3163885474205017,
+          1.8692973852157593,
+          -1.6752989292144775,
+          1.4798630475997925,
+          0.014197479002177715,
+          0.33013007044792175
+        ],
+        "jaw_positions_m": [
+          0.006698163691908121,
+          0.003919986542314291,
+          -0.003996757324784994
+        ],
+        "slider_width_mm": 7.916743867099285,
+        "flange_error_mm": [
+          0.03069170940128707,
+          -0.07766642849044159,
+          -0.6404450075152557
+        ]
+      },
+      "cleared_mouth_while_gripped": false,
+      "padded_jaw": {
+        "command_width_mm": 7.0,
+        "motor_torque_limit_nm": 1.5,
+        "pad_thickness_mm": 0.85,
+        "width_drive_limit_n": 30.0,
+        "torque_conversion": "inherited simulation force limit",
+        "effective_width_travel_m_per_rad": null
+      },
+      "supplemental_slider_effort_N": [
+        0.0,
+        0.0
+      ],
+      "unintended_finger_contacts": [
+        "/World/Tubes/Rack_A_R06_C04/Cap",
+        "/World/Tubes/Rack_A_R06_C06/Cap"
+      ],
+      "rack_inventory": "200 tubes"
+    },
+    "local_pick_lift_pass": false
+  },
+  "F5 deeper isolated target": {
+    "rack": "A",
+    "slot": "F5",
+    "jaw_cycle": {
+      "gravity_feedforward": true,
+      "arm_gravity_control": false,
+      "lift_mm": 0.00017881393432617188,
+      "at_close": {
+        "tube_z_m": 0.8500199913978577,
+        "bottom_over_mouth_m": -0.024982009112511045,
+        "contact_fingers": [
+          "gripper_link1",
+          "gripper_link2"
+        ],
+        "contact_pad_fingers": [
+          "gripper_link1",
+          "gripper_link2"
+        ],
+        "target_touching_finger_shapes": [
+          "/World/Workstation/Robot/gripper_link1/FingerCAD/InnerPad_0_0",
+          "/World/Workstation/Robot/gripper_link1/FingerCAD/InnerPad_0_1",
+          "/World/Workstation/Robot/gripper_link2/FingerCAD/InnerPad_0_0",
+          "/World/Workstation/Robot/gripper_link2/FingerCAD/InnerPad_0_1"
+        ],
+        "q_rad": [
+          0.3151366412639618,
+          1.879278540611267,
+          -1.557676911354065,
+          1.352165937423706,
+          0.014215455390512943,
+          0.32888519763946533
+        ],
+        "jaw_positions_m": [
+          0.007084683049470186,
+          0.00451091630384326,
+          -0.0045822677202522755
+        ],
+        "slider_width_mm": 9.093184024095535,
+        "flange_error_mm": [
+          0.030351389660454586,
+          -0.13947333124849498,
+          -0.6102697499554832
+        ]
+      },
+      "at_apex": {
+        "tube_z_m": 0.850020170211792,
+        "bottom_over_mouth_m": -0.024981828228722185,
+        "contact_fingers": [],
+        "contact_pad_fingers": [],
+        "target_touching_finger_shapes": [],
+        "q_rad": [
+          0.3163885474205017,
+          1.8692973852157593,
+          -1.6752989292144775,
+          1.479863166809082,
+          0.01419750228524208,
+          0.33013004064559937
+        ],
+        "jaw_positions_m": [
+          0.006698152050375938,
+          0.004790196660906076,
+          -0.004887645598500967
+        ],
+        "slider_width_mm": 9.677842259407043,
+        "flange_error_mm": [
+          0.03069673392688821,
+          -0.07767855769386794,
+          -0.6404449789980671
+        ]
+      },
+      "cleared_mouth_while_gripped": false,
+      "padded_jaw": {
+        "command_width_mm": 7.0,
+        "motor_torque_limit_nm": 1.5,
+        "pad_thickness_mm": 0.85,
+        "width_drive_limit_n": 30.0,
+        "torque_conversion": "inherited simulation force limit",
+        "effective_width_travel_m_per_rad": null
+      },
+      "supplemental_slider_effort_N": [
+        0.0,
+        0.0
+      ],
+      "unintended_finger_contacts": [],
+      "rack_inventory": "isolated target control"
+    },
+    "local_pick_lift_pass": false
+  },
+  "Red E5 GPU cross-check": {
+    "rack": "A",
+    "slot": "E5",
+    "jaw_cycle": {
+      "gravity_feedforward": true,
+      "arm_gravity_control": false,
+      "lift_mm": -0.0002980232238769531,
+      "at_close": {
+        "tube_z_m": 0.8500193953514099,
+        "bottom_over_mouth_m": -0.024982600143706166,
+        "contact_fingers": [
+          "gripper_link1",
+          "gripper_link2"
+        ],
+        "contact_pad_fingers": [
+          "gripper_link1",
+          "gripper_link2"
+        ],
+        "target_touching_finger_shapes": [
+          "/World/Workstation/Robot/gripper_link1/FingerCAD/InnerPad_0_0",
+          "/World/Workstation/Robot/gripper_link1/FingerCAD/InnerPad_0_1",
+          "/World/Workstation/Robot/gripper_link1/FingerCAD/InnerPad_0_2",
+          "/World/Workstation/Robot/gripper_link2/FingerCAD/InnerPad_0_0",
+          "/World/Workstation/Robot/gripper_link2/FingerCAD/InnerPad_0_1",
+          "/World/Workstation/Robot/gripper_link2/FingerCAD/InnerPad_0_2",
+          "/World/Workstation/Robot/gripper_link2/FingerCAD/InnerPad_0_3",
+          "/World/Workstation/Robot/gripper_link2/FingerCAD/InnerPad_1_0",
+          "/World/Workstation/Robot/gripper_link2/FingerCAD/InnerPad_1_1",
+          "/World/Workstation/Robot/gripper_link2/FingerCAD/Surface"
+        ],
+        "q_rad": [
+          0.30523890256881714,
+          1.9210093021392822,
+          -1.635219693183899,
+          1.387902855873108,
+          0.014370848424732685,
+          0.3190084993839264
+        ],
+        "jaw_positions_m": [
+          0.006976993288844824,
+          0.003995642066001892,
+          -0.0037628267891705036
+        ],
+        "slider_width_mm": 7.758468855172396,
+        "flange_error_mm": [
+          0.03524864720411136,
+          -0.12956603973433845,
+          -0.6296291350500471
+        ]
+      },
+      "at_apex": {
+        "tube_z_m": 0.850019097328186,
+        "bottom_over_mouth_m": -0.0249828822801018,
+        "contact_fingers": [],
+        "contact_pad_fingers": [],
+        "target_touching_finger_shapes": [],
+        "q_rad": [
+          0.3064868450164795,
+          1.9157527685165405,
+          -1.7590816020965576,
+          1.5171149969100952,
+          0.01433319877833128,
+          0.32022809982299805
+        ],
+        "jaw_positions_m": [
+          0.006689292844384909,
+          0.004257543478161097,
+          -0.004078293684870005
+        ],
+        "slider_width_mm": 8.335837163031101,
+        "flange_error_mm": [
+          0.02645410390217373,
+          -0.06796557724017549,
+          -0.668499408252865
+        ]
+      },
+      "cleared_mouth_while_gripped": false,
+      "padded_jaw": {
+        "command_width_mm": 7.0,
+        "motor_torque_limit_nm": 1.5,
+        "pad_thickness_mm": 0.85,
+        "width_drive_limit_n": 30.0,
+        "torque_conversion": "inherited simulation force limit",
+        "effective_width_travel_m_per_rad": null
+      },
+      "supplemental_slider_effort_N": [
+        0.0,
+        0.0
+      ],
+      "unintended_finger_contacts": [
+        "/World/Tubes/Rack_A_R05_C04/Cap",
+        "/World/Tubes/Rack_A_R05_C06/Cap"
+      ],
+      "rack_inventory": "200 tubes"
+    },
+    "local_pick_lift_pass": false
+  },
+  "Red G4 GPU cross-check": {
+    "rack": "A",
+    "slot": "G4",
+    "jaw_cycle": {
+      "gravity_feedforward": true,
+      "arm_gravity_control": false,
+      "lift_mm": 0.0005960464477539062,
+      "at_close": {
+        "tube_z_m": 0.8500189781188965,
+        "bottom_over_mouth_m": -0.02498310005521275,
+        "contact_fingers": [
+          "gripper_link1",
+          "gripper_link2"
+        ],
+        "contact_pad_fingers": [
+          "gripper_link1",
+          "gripper_link2"
+        ],
+        "target_touching_finger_shapes": [
+          "/World/Workstation/Robot/gripper_link1/FingerCAD/InnerPad_0_0",
+          "/World/Workstation/Robot/gripper_link1/FingerCAD/InnerPad_0_1",
+          "/World/Workstation/Robot/gripper_link1/FingerCAD/InnerPad_0_2",
+          "/World/Workstation/Robot/gripper_link2/FingerCAD/InnerPad_0_0",
+          "/World/Workstation/Robot/gripper_link2/FingerCAD/InnerPad_0_1",
+          "/World/Workstation/Robot/gripper_link2/FingerCAD/InnerPad_0_2",
+          "/World/Workstation/Robot/gripper_link2/FingerCAD/InnerPad_0_3",
+          "/World/Workstation/Robot/gripper_link2/FingerCAD/InnerPad_1_0",
+          "/World/Workstation/Robot/gripper_link2/FingerCAD/InnerPad_1_1",
+          "/World/Workstation/Robot/gripper_link2/FingerCAD/Surface"
+        ],
+        "q_rad": [
+          0.35672345757484436,
+          1.8501673936843872,
+          -1.5321496725082397,
+          1.3562427759170532,
+          0.0136629119515419,
+          0.37048768997192383
+        ],
+        "jaw_positions_m": [
+          0.006999689619988203,
+          0.0040025487542152405,
+          -0.0037757186219096184
+        ],
+        "slider_width_mm": 7.778267376124859,
+        "flange_error_mm": [
+          0.043973205098260526,
+          -0.13441575868068656,
+          -0.5642860758190427
+        ]
+      },
+      "at_apex": {
+        "tube_z_m": 0.8500195741653442,
+        "bottom_over_mouth_m": -0.024982451082312996,
+        "contact_fingers": [],
+        "contact_pad_fingers": [],
+        "target_touching_finger_shapes": [],
+        "q_rad": [
+          0.3579625189304352,
+          1.8408890962600708,
+          -1.6509066820144653,
+          1.4844077825546265,
+          0.013611562550067902,
+          0.3717035949230194
+        ],
+        "jaw_positions_m": [
+          0.006698647979646921,
+          0.004231532569974661,
+          -0.0040917303413152695
+        ],
+        "slider_width_mm": 8.323263376951218,
+        "flange_error_mm": [
+          0.03266249191959114,
+          -0.07227993334248117,
+          -0.6194467380633562
+        ]
+      },
+      "cleared_mouth_while_gripped": false,
+      "padded_jaw": {
+        "command_width_mm": 7.0,
+        "motor_torque_limit_nm": 1.5,
+        "pad_thickness_mm": 0.85,
+        "width_drive_limit_n": 30.0,
+        "torque_conversion": "inherited simulation force limit",
+        "effective_width_travel_m_per_rad": null
+      },
+      "supplemental_slider_effort_N": [
+        0.0,
+        0.0
+      ],
+      "unintended_finger_contacts": [
+        "/World/Tubes/Rack_A_R07_C03/Cap",
+        "/World/Tubes/Rack_A_R07_C05/Cap"
+      ],
+      "rack_inventory": "200 tubes"
+    },
+    "local_pick_lift_pass": false
+  }
+}

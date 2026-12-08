@@ -1,0 +1,9 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    subLayers = [
+        @continuous_pads.usda@,
+        @../shaft_11p8/x_plus_5mm.usda@
+    ]
+)
+

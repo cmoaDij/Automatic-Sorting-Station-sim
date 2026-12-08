@@ -1,0 +1,1611 @@
+[
+  {
+    "rack": "A",
+    "slot": "A1",
+    "passed": false,
+    "configuration_checks": 50,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "A",
+    "slot": "A2",
+    "passed": false,
+    "configuration_checks": 46,
+    "phase": "approach",
+    "reason": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/InnerPad_0_0 and /World/Tubes/Rack_A_R01_C01/Cap."
+  },
+  {
+    "rack": "A",
+    "slot": "A3",
+    "passed": false,
+    "configuration_checks": 46,
+    "phase": "approach",
+    "reason": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/InnerPad_0_0 and /World/Tubes/Rack_A_R01_C01/Cap."
+  },
+  {
+    "rack": "A",
+    "slot": "A4",
+    "passed": false,
+    "configuration_checks": 46,
+    "phase": "approach",
+    "reason": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/InnerPad_0_0 and /World/Tubes/Rack_A_R01_C01/Cap."
+  },
+  {
+    "rack": "A",
+    "slot": "A5",
+    "passed": false,
+    "configuration_checks": 50,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "A",
+    "slot": "A6",
+    "passed": false,
+    "configuration_checks": 50,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "A",
+    "slot": "A7",
+    "passed": false,
+    "configuration_checks": 50,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "A",
+    "slot": "A8",
+    "passed": false,
+    "configuration_checks": 50,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "A",
+    "slot": "A9",
+    "passed": false,
+    "configuration_checks": 50,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "A",
+    "slot": "A10",
+    "passed": false,
+    "configuration_checks": 47,
+    "phase": "approach",
+    "reason": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/InnerPad_0_0 and /World/Tubes/Rack_A_R01_C01/Cap."
+  },
+  {
+    "rack": "A",
+    "slot": "B1",
+    "passed": false,
+    "configuration_checks": 50,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "A",
+    "slot": "B2",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "A",
+    "slot": "B3",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "A",
+    "slot": "B4",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "A",
+    "slot": "B5",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "A",
+    "slot": "B6",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "A",
+    "slot": "B7",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "A",
+    "slot": "B8",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "A",
+    "slot": "B9",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "A",
+    "slot": "B10",
+    "passed": false,
+    "configuration_checks": 43,
+    "phase": "approach",
+    "reason": "Collision predicted between /World/Workstation/Robot/gripper_link2/FingerCAD/InnerPad_1_0 and /World/Tubes/Rack_A_R01_C01/Cap."
+  },
+  {
+    "rack": "A",
+    "slot": "C1",
+    "passed": false,
+    "configuration_checks": 50,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "A",
+    "slot": "C2",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "A",
+    "slot": "C3",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "A",
+    "slot": "C4",
+    "passed": true,
+    "configuration_checks": 125,
+    "payload_displacement_mm": [
+      -2.1822356421896671e-07,
+      1.0857092724858575e-06,
+      36.00000062432029
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "C5",
+    "passed": true,
+    "configuration_checks": 125,
+    "payload_displacement_mm": [
+      -1.6993462192971265e-07,
+      1.0289061685986312e-06,
+      36.000000654208606
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "C6",
+    "passed": true,
+    "configuration_checks": 125,
+    "payload_displacement_mm": [
+      -1.264712223836284e-07,
+      9.785501124681684e-07,
+      36.000000679519914
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "C7",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "A",
+    "slot": "C8",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "A",
+    "slot": "C9",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "A",
+    "slot": "C10",
+    "passed": false,
+    "configuration_checks": 43,
+    "phase": "approach",
+    "reason": "Collision predicted between /World/Workstation/Robot/gripper_link2/FingerCAD/InnerPad_1_0 and /World/Tubes/Rack_A_R01_C01/Cap."
+  },
+  {
+    "rack": "A",
+    "slot": "D1",
+    "passed": false,
+    "configuration_checks": 50,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "A",
+    "slot": "D2",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "A",
+    "slot": "D3",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "A",
+    "slot": "D4",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "A",
+    "slot": "D5",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "A",
+    "slot": "D6",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "A",
+    "slot": "D7",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "A",
+    "slot": "D8",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "A",
+    "slot": "D9",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "A",
+    "slot": "D10",
+    "passed": false,
+    "configuration_checks": 45,
+    "phase": "approach",
+    "reason": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/InnerPad_0_0 and /World/Tubes/Rack_A_R01_C01/Cap."
+  },
+  {
+    "rack": "A",
+    "slot": "E1",
+    "passed": false,
+    "configuration_checks": 50,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "A",
+    "slot": "E2",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "A",
+    "slot": "E3",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "A",
+    "slot": "E4",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "A",
+    "slot": "E5",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "A",
+    "slot": "E6",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "A",
+    "slot": "E7",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "A",
+    "slot": "E8",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "A",
+    "slot": "E9",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "A",
+    "slot": "E10",
+    "passed": false,
+    "configuration_checks": 45,
+    "phase": "approach",
+    "reason": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/InnerPad_1_1 and /World/Tubes/Rack_A_R01_C01/Cap."
+  },
+  {
+    "rack": "A",
+    "slot": "F1",
+    "passed": false,
+    "configuration_checks": 50,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "A",
+    "slot": "F2",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "A",
+    "slot": "F3",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "A",
+    "slot": "F4",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "A",
+    "slot": "F5",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "A",
+    "slot": "F6",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "A",
+    "slot": "F7",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "A",
+    "slot": "F8",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "A",
+    "slot": "F9",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "A",
+    "slot": "F10",
+    "passed": false,
+    "configuration_checks": 50,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "A",
+    "slot": "G1",
+    "passed": false,
+    "configuration_checks": 50,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "A",
+    "slot": "G2",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "A",
+    "slot": "G3",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "A",
+    "slot": "G4",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "A",
+    "slot": "G5",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "A",
+    "slot": "G6",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "A",
+    "slot": "G7",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "A",
+    "slot": "G8",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "A",
+    "slot": "G9",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "A",
+    "slot": "G10",
+    "passed": false,
+    "configuration_checks": 50,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "A",
+    "slot": "H1",
+    "passed": false,
+    "configuration_checks": 50,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "A",
+    "slot": "H2",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "A",
+    "slot": "H3",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "A",
+    "slot": "H4",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "A",
+    "slot": "H5",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "A",
+    "slot": "H6",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "A",
+    "slot": "H7",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "A",
+    "slot": "H8",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "A",
+    "slot": "H9",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "A",
+    "slot": "H10",
+    "passed": false,
+    "configuration_checks": 50,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "A",
+    "slot": "J1",
+    "passed": false,
+    "configuration_checks": 50,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "A",
+    "slot": "J2",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "A",
+    "slot": "J3",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "A",
+    "slot": "J4",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "A",
+    "slot": "J5",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "A",
+    "slot": "J6",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "A",
+    "slot": "J7",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "A",
+    "slot": "J8",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "A",
+    "slot": "J9",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "A",
+    "slot": "J10",
+    "passed": false,
+    "configuration_checks": 50,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "A",
+    "slot": "K1",
+    "passed": false,
+    "configuration_checks": 78,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "A",
+    "slot": "K2",
+    "passed": false,
+    "configuration_checks": 45,
+    "phase": "approach",
+    "reason": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/InnerPad_1_1 and /World/Tubes/Rack_A_R01_C01/Cap."
+  },
+  {
+    "rack": "A",
+    "slot": "K3",
+    "passed": false,
+    "configuration_checks": 45,
+    "phase": "approach",
+    "reason": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/InnerPad_1_1 and /World/Tubes/Rack_A_R01_C01/Cap."
+  },
+  {
+    "rack": "A",
+    "slot": "K4",
+    "passed": false,
+    "configuration_checks": 45,
+    "phase": "approach",
+    "reason": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/InnerPad_1_1 and /World/Tubes/Rack_A_R01_C01/Cap."
+  },
+  {
+    "rack": "A",
+    "slot": "K5",
+    "passed": false,
+    "configuration_checks": 45,
+    "phase": "approach",
+    "reason": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/InnerPad_1_1 and /World/Tubes/Rack_A_R01_C01/Cap."
+  },
+  {
+    "rack": "A",
+    "slot": "K6",
+    "passed": false,
+    "configuration_checks": 45,
+    "phase": "approach",
+    "reason": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/InnerPad_1_1 and /World/Tubes/Rack_A_R01_C01/Cap."
+  },
+  {
+    "rack": "A",
+    "slot": "K7",
+    "passed": false,
+    "configuration_checks": 45,
+    "phase": "approach",
+    "reason": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/InnerPad_1_1 and /World/Tubes/Rack_A_R01_C01/Cap."
+  },
+  {
+    "rack": "A",
+    "slot": "K8",
+    "passed": false,
+    "configuration_checks": 45,
+    "phase": "approach",
+    "reason": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/InnerPad_1_1 and /World/Tubes/Rack_A_R01_C01/Cap."
+  },
+  {
+    "rack": "A",
+    "slot": "K9",
+    "passed": false,
+    "configuration_checks": 45,
+    "phase": "approach",
+    "reason": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/InnerPad_1_1 and /World/Tubes/Rack_A_R01_C01/Cap."
+  },
+  {
+    "rack": "A",
+    "slot": "K10",
+    "passed": false,
+    "configuration_checks": 63,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "B",
+    "slot": "A1",
+    "passed": false,
+    "configuration_checks": 47,
+    "phase": "approach",
+    "reason": "Collision predicted between /World/Workstation/Robot/gripper_link2/FingerCAD/InnerPad_0_0 and /World/Tubes/Rack_A_R01_C01/Cap."
+  },
+  {
+    "rack": "B",
+    "slot": "A2",
+    "passed": false,
+    "configuration_checks": 46,
+    "phase": "approach",
+    "reason": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/InnerPad_0_0 and /World/Tubes/Rack_A_R01_C01/Cap."
+  },
+  {
+    "rack": "B",
+    "slot": "A3",
+    "passed": false,
+    "configuration_checks": 46,
+    "phase": "approach",
+    "reason": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/InnerPad_0_0 and /World/Tubes/Rack_A_R01_C01/Cap."
+  },
+  {
+    "rack": "B",
+    "slot": "A4",
+    "passed": false,
+    "configuration_checks": 46,
+    "phase": "approach",
+    "reason": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/InnerPad_0_0 and /World/Tubes/Rack_A_R01_C01/Cap."
+  },
+  {
+    "rack": "B",
+    "slot": "A5",
+    "passed": false,
+    "configuration_checks": 50,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "B",
+    "slot": "A6",
+    "passed": false,
+    "configuration_checks": 50,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "B",
+    "slot": "A7",
+    "passed": false,
+    "configuration_checks": 50,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "B",
+    "slot": "A8",
+    "passed": false,
+    "configuration_checks": 50,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "B",
+    "slot": "A9",
+    "passed": false,
+    "configuration_checks": 50,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "B",
+    "slot": "A10",
+    "passed": false,
+    "configuration_checks": 54,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "B",
+    "slot": "B1",
+    "passed": false,
+    "configuration_checks": 43,
+    "phase": "approach",
+    "reason": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/InnerPad_1_0 and /World/Tubes/Rack_A_R01_C01/Cap."
+  },
+  {
+    "rack": "B",
+    "slot": "B2",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "B",
+    "slot": "B3",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "B",
+    "slot": "B4",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "B",
+    "slot": "B5",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "B",
+    "slot": "B6",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "B",
+    "slot": "B7",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "B",
+    "slot": "B8",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "B",
+    "slot": "B9",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "B",
+    "slot": "B10",
+    "passed": false,
+    "configuration_checks": 50,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "B",
+    "slot": "C1",
+    "passed": false,
+    "configuration_checks": 50,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "B",
+    "slot": "C2",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "B",
+    "slot": "C3",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "B",
+    "slot": "C4",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "B",
+    "slot": "C5",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "B",
+    "slot": "C6",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "B",
+    "slot": "C7",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "B",
+    "slot": "C8",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "B",
+    "slot": "C9",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "B",
+    "slot": "C10",
+    "passed": false,
+    "configuration_checks": 50,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "B",
+    "slot": "D1",
+    "passed": false,
+    "configuration_checks": 50,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "B",
+    "slot": "D2",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "B",
+    "slot": "D3",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "B",
+    "slot": "D4",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "B",
+    "slot": "D5",
+    "passed": false,
+    "configuration_checks": 50,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "B",
+    "slot": "D6",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "B",
+    "slot": "D7",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "B",
+    "slot": "D8",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "B",
+    "slot": "D9",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "B",
+    "slot": "D10",
+    "passed": false,
+    "configuration_checks": 50,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "B",
+    "slot": "E1",
+    "passed": false,
+    "configuration_checks": 50,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "B",
+    "slot": "E2",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "B",
+    "slot": "E3",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "B",
+    "slot": "E4",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "B",
+    "slot": "E5",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "B",
+    "slot": "E6",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "B",
+    "slot": "E7",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "B",
+    "slot": "E8",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "B",
+    "slot": "E9",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "B",
+    "slot": "E10",
+    "passed": false,
+    "configuration_checks": 50,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "B",
+    "slot": "F1",
+    "passed": false,
+    "configuration_checks": 50,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "B",
+    "slot": "F2",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "B",
+    "slot": "F3",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "B",
+    "slot": "F4",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "B",
+    "slot": "F5",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "B",
+    "slot": "F6",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "B",
+    "slot": "F7",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "B",
+    "slot": "F8",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "B",
+    "slot": "F9",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "B",
+    "slot": "F10",
+    "passed": false,
+    "configuration_checks": 50,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "B",
+    "slot": "G1",
+    "passed": false,
+    "configuration_checks": 50,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "B",
+    "slot": "G2",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "B",
+    "slot": "G3",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "B",
+    "slot": "G4",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "B",
+    "slot": "G5",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "B",
+    "slot": "G6",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "B",
+    "slot": "G7",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "B",
+    "slot": "G8",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "B",
+    "slot": "G9",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "B",
+    "slot": "G10",
+    "passed": false,
+    "configuration_checks": 50,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "B",
+    "slot": "H1",
+    "passed": false,
+    "configuration_checks": 50,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "B",
+    "slot": "H2",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "B",
+    "slot": "H3",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "B",
+    "slot": "H4",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "B",
+    "slot": "H5",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "B",
+    "slot": "H6",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "B",
+    "slot": "H7",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "B",
+    "slot": "H8",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "B",
+    "slot": "H9",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "B",
+    "slot": "H10",
+    "passed": false,
+    "configuration_checks": 50,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "B",
+    "slot": "J1",
+    "passed": false,
+    "configuration_checks": 50,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "B",
+    "slot": "J2",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "B",
+    "slot": "J3",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "B",
+    "slot": "J4",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "B",
+    "slot": "J5",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "B",
+    "slot": "J6",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "B",
+    "slot": "J7",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "B",
+    "slot": "J8",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "B",
+    "slot": "J9",
+    "passed": false,
+    "configuration_checks": 53,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "B",
+    "slot": "J10",
+    "passed": false,
+    "configuration_checks": 50,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "B",
+    "slot": "K1",
+    "passed": false,
+    "configuration_checks": 63,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  },
+  {
+    "rack": "B",
+    "slot": "K2",
+    "passed": false,
+    "configuration_checks": 45,
+    "phase": "approach",
+    "reason": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/InnerPad_1_1 and /World/Tubes/Rack_A_R01_C01/Cap."
+  },
+  {
+    "rack": "B",
+    "slot": "K3",
+    "passed": false,
+    "configuration_checks": 45,
+    "phase": "approach",
+    "reason": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/InnerPad_1_1 and /World/Tubes/Rack_A_R01_C01/Cap."
+  },
+  {
+    "rack": "B",
+    "slot": "K4",
+    "passed": false,
+    "configuration_checks": 45,
+    "phase": "approach",
+    "reason": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/InnerPad_1_1 and /World/Tubes/Rack_A_R01_C01/Cap."
+  },
+  {
+    "rack": "B",
+    "slot": "K5",
+    "passed": false,
+    "configuration_checks": 45,
+    "phase": "approach",
+    "reason": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/InnerPad_1_1 and /World/Tubes/Rack_A_R01_C01/Cap."
+  },
+  {
+    "rack": "B",
+    "slot": "K6",
+    "passed": false,
+    "configuration_checks": 45,
+    "phase": "approach",
+    "reason": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/InnerPad_1_1 and /World/Tubes/Rack_A_R01_C01/Cap."
+  },
+  {
+    "rack": "B",
+    "slot": "K7",
+    "passed": false,
+    "configuration_checks": 45,
+    "phase": "approach",
+    "reason": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/InnerPad_1_1 and /World/Tubes/Rack_A_R01_C01/Cap."
+  },
+  {
+    "rack": "B",
+    "slot": "K8",
+    "passed": false,
+    "configuration_checks": 45,
+    "phase": "approach",
+    "reason": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/InnerPad_1_1 and /World/Tubes/Rack_A_R01_C01/Cap."
+  },
+  {
+    "rack": "B",
+    "slot": "K9",
+    "passed": false,
+    "configuration_checks": 45,
+    "phase": "approach",
+    "reason": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/InnerPad_1_1 and /World/Tubes/Rack_A_R01_C01/Cap."
+  },
+  {
+    "rack": "B",
+    "slot": "K10",
+    "passed": false,
+    "configuration_checks": 63,
+    "phase": "closure",
+    "reason": "Missing opposed target contact"
+  }
+]

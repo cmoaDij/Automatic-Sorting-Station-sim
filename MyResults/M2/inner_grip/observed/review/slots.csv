@@ -1,0 +1,201 @@
+rack,slot,trial,attempts,geometric_pick_path,held_clear_0_5s,clean_sustained_pickup,lift_mm,loaded_opening_mm,left_pad_load_at_close_N,right_pad_load_at_close_N,min_separation_through_lift_um,unintended_finger_contacts,neighboring_tubes_left_slot,neighbor_peak_rise_mm,unintended_other_tube,placement_tested,released,inside_addressed_slot,floor_supported,min_separation_um,continuous_settled_s,full_cycle,failure_stage
+A,A1,baseline,8,True,False,False,-0.0091,7.2248,0.0,0.7267,0.0,0,0,0.00102,False,False,,,,0.0,,False,pickup lost opposed pad contact or clearance
+A,A2,baseline,2,True,True,True,35.7326,7.2411,2.4494,2.7842,0.0,0,0,0.00112,False,True,True,False,True,-6.8977,0.0,False,first recorded penetration by return
+A,A3,baseline,1,True,True,False,35.7275,7.244,2.3729,2.9224,-34.8914,0,0,0.00088,False,True,True,False,True,-407.4652,0.0,False,first recorded penetration by lift
+A,A4,baseline,1,True,True,False,35.7158,7.2444,2.5838,3.0149,-152.209,0,0,0.00082,False,True,True,False,True,-447.1436,0.0,False,first recorded penetration by lift
+A,A5,baseline,2,True,True,True,35.7217,7.2474,2.4248,2.9689,0.0,0,0,0.00075,False,True,True,False,True,-308.0641,0.0,False,first recorded penetration by return
+A,A6,baseline,1,True,True,False,35.6641,7.2435,2.4006,3.1242,-491.8599,0,0,0.00081,False,True,True,False,True,-502.2572,0.0,False,first recorded penetration by lift
+A,A7,baseline,1,True,True,False,35.545,7.2385,2.3314,2.856,-342.0331,0,0,0.00075,False,True,True,False,True,-342.0331,0.0,False,first recorded penetration by lift
+A,A8,baseline,1,True,True,False,35.6747,7.2476,2.4297,2.8474,-388.1422,0,0,0.00056,False,True,True,False,True,-388.1422,0.0,False,first recorded penetration by lift
+A,A9,baseline,1,True,True,False,35.6442,7.24,2.335,2.8492,-432.9751,0,0,0.00062,False,True,True,False,True,-432.9751,0.0,False,first recorded penetration by lift
+A,A10,observed_capture_replay_A_A10_1,4,True,False,False,-0.082,7.1505,3.8143,0.4641,0.0,0,0,0.00141,False,False,,,,0.0,,False,pickup lost opposed pad contact or clearance
+A,B1,observed_variants_A_B1,2,True,True,False,35.8859,9.4691,5.772,6.1845,-14.9328,0,0,0.02725,False,True,True,False,True,-107.3608,0.0,False,first recorded penetration by closure
+A,B2,baseline,2,True,True,True,35.9914,7.159,1.9612,2.4277,0.0,0,0,0.00112,False,True,True,True,True,-15.5205,0.0,False,first recorded penetration by return
+A,B3,baseline,2,True,True,True,35.9534,7.0684,1.1977,1.2894,0.0,0,0,0.00088,False,True,True,True,True,-16.3722,0.0,False,first recorded penetration by return
+A,B4,baseline,2,True,True,True,35.9476,7.0737,1.1477,1.2856,0.0,0,0,0.00082,False,True,True,True,True,-1.1149,0.0,False,first recorded penetration by return
+A,B5,baseline,2,True,True,True,35.9436,7.0688,1.1515,1.3298,0.0,0,0,0.00081,False,True,True,True,True,-2.0212,0.0,False,first recorded penetration by return
+A,B6,baseline,2,True,True,True,35.9426,7.0752,1.1444,1.2634,0.0,0,0,0.00081,False,True,True,True,True,-15.704,0.0,False,first recorded penetration by return
+A,B7,baseline,1,True,True,True,35.973,7.3377,3.9597,4.2193,0.0,0,0,0.00075,False,True,True,True,True,0.0,0.8497395833333333,True,
+A,B8,baseline,1,True,True,True,35.9656,7.1653,2.0276,2.3143,0.0,0,0,0.00062,False,True,True,True,True,0.0,0.8497395833333333,True,
+A,B9,baseline,2,True,True,True,35.9591,7.0938,1.0838,1.0601,0.0,0,0,0.00062,False,True,True,True,True,-11.5603,0.0,False,first recorded penetration by return
+A,B10,observed_variants_A_B10,2,True,True,False,35.8421,9.4738,5.752,5.9959,-12.0984,0,0,0.00804,False,True,True,False,True,-60.0107,0.0,False,first recorded penetration by closure
+A,C1,baseline,2,True,True,False,35.7721,7.2588,2.8763,2.5181,-1.6555,0,0,0.00102,False,True,True,False,True,-88.7554,0.0,False,first recorded penetration by lift
+A,C2,baseline,2,True,True,True,35.9391,7.0736,1.3567,1.1658,0.0,0,0,0.00102,False,True,True,True,True,-13.07,0.0,False,first recorded penetration by return
+A,C3,baseline,2,True,True,True,35.9059,7.071,1.3085,1.1834,0.0,0,0,0.00084,False,True,True,True,True,-1.125,0.0,False,first recorded penetration by return
+A,C4,observed_returns_A_C4_12,2,True,True,True,35.9628,7.2984,3.7927,3.3648,0.0,0,0,0.00072,False,True,True,True,True,0.0,0.8497395833333333,True,
+A,C5,observed_returns_A_C5_12,2,True,True,True,35.9661,7.1094,1.2113,1.2136,0.0,0,0,0.00071,False,True,True,True,True,0.0,0.8497395833333333,True,
+A,C6,baseline,1,True,True,True,35.9693,7.2965,3.3322,3.7852,0.0,0,0,0.00071,False,True,True,True,True,0.0,0.8497395833333333,True,
+A,C7,baseline,1,True,True,True,35.9725,7.101,1.2776,1.3136,0.0,0,0,0.00059,False,True,True,True,True,0.0,0.8497395833333333,True,
+A,C8,baseline,1,True,True,True,35.9771,7.1042,1.2646,1.2665,0.0,0,0,0.00055,False,True,True,True,True,0.0,0.8497395833333333,True,
+A,C9,baseline,1,True,True,True,35.9741,7.1017,1.2861,1.2943,0.0,0,0,0.00052,False,True,True,True,True,0.0,0.8497395833333333,True,
+A,C10,observed_variants_A_C10,2,True,True,False,35.8463,9.472,5.7961,6.1336,-15.209,0,0,0.01011,False,True,True,False,True,-20.8742,0.0,False,first recorded penetration by closure
+A,D1,baseline,3,True,True,True,35.7714,7.2568,2.4429,2.8678,0.0,0,0,0.00099,False,True,True,False,True,-158.7748,0.0,False,first recorded penetration by return
+A,D2,observed_returns_A_D2_12,2,True,True,True,35.9772,7.1038,1.2737,1.2691,0.0,0,0,0.00099,False,True,True,True,True,0.0,0.8497395833333333,True,
+A,D3,baseline,1,True,True,True,35.9225,7.1658,2.3709,1.9757,0.0,0,0,0.0008,False,True,True,True,True,0.0,0.8497395833333333,True,
+A,D4,baseline,1,True,True,True,35.975,7.1044,1.2692,1.2685,0.0,0,0,0.00068,False,True,True,True,True,0.0,0.8497395833333333,True,
+A,D5,baseline,1,True,True,True,35.9715,7.1019,1.2786,1.2929,0.0,0,0,0.00061,False,True,True,True,True,0.0,0.8497395833333333,True,
+A,D6,baseline,1,True,True,True,35.9806,7.1064,1.2493,1.2481,0.0,0,0,0.00061,False,True,True,True,True,0.0,0.8497395833333333,True,
+A,D7,baseline,1,True,True,True,35.9746,7.1063,1.2446,1.2578,0.0,0,0,0.00055,False,True,True,True,True,0.0,0.8497395833333333,True,
+A,D8,baseline,1,True,True,True,35.9606,7.1037,1.2634,1.2836,0.0,0,0,0.00055,False,True,True,True,True,0.0,0.8497395833333333,True,
+A,D9,baseline,1,True,True,True,35.9288,7.1115,1.2038,1.1996,0.0,0,0,0.00048,False,True,True,True,True,0.0,0.8497395833333333,True,
+A,D10,observed_variants_A_D10,2,True,True,False,35.8459,9.4734,6.2246,5.8355,-10.544,0,0,0.00867,False,True,True,False,True,-64.9977,0.0,False,first recorded penetration by closure
+A,E1,baseline,2,True,True,False,35.7584,7.2597,2.4633,2.9388,-18.4585,0,0,0.00083,False,True,True,False,True,-25.9205,0.0,False,first recorded penetration by lift
+A,E2,baseline,1,True,True,True,35.9715,7.1007,1.3216,1.2774,0.0,0,0,0.00085,False,True,True,True,True,0.0,0.8497395833333333,True,
+A,E3,baseline,1,True,True,True,35.9769,7.1055,1.2712,1.2397,0.0,0,0,0.0007,False,True,True,True,True,0.0,0.8497395833333333,True,
+A,E4,baseline,1,True,True,True,35.9709,7.1042,1.2931,1.2557,0.0,0,0,0.00064,False,True,True,True,True,0.0,0.8497395833333333,True,
+A,E5,baseline,1,True,True,True,35.9429,7.1094,1.2134,1.2164,0.0,0,0,0.00058,False,True,True,True,True,0.0,0.8497395833333333,True,
+A,E6,baseline,1,True,True,True,35.9141,7.1049,1.2545,1.2774,0.0,0,0,0.00057,False,True,True,True,True,0.0,0.8497395833333333,True,
+A,E7,baseline,1,True,True,True,35.8998,7.1048,1.2639,1.2758,0.0,0,0,0.00051,False,True,True,True,True,0.0,0.8497395833333333,True,
+A,E8,baseline,1,True,True,True,35.9,7.1077,1.2216,1.2447,0.0,0,0,0.00051,False,True,True,True,True,0.0,0.8497395833333333,True,
+A,E9,baseline,1,True,True,True,35.8938,7.1028,1.2641,1.3091,0.0,0,0,0.00049,False,True,True,True,True,0.0,0.8497395833333333,True,
+A,E10,observed_variants_A_E10,2,True,True,False,35.8384,9.4729,5.796,5.9714,-10.8283,0,0,0.00767,False,True,True,False,True,-34.4673,0.0,False,first recorded penetration by closure
+A,F1,baseline,3,True,True,True,35.754,7.2567,2.4732,2.9758,0.0,0,0,0.00085,False,True,True,False,True,-490.1505,0.0,False,first recorded penetration by return
+A,F2,baseline,1,True,True,True,35.9386,7.1045,1.2825,1.2586,0.0,0,0,0.00085,False,True,True,True,True,0.0,0.8497395833333333,True,
+A,F3,baseline,1,True,True,True,35.9074,7.104,1.2885,1.2643,0.0,0,0,0.00067,False,True,True,True,True,0.0,0.8497395833333333,True,
+A,F4,baseline,1,True,True,True,35.8962,7.1035,1.2964,1.2612,0.0,0,0,0.00053,False,True,True,True,True,0.0,0.8497395833333333,True,
+A,F5,baseline,1,True,True,True,35.8962,7.1061,1.258,1.2453,0.0,0,0,0.00051,False,True,True,True,True,0.0,0.8497395833333333,True,
+A,F6,baseline,1,True,True,True,35.8977,7.104,1.2938,1.2594,0.0,0,0,0.00051,False,True,True,True,True,0.0,0.8497395833333333,True,
+A,F7,baseline,1,True,True,True,35.8901,7.1017,1.3052,1.2928,0.0,0,0,0.00051,False,True,True,True,True,0.0,0.8497395833333333,True,
+A,F8,baseline,1,True,True,True,35.8965,7.1005,1.3287,1.3029,0.0,0,0,0.00049,False,True,True,True,True,0.0,0.8497395833333333,True,
+A,F9,baseline,1,True,True,True,35.8945,7.1036,1.2866,1.2813,0.0,0,0,0.0005,False,True,True,True,True,0.0,0.8497395833333333,True,
+A,F10,observed_variants_A_F10,2,True,True,False,35.8385,9.4679,5.7155,6.0736,-9.6501,0,0,0.01017,False,True,True,False,True,-127.1588,0.0,False,first recorded penetration by closure
+A,G1,baseline,2,True,True,False,35.5993,7.2545,2.4778,2.9164,-356.6872,0,0,0.00075,False,True,True,False,True,-356.6872,0.0,False,first recorded penetration by lift
+A,G2,baseline,1,True,True,True,35.8948,7.1063,1.26,1.24,0.0,0,0,0.00075,False,True,True,True,True,0.0,0.8497395833333333,True,
+A,G3,baseline,1,True,True,True,35.8921,7.1062,1.2581,1.2456,0.0,0,0,0.00063,False,True,True,True,True,0.0,0.8497395833333333,True,
+A,G4,baseline,1,True,True,True,35.8944,7.1089,1.234,1.218,0.0,0,0,0.00054,False,True,True,True,True,0.0,0.8497395833333333,True,
+A,G5,baseline,1,True,True,True,35.8933,7.1046,1.289,1.2546,0.0,0,0,0.0006,False,True,True,True,True,0.0,0.8497395833333333,True,
+A,G6,baseline,1,True,True,True,35.8942,7.106,1.2569,1.2553,0.0,0,0,0.0006,False,True,True,True,True,0.0,0.8497395833333333,True,
+A,G7,baseline,1,True,True,True,35.894,7.1102,1.2073,1.2085,0.0,0,0,0.0006,False,True,True,True,True,0.0,0.8497395833333333,True,
+A,G8,baseline,1,True,True,True,35.8917,7.1084,1.2281,1.2314,0.0,0,0,0.00053,False,True,True,True,True,0.0,0.8497395833333333,True,
+A,G9,baseline,1,True,True,True,35.8956,7.1063,1.2627,1.2381,0.0,0,0,0.00053,False,True,True,True,True,0.0,0.8497395833333333,True,
+A,G10,observed_variants_A_G10,2,True,True,False,35.8409,9.4623,5.9558,6.1046,-16.8134,0,0,0.00844,False,True,True,False,True,-41.7423,0.0,False,first recorded penetration by closure
+A,H1,baseline,3,True,True,True,35.7255,7.2572,2.4894,2.9326,0.0,0,0,0.00071,False,True,True,False,True,-437.5445,0.0,False,first recorded penetration by return
+A,H2,baseline,1,True,True,True,35.8937,7.1003,1.3287,1.3037,0.0,0,0,0.00071,False,True,True,True,True,0.0,0.8497395833333333,True,
+A,H3,baseline,1,True,True,True,35.8958,7.1039,1.3049,1.2519,0.0,0,0,0.00062,False,True,True,True,True,0.0,0.68046875,True,
+A,H4,baseline,1,True,True,True,35.8962,7.1042,1.2997,1.2654,0.0,0,0,0.00062,False,True,True,True,True,0.0,0.8497395833333333,True,
+A,H5,baseline,1,True,True,True,35.8924,7.1017,1.3226,1.2772,0.0,0,0,0.00062,False,True,True,True,True,0.0,0.8497395833333333,True,
+A,H6,observed_returns_A_H6_12,2,True,True,True,35.8934,7.1032,1.3092,1.2568,0.0,0,0,0.00061,False,True,True,True,True,0.0,0.8497395833333333,True,
+A,H7,baseline,1,True,True,True,35.8924,7.0992,1.3382,1.3149,0.0,0,0,0.00061,False,True,True,True,True,0.0,0.8497395833333333,True,
+A,H8,baseline,1,True,True,True,35.8912,7.1013,1.3101,1.2916,0.0,0,0,0.00061,False,True,True,True,True,0.0,0.8497395833333333,True,
+A,H9,baseline,1,True,True,True,35.8924,7.1055,1.2624,1.2495,0.0,0,0,0.00055,False,True,True,True,True,0.0,0.8497395833333333,True,
+A,H10,observed_variants_A_H10,2,True,True,False,35.8363,9.4629,6.0071,5.8505,-11.5463,0,0,0.01002,False,True,True,False,True,-24.1196,0.0,False,first recorded penetration by closure
+A,J1,baseline,2,True,True,False,35.7174,7.2544,2.4577,2.9435,-24.4335,0,0,0.00061,False,True,True,False,True,-423.0933,0.0,False,first recorded penetration by lift
+A,J2,baseline,1,True,True,True,35.8902,7.1056,1.2739,1.2484,0.0,0,0,0.00061,False,True,True,True,True,0.0,0.8497395833333333,True,
+A,J3,baseline,1,True,True,True,35.8953,7.1065,1.2623,1.2373,0.0,0,0,0.00065,False,True,True,True,True,0.0,0.8497395833333333,True,
+A,J4,baseline,1,True,True,True,35.8926,7.1029,1.3169,1.2745,0.0,0,0,0.00065,False,True,True,True,True,0.0,0.8497395833333333,True,
+A,J5,baseline,1,True,True,True,35.8917,7.1063,1.2654,1.2343,0.0,0,0,0.00065,False,True,True,True,True,0.0,0.8497395833333333,True,
+A,J6,baseline,1,True,True,True,35.8941,7.1052,1.2715,1.2491,0.0,0,0,0.00069,False,True,True,True,True,0.0,0.8497395833333333,True,
+A,J7,baseline,1,True,True,True,35.8898,7.1059,1.2677,1.2372,0.0,0,0,0.00069,False,True,True,True,True,0.0,0.8497395833333333,True,
+A,J8,baseline,1,True,True,True,35.8947,7.1086,1.2338,1.2136,0.0,0,0,0.00069,False,True,True,True,True,0.0,0.8497395833333333,True,
+A,J9,baseline,1,True,True,True,35.8924,7.1041,1.2704,1.2827,0.0,0,0,0.00057,False,True,True,True,True,0.0,0.8497395833333333,True,
+A,J10,observed_variants_A_J10,2,True,True,False,35.8402,9.4587,5.7803,6.1886,-12.2557,0,0,0.01344,False,True,True,False,True,-39.8402,0.0,False,first recorded penetration by closure
+A,K1,baseline,2,True,True,True,35.9284,9.8713,5.7345,5.7286,0.0,0,0,0.00053,False,True,True,False,True,0.0,0.0,False,shaft outside addressed opening after release
+A,K2,observed_variants_A_K2,2,True,True,False,35.8236,9.4543,5.8131,6.0507,-13.6499,0,0,0.06952,False,True,True,False,True,-105.8764,0.0,False,first recorded penetration by closure
+A,K3,observed_variants_A_K3,2,True,True,False,35.8283,9.4526,5.8402,6.0754,-6.1889,0,0,0.00855,False,True,True,False,True,-104.284,0.0,False,first recorded penetration by closure
+A,K4,observed_variants_A_K4,2,True,True,False,35.8266,9.4534,5.7634,5.9955,-8.2864,0,0,0.00885,False,True,True,False,True,-111.583,0.0,False,first recorded penetration by closure
+A,K5,ikchecked_A_K5_0,4,True,True,False,35.8255,9.4657,5.9213,5.9284,-5.5691,0,0,0.00872,False,True,True,False,True,-108.6415,0.0,False,first recorded penetration by closure
+A,K6,observed_variants_A_K6,2,True,True,False,35.8285,9.4506,5.9069,6.0062,-8.3661,0,0,0.0095,False,True,True,False,True,-106.9374,0.0,False,first recorded penetration by closure
+A,K7,observed_variants_A_K7,2,True,True,False,35.8488,9.4513,5.8771,6.0175,-7.7046,0,0,0.01224,False,True,True,False,True,-113.5988,0.0,False,first recorded penetration by closure
+A,K8,observed_variants_A_K8,2,True,True,False,35.845,9.4473,5.8977,5.8972,-10.7559,0,0,0.00753,False,True,True,False,True,-113.4832,0.0,False,first recorded penetration by closure
+A,K9,observed_variants_A_K9,2,True,True,False,35.8423,9.4507,5.9579,6.0232,-21.5439,0,0,0.00968,False,True,True,False,True,-60.0141,0.0,False,first recorded penetration by closure
+A,K10,baseline,2,True,True,True,35.8973,9.9008,5.7954,5.7011,0.0,0,0,0.00057,False,True,True,False,True,0.0,0.0,False,shaft outside addressed opening after release
+B,A1,baseline,7,True,False,False,-0.0072,7.2362,0.0,0.8067,0.0,0,0,0.00109,False,False,,,,0.0,,False,pickup lost opposed pad contact or clearance
+B,A2,baseline,2,True,True,True,35.7614,7.2404,2.4262,2.9475,0.0,0,0,0.00112,False,True,True,False,True,-21.8094,0.0,False,first recorded penetration by return
+B,A3,baseline,1,True,True,False,35.7382,7.2406,2.3169,3.0879,-50.2641,0,0,0.00094,False,True,True,False,True,-132.1997,0.0,False,first recorded penetration by lift
+B,A4,baseline,1,True,True,False,35.6883,7.241,2.3186,2.9388,-136.4521,0,0,0.00076,False,True,True,False,True,-339.6741,0.0,False,first recorded penetration by lift
+B,A5,baseline,1,True,True,False,35.7109,7.2412,2.3694,3.0427,-129.406,0,0,0.00081,False,True,True,False,True,-189.9609,0.0,False,first recorded penetration by lift
+B,A6,baseline,1,True,True,False,35.6697,7.2413,2.3444,2.9315,-489.5848,0,0,0.00075,False,True,True,False,True,-496.2123,0.0,False,first recorded penetration by lift
+B,A7,baseline,1,True,True,False,35.7149,7.2434,2.3953,2.9691,-350.9746,0,0,0.00075,False,True,True,False,True,-350.9746,0.0,False,first recorded penetration by lift
+B,A8,baseline,1,True,True,False,35.7139,7.2403,2.4611,2.9416,-136.6326,0,0,0.00059,False,True,True,False,True,-357.9838,0.0,False,first recorded penetration by lift
+B,A9,baseline,1,True,True,False,35.4978,7.2375,2.3474,2.9491,-376.4663,0,0,0.00068,False,True,True,False,True,-455.6872,0.0,False,first recorded penetration by lift
+B,A10,baseline,7,True,False,False,-0.0187,7.2485,0.5726,0.0,0.0,0,0,0.00064,False,False,,,,0.0,,False,pickup lost opposed pad contact or clearance
+B,B1,observed_variants_B_B1,2,True,True,False,35.8486,9.4651,5.9976,5.708,-12.7573,0,0,0.02343,False,True,True,False,True,-59.1929,0.0,False,first recorded penetration by closure
+B,B2,baseline,1,True,True,True,35.9738,7.1024,1.3176,1.2337,0.0,0,0,0.00112,False,True,True,True,True,0.0,0.8497395833333333,True,
+B,B3,baseline,1,True,True,True,35.9722,7.1003,1.348,1.2481,0.0,0,0,0.00094,False,True,True,True,True,0.0,0.8497395833333333,True,
+B,B4,baseline,1,True,True,True,35.9708,7.1033,1.267,1.2685,0.0,0,0,0.00081,False,True,True,True,True,0.0,0.8497395833333333,True,
+B,B5,baseline,1,True,True,True,35.973,7.099,1.3015,1.3354,0.0,0,0,0.00081,False,True,True,True,True,0.0,0.8497395833333333,True,
+B,B6,baseline,1,True,True,True,35.974,7.1755,2.0741,2.0571,0.0,0,0,0.00075,False,True,True,True,True,0.0,0.8497395833333333,True,
+B,B7,baseline,1,True,True,True,35.9273,7.2963,3.6089,3.3637,0.0,0,0,0.00075,False,True,True,True,True,0.0,0.8497395833333333,True,
+B,B8,observed_returns_B_B8_12,2,True,True,True,35.9514,7.0918,1.3259,1.315,0.0,0,0,0.00068,False,True,True,True,True,0.0,0.8497395833333333,True,
+B,B9,baseline,2,True,True,True,35.9473,7.084,1.1455,1.2096,0.0,0,0,0.00068,False,True,True,True,True,-12.1005,0.0,False,first recorded penetration by return
+B,B10,observed_variants_B_B10,2,True,True,False,35.8498,9.466,5.7589,6.1344,-15.3359,0,0,0.0085,False,True,True,False,True,-15.3359,0.0,False,first recorded penetration by closure
+B,C1,observed_variants_B_C1,2,True,True,False,35.8466,9.4704,5.7689,6.1119,-12.2662,0,0,0.00817,False,True,True,False,True,-55.3656,0.0,False,first recorded penetration by closure
+B,C2,baseline,1,True,True,True,35.961,7.1007,1.278,1.3288,0.0,0,0,0.00236,False,True,True,True,True,0.0,0.8497395833333333,True,
+B,C3,baseline,1,True,True,True,35.9664,7.1019,1.2468,1.3366,0.0,0,0,0.00331,False,True,True,True,True,0.0,0.8497395833333333,True,
+B,C4,baseline,1,True,True,True,35.964,7.1026,1.2846,1.2944,0.0,0,0,0.00206,False,True,True,True,True,0.0,0.8497395833333333,True,
+B,C5,baseline,1,True,True,True,35.9661,7.1014,1.2839,1.3035,0.0,0,0,0.00066,False,True,True,True,True,0.0,0.8497395833333333,True,
+B,C6,baseline,1,True,True,True,35.9752,7.1017,1.2956,1.3106,0.0,0,0,0.00065,False,True,True,True,True,0.0,0.8497395833333333,True,
+B,C7,baseline,1,True,True,True,35.9716,7.1035,1.2694,1.2913,0.0,0,0,0.00065,False,True,True,True,True,0.0,0.8497395833333333,True,
+B,C8,baseline,1,True,True,True,35.9715,7.1033,1.3068,1.2558,0.0,0,0,0.00059,False,True,True,True,True,0.0,0.8497395833333333,True,
+B,C9,baseline,1,True,True,True,35.9721,7.1015,1.2924,1.2963,0.0,0,0,0.00064,False,True,True,True,True,0.0,0.8497395833333333,True,
+B,C10,observed_variants_B_C10,2,True,True,False,35.853,9.4644,5.8773,5.8632,-10.5039,0,0,0.01708,False,True,True,False,True,-13.1363,0.0,False,first recorded penetration by closure
+B,D1,baseline,3,True,True,True,35.7854,7.2543,2.4252,3.2104,0.0,0,0,0.00093,False,True,True,False,True,-449.2078,0.0,False,first recorded penetration by return
+B,D2,baseline,1,True,True,True,35.8993,7.1002,1.3121,1.3123,0.0,0,0,0.00093,False,True,True,True,True,0.0,0.8497395833333333,True,
+B,D3,baseline,1,True,True,True,35.9011,7.1016,1.3064,1.2876,0.0,0,0,0.00087,False,True,True,True,True,0.0,0.8497395833333333,True,
+B,D4,baseline,1,True,True,True,35.9035,7.106,1.2435,1.2579,0.0,0,0,0.00068,False,True,True,True,True,0.0,0.8497395833333333,True,
+B,D5,baseline,1,True,True,True,35.8988,7.1048,1.214,1.315,0.0,0,0,0.00062,False,True,True,True,True,0.0,0.8497395833333333,True,
+B,D6,baseline,1,True,True,True,35.9014,7.1048,1.2589,1.2665,0.0,0,0,0.00061,False,True,True,True,True,0.0,0.8497395833333333,True,
+B,D7,baseline,1,True,True,True,35.9192,7.1047,1.2905,1.2789,0.0,0,0,0.00061,False,True,True,True,True,0.0,0.8497395833333333,True,
+B,D8,baseline,1,True,True,True,35.9375,7.1051,1.2542,1.2857,0.0,0,0,0.00055,False,True,True,True,True,0.0,0.8497395833333333,True,
+B,D9,baseline,1,True,True,True,35.9674,7.1059,1.2304,1.2817,0.0,0,0,0.00049,False,True,True,True,True,0.0,0.8497395833333333,True,
+B,D10,observed_variants_B_D10,2,True,True,False,35.848,9.4699,5.7021,6.2102,-14.3298,0,0,0.01095,False,True,True,False,True,-24.6496,0.0,False,first recorded penetration by closure
+B,E1,baseline,3,True,True,True,35.7834,7.2585,2.3483,3.1359,0.0,0,0,0.00083,False,True,True,False,True,-153.4578,0.0,False,first recorded penetration by return
+B,E2,baseline,1,True,True,True,35.8899,7.1032,1.2658,1.2973,0.0,0,0,0.00086,False,True,True,True,True,0.0,0.8497395833333333,True,
+B,E3,baseline,1,True,True,True,35.8981,7.1046,1.252,1.2975,0.0,0,0,0.00077,False,True,True,True,True,0.0,0.8497395833333333,True,
+B,E4,baseline,1,True,True,True,35.897,7.1034,1.3114,1.2362,0.0,0,0,0.00065,False,True,True,True,True,0.0,0.8497395833333333,True,
+B,E5,baseline,1,True,True,True,35.8942,7.1021,1.2731,1.3172,0.0,0,0,0.00057,False,True,True,True,True,0.0,0.8497395833333333,True,
+B,E6,baseline,1,True,True,True,35.8935,7.1031,1.2711,1.3021,0.0,0,0,0.00054,False,True,True,True,True,0.0,0.8497395833333333,True,
+B,E7,baseline,1,True,True,True,35.8958,7.1039,1.2855,1.2628,0.0,0,0,0.00051,False,True,True,True,True,0.0,0.8497395833333333,True,
+B,E8,baseline,1,True,True,True,35.8948,7.1016,1.2929,1.3142,0.0,0,0,0.00054,False,True,True,True,True,0.0,0.8497395833333333,True,
+B,E9,baseline,1,True,True,True,35.8977,7.1079,1.2306,1.237,0.0,0,0,0.00051,False,True,True,True,True,0.0,0.8497395833333333,True,
+B,E10,observed_variants_B_E10,2,True,True,False,35.8468,9.4696,5.9056,6.2108,-12.8374,0,0,0.00736,False,True,True,False,True,-47.1549,0.0,False,first recorded penetration by closure
+B,F1,baseline,3,True,True,True,35.777,7.2582,2.4644,3.1546,0.0,0,0,0.00086,False,True,True,False,True,-492.1673,0.0,False,first recorded penetration by return
+B,F2,observed_returns_B_F2_12,2,True,True,True,35.8971,7.1074,1.2338,1.2471,0.0,0,0,0.00086,False,True,True,True,True,0.0,0.8497395833333333,True,
+B,F3,baseline,1,True,True,True,35.9009,7.1028,1.2533,1.3135,0.0,0,0,0.00062,False,True,True,True,True,0.0,0.8497395833333333,True,
+B,F4,baseline,1,True,True,True,35.892,7.1075,1.2219,1.2479,0.0,0,0,0.00057,False,True,True,True,True,0.0,0.8497395833333333,True,
+B,F5,baseline,1,True,True,True,35.8943,7.1039,1.31,1.235,0.0,0,0,0.00065,False,True,True,True,True,0.0,0.8497395833333333,True,
+B,F6,baseline,1,True,True,True,35.8937,7.1035,1.3008,1.2504,0.0,0,0,0.00065,False,True,True,True,True,0.0,0.8497395833333333,True,
+B,F7,baseline,1,True,True,True,35.8991,7.1094,1.2299,1.2119,0.0,0,0,0.00065,False,True,True,True,True,0.0,0.8497395833333333,True,
+B,F8,baseline,1,True,True,True,35.8956,7.1056,1.2715,1.2483,0.0,0,0,0.00058,False,True,True,True,True,0.0,0.8497395833333333,True,
+B,F9,baseline,1,True,True,True,35.8938,7.1037,1.3135,1.256,0.0,0,0,0.00058,False,True,True,True,True,0.0,0.8497395833333333,True,
+B,F10,observed_variants_B_F10,2,True,True,False,35.8453,9.4664,5.8411,6.1454,-13.6069,0,0,0.00783,False,True,True,False,True,-15.6074,0.0,False,first recorded penetration by closure
+B,G1,baseline,2,True,True,False,35.7358,7.2577,2.4497,3.0654,-116.5784,0,0,0.00082,False,True,True,False,True,-341.7409,0.0,False,first recorded penetration by lift
+B,G2,baseline,1,True,True,True,35.8928,7.1061,1.2719,1.2307,0.0,0,0,0.00082,False,True,True,True,True,0.0,0.8497395833333333,True,
+B,G3,baseline,1,True,True,True,35.8941,7.1029,1.2876,1.2698,0.0,0,0,0.0006,False,True,True,True,True,0.0,0.8497395833333333,True,
+B,G4,baseline,1,True,True,True,35.8956,7.0998,1.3176,1.3202,0.0,0,0,0.00057,False,True,True,True,True,0.0,0.8497395833333333,True,
+B,G5,baseline,1,True,True,True,35.8949,7.1046,1.3009,1.2165,0.0,0,0,0.00065,False,True,True,True,True,0.0,0.8497395833333333,True,
+B,G6,baseline,1,True,True,True,35.8969,7.1005,1.3204,1.2883,0.0,0,0,0.00058,False,True,True,True,True,0.0,0.8497395833333333,True,
+B,G7,baseline,1,True,True,True,35.8941,7.1096,1.223,1.2117,0.0,0,0,0.00065,False,True,True,True,True,0.0,0.8497395833333333,True,
+B,G8,baseline,1,True,True,True,35.8966,7.1084,1.2209,1.23,0.0,0,0,0.00058,False,True,True,True,True,0.0,0.8497395833333333,True,
+B,G9,baseline,1,True,True,True,35.8949,7.1104,1.2085,1.2047,0.0,0,0,0.00058,False,True,True,True,True,0.0,0.8497395833333333,True,
+B,G10,observed_variants_B_G10,2,True,True,False,35.8449,9.4681,5.8384,6.2351,-12.8136,0,0,0.00933,False,True,True,False,True,-36.9031,0.0,False,first recorded penetration by closure
+B,H1,baseline,3,True,True,True,35.7565,7.2549,2.409,3.1543,0.0,0,0,0.00072,False,True,True,False,True,-309.4759,0.0,False,first recorded penetration after opening the jaws
+B,H2,baseline,1,True,True,True,35.8915,7.1015,1.2925,1.298,0.0,0,0,0.00072,False,True,True,True,True,0.0,0.8497395833333333,True,
+B,H3,baseline,1,True,True,True,35.8906,7.0989,1.3378,1.3054,0.0,0,0,0.00064,False,True,True,True,True,0.0,0.8497395833333333,True,
+B,H4,baseline,1,True,True,True,35.892,7.0997,1.2978,1.3275,0.0,0,0,0.00064,False,True,True,True,True,0.0,0.8497395833333333,True,
+B,H5,baseline,1,True,True,True,35.8919,7.1055,1.2539,1.261,0.0,0,0,0.00065,False,True,True,True,True,0.0,0.8497395833333333,True,
+B,H6,baseline,1,True,True,True,35.896,7.1044,1.248,1.2794,0.0,0,0,0.00065,False,True,True,True,True,0.0,0.8497395833333333,True,
+B,H7,baseline,1,True,True,True,35.895,7.1047,1.2778,1.2419,0.0,0,0,0.00065,False,True,True,True,True,0.0,0.8497395833333333,True,
+B,H8,baseline,1,True,True,True,35.8908,7.1013,1.3197,1.2807,0.0,0,0,0.00062,False,True,True,True,True,0.0,0.8497395833333333,True,
+B,H9,baseline,1,True,True,True,35.897,7.1025,1.3073,1.2778,0.0,0,0,0.00062,False,True,True,True,True,0.0,0.8497395833333333,True,
+B,H10,observed_variants_B_H10,2,True,True,False,35.8425,9.4697,5.8797,6.014,-14.815,0,0,0.00751,False,True,True,False,True,-19.4552,0.0,False,first recorded penetration by closure
+B,J1,baseline,3,True,True,True,35.7474,7.2547,2.3886,3.1548,0.0,0,0,0.00073,False,True,True,False,True,-349.9788,0.0,False,first recorded penetration by return
+B,J2,baseline,1,True,True,True,35.8894,7.1025,1.2575,1.2989,0.0,0,0,0.00073,False,True,True,True,True,0.0,0.8497395833333333,True,
+B,J3,baseline,1,True,True,True,35.8902,7.1053,1.2391,1.256,0.0,0,0,0.00067,False,True,True,True,True,0.0,0.8497395833333333,True,
+B,J4,baseline,1,True,True,True,35.8912,7.103,1.2844,1.2944,0.0,0,0,0.00067,False,True,True,True,True,0.0,0.8497395833333333,True,
+B,J5,observed_returns_B_J5_12,2,True,True,True,35.8918,7.1049,1.2766,1.2474,0.0,0,0,0.00072,False,True,True,True,True,0.0,0.8497395833333333,True,
+B,J6,baseline,1,True,True,True,35.8922,7.1069,1.2421,1.2408,0.0,0,0,0.00072,False,True,True,True,True,0.0,0.8497395833333333,True,
+B,J7,baseline,1,True,True,True,35.8927,7.1028,1.2794,1.2929,0.0,0,0,0.00072,False,True,True,True,True,0.0,0.8497395833333333,True,
+B,J8,baseline,1,True,True,True,35.8945,7.104,1.3035,1.2466,0.0,0,0,0.00071,False,True,True,True,True,0.0,0.8497395833333333,True,
+B,J9,baseline,1,True,True,True,35.8914,7.1026,1.3047,1.2639,0.0,0,0,0.00062,False,True,True,True,True,0.0,0.8497395833333333,True,
+B,J10,observed_variants_B_J10,2,True,True,False,35.8446,9.4682,5.7402,6.1534,-13.8916,0,0,0.00879,False,True,True,False,True,-13.8916,0.0,False,first recorded penetration by closure
+B,K1,baseline,2,True,True,True,35.9054,9.9067,5.7663,5.7333,0.0,0,0,0.00059,False,True,True,False,True,0.0,0.0,False,shaft outside addressed opening after release
+B,K2,observed_variants_B_K2,2,True,True,False,35.8391,9.4654,6.0074,6.01,-9.2657,0,0,0.02423,False,True,True,False,True,-33.8269,0.0,False,first recorded penetration by closure
+B,K3,observed_variants_B_K3,2,True,True,False,35.845,9.4667,5.9127,5.9932,-8.3228,0,0,0.01047,False,True,True,False,True,-160.5112,0.0,False,first recorded penetration by closure
+B,K4,observed_variants_B_K4,2,True,True,False,35.8412,9.4629,5.9399,5.9743,-7.1046,0,0,0.00682,False,True,True,False,True,-33.8192,0.0,False,first recorded penetration by closure
+B,K5,observed_variants_B_K5,2,True,True,False,35.8374,9.4615,6.0235,6.011,-7.8422,0,0,0.00796,False,True,True,False,True,-48.3482,0.0,False,first recorded penetration by closure
+B,K6,observed_variants_B_K6,2,True,True,False,35.844,9.4585,6.0625,5.9737,-9.0927,0,0,0.01158,False,True,True,False,True,-9.0927,0.0,False,first recorded penetration by closure
+B,K7,observed_variants_B_K7,2,True,True,False,35.8438,9.4663,5.817,6.1009,-8.4599,0,0,0.00951,False,True,True,False,True,-31.3406,0.0,False,first recorded penetration by closure
+B,K8,observed_variants_B_K8,2,True,True,False,35.8365,9.459,6.0666,6.0068,-13.001,0,0,0.01437,False,True,True,False,True,-122.013,0.0,False,first recorded penetration by closure
+B,K9,observed_variants_B_K9,2,True,True,False,35.8399,9.4603,5.6902,6.2011,-12.4674,0,0,0.00841,False,True,True,False,True,-20.067,0.0,False,first recorded penetration by closure
+B,K10,baseline,2,True,True,True,35.9024,9.8993,5.7289,5.7616,0.0,0,0,0.00058,False,True,True,False,True,0.0,0.0,False,shaft outside addressed opening after release

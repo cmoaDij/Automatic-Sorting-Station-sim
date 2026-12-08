@@ -1,0 +1,113 @@
+{
+  "scope": "Offline fit of the four live rendered first wrist frames, paired with independent native apex records. Reference body poses are used only for this comparison.",
+  "records": [
+    {
+      "address": "A_K1",
+      "matched_encoder_error_rad": 0.0,
+      "tip_error_xyz_mm": [
+        -0.016922296711643914,
+        -0.0057449387707297905,
+        0.008338808711538803
+      ],
+      "horizontal_tip_error_mm": 0.01787088267199885,
+      "axis_error_degrees": 0.021353053167004844,
+      "fit": {
+        "shaft_inliers": 2733,
+        "shaft_median_residual_mm": 0.0801248477302563,
+        "cap_samples": 510,
+        "cap_outline_samples": 41,
+        "tip_world_m": [
+          0.07787814533548669,
+          -0.10709784234038969,
+          0.8823568762537799
+        ],
+        "tube_axis_world": [
+          0.017940648881951984,
+          0.016137608781483074,
+          0.9997088129557433
+        ]
+      }
+    },
+    {
+      "address": "A_F1",
+      "matched_encoder_error_rad": 0.0,
+      "tip_error_xyz_mm": [
+        0.020515407870236313,
+        0.0017526353154675989,
+        0.0014729491988330068
+      ],
+      "horizontal_tip_error_mm": 0.02059013576038726,
+      "axis_error_degrees": 0.005428603299164517,
+      "fit": {
+        "shaft_inliers": 982,
+        "shaft_median_residual_mm": 0.0624601252174628,
+        "cap_samples": 477,
+        "cap_outline_samples": 24,
+        "tip_world_m": [
+          0.07794672646696371,
+          -0.05626431305162568,
+          0.8821829981796065
+        ],
+        "tube_axis_world": [
+          0.01560139920438493,
+          -0.0010877285455764872,
+          0.9998776991369854
+        ]
+      }
+    },
+    {
+      "address": "A_B4",
+      "matched_encoder_error_rad": 0.0,
+      "tip_error_xyz_mm": [
+        -0.012313055988005805,
+        0.0177217823601368,
+        0.012183432495427304
+      ],
+      "horizontal_tip_error_mm": 0.021579455919550464,
+      "axis_error_degrees": 0.02285022701870907,
+      "fit": {
+        "shaft_inliers": 3453,
+        "shaft_median_residual_mm": 0.07357702270985733,
+        "cap_samples": 314,
+        "cap_outline_samples": 29,
+        "tip_world_m": [
+          0.11625352032185013,
+          -0.005841103271659553,
+          0.8823789002942203
+        ],
+        "tube_axis_world": [
+          -0.001959928045992329,
+          -0.006318091740171711,
+          0.9999781199556059
+        ]
+      }
+    },
+    {
+      "address": "A_F5",
+      "matched_encoder_error_rad": 0.0,
+      "tip_error_xyz_mm": [
+        0.010007474262080374,
+        -0.019973772406797763,
+        0.011214348573762578
+      ],
+      "horizontal_tip_error_mm": 0.02234057128331227,
+      "axis_error_degrees": 0.021881870645131987,
+      "fit": {
+        "shaft_inliers": 3217,
+        "shaft_median_residual_mm": 0.07305976251072188,
+        "cap_samples": 335,
+        "cap_outline_samples": 27,
+        "tip_world_m": [
+          0.12878146157010253,
+          -0.05628479148709796,
+          0.8823287573783589
+        ],
+        "tube_axis_world": [
+          -0.0011644330248797318,
+          0.00038862568462883564,
+          0.9999992465341723
+        ]
+      }
+    }
+  ]
+}

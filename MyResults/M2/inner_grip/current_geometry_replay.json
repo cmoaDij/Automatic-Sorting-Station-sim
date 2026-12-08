@@ -1,0 +1,2202 @@
+[
+  {
+    "rack": "A",
+    "slot": "A1",
+    "passed": true,
+    "configuration_checks": 131,
+    "payload_displacement_mm": [
+      -7.373809896016326e-08,
+      5.37648013783365e-07,
+      36.00000114392332
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "A10",
+    "passed": true,
+    "configuration_checks": 131,
+    "payload_displacement_mm": [
+      -2.5163535144479e-07,
+      9.643560073754887e-07,
+      36.00000090208122
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "A2",
+    "passed": true,
+    "configuration_checks": 132,
+    "payload_displacement_mm": [
+      3.932977415965766e-07,
+      -5.617789089820691e-07,
+      36.00000175158213
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "A3",
+    "passed": true,
+    "configuration_checks": 132,
+    "payload_displacement_mm": [
+      4.652578322605905e-07,
+      -7.371603613984257e-07,
+      36.000001793144556
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "A4",
+    "passed": true,
+    "configuration_checks": 132,
+    "payload_displacement_mm": [
+      5.234781080831752e-07,
+      -9.103684134662005e-07,
+      36.000001827208195
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "A5",
+    "passed": true,
+    "configuration_checks": 132,
+    "payload_displacement_mm": [
+      5.675953040906734e-07,
+      -1.0800619435272218e-06,
+      36.00000185446051
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "A6",
+    "passed": true,
+    "configuration_checks": 132,
+    "payload_displacement_mm": [
+      5.97419586023662e-07,
+      -1.244848579252944e-06,
+      36.00000187563845
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "A7",
+    "passed": true,
+    "configuration_checks": 132,
+    "payload_displacement_mm": [
+      6.129494412032699e-07,
+      -1.4032984991044217e-06,
+      36.000001891517975
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "A8",
+    "passed": true,
+    "configuration_checks": 132,
+    "payload_displacement_mm": [
+      6.143831554616952e-07,
+      -1.5539607942441358e-06,
+      36.000001902900095
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "A9",
+    "passed": true,
+    "configuration_checks": 132,
+    "payload_displacement_mm": [
+      6.02130151294844e-07,
+      -1.6953840007230547e-06,
+      36.00000191059105
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "B1",
+    "passed": true,
+    "configuration_checks": 132,
+    "payload_displacement_mm": [
+      -2.039984847712617e-08,
+      3.789039481477685e-07,
+      36.000001279358095
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "B10",
+    "passed": true,
+    "configuration_checks": 141,
+    "payload_displacement_mm": [
+      4.783392293372657e-07,
+      -8.216305344421748e-07,
+      36.00000237310197
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "B2",
+    "passed": true,
+    "configuration_checks": 137,
+    "payload_displacement_mm": [
+      3.1104020747907413e-07,
+      -8.81474643277258e-07,
+      36.00000182398855
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "B3",
+    "passed": true,
+    "configuration_checks": 137,
+    "payload_displacement_mm": [
+      2.9713809190923257e-07,
+      -9.44414137171723e-07,
+      36.00000182314822
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "B4",
+    "passed": true,
+    "configuration_checks": 137,
+    "payload_displacement_mm": [
+      2.7662838686381974e-07,
+      -9.948189078068381e-07,
+      36.00000181964313
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "B5",
+    "passed": true,
+    "configuration_checks": 141,
+    "payload_displacement_mm": [
+      -2.3814994420945368e-07,
+      4.993640015382717e-07,
+      36.00000182734098
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "B6",
+    "passed": true,
+    "configuration_checks": 141,
+    "payload_displacement_mm": [
+      7.635492238478037e-08,
+      2.9882853136431464e-08,
+      36.000002033502064
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "B7",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      -1.9971668763218986e-07,
+      1.1020825268007184e-06,
+      36.00000066037601
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "B8",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      -1.5029191779980522e-07,
+      1.038404895924161e-06,
+      36.000000694467296
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "B9",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      -1.559011253426945e-07,
+      1.135760005141484e-06,
+      36.00000065674025
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "C1",
+    "passed": true,
+    "configuration_checks": 132,
+    "payload_displacement_mm": [
+      1.5787586515880747e-07,
+      -2.9549843474918625e-07,
+      36.00000160031303
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "C10",
+    "passed": true,
+    "configuration_checks": 141,
+    "payload_displacement_mm": [
+      6.206417602072634e-07,
+      -1.0834741506760004e-06,
+      36.00000242757706
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "C2",
+    "passed": true,
+    "configuration_checks": 137,
+    "payload_displacement_mm": [
+      4.1240910686468624e-07,
+      -1.2224707426899961e-06,
+      36.000001866680954
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "C3",
+    "passed": true,
+    "configuration_checks": 137,
+    "payload_displacement_mm": [
+      3.8758948828210293e-07,
+      -1.2913927566193806e-06,
+      36.00000186125829
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "C4",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      -2.9580222993264016e-07,
+      1.0503435239617165e-06,
+      36.000000674184186
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "C5",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      -2.3303423080101027e-07,
+      9.642629750228338e-07,
+      36.00000072106546
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "C6",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      -2.4506385809530684e-07,
+      1.0532123610740296e-06,
+      36.00000067875242
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "C7",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      -1.8942061807969424e-07,
+      9.766546321676728e-07,
+      36.000000719591085
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "C8",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      -1.6173981598477383e-07,
+      1.0611664082171846e-06,
+      36.000000682597786
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "C9",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      -1.1623674245342386e-07,
+      1.0025688855497261e-06,
+      36.00000071291976
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "D1",
+    "passed": true,
+    "configuration_checks": 132,
+    "payload_displacement_mm": [
+      2.5077541432327877e-07,
+      -6.304373689758336e-07,
+      36.00000167818263
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "D10",
+    "passed": true,
+    "configuration_checks": 141,
+    "payload_displacement_mm": [
+      7.719276606810155e-07,
+      -1.3413684503416068e-06,
+      36.00000246463053
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "D2",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      -3.6964963034957776e-07,
+      1.086033606795267e-06,
+      36.00000065622755
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "D3",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      -3.547696858507976e-07,
+      1.0432916058844555e-06,
+      36.000000668672705
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "D4",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      -3.1191454974432986e-07,
+      1.0774989997464068e-06,
+      36.00000065912412
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "D5",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      -2.477334726247449e-07,
+      9.910438615590156e-07,
+      36.00000070703191
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "D6",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      -1.9019885666438086e-07,
+      9.086313992878736e-07,
+      36.000000749863204
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "D7",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      -1.391984860710238e-07,
+      8.312236975116516e-07,
+      36.00000078767906
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "D8",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      -9.447920223948358e-08,
+      7.597020235117213e-07,
+      36.00000082061094
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "D9",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      -5.5661142361884686e-08,
+      6.948718302146606e-07,
+      36.00000084883537
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "E1",
+    "passed": true,
+    "configuration_checks": 132,
+    "payload_displacement_mm": [
+      3.507425877513626e-07,
+      -9.689058166895137e-07,
+      36.00000173282114
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "E10",
+    "passed": true,
+    "configuration_checks": 141,
+    "payload_displacement_mm": [
+      9.323664063032311e-07,
+      -1.5934670041795052e-06,
+      36.00000248435919
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "E2",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      -3.606684118029335e-07,
+      9.99027402470709e-07,
+      36.00000068777587
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "E3",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      -2.851713032381298e-07,
+      8.974941415051951e-07,
+      36.00000074371346
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "E4",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      -2.1722319776262822e-07,
+      7.985762329187907e-07,
+      36.00000079411869
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "E5",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      -1.5694956445599928e-07,
+      7.033541665757426e-07,
+      36.00000083904864
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "E6",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      -1.0431500108154523e-07,
+      6.128420687590008e-07,
+      36.000000878670505
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "E7",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      -5.913400324963902e-08,
+      5.279938430913234e-07,
+      36.00000091321465
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "E8",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      -2.1082441348241332e-08,
+      4.497021088845088e-07,
+      36.0000009429513
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "E9",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      1.0293016439177904e-08,
+      3.7879623049352773e-07,
+      36.00000096816558
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "F1",
+    "passed": true,
+    "configuration_checks": 132,
+    "payload_displacement_mm": [
+      4.5815239102520167e-07,
+      -1.3094604706109791e-06,
+      36.0000017630866
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "F10",
+    "passed": true,
+    "configuration_checks": 141,
+    "payload_displacement_mm": [
+      1.1020849233212004e-06,
+      -1.8377936394919914e-06,
+      36.000002487046714
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "F2",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      -2.5156440819351644e-07,
+      7.320824293999273e-07,
+      36.00000081677768
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "F3",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      -1.7844722921545042e-07,
+      6.210461936384526e-07,
+      36.00000086890376
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "F4",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      -1.1398126886774662e-07,
+      5.131693750493049e-07,
+      36.000000915130784
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "F5",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      -5.82341119770291e-08,
+      4.095164346518132e-07,
+      36.000000955712764
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "F6",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      -1.1116441100966767e-08,
+      3.111102903075036e-07,
+      36.00000099097067
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "F7",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      2.761094131109587e-08,
+      2.189314285416799e-07,
+      36.00000102126255
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "F8",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      5.833084015804957e-08,
+      1.3391100728288308e-07,
+      36.000001046966105
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "F9",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      8.156350594923367e-08,
+      5.692320226291514e-08,
+      36.00000106845547
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "G1",
+    "passed": true,
+    "configuration_checks": 132,
+    "payload_displacement_mm": [
+      5.734294150627761e-07,
+      -1.6506166433671865e-06,
+      36.00000176788254
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "G10",
+    "passed": true,
+    "configuration_checks": 141,
+    "payload_displacement_mm": [
+      1.2811506022725183e-06,
+      -2.072230401162223e-06,
+      36.000002473193234
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "G2",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      -1.3323345204874215e-07,
+      4.6092481220672e-07,
+      36.00000093187261
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "G3",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      -6.298797594617156e-08,
+      3.407524262755146e-07,
+      36.00000097875555
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "G4",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      -2.4835550282986674e-09,
+      2.2413505773588582e-07,
+      36.00000101958922
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "G5",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      4.824565746908149e-08,
+      1.1215571527056767e-07,
+      36.000001054771744
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "G6",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      8.932390938021229e-08,
+      5.8758969911920644e-09,
+      36.000001084745215
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "G7",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      1.21031934474658e-07,
+      -9.367547015859401e-08,
+      36.00000110997459
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "G8",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      1.4380302504335418e-07,
+      -1.8550870561906407e-07,
+      36.000001130928716
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "G9",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      1.5822107513052686e-07,
+      -2.686880717917006e-07,
+      36.00000114806645
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "H1",
+    "passed": true,
+    "configuration_checks": 132,
+    "payload_displacement_mm": [
+      6.970378718662573e-07,
+      -1.9907874238001e-06,
+      36.00000174611062
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "H10",
+    "passed": true,
+    "configuration_checks": 141,
+    "payload_displacement_mm": [
+      1.469556060174071e-06,
+      -2.2945192551526716e-06,
+      36.000002443546734
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "H2",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      -6.012801367916154e-09,
+      1.8822887692948598e-07,
+      36.00000103092948
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "H3",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      6.101612270992263e-08,
+      5.9074370395428843e-08,
+      36.00000107144863
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "H4",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      1.1719300530010912e-07,
+      -6.623517012638303e-08,
+      36.00000110589352
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "H5",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      1.6249857015537827e-07,
+      -1.8657295153268194e-07,
+      36.00000113477919
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "H6",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      1.9707885323683172e-07,
+      -3.0082161761590953e-07,
+      36.00000115865498
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "H7",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      2.2124671539280882e-07,
+      -4.078843374166752e-07,
+      36.00000117808266
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "H8",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      2.3548105132498165e-07,
+      -5.066983915780199e-07,
+      36.0000011936209
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "H9",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      2.404260124322377e-07,
+      -5.962514787460904e-07,
+      36.00000120581215
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "J1",
+    "passed": true,
+    "configuration_checks": 132,
+    "payload_displacement_mm": [
+      8.294684383791662e-07,
+      -2.3282256955692304e-06,
+      36.00000169665596
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "J10",
+    "passed": true,
+    "configuration_checks": 141,
+    "payload_displacement_mm": [
+      1.667205207223077e-06,
+      -2.5022720839817936e-06,
+      36.00000239914558
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "J2",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      1.299580443259174e-07,
+      -8.378055194047107e-08,
+      36.00000111263901
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "J3",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      1.9353246782927158e-07,
+      -2.218881189897104e-07,
+      36.00000114583024
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "J4",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      2.451005232106951e-07,
+      -3.5594290015428243e-07,
+      36.000001172992626
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "J5",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      2.846428093228326e-07,
+      -4.847579004874092e-07,
+      36.00000119475022
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "J6",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      3.1231550678967324e-07,
+      -6.071441960298074e-07,
+      36.00000121175284
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "J7",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      3.28455623810342e-07,
+      -7.219227854404764e-07,
+      36.000001224657964
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "J8",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      3.3358349416090505e-07,
+      -8.279441299219314e-07,
+      36.00000123411906
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "J9",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      3.2840088981522797e-07,
+      -9.241040571650316e-07,
+      36.00000124076308
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "K1",
+    "passed": true,
+    "configuration_checks": 131,
+    "payload_displacement_mm": [
+      3.526851033441858e-07,
+      -7.869641882596312e-07,
+      36.000001450941625
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "K10",
+    "passed": true,
+    "configuration_checks": 135,
+    "payload_displacement_mm": [
+      6.808875963049132e-07,
+      -1.3074014648672971e-06,
+      36.00000138430681
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "K2",
+    "passed": true,
+    "configuration_checks": 135,
+    "payload_displacement_mm": [
+      1.0103460013066723e-06,
+      -1.5472105402425385e-06,
+      36.00000110513746
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "K3",
+    "passed": true,
+    "configuration_checks": 135,
+    "payload_displacement_mm": [
+      1.045966382950958e-06,
+      -1.7322393380814205e-06,
+      36.00000107961243
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "K4",
+    "passed": true,
+    "configuration_checks": 135,
+    "payload_displacement_mm": [
+      1.0625955393361863e-06,
+      -1.9120804384265e-06,
+      36.000001049156126
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "K5",
+    "passed": true,
+    "configuration_checks": 135,
+    "payload_displacement_mm": [
+      1.0601577116187144e-06,
+      -2.0850881854439507e-06,
+      36.00000101503753
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "K6",
+    "passed": true,
+    "configuration_checks": 135,
+    "payload_displacement_mm": [
+      1.0388467586164296e-06,
+      -2.249562924827586e-06,
+      36.00000097856637
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "K7",
+    "passed": true,
+    "configuration_checks": 135,
+    "payload_displacement_mm": [
+      9.9914793105782e-07,
+      -2.40377841242978e-06,
+      36.00000094106737
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "K8",
+    "passed": true,
+    "configuration_checks": 135,
+    "payload_displacement_mm": [
+      9.418542890049508e-07,
+      -2.5460163421975324e-06,
+      36.000000903855465
+    ]
+  },
+  {
+    "rack": "A",
+    "slot": "K9",
+    "passed": true,
+    "configuration_checks": 135,
+    "payload_displacement_mm": [
+      8.680770269275939e-07,
+      -2.674603455377067e-06,
+      36.00000086820443
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "A1",
+    "passed": true,
+    "configuration_checks": 131,
+    "payload_displacement_mm": [
+      2.4332419412687045e-07,
+      7.89904805627295e-07,
+      36.0000009708733
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "A10",
+    "passed": true,
+    "configuration_checks": 131,
+    "payload_displacement_mm": [
+      9.774436815490617e-08,
+      -4.582416130577416e-08,
+      36.00000134506942
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "A2",
+    "passed": true,
+    "configuration_checks": 132,
+    "payload_displacement_mm": [
+      1.1787665288309768e-07,
+      -2.3436028126835873e-06,
+      36.0000019258172
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "A3",
+    "passed": true,
+    "configuration_checks": 132,
+    "payload_displacement_mm": [
+      3.43308714789714e-08,
+      -2.347458804598246e-06,
+      36.00000192972197
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "A4",
+    "passed": true,
+    "configuration_checks": 132,
+    "payload_displacement_mm": [
+      -4.833211608712418e-08,
+      -2.3334901589136536e-06,
+      36.0000019347757
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "A5",
+    "passed": true,
+    "configuration_checks": 132,
+    "payload_displacement_mm": [
+      -1.2820866590601554e-07,
+      -2.30193433845699e-06,
+      36.00000194083064
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "A6",
+    "passed": true,
+    "configuration_checks": 132,
+    "payload_displacement_mm": [
+      -2.0346047069352835e-07,
+      -2.253246284868171e-06,
+      36.000001947615104
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "A7",
+    "passed": true,
+    "configuration_checks": 132,
+    "payload_displacement_mm": [
+      -2.7235219635102226e-07,
+      -2.1880859285908216e-06,
+      36.00000195473763
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "A8",
+    "passed": true,
+    "configuration_checks": 132,
+    "payload_displacement_mm": [
+      -3.332839559888612e-07,
+      -2.1072966852400676e-06,
+      36.00000196170261
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "A9",
+    "passed": true,
+    "configuration_checks": 132,
+    "payload_displacement_mm": [
+      -3.8481856590166785e-07,
+      -2.0118816135630824e-06,
+      36.000001967916084
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "B1",
+    "passed": true,
+    "configuration_checks": 132,
+    "payload_displacement_mm": [
+      2.723801739712428e-07,
+      8.007831689416101e-07,
+      36.00000103316958
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "B10",
+    "passed": true,
+    "configuration_checks": 141,
+    "payload_displacement_mm": [
+      -1.4526840841355693e-07,
+      -2.8698183621167495e-06,
+      36.000002942445654
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "B2",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      1.2497936019428835e-07,
+      9.347662574543669e-07,
+      36.00000074411835
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "B3",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      1.5475770664963306e-07,
+      9.476986643358609e-07,
+      36.00000073640464
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "B4",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      1.8601492568492972e-07,
+      9.691630276087437e-07,
+      36.000000724286885
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "B5",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      2.1948642903169002e-07,
+      9.989260573231573e-07,
+      36.00000070768283
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "B6",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      2.558627199000796e-07,
+      1.0366562218019904e-06,
+      36.00000068648801
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "B7",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      2.957785127932766e-07,
+      1.0819247884749639e-06,
+      36.000000660590615
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "B8",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      3.4474101351378295e-07,
+      1.0437842951072085e-06,
+      36.000000671897794
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "B9",
+    "passed": true,
+    "configuration_checks": 137,
+    "payload_displacement_mm": [
+      4.017059462846362e-07,
+      5.974293906807482e-07,
+      36.000001192763364
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "C1",
+    "passed": true,
+    "configuration_checks": 132,
+    "payload_displacement_mm": [
+      1.6637086153181713e-07,
+      2.22795976112522e-07,
+      36.000001367771596
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "C10",
+    "passed": true,
+    "configuration_checks": 141,
+    "payload_displacement_mm": [
+      -1.946342531589096e-07,
+      -3.297983615369038e-06,
+      36.00000289629956
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "C2",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      1.1870487925946804e-07,
+      6.103297173210009e-07,
+      36.00000087965371
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "C3",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      1.603218668932982e-07,
+      8.325063971525992e-07,
+      36.00000078614496
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "C4",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      1.8920842670411275e-07,
+      8.583665167538612e-07,
+      36.000000772581146
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "C5",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      2.207368177131741e-07,
+      8.927269340430755e-07,
+      36.000000754592975
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "C6",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      2.5561314176414385e-07,
+      9.352120848571399e-07,
+      36.00000073204834
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "C7",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      2.944787191871967e-07,
+      9.853518140312545e-07,
+      36.00000070480258
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "C8",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      3.3789770981229594e-07,
+      1.0425840399341801e-06,
+      36.00000067270792
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "C9",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      3.2683661332910674e-07,
+      8.935342014904091e-07,
+      36.000000741016834
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "D1",
+    "passed": true,
+    "configuration_checks": 132,
+    "payload_displacement_mm": [
+      9.493700270368777e-08,
+      -9.009069878995746e-08,
+      36.00000147128058
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "D10",
+    "passed": true,
+    "configuration_checks": 141,
+    "payload_displacement_mm": [
+      -2.4934698750200823e-07,
+      -3.7359108757961668e-06,
+      36.00000281439808
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "D2",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      1.2268797089376449e-07,
+      4.874957035272409e-07,
+      36.0000009245125
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "D3",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      1.4045237195503546e-07,
+      5.060002382373252e-07,
+      36.00000091626288
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "D4",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      1.603490673574015e-07,
+      5.341291610394538e-07,
+      36.000000904099494
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "D5",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      1.832345386532097e-07,
+      5.71588779779697e-07,
+      36.000000887878244
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "D6",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      2.099103113550882e-07,
+      6.179848230369878e-07,
+      36.00000086741806
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "D7",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      2.411096877708019e-07,
+      6.72828362469069e-07,
+      36.00000084251009
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "D8",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      2.774830920593274e-07,
+      7.35542269453271e-07,
+      36.000000812925094
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "D9",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      3.19588189245934e-07,
+      8.05465725367549e-07,
+      36.00000077842369
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "E1",
+    "passed": true,
+    "configuration_checks": 132,
+    "payload_displacement_mm": [
+      1.7169488053525583e-08,
+      -4.065457276380968e-07,
+      36.00000155490734
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "E10",
+    "passed": true,
+    "configuration_checks": 141,
+    "payload_displacement_mm": [
+      -3.099488443680798e-07,
+      -4.182592834578447e-06,
+      36.0000026933347
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "E2",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      1.1058293170052025e-07,
+      1.5148113319263246e-07,
+      36.00000103445944
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "E3",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      1.1825557200140224e-07,
+      1.714408753850094e-07,
+      36.00000102739298
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "E4",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      1.2832679363583566e-07,
+      2.0186926436016606e-07,
+      36.00000101692158
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "E5",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      1.417582717877508e-07,
+      2.424480477491997e-07,
+      36.00000100287182
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "E6",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      1.5945100795278222e-07,
+      2.9275204482814843e-07,
+      36.00000098502165
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "E7",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      1.8223084152779734e-07,
+      3.522583821857772e-07,
+      36.00000096311007
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "E8",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      2.10832740155098e-07,
+      4.203556738802128e-07,
+      36.00000093683975
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "E9",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      2.458911407821063e-07,
+      4.963498015375656e-07,
+      36.00000090589239
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "F1",
+    "passed": true,
+    "configuration_checks": 132,
+    "payload_displacement_mm": [
+      -6.7197303277311e-08,
+      -7.2500720704749e-07,
+      36.00000161772488
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "F10",
+    "passed": true,
+    "configuration_checks": 141,
+    "payload_displacement_mm": [
+      -3.770294632055027e-07,
+      -4.636580154537828e-06,
+      36.00000252919233
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "F2",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      9.694750557898146e-08,
+      -1.9046410976164552e-07,
+      36.00000112323798
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "F3",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      9.366063480342746e-08,
+      -1.6897949012273372e-07,
+      36.000001117512895
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "F4",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      9.306455606150621e-08,
+      -1.3616491267853803e-07,
+      36.000001108985494
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "F5",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      9.623335461839133e-08,
+      -9.23710483102802e-08,
+      36.000001097449164
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "F6",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      1.0417416929087153e-07,
+      -3.806304577080866e-08,
+      36.000001082644005
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "F7",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      1.1780781905557092e-07,
+      2.619081340693441e-08,
+      36.00000106425782
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "F8",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      1.379565905956781e-07,
+      9.972911385602856e-08,
+      36.00000104193557
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "F9",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      1.6532986091277735e-07,
+      1.8180824901126158e-07,
+      36.00000101528944
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "G1",
+    "passed": true,
+    "configuration_checks": 132,
+    "payload_displacement_mm": [
+      -1.5848072854041106e-07,
+      -1.0439822339947114e-06,
+      36.00000165899586
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "G10",
+    "passed": true,
+    "configuration_checks": 141,
+    "payload_displacement_mm": [
+      -4.5121667513470243e-07,
+      -5.09581871144249e-06,
+      36.00000231749689
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "G2",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      8.171413545809969e-08,
+      -5.365684702107743e-07,
+      36.00000118940949
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "G3",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      6.65729138482618e-08,
+      -5.134637576231782e-07,
+      36.00000118518398
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "G4",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      5.444494854955906e-08,
+      -4.781380014140524e-07,
+      36.00000117883906
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "G5",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      4.652861429477184e-08,
+      -4.3098111190964516e-07,
+      36.00000117013946
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "G6",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      4.3943459981932165e-08,
+      -3.7250616480299925e-07,
+      36.000001158780215
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "G7",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      4.7713277773198115e-08,
+      -3.033388956685812e-07,
+      36.000001144401494
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "G8",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      5.874872810451848e-08,
+      -2.2420254541799522e-07,
+      36.0000011265883
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "G9",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      7.78350162100594e-08,
+      -1.3590471803492932e-07,
+      36.000001104885435
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "H1",
+    "passed": true,
+    "configuration_checks": 132,
+    "payload_displacement_mm": [
+      -2.5704027795114825e-07,
+      -1.3619770866668546e-06,
+      36.00000167810702
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "H10",
+    "passed": true,
+    "configuration_checks": 141,
+    "payload_displacement_mm": [
+      -5.3315929449127e-07,
+      -5.557437898762174e-06,
+      36.000002053175436
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "H2",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      6.480549430420979e-08,
+      -8.852570898554291e-07,
+      36.00000123184011
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "H3",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      3.687666838558812e-08,
+      -8.60418319925671e-07,
+      36.000001229278155
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "H4",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      1.232047797117275e-08,
+      -8.224274733459325e-07,
+      36.00000122536395
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "H5",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      -7.529532553007812e-09,
+      -7.7171979917523e-07,
+      36.00000121982727
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "H6",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      -2.142946931016354e-08,
+      -7.088671594157603e-07,
+      36.000001212319496
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "H7",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      -2.8246294192513233e-08,
+      -6.345617920011648e-07,
+      36.0000012024243
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "H8",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      -2.6976199052342054e-08,
+      -5.496017113637564e-07,
+      36.00000118966384
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "H9",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      -1.675498628728178e-08,
+      -4.5487169586522214e-07,
+      36.00000117351154
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "J1",
+    "passed": true,
+    "configuration_checks": 132,
+    "payload_displacement_mm": [
+      -3.6327513219802654e-07,
+      -1.6774438921229873e-06,
+      36.00000167453832
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "J10",
+    "passed": true,
+    "configuration_checks": 141,
+    "payload_displacement_mm": [
+      -6.235008065402781e-07,
+      -6.017478848541202e-06,
+      36.0000017305534
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "J2",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      4.613787130125502e-08,
+      -1.235034061131124e-06,
+      36.000001249566594
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "J3",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      4.439837386627232e-09,
+      -1.2083306716315079e-06,
+      36.00000124884639
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "J4",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      -3.348238353240163e-08,
+      -1.1674959471408286e-06,
+      36.00000124762914
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "J5",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      -6.614653269565451e-08,
+      -1.113020065002246e-06,
+      36.00000124560454
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "J6",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      -9.217326901733713e-08,
+      -1.0455405013987118e-06,
+      36.00000124237279
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "J7",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      -1.103114821709994e-07,
+      -9.658289723546432e-07,
+      36.00000123745484
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "J8",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      -1.1945711086980282e-07,
+      -8.747701729650004e-07,
+      36.000001230305
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "J9",
+    "passed": true,
+    "configuration_checks": 127,
+    "payload_displacement_mm": [
+      -1.1866624349821109e-07,
+      -7.733389623121312e-07,
+      36.0000012203201
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "K1",
+    "passed": true,
+    "configuration_checks": 135,
+    "payload_displacement_mm": [
+      -3.989783503577371e-07,
+      -2.397568407697115e-06,
+      36.000001210246936
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "K10",
+    "passed": true,
+    "configuration_checks": 131,
+    "payload_displacement_mm": [
+      2.885436334310043e-08,
+      -7.869123130888056e-07,
+      36.00000151246419
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "K2",
+    "passed": true,
+    "configuration_checks": 135,
+    "payload_displacement_mm": [
+      -1.0683254281218524e-07,
+      -3.0537410239395157e-06,
+      36.000000756164056
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "K3",
+    "passed": true,
+    "configuration_checks": 135,
+    "payload_displacement_mm": [
+      -2.3448393227099018e-07,
+      -3.008475357724194e-06,
+      36.0000007713771
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "K4",
+    "passed": true,
+    "configuration_checks": 135,
+    "payload_displacement_mm": [
+      -3.5496156014502844e-07,
+      -2.943608010119725e-06,
+      36.000000792458465
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "K5",
+    "passed": true,
+    "configuration_checks": 135,
+    "payload_displacement_mm": [
+      -4.658637919874309e-07,
+      -2.8600537771428236e-06,
+      36.00000081868204
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "K6",
+    "passed": true,
+    "configuration_checks": 135,
+    "payload_displacement_mm": [
+      -5.650098722220775e-07,
+      -2.7589555362528273e-06,
+      36.00000084914512
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "K7",
+    "passed": true,
+    "configuration_checks": 135,
+    "payload_displacement_mm": [
+      -6.504792815498206e-07,
+      -2.641646346113191e-06,
+      36.00000088280175
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "K8",
+    "passed": true,
+    "configuration_checks": 135,
+    "payload_displacement_mm": [
+      -7.206396035464024e-07,
+      -2.509608909573302e-06,
+      36.00000091849076
+    ]
+  },
+  {
+    "rack": "B",
+    "slot": "K9",
+    "passed": true,
+    "configuration_checks": 135,
+    "payload_displacement_mm": [
+      -7.741649543646645e-07,
+      -2.3644352031837457e-06,
+      36.00000095497102
+    ]
+  }
+]

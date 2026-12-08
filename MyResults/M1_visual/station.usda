@@ -1,0 +1,2572 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    subLayers = [
+        @../M1/station/station.usda@
+    ]
+)
+
+over "World"
+{
+    custom int station:wristRenderScale = 2
+
+    over "SDGS" (
+        references = @door_hardware.usdz@
+    )
+    {
+        custom asset station:gaussianSource = @door_hardware.ply@
+    }
+
+    def Xform "SDGSRoom"
+    {
+        def Mesh "FloorFinish" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            int[] faceVertexCounts = [4]
+            int[] faceVertexIndices = [0, 1, 2, 3]
+            rel material:binding = </World/Materials/SDGS_GreyFloor> (
+                bindMaterialAs = "strongerThanDescendants"
+            )
+            point3f[] points = [(-3.65, -3.95, 0), (4.35, -3.95, 0), (4.35, 4.05, 0), (-3.65, 4.05, 0)]
+            texCoord2f[] primvars:st = [(-10.138889, 10.972222), (12.083333, 10.972222), (12.083333, -11.250001), (-10.138889, -11.250001)] (
+                interpolation = "vertex"
+            )
+            int[] primvars:st:indices = None
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Cube "DoorWallLeft" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding = </World/Materials/SDGS_SideWall> (
+                bindMaterialAs = "strongerThanDescendants"
+            )
+            double size = 1
+            float3 xformOp:scale = (0.07, 3.776, 3)
+            double3 xformOp:translate = (1.155, 2.112, 1.5)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+
+        def Cube "DoorWallLeftBase" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding = </World/Materials/SDGS_Skirting> (
+                bindMaterialAs = "strongerThanDescendants"
+            )
+            double size = 1
+            float3 xformOp:scale = (0.012, 3.776, 0.086)
+            double3 xformOp:translate = (1.114, 2.112, 0.043)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+
+        def Cube "DoorWallRight" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding = </World/Materials/SDGS_SideWall> (
+                bindMaterialAs = "strongerThanDescendants"
+            )
+            double size = 1
+            float3 xformOp:scale = (0.07, 3.274, 3)
+            double3 xformOp:translate = (1.155, -2.363, 1.5)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+
+        def Cube "DoorWallRightBase" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding = </World/Materials/SDGS_Skirting> (
+                bindMaterialAs = "strongerThanDescendants"
+            )
+            double size = 1
+            float3 xformOp:scale = (0.012, 3.274, 0.086)
+            double3 xformOp:translate = (1.114, -2.363, 0.043)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+
+        def Cube "Lintel" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding = </World/Materials/SDGS_SideWall> (
+                bindMaterialAs = "strongerThanDescendants"
+            )
+            double size = 1
+            float3 xformOp:scale = (0.07, 0.95, 0.96)
+            double3 xformOp:translate = (1.155, -0.251, 2.52)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+
+        def Cube "RearSkirting" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding = </World/Materials/SDGS_RearWall> (
+                bindMaterialAs = "strongerThanDescendants"
+            )
+            double size = 1
+            float3 xformOp:scale = (4, 0.012, 0.042)
+            double3 xformOp:translate = (0.3, 0.774, 0.021)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+
+        def Cube "Jamb0" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding = </World/Materials/SDGS_DoorFrame> (
+                bindMaterialAs = "strongerThanDescendants"
+            )
+            double size = 1
+            float3 xformOp:scale = (0.246, 0.034, 2.04)
+            double3 xformOp:translate = (1.242, -0.726, 1.02)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+
+        def Cube "Jamb1" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding = </World/Materials/SDGS_DoorFrame> (
+                bindMaterialAs = "strongerThanDescendants"
+            )
+            double size = 1
+            float3 xformOp:scale = (0.246, 0.034, 2.04)
+            double3 xformOp:translate = (1.242, 0.224, 1.02)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+
+        def Cube "JambHead" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding = </World/Materials/SDGS_DoorFrame> (
+                bindMaterialAs = "strongerThanDescendants"
+            )
+            double size = 1
+            float3 xformOp:scale = (0.246, 0.95, 0.036)
+            double3 xformOp:translate = (1.242, -0.251, 2.04)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+
+        def Mesh "DoorLeaf" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            int[] faceVertexCounts = [4]
+            int[] faceVertexIndices = [0, 1, 2, 3]
+            rel material:binding = </World/Materials/SDGS_OakDoor> (
+                bindMaterialAs = "strongerThanDescendants"
+            )
+            point3f[] points = [(1.37, -0.726, 0), (1.37, -0.726, 2.04), (1.37, 0.224, 2.04), (1.37, 0.224, 0)]
+            texCoord2f[] primvars:st = [(1.0083333, 0), (1.0083333, 2.55), (-0.31111112, 2.55), (-0.31111112, 0)] (
+                interpolation = "vertex"
+            )
+            int[] primvars:st:indices = None
+            uniform token subdivisionScheme = "none"
+        }
+    }
+
+    over "Floor"
+    {
+        token visibility = "invisible"
+    }
+
+    over "Room"
+    {
+        token visibility = "inherited"
+
+        over "RearWall" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding = </World/Materials/SDGS_RearWall> (
+                bindMaterialAs = "strongerThanDescendants"
+            )
+        }
+    }
+
+    over "Workstation"
+    {
+        over "Table"
+        {
+            token visibility = "inherited"
+
+            over "Worktop" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </World/Materials/SDGS_Bench> (
+                    bindMaterialAs = "strongerThanDescendants"
+                )
+                texCoord2f[] primvars:st = [(1.4473684, -1.8026316), (1.4459337, -1.8244268), (1.4417274, -1.8447368), (1.4350361, -1.8621774), (1.4263158, -1.87556), (1.4161608, -1.8839728), (1.4052632, -1.8868421), (-0.038157895, -1.8868421), (-0.04905551, -1.8839728), (-0.059210494, -1.87556), (-0.06793081, -1.8621774), (-0.07462214, -1.8447368), (-0.07882842, -1.8244268), (-0.08026317, -1.8026316), (-0.08026317, 1.231579), (-0.07882842, 1.2533742), (-0.07462214, 1.2736841), (-0.06793081, 1.2911248), (-0.059210494, 1.3045074), (-0.04905551, 1.3129201), (-0.038157895, 1.3157895), (1.4052632, 1.3157895), (1.4161608, 1.3129201), (1.4263158, 1.3045074), (1.4350361, 1.2911248), (1.4417274, 1.2736841), (1.4459337, 1.2533742), (1.4473684, 1.231579), (1.4473684, -1.8026316), (1.4459337, -1.8244268), (1.4417274, -1.8447368), (1.4350361, -1.8621774), (1.4263158, -1.87556), (1.4161608, -1.8839728), (1.4052632, -1.8868421), (-0.038157895, -1.8868421), (-0.04905551, -1.8839728), (-0.059210494, -1.87556), (-0.06793081, -1.8621774), (-0.07462214, -1.8447368), (-0.07882842, -1.8244268), (-0.08026317, -1.8026316), (-0.08026317, 1.231579), (-0.07882842, 1.2533742), (-0.07462214, 1.2736841), (-0.06793081, 1.2911248), (-0.059210494, 1.3045074), (-0.04905551, 1.3129201), (-0.038157895, 1.3157895), (1.4052632, 1.3157895), (1.4161608, 1.3129201), (1.4263158, 1.3045074), (1.4350361, 1.2911248), (1.4417274, 1.2736841), (1.4459337, 1.2533742), (1.4473684, 1.231579)] (
+                    interpolation = "vertex"
+                )
+                int[] primvars:st:indices = None
+            }
+        }
+
+        over "WhiteTransferTable"
+        {
+            token visibility = "inherited"
+
+            over "Top" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </World/Materials/SDGS_WhiteLaminate> (
+                    bindMaterialAs = "strongerThanDescendants"
+                )
+                texCoord2f[] primvars:st = [(5.0764704, 0.19345236), (5.093739, 0.19068483), (5.1093173, 0.18265274), (5.1216803, 0.17014268), (5.1296177, 0.15437886), (5.132353, 0.13690476), (5.132353, -3.8869047), (5.1296177, -3.904379), (5.1216803, -3.9201427), (5.1093173, -3.9326527), (5.093739, -3.9406848), (5.0764704, -3.9434524), (3.335294, -3.9434524), (3.3180256, -3.9406848), (3.3024473, -3.9326527), (3.2900844, -3.9201427), (3.282147, -3.904379), (3.2794118, -3.8869047), (3.2794118, 0.13690476), (3.282147, 0.15437886), (3.2900844, 0.17014268), (3.3024473, 0.18265274), (3.3180256, 0.19068483), (3.335294, 0.19345236), (5.0764704, 0.2083333), (5.098284, 0.20483738), (5.1179614, 0.19469164), (5.133578, 0.17888948), (5.143604, 0.15897746), (5.147059, 0.13690476), (5.147059, -3.8869047), (5.143604, -3.9089775), (5.133578, -3.9288895), (5.1179614, -3.9446917), (5.098284, -3.9548373), (5.0764704, -3.9583333), (3.335294, -3.9583333), (3.313481, -3.9548373), (3.2938035, -3.9446917), (3.278187, -3.9288895), (3.2681606, -3.9089775), (3.264706, -3.8869047), (3.264706, 0.13690476), (3.2681606, 0.15897746), (3.278187, 0.17888948), (3.2938035, 0.19469164), (3.313481, 0.20483738), (3.335294, 0.2083333), (5.0764704, 0.2083333), (5.098284, 0.20483738), (5.1179614, 0.19469164), (5.133578, 0.17888948), (5.143604, 0.15897746), (5.147059, 0.13690476), (5.147059, -3.8869047), (5.143604, -3.9089775), (5.133578, -3.9288895), (5.1179614, -3.9446917), (5.098284, -3.9548373), (5.0764704, -3.9583333), (3.335294, -3.9583333), (3.313481, -3.9548373), (3.2938035, -3.9446917), (3.278187, -3.9288895), (3.2681606, -3.9089775), (3.264706, -3.8869047), (3.264706, 0.13690476), (3.2681606, 0.15897746), (3.278187, 0.17888948), (3.2938035, 0.19469164), (3.313481, 0.20483738), (3.335294, 0.2083333), (5.0764704, 0.19345236), (5.093739, 0.19068483), (5.1093173, 0.18265274), (5.1216803, 0.17014268), (5.1296177, 0.15437886), (5.132353, 0.13690476), (5.132353, -3.8869047), (5.1296177, -3.904379), (5.1216803, -3.9201427), (5.1093173, -3.9326527), (5.093739, -3.9406848), (5.0764704, -3.9434524), (3.335294, -3.9434524), (3.3180256, -3.9406848), (3.3024473, -3.9326527), (3.2900844, -3.9201427), (3.282147, -3.904379), (3.2794118, -3.8869047), (3.2794118, 0.13690476), (3.282147, 0.15437886), (3.2900844, 0.17014268), (3.3024473, 0.18265274), (3.3180256, 0.19068483), (3.335294, 0.19345236)] (
+                    interpolation = "vertex"
+                )
+                int[] primvars:st:indices = None
+            }
+        }
+
+        over "Robot"
+        {
+            over "base_link"
+            {
+                over "visuals" (
+                    instanceable = false
+                )
+                {
+                    over "base_link"
+                    {
+                        over "Scene"
+                        {
+                            over "Looks"
+                            {
+                                over "Material_塑胶_186"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.024420192, 0.024918564, 0.025666121)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶_187"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.024420192, 0.024918564, 0.025666121)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶_188"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.024420192, 0.024918564, 0.025666121)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶_189"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.024420192, 0.024918564, 0.025666121)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶_190"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.024420192, 0.024918564, 0.025666121)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶_191"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.024420192, 0.024918564, 0.025666121)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+
+            over "link1"
+            {
+                over "visuals" (
+                    instanceable = false
+                )
+                {
+                    over "link1"
+                    {
+                        over "Scene"
+                        {
+                            over "Looks"
+                            {
+                                over "Material_塑胶_203"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.024420192, 0.024918564, 0.025666121)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶_204"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.024420192, 0.024918564, 0.025666121)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶_206"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.024420192, 0.024918564, 0.025666121)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶_207"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.024420192, 0.024918564, 0.025666121)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶_208"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.024420192, 0.024918564, 0.025666121)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶_205"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.024420192, 0.024918564, 0.025666121)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶_210"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.024420192, 0.024918564, 0.025666121)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶_211"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.024420192, 0.024918564, 0.025666121)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶_212"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.024420192, 0.024918564, 0.025666121)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶_209"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.024420192, 0.024918564, 0.025666121)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶_213"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.024420192, 0.024918564, 0.025666121)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+
+            over "link2"
+            {
+                over "visuals" (
+                    instanceable = false
+                )
+                {
+                    over "link2"
+                    {
+                        over "Scene"
+                        {
+                            over "Looks"
+                            {
+                                over "Material_塑胶__1__095"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.023902733, 0.024390543, 0.025122259)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶__1__092"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.023902733, 0.024390543, 0.025122259)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶__1__090"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.023902733, 0.024390543, 0.025122259)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶__4__033"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.01819, 0.018561225, 0.019118061)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶__1__093"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.023902733, 0.024390543, 0.025122259)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶__1__091"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.023902733, 0.024390543, 0.025122259)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶_215"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.09618278, 0.09814569, 0.101090066)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶__1__096"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.023902733, 0.024390543, 0.025122259)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶__1__098"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.023902733, 0.024390543, 0.025122259)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶__1__097"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.023902733, 0.024390543, 0.025122259)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶__4__032"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.01819, 0.018561225, 0.019118061)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶__1__089"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.023902733, 0.024390543, 0.025122259)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶_214"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.09618278, 0.09814569, 0.101090066)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶__4__031"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.01819, 0.018561225, 0.019118061)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶__4__028"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.01819, 0.018561225, 0.019118061)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶__4__029"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.01819, 0.018561225, 0.019118061)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶__4__030"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.01819, 0.018561225, 0.019118061)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶__1__094"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.023902733, 0.024390543, 0.025122259)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+
+            over "link3"
+            {
+                over "visuals" (
+                    instanceable = false
+                )
+                {
+                    over "link3"
+                    {
+                        over "Scene"
+                        {
+                            over "Looks"
+                            {
+                                over "Material_塑胶__4__034"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.01819, 0.018561225, 0.019118061)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶__1__113"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.02495164, 0.025460858, 0.026224684)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶__1__114"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.02495164, 0.025460858, 0.026224684)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶_216"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.09478126, 0.09671557, 0.099617034)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶_217"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.09478126, 0.09671557, 0.099617034)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶__1__112"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.02495164, 0.025460858, 0.026224684)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶__1__106"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.02495164, 0.025460858, 0.026224684)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶__1__109"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.02495164, 0.025460858, 0.026224684)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶__1__104"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.02495164, 0.025460858, 0.026224684)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶__1__110"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.02495164, 0.025460858, 0.026224684)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶__1__115"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.02495164, 0.025460858, 0.026224684)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶__1__107"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.02495164, 0.025460858, 0.026224684)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶__1__103"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.02495164, 0.025460858, 0.026224684)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶__1__116"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.02495164, 0.025460858, 0.026224684)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶__1__101"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.02495164, 0.025460858, 0.026224684)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶__1__108"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.02495164, 0.025460858, 0.026224684)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶__1__100"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.02495164, 0.025460858, 0.026224684)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶__1__105"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.02495164, 0.025460858, 0.026224684)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶__1__099"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.02495164, 0.025460858, 0.026224684)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶__1__111"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.02495164, 0.025460858, 0.026224684)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶__1__102"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.02495164, 0.025460858, 0.026224684)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶__4__035"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.01819, 0.018561225, 0.019118061)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+
+            over "link4"
+            {
+                over "visuals" (
+                    instanceable = false
+                )
+                {
+                    over "link4"
+                    {
+                        over "Scene"
+                        {
+                            over "Looks"
+                            {
+                                over "Material_塑胶_218"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.024420192, 0.024918564, 0.025666121)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶_221"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.024420192, 0.024918564, 0.025666121)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶_222"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.024420192, 0.024918564, 0.025666121)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶_219"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.024420192, 0.024918564, 0.025666121)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶_220"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.024420192, 0.024918564, 0.025666121)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶_223"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.024420192, 0.024918564, 0.025666121)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶_224"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.024420192, 0.024918564, 0.025666121)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+
+            over "link5"
+            {
+                over "visuals" (
+                    instanceable = false
+                )
+                {
+                    over "link5"
+                    {
+                        over "Scene"
+                        {
+                            over "Looks"
+                            {
+                                over "Material_塑胶_225"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.024420192, 0.024918564, 0.025666121)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶_226"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.024420192, 0.024918564, 0.025666121)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶_228"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.024420192, 0.024918564, 0.025666121)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶_227"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.024420192, 0.024918564, 0.025666121)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶_241"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.024420192, 0.024918564, 0.025666121)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶_240"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.024420192, 0.024918564, 0.025666121)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶_239"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.024420192, 0.024918564, 0.025666121)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶_237"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.024420192, 0.024918564, 0.025666121)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶_233"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.024420192, 0.024918564, 0.025666121)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶_234"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.024420192, 0.024918564, 0.025666121)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶_236"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.024420192, 0.024918564, 0.025666121)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶_235"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.024420192, 0.024918564, 0.025666121)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶_229"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.024420192, 0.024918564, 0.025666121)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶_238"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.024420192, 0.024918564, 0.025666121)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶_232"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.024420192, 0.024918564, 0.025666121)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶_231"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.024420192, 0.024918564, 0.025666121)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶_230"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.024420192, 0.024918564, 0.025666121)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+
+            over "link6"
+            {
+                over "visuals" (
+                    instanceable = false
+                )
+                {
+                    over "link6"
+                    {
+                        over "Scene"
+                        {
+                            over "Looks"
+                            {
+                                over "Material_塑胶_243"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.024420192, 0.024918564, 0.025666121)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶_244"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.024420192, 0.024918564, 0.025666121)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶_242"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.024420192, 0.024918564, 0.025666121)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶_245"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.024420192, 0.024918564, 0.025666121)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+
+        over "RobotOpposite"
+        {
+            over "base_link"
+            {
+                over "visuals" (
+                    instanceable = false
+                )
+                {
+                    over "base_link"
+                    {
+                        over "Scene"
+                        {
+                            over "Looks"
+                            {
+                                over "Material_塑胶_186"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.016218046, 0.016549027, 0.017045498)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶_187"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.016218046, 0.016549027, 0.017045498)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶_188"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.016218046, 0.016549027, 0.017045498)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶_189"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.016218046, 0.016549027, 0.017045498)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶_190"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.016218046, 0.016549027, 0.017045498)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶_191"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.016218046, 0.016549027, 0.017045498)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+
+            over "link1"
+            {
+                over "visuals" (
+                    instanceable = false
+                )
+                {
+                    over "link1"
+                    {
+                        over "Scene"
+                        {
+                            over "Looks"
+                            {
+                                over "Material_塑胶_203"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.016218046, 0.016549027, 0.017045498)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶_204"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.016218046, 0.016549027, 0.017045498)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶_206"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.016218046, 0.016549027, 0.017045498)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶_207"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.016218046, 0.016549027, 0.017045498)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶_208"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.016218046, 0.016549027, 0.017045498)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶_205"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.016218046, 0.016549027, 0.017045498)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶_210"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.016218046, 0.016549027, 0.017045498)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶_211"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.016218046, 0.016549027, 0.017045498)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶_212"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.016218046, 0.016549027, 0.017045498)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶_209"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.016218046, 0.016549027, 0.017045498)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶_213"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.016218046, 0.016549027, 0.017045498)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+
+            over "link2"
+            {
+                over "visuals" (
+                    instanceable = false
+                )
+                {
+                    over "link2"
+                    {
+                        over "Scene"
+                        {
+                            over "Looks"
+                            {
+                                over "Material_塑胶__1__095"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.016197698, 0.016528264, 0.017024111)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶__1__092"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.016197698, 0.016528264, 0.017024111)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶__1__090"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.016197698, 0.016528264, 0.017024111)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶__4__033"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.015996642, 0.016323105, 0.016812798)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶__1__093"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.016197698, 0.016528264, 0.017024111)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶__1__091"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.016197698, 0.016528264, 0.017024111)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶_215"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.022025198, 0.022474691, 0.023148932)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶__1__096"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.016197698, 0.016528264, 0.017024111)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶__1__098"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.016197698, 0.016528264, 0.017024111)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶__1__097"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.016197698, 0.016528264, 0.017024111)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶__4__032"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.015996642, 0.016323105, 0.016812798)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶__1__089"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.016197698, 0.016528264, 0.017024111)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶_214"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.022025198, 0.022474691, 0.023148932)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶__4__031"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.015996642, 0.016323105, 0.016812798)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶__4__028"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.015996642, 0.016323105, 0.016812798)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶__4__029"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.015996642, 0.016323105, 0.016812798)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶__4__030"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.015996642, 0.016323105, 0.016812798)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶__1__094"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.016197698, 0.016528264, 0.017024111)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+
+            over "link3"
+            {
+                over "visuals" (
+                    instanceable = false
+                )
+                {
+                    over "link3"
+                    {
+                        over "Scene"
+                        {
+                            over "Looks"
+                            {
+                                over "Material_塑胶__4__034"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.015996642, 0.016323105, 0.016812798)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶__1__113"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.016239304, 0.016570719, 0.01706784)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶__1__114"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.016239304, 0.016570719, 0.01706784)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶_216"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.021859743, 0.02230586, 0.022975035)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶_217"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.021859743, 0.02230586, 0.022975035)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶__1__112"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.016239304, 0.016570719, 0.01706784)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶__1__106"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.016239304, 0.016570719, 0.01706784)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶__1__109"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.016239304, 0.016570719, 0.01706784)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶__1__104"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.016239304, 0.016570719, 0.01706784)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶__1__110"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.016239304, 0.016570719, 0.01706784)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶__1__115"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.016239304, 0.016570719, 0.01706784)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶__1__107"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.016239304, 0.016570719, 0.01706784)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶__1__103"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.016239304, 0.016570719, 0.01706784)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶__1__116"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.016239304, 0.016570719, 0.01706784)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶__1__101"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.016239304, 0.016570719, 0.01706784)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶__1__108"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.016239304, 0.016570719, 0.01706784)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶__1__100"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.016239304, 0.016570719, 0.01706784)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶__1__105"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.016239304, 0.016570719, 0.01706784)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶__1__099"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.016239304, 0.016570719, 0.01706784)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶__1__111"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.016239304, 0.016570719, 0.01706784)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶__1__102"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.016239304, 0.016570719, 0.01706784)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶__4__035"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.015996642, 0.016323105, 0.016812798)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+
+            over "link4"
+            {
+                over "visuals" (
+                    instanceable = false
+                )
+                {
+                    over "link4"
+                    {
+                        over "Scene"
+                        {
+                            over "Looks"
+                            {
+                                over "Material_塑胶_218"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.016218046, 0.016549027, 0.017045498)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶_221"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.016218046, 0.016549027, 0.017045498)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶_222"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.016218046, 0.016549027, 0.017045498)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶_219"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.016218046, 0.016549027, 0.017045498)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶_220"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.016218046, 0.016549027, 0.017045498)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶_223"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.016218046, 0.016549027, 0.017045498)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶_224"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.016218046, 0.016549027, 0.017045498)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+
+            over "link5"
+            {
+                over "visuals" (
+                    instanceable = false
+                )
+                {
+                    over "link5"
+                    {
+                        over "Scene"
+                        {
+                            over "Looks"
+                            {
+                                over "Material_塑胶_225"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.016218046, 0.016549027, 0.017045498)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶_226"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.016218046, 0.016549027, 0.017045498)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶_228"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.016218046, 0.016549027, 0.017045498)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶_227"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.016218046, 0.016549027, 0.017045498)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶_241"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.016218046, 0.016549027, 0.017045498)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶_240"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.016218046, 0.016549027, 0.017045498)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶_239"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.016218046, 0.016549027, 0.017045498)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶_237"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.016218046, 0.016549027, 0.017045498)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶_233"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.016218046, 0.016549027, 0.017045498)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶_234"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.016218046, 0.016549027, 0.017045498)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶_236"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.016218046, 0.016549027, 0.017045498)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶_235"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.016218046, 0.016549027, 0.017045498)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶_229"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.016218046, 0.016549027, 0.017045498)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶_238"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.016218046, 0.016549027, 0.017045498)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶_232"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.016218046, 0.016549027, 0.017045498)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶_231"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.016218046, 0.016549027, 0.017045498)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶_230"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.016218046, 0.016549027, 0.017045498)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+
+            over "link6"
+            {
+                over "visuals" (
+                    instanceable = false
+                )
+                {
+                    over "link6"
+                    {
+                        over "Scene"
+                        {
+                            over "Looks"
+                            {
+                                over "Material_塑胶_243"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.016218046, 0.016549027, 0.017045498)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶_244"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.016218046, 0.016549027, 0.017045498)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶_242"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.016218046, 0.016549027, 0.017045498)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+
+                                over "Material_塑胶_245"
+                                {
+                                    over "Preview"
+                                    {
+                                        color3f inputs:diffuseColor = (0.016218046, 0.016549027, 0.017045498)
+                                        float inputs:metallic = 0.12
+                                        float inputs:roughness = 0.43
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+
+        over "SpareBoxLid"
+        {
+            over "CAD"
+            {
+                over "Surface" (
+                    prepend apiSchemas = ["MaterialBindingAPI"]
+                )
+                {
+                    texCoord2f[] primvars:st = [(0.011278219, 0.011278219), (0.011278219, 0.9887218), (0.9887218, 0.9887218), (0.9887218, 0.011278219), (0.015037624, 0.018796975), (0.015037624, 0.981203), (0.015046364, 0.01854046), (0.015072636, 0.01828507), (0.015116219, 0.018032141), (0.015177, 0.017782742), (0.015254644, 0.01753805), (0.015348812, 0.01729924), (0.015459058, 0.01706743), (0.015584878, 0.01684369), (0.015725655, 0.016629023), (0.015880773, 0.016424496), (0.016049502, 0.016231006), (0.016231006, 0.016049502), (0.016424496, 0.015880773), (0.016629023, 0.015725655), (0.01684369, 0.015584878), (0.01706743, 0.015459058), (0.01729924, 0.015348812), (0.01753805, 0.015254644), (0.017782742, 0.015177), (0.018032141, 0.015116219), (0.01828507, 0.015072636), (0.01854046, 0.015046364), (0.018796975, 0.015037624), (0.981203, 0.015037624), (0.98145956, 0.015046364), (0.9817149, 0.015072636), (0.98196787, 0.015116219), (0.98221725, 0.015177), (0.9824619, 0.015254644), (0.98270077, 0.015348812), (0.98293257, 0.015459058), (0.9831563, 0.015584878), (0.98337096, 0.015725655), (0.9835755, 0.015880773), (0.983769, 0.016049502), (0.9839505, 0.016231006), (0.98411924, 0.016424496), (0.9842743, 0.016629023), (0.9844151, 0.01684369), (0.98454094, 0.01706743), (0.9846512, 0.01729924), (0.9847454, 0.01753805), (0.984823, 0.017782742), (0.9848838, 0.018032141), (0.98492736, 0.01828507), (0.98495364, 0.01854046), (0.9849624, 0.018796975), (0.9849624, 0.981203), (0.98495364, 0.98145956), (0.98492736, 0.9817149), (0.9848838, 0.98196787), (0.984823, 0.98221725), (0.9847454, 0.9824619), (0.9846512, 0.98270077), (0.98454094, 0.98293257), (0.9844151, 0.9831563), (0.9842743, 0.98337096), (0.98411924, 0.9835755), (0.9839505, 0.983769), (0.983769, 0.9839505), (0.9835755, 0.98411924), (0.98337096, 0.9842743), (0.9831563, 0.9844151), (0.98293257, 0.98454094), (0.98270077, 0.9846512), (0.9824619, 0.9847454), (0.98221725, 0.984823), (0.98196787, 0.9848838), (0.9817149, 0.98492736), (0.98145956, 0.98495364), (0.981203, 0.9849624), (0.018796975, 0.9849624), (0.01854046, 0.98495364), (0.01828507, 0.98492736), (0.018032141, 0.9848838), (0.017782742, 0.984823), (0.01753805, 0.9847454), (0.01729924, 0.9846512), (0.01706743, 0.98454094), (0.01684369, 0.9844151), (0.016629023, 0.9842743), (0.016424496, 0.98411924), (0.016231006, 0.9839505), (0.016049502, 0.983769), (0.015880773, 0.9835755), (0.015725655, 0.98337096), (0.015584878, 0.9831563), (0.015459058, 0.98293257), (0.015348812, 0.98270077), (0.015254644, 0.9824619), (0.015177, 0.98221725), (0.015116219, 0.98196787), (0.015072636, 0.9817149), (0.015046364, 0.98145956), (0.011278219, 0.011278219), (0.011278219, 0.9887218), (0.9887218, 0.9887218), (0.9887218, 0.011278219), (0.9736842, 0.9736842), (0.9736842, 0.026315786), (0.026315786, 0.9736842), (0.026315786, 0.026315786), (0.9962406, 0), (0.003759406, 0), (0.0035028371, 0.000008795047), (0.0032475009, 0.000035012126), (0.002994517, 0.00007865124), (0.0027451187, 0.00013943229), (0.0025004821, 0.00021707518), (0.0022616712, 0.0003112438), (0.002029807, 0.00042149), (0.0018060656, 0.0005473096), (0.0015914552, 0.0006880863), (0.0013868724, 0.00084320403), (0.0011934374, 0.0010118785), (0.0010118785, 0.0011934374), (0.00084320403, 0.0013868724), (0.0006880863, 0.0015914552), (0.0005473096, 0.0018060656), (0.00042149, 0.002029807), (0.0003112438, 0.0022616712), (0.00021707518, 0.0025004821), (0.00013943229, 0.0027451187), (0.00007865124, 0.002994517), (0.000035012126, 0.0032475009), (0.000008795047, 0.0035028371), (0, 0.003759406), (0, 0.9962406), (0.000008795047, 0.99649715), (0.000035012126, 0.9967525), (0.00007865124, 0.99700546), (0.00013943229, 0.9972549), (0.00021707518, 0.9974995), (0.0003112438, 0.9977383), (0.00042149, 0.99797016), (0.0005473096, 0.9981939), (0.0006880863, 0.99840856), (0.00084320403, 0.9986131), (0.0010118785, 0.99880654), (0.0011934374, 0.9989881), (0.0013868724, 0.9991568), (0.0015914552, 0.9993119), (0.0018060656, 0.9994527), (0.002029807, 0.99957854), (0.0022616712, 0.99968874), (0.0025004821, 0.9997829), (0.0027451187, 0.9998606), (0.002994517, 0.9999213), (0.0032475009, 0.999965), (0.0035028371, 0.9999912), (0.003759406, 1), (0.9962406, 1), (0.99649715, 0.9999912), (0.9967525, 0.999965), (0.99700546, 0.9999213), (0.9972549, 0.9998606), (0.9974995, 0.9997829), (0.9977383, 0.99968874), (0.99797016, 0.99957854), (0.9981939, 0.9994527), (0.99840856, 0.9993119), (0.9986131, 0.9991568), (0.99880654, 0.9989881), (0.9989881, 0.99880654), (0.9991568, 0.9986131), (0.9993119, 0.99840856), (0.9994527, 0.9981939), (0.99957854, 0.99797016), (0.99968874, 0.9977383), (0.9997829, 0.9974995), (0.9998606, 0.9972549), (0.9999213, 0.99700546), (0.999965, 0.9967525), (0.9999912, 0.99649715), (1, 0.9962406), (1, 0.003759406), (0.9999912, 0.0035028371), (0.999965, 0.0032475009), (0.9999213, 0.002994517), (0.9998606, 0.0027451187), (0.9997829, 0.0025004821), (0.99968874, 0.0022616712), (0.99957854, 0.002029807), (0.9994527, 0.0018060656), (0.9993119, 0.0015914552), (0.9991568, 0.0013868724), (0.9989881, 0.0011934374), (0.99880654, 0.0010118785), (0.9986131, 0.00084320403), (0.99840856, 0.0006880863), (0.9981939, 0.0005473096), (0.99797016, 0.00042149), (0.9977383, 0.0003112438), (0.9974995, 0.00021707518), (0.9972549, 0.00013943229), (0.99700546, 0.00007865124), (0.9967525, 0.000035012126), (0.99649715, 0.000008795047), (0.9962406, 0), (0.003759406, 0), (0.0035028371, 0.000008795047), (0.0032475009, 0.000035012126), (0.002994517, 0.00007865124), (0.0027451187, 0.00013943229), (0.0025004821, 0.00021707518), (0.0022616712, 0.0003112438), (0.002029807, 0.00042149), (0.0018060656, 0.0005473096), (0.0015914552, 0.0006880863), (0.0013868724, 0.00084320403), (0.0011934374, 0.0010118785), (0.0010118785, 0.0011934374), (0.00084320403, 0.0013868724), (0.0006880863, 0.0015914552), (0.0005473096, 0.0018060656), (0.00042149, 0.002029807), (0.0003112438, 0.0022616712), (0.00021707518, 0.0025004821), (0.00013943229, 0.0027451187), (0.00007865124, 0.002994517), (0.000035012126, 0.0032475009), (0.000008795047, 0.0035028371), (0, 0.003759406), (0, 0.9962406), (0.000008795047, 0.99649715), (0.000035012126, 0.9967525), (0.00007865124, 0.99700546), (0.00013943229, 0.9972549), (0.00021707518, 0.9974995), (0.0003112438, 0.9977383), (0.00042149, 0.99797016), (0.0005473096, 0.9981939), (0.0006880863, 0.99840856), (0.00084320403, 0.9986131), (0.0010118785, 0.99880654), (0.0011934374, 0.9989881), (0.0013868724, 0.9991568), (0.0015914552, 0.9993119), (0.0018060656, 0.9994527), (0.002029807, 0.99957854), (0.0022616712, 0.99968874), (0.0025004821, 0.9997829), (0.0027451187, 0.9998606), (0.002994517, 0.9999213), (0.0032475009, 0.999965), (0.0035028371, 0.9999912), (0.003759406, 1), (0.9962406, 1), (0.99649715, 0.9999912), (0.9967525, 0.999965), (0.99700546, 0.9999213), (0.9972549, 0.9998606), (0.9974995, 0.9997829), (0.9977383, 0.99968874), (0.99797016, 0.99957854), (0.9981939, 0.9994527), (0.99840856, 0.9993119), (0.9986131, 0.9991568), (0.99880654, 0.9989881), (0.9989881, 0.99880654), (0.9991568, 0.9986131), (0.9993119, 0.99840856), (0.9994527, 0.9981939), (0.99957854, 0.99797016), (0.99968874, 0.9977383), (0.9997829, 0.9974995), (0.9998606, 0.9972549), (0.9999213, 0.99700546), (0.999965, 0.9967525), (0.9999912, 0.99649715), (1, 0.9962406), (1, 0.003759406), (0.9999912, 0.0035028371), (0.999965, 0.0032475009), (0.9999213, 0.002994517), (0.9998606, 0.0027451187), (0.9997829, 0.0025004821), (0.99968874, 0.0022616712), (0.99957854, 0.002029807), (0.9994527, 0.0018060656), (0.9993119, 0.0015914552), (0.9991568, 0.0013868724), (0.9989881, 0.0011934374), (0.99880654, 0.0010118785), (0.9986131, 0.00084320403), (0.99840856, 0.0006880863), (0.9981939, 0.0005473096), (0.99797016, 0.00042149), (0.9977383, 0.0003112438), (0.9974995, 0.00021707518), (0.9972549, 0.00013943229), (0.99700546, 0.00007865124), (0.9967525, 0.000035012126), (0.99649715, 0.000008795047), (0.9962341, 0.000012940482), (0.9962141, 0.000052994354), (0.99617976, 0.000121674144), (0.9961304, 0.00022038033), (0.99606556, 0.00035006524), (0.9959936, 0.0004939791), (0.99591774, 0.00064573565), (0.9958313, 0.00081855553), (0.99573445, 0.0010122706), (0.99562734, 0.0012264327), (0.9955103, 0.0014605939), (0.9953836, 0.0017139136), (0.9952479, 0.0019854396), (0.9951036, 0.0022740515), (0.99495137, 0.002578461), (0.994792, 0.0028972114), (0.9946262, 0.0032287904), (0.99445486, 0.003571517), (0.9942788, 0.003923655), (0.99409884, 0.0042835237), (0.993916, 0.0046492745), (0.99373096, 0.0050192266), (0.99354476, 0.0053915875), (0.99335825, 0.0057647885), (0.993172, 0.0061371494), (0.992987, 0.0065072137), (0.99280375, 0.0068736365), (0.99264127, 0.007198605), (0.9924812, 0.007518812), (0.007518812, 0.007518812), (0.0037659043, 0.000012940482), (0.0037859033, 0.000052994354), (0.003820243, 0.000121674144), (0.0038695962, 0.00022038033), (0.0039344667, 0.00035006524), (0.0040063956, 0.0004939791), (0.0040822458, 0.00064573565), (0.0041686837, 0.00081855553), (0.004265541, 0.0010122706), (0.0043726503, 0.0012264327), (0.004489731, 0.0014605939), (0.004616391, 0.0017139136), (0.004752126, 0.0019854396), (0.0048964317, 0.0022740515), (0.005048637, 0.002578461), (0.0052080117, 0.0028972114), (0.005373773, 0.0032287904), (0.0055451365, 0.003571517), (0.0057212054, 0.003923655), (0.0059011397, 0.0042835237), (0.006084043, 0.0046492745), (0.006269019, 0.0050192266), (0.0064552277, 0.0053915875), (0.0066417726, 0.0057647885), (0.0068279807, 0.0061371494), (0.007013013, 0.0065072137), (0.0071962522, 0.0068736365), (0.007358709, 0.007198605), (0.000012940482, 0.0037659043), (0.000052994354, 0.0037859033), (0.000121674144, 0.003820243), (0.00022038033, 0.0038695962), (0.00035006524, 0.0039344667), (0.0004939791, 0.0040063956), (0.00064573565, 0.0040822458), (0.00081855553, 0.0041686837), (0.0010122706, 0.004265541), (0.0012264327, 0.0043726503), (0.0014605939, 0.004489731), (0.0017139136, 0.004616391), (0.0019854396, 0.004752126), (0.0022740515, 0.0048964317), (0.002578461, 0.005048637), (0.0028972114, 0.0052080117), (0.0032287904, 0.005373773), (0.003571517, 0.0055451365), (0.003923655, 0.0057212054), (0.0042835237, 0.0059011397), (0.0046492745, 0.006084043), (0.0050192266, 0.006269019), (0.0053915875, 0.0064552277), (0.0057647885, 0.0066417726), (0.0061371494, 0.0068279807), (0.0065072137, 0.007013013), (0.0068736365, 0.0071962522), (0.007198605, 0.007358709), (0.006415342, 0.006415342), (0.005332935, 0.005332935), (0.004812347, 0.005589), (0.004645689, 0.005470519), (0.0042949514, 0.0042949514), (0.0040484103, 0.005046844), (0.0038872983, 0.0049326764), (0.0037268589, 0.004819069), (0.005589, 0.004812347), (0.0035675396, 0.004706302), (0.005470519, 0.004645689), (0.0030131717, 0.0043145586), (0.00332576, 0.00332576), (0.005046844, 0.0040484103), (0.0028633198, 0.004208794), (0.0049326764, 0.0038872983), (0.0027157087, 0.0041047097), (0.004819069, 0.0037268589), (0.0025707865, 0.0040024742), (0.004706302, 0.0035675396), (0.0043145586, 0.0030131717), (0.004208794, 0.0028633198), (0.0041047097, 0.0027157087), (0.0040024742, 0.0025707865), (0.00006716726, 0.0031468899), (0.00008957503, 0.0030272885), (0.00005551523, 0.0031401117), (0.00069458457, 0.0016893211), (0.00076993066, 0.0015829402), (0.00084818975, 0.0014800887), (0.0009294179, 0.0013805422), (0.001013615, 0.0012841888), (0.0012841888, 0.001013615), (0.0012739372, 0.0012739372), (0.0013805422, 0.0009294179), (0.0014800887, 0.00084818975), (0.0015829402, 0.00076993066), (0.0016893211, 0.00069458457), (0.0030272885, 0.00008957503), (0.0031468899, 0.00006716726), (0.0031401117, 0.00005551523), (0.0020401706, 0.004247839), (0.0019468423, 0.003562722), (0.0024287773, 0.0039023117), (0.0028634877, 0.0035920201), (0.001668874, 0.004027795), (0.0016054601, 0.003990262), (0.0018197342, 0.0034731468), (0.0026226044, 0.003389846), (0.0014822733, 0.003917325), (0.0016967157, 0.003386541), (0.0014222206, 0.0038817525), (0.0013635682, 0.0038470204), (0.0015781226, 0.003303016), (0.0035920201, 0.0028634877), (0.0039023117, 0.0024287773), (0.0012494008, 0.003779405), (0.0014641791, 0.0032228522), (0.0011943337, 0.0037468576), (0.0021665504, 0.0030071775), (0.003389846, 0.0026226044), (0.003562722, 0.0019468423), (0.0010875607, 0.0036836118), (0.0010844236, 0.0029553035), (0.0021059373, 0.0029562558), (0.0020463327, 0.0029062866), (0.0024607084, 0.0024607084), (0.0019878484, 0.0028572697), (0.0019306527, 0.002809261), (0.0009048254, 0.0035753823), (0.0008118892, 0.0035203714), (0.0009912633, 0.0028896488), (0.00076724176, 0.0034939302), (0.0030071775, 0.0021665504), (0.0034731468, 0.0018197342), (0.004247839, 0.0020401706), (0.00072421884, 0.0034683852), (0.000903761, 0.0028279715), (0.0029562558, 0.0021059373), (0.003386541, 0.0016967157), (0.0029062866, 0.0020463327), (0.0006419263, 0.0034195923), (0.0028572697, 0.0019878484), (0.003303016, 0.0015781226), (0.0015414859, 0.002482724), (0.00059890345, 0.0033940475), (0.0008134017, 0.0027641654), (0.002809261, 0.0019306527), (0.0032228522, 0.0014641791), (0.004027795, 0.001668874), (0.0005174512, 0.0033456467), (0.003990262, 0.0016054601), (0.0013667614, 0.002336065), (0.0013216657, 0.002298252), (0.0017518387, 0.0017518387), (0.003917325, 0.0014822733), (0.0012781947, 0.0022617273), (0.00039432058, 0.0032725416), (0.0038817525, 0.0014222206), (0.0012317547, 0.0022227378), (0.0038470204, 0.0013635682), (0.002482724, 0.0015414859), (0.0029553035, 0.0010844236), (0.00032435235, 0.0032309191), (0.00055504026, 0.0025817102), (0.003779405, 0.0012494008), (0.00029230924, 0.0032118724), (0.0004876489, 0.0025339816), (0.0012957848, 0.0019681298), (0.00089115667, 0.0022472744), (0.0037468576, 0.0011943337), (0.002336065, 0.0013667614), (0.0028896488, 0.0009912633), (0.00023528149, 0.0031779807), (0.0004296128, 0.0024929754), (0.0036836118, 0.0010875607), (0.002298252, 0.0013216657), (0.00020968063, 0.0031627435), (0.0022617273, 0.0012781947), (0.0028279715, 0.000903761), (0.00018654461, 0.0031490186), (0.0003808199, 0.0024584674), (0.0022227378, 0.0012317547), (0.0027641654, 0.0008134017), (0.0019681298, 0.0012957848), (0.0022472744, 0.00089115667), (0.0035753823, 0.0009048254), (0.0014886035, 0.0014886035), (0.00014604258, 0.0031249304), (0.0010433054, 0.0017432678), (0.00084785366, 0.0019001222), (0.0035203714, 0.0008118892), (0.0034939302, 0.00076724176), (0.0008165388, 0.001873737), (0.0034683852, 0.00072421884), (0.0007877448, 0.0018495366), (0.00076152774, 0.001827521), (0.0034195923, 0.0006419263), (0.0017432678, 0.0010433054), (0.0025817102, 0.00055504026), (0.0033940475, 0.00059890345), (0.00031690177, 0.0023400425), (0.0033456467, 0.0005174512), (0.0019001222, 0.00084785366), (0.0025339816, 0.0004876489), (0.001873737, 0.0008165388), (0.0024929754, 0.0004296128), (0.0018495366, 0.0007877448), (0.0032725416, 0.00039432058), (0.001827521, 0.00076152774), (0.0024584674, 0.0003808199), (0.0032309191, 0.00032435235), (0.0032118724, 0.00029230924), (0.0031779807, 0.00023528149), (0.0031627435, 0.00020968063), (0.0031490186, 0.00018654461), (0.0031249304, 0.00014604258), (0.0023400425, 0.00031690177), (0.002988579, 0.002988579), (0.002771728, 0.002771728), (0.0025631678, 0.0025631678), (0.0023425634, 0.0023425634), (0.0021545063, 0.0021545063), (0.001977765, 0.001977765), (0.0006622614, 0.0027954243), (0.00059789506, 0.002751281), (0.0027954243, 0.0006622614), (0.002751281, 0.00059789506), (0.007518812, 0.9924812), (0.000012940482, 0.9962341), (0.000052994354, 0.9962141), (0.000121674144, 0.99617976), (0.00022038033, 0.9961304), (0.00035006524, 0.99606556), (0.0004939791, 0.9959936), (0.00064573565, 0.99591774), (0.00081855553, 0.9958313), (0.0010122706, 0.99573445), (0.0012264327, 0.99562734), (0.0014605939, 0.9955103), (0.0017139136, 0.9953836), (0.0019854396, 0.9952479), (0.0022740515, 0.9951036), (0.002578461, 0.99495137), (0.0028972114, 0.994792), (0.0032287904, 0.9946262), (0.003571517, 0.99445486), (0.003923655, 0.9942788), (0.0042835237, 0.99409884), (0.0046492745, 0.993916), (0.0050192266, 0.99373096), (0.0053915875, 0.99354476), (0.0057647885, 0.99335825), (0.0061371494, 0.993172), (0.0065072137, 0.992987), (0.0068736365, 0.99280375), (0.007198605, 0.99264127), (0.007229864, 0.99305916), (0.006963996, 0.9935908), (0.006721768, 0.9940753), (0.006478252, 0.9945623), (0.0062352954, 0.9950483), (0.005994636, 0.99552953), (0.00575829, 0.9960023), (0.0055281627, 0.9964625), (0.0053062136, 0.9969064), (0.0050943485, 0.9973301), (0.0049137417, 0.9976913), (0.0047604167, 0.997998), (0.004616559, 0.99828565), (0.0044828965, 0.998553), (0.00435999, 0.9987988), (0.0042482875, 0.99902225), (0.004148069, 0.9992227), (0.0040595583, 0.9993997), (0.0039828112, 0.99955314), (0.003917829, 0.9996831), (0.0038644986, 0.99978983), (0.0038224838, 0.9998738), (0.0037915052, 0.9999358), (0.0037711142, 0.9999765), (0.003762263, 0.9999942), (0.006415342, 0.99358463), (0.005332935, 0.99466705), (0.0056496686, 0.9951022), (0.0054951115, 0.9953197), (0.00507054, 0.99591815), (0.0042949514, 0.99570507), (0.0049214726, 0.9961285), (0.004773469, 0.9963376), (0.004812347, 0.994411), (0.0046270904, 0.99654454), (0.00332576, 0.99667424), (0.004645689, 0.9945295), (0.0042394362, 0.99709326), (0.0040484103, 0.99495316), (0.0038872983, 0.9950673), (0.0041166977, 0.9972672), (0.0037268589, 0.9951809), (0.0040084124, 0.9974207), (0.0035675396, 0.9952937), (0.0030131717, 0.99568546), (0.0028633198, 0.9957912), (0.0027157087, 0.99589527), (0.0025707865, 0.99599755), (0.0030293053, 0.99990714), (0.003263018, 0.9999599), (0.0031419042, 0.9999414), (0.0030220228, 0.9999192), (0.0016893211, 0.9993054), (0.0015829402, 0.9992301), (0.0014800887, 0.9991518), (0.0013805422, 0.9990706), (0.0012841888, 0.99898636), (0.001013615, 0.9987158), (0.0012739372, 0.99872607), (0.0009294179, 0.99861944), (0.00084818975, 0.9985199), (0.00076993066, 0.9984171), (0.00069458457, 0.9983107), (0.00008957503, 0.99697274), (0.00006716726, 0.9968531), (0.00005551523, 0.9968599), (0.004248007, 0.9979595), (0.00356289, 0.998053), (0.0039024795, 0.997571), (0.0035921321, 0.9971364), (0.0040236497, 0.9983381), (0.003984044, 0.99840504), (0.0034682732, 0.99818724), (0.0033899022, 0.9973773), (0.0039072414, 0.9985347), (0.0033769056, 0.9983169), (0.0038698204, 0.99859786), (0.0038334078, 0.9986594), (0.0032891233, 0.99844164), (0.0028634877, 0.996408), (0.0024287773, 0.9960977), (0.003762599, 0.99877894), (0.0030072895, 0.9978333), (0.0026226044, 0.99661016), (0.0019468423, 0.99643725), (0.0029534549, 0.99789745), (0.0036483195, 0.998972), (0.0030126115, 0.9988342), (0.0029006847, 0.9979603), (0.0024607084, 0.9975393), (0.0028489789, 0.99802196), (0.0035861381, 0.999077), (0.0035562238, 0.99912757), (0.0029400103, 0.99893725), (0.0026782877, 0.99822545), (0.003499252, 0.99922377), (0.0028716666, 0.9990343), (0.0021665504, 0.9969928), (0.0018197342, 0.99652684), (0.0020401706, 0.99575216), (0.0034719706, 0.9992698), (0.0021059373, 0.9970437), (0.0016967157, 0.99661344), (0.0034457534, 0.99931395), (0.0028077485, 0.9991249), (0.0020463327, 0.99709374), (0.0019878484, 0.99714273), (0.0015781226, 0.996697), (0.0033957842, 0.9993981), (0.0027483678, 0.99920887), (0.0019306527, 0.9971907), (0.0014641791, 0.9967772), (0.003372368, 0.99943763), (0.001668874, 0.9959722), (0.0023684443, 0.9985947), (0.0016054601, 0.99600977), (0.0033279445, 0.9995124), (0.002327382, 0.99864364), (0.0017518387, 0.99824816), (0.0022877203, 0.9986909), (0.0014822733, 0.99608266), (0.0022495151, 0.9987363), (0.0014222206, 0.99611825), (0.0032573042, 0.99963135), (0.0022128785, 0.99877995), (0.0013635682, 0.996153), (0.0015414859, 0.9975173), (0.0010844236, 0.9970447), (0.0032229084, 0.9996892), (0.002569946, 0.99946153), (0.0012494008, 0.9962206), (0.0032069988, 0.999716), (0.0025300044, 0.999518), (0.0019616315, 0.9987115), (0.0022368548, 0.99912196), (0.0011943337, 0.99625313), (0.0013667614, 0.9976639), (0.0009912633, 0.99711037), (0.0031782049, 0.9997644), (0.002494936, 0.9995675), (0.0010875607, 0.9963164), (0.0013216657, 0.99770176), (0.0031650963, 0.9997864), (0.0012781947, 0.9977383), (0.000903761, 0.99717206), (0.0031530522, 0.9998067), (0.0024647417, 0.9996103), (0.0012317547, 0.9977773), (0.0008134017, 0.99723583), (0.0012957848, 0.99803185), (0.00089115667, 0.9977527), (0.0009048254, 0.9964246), (0.0031314846, 0.99984294), (0.0014824414, 0.9985176), (0.0017383941, 0.9989621), (0.0008118892, 0.99647963), (0.001893792, 0.9991597), (0.00076724176, 0.9965061), (0.0018714402, 0.9991862), (0.00072421884, 0.9965316), (0.001850769, 0.9992108), (0.0018316665, 0.9992335), (0.0006419263, 0.9965804), (0.0010433054, 0.99825674), (0.00055504026, 0.9974183), (0.00059890345, 0.99660593), (0.002341723, 0.9996808), (0.0005174512, 0.99665433), (0.00084785366, 0.99809986), (0.0004876489, 0.997466), (0.0008165388, 0.99812627), (0.0004296128, 0.99750704), (0.0007877448, 0.99815047), (0.00039432058, 0.99672747), (0.00076152774, 0.99817246), (0.0003808199, 0.99754155), (0.00032435235, 0.9967691), (0.00029230924, 0.99678814), (0.00023528149, 0.996822), (0.00020968063, 0.99683726), (0.00018654461, 0.99685097), (0.00014604258, 0.99687505), (0.00031690177, 0.99766), (0.002988635, 0.99701136), (0.002771784, 0.9972282), (0.0025632237, 0.99743676), (0.0022686739, 0.9977313), (0.002084818, 0.9979152), (0.0019127826, 0.9980872), (0.002780467, 0.99935955), (0.0027373321, 0.9994224), (0.0006622614, 0.9972046), (0.00059789506, 0.9972487), (0.9924812, 0.9924812), (0.99277014, 0.99305916), (0.99303603, 0.9935908), (0.9932782, 0.9940753), (0.99352175, 0.9945623), (0.9937647, 0.9950483), (0.9940054, 0.99552953), (0.9942417, 0.9960023), (0.99447185, 0.9964625), (0.9946938, 0.9969064), (0.99490565, 0.9973301), (0.99508625, 0.9976913), (0.99523956, 0.997998), (0.99538344, 0.99828565), (0.9955171, 0.998553), (0.99564004, 0.9987988), (0.99575174, 0.99902225), (0.99585193, 0.9992227), (0.99594045, 0.9993997), (0.9960172, 0.99955314), (0.9960822, 0.9996831), (0.9961355, 0.99978983), (0.9961775, 0.9998738), (0.9962085, 0.9999358), (0.9962289, 0.9999765), (0.99623775, 0.9999942), (0.99305916, 0.99277014), (0.9935908, 0.99303603), (0.9940753, 0.9932782), (0.9945623, 0.99352175), (0.9950483, 0.9937647), (0.99552953, 0.9940054), (0.9960023, 0.9942417), (0.9964625, 0.99447185), (0.9969064, 0.9946938), (0.9973301, 0.99490565), (0.9976913, 0.99508625), (0.997998, 0.99523956), (0.99828565, 0.99538344), (0.998553, 0.9955171), (0.9987988, 0.99564004), (0.99902225, 0.99575174), (0.9992227, 0.99585193), (0.9993997, 0.99594045), (0.99955314, 0.9960172), (0.9996831, 0.9960822), (0.99978983, 0.9961355), (0.9998738, 0.9961775), (0.9999358, 0.9962085), (0.9999765, 0.9962289), (0.9999942, 0.99623775), (0.99358463, 0.99358463), (0.9951022, 0.9943503), (0.99466705, 0.99466705), (0.9953197, 0.99450487), (0.99591815, 0.99492943), (0.99570507, 0.99570507), (0.9961285, 0.9950785), (0.9943503, 0.9951022), (0.9963376, 0.9952265), (0.99450487, 0.9953197), (0.99654454, 0.9953729), (0.99667424, 0.99667424), (0.99492943, 0.99591815), (0.99709326, 0.99576056), (0.9972672, 0.9958833), (0.9950785, 0.9961285), (0.9974207, 0.9959916), (0.9952265, 0.9963376), (0.9953729, 0.99654454), (0.99576056, 0.99709326), (0.9958833, 0.9972672), (0.9959916, 0.9974207), (0.99990714, 0.9969707), (0.9999599, 0.996737), (0.9999414, 0.9968581), (0.9999192, 0.996978), (0.9993054, 0.9983107), (0.9992301, 0.9984171), (0.9991518, 0.9985199), (0.9990706, 0.99861944), (0.99898636, 0.9987158), (0.9987158, 0.99898636), (0.99872607, 0.99872607), (0.99861944, 0.9990706), (0.9985199, 0.9991518), (0.9984171, 0.9992301), (0.9983107, 0.9993054), (0.9969707, 0.99990714), (0.996978, 0.9999192), (0.9968581, 0.9999414), (0.996737, 0.9999599), (0.9979595, 0.995752), (0.998053, 0.99643713), (0.997571, 0.9960975), (0.9971364, 0.99640787), (0.9983381, 0.9959763), (0.99840504, 0.99601597), (0.99818724, 0.9965317), (0.9973773, 0.9966101), (0.9985347, 0.99609274), (0.9983169, 0.9966231), (0.99859786, 0.99613017), (0.9986594, 0.9961666), (0.99844164, 0.9967109), (0.99640787, 0.9971364), (0.9960975, 0.997571), (0.99877894, 0.9962374), (0.9978333, 0.9969927), (0.9966101, 0.9973773), (0.99643713, 0.998053), (0.99789745, 0.99704653), (0.998972, 0.99635166), (0.9988342, 0.9969874), (0.9979603, 0.99709934), (0.9975393, 0.9975393), (0.99802196, 0.997151), (0.999077, 0.9964139), (0.99912757, 0.99644375), (0.99893725, 0.99706), (0.99822545, 0.9973217), (0.99922377, 0.99650073), (0.9990343, 0.9971283), (0.9969927, 0.9978333), (0.9965317, 0.99818724), (0.995752, 0.9979595), (0.9992698, 0.996528), (0.99704653, 0.99789745), (0.9966231, 0.9983169), (0.99931395, 0.99655426), (0.9991249, 0.99719226), (0.99709934, 0.9979603), (0.997151, 0.99802196), (0.9967109, 0.99844164), (0.9993981, 0.9966042), (0.99920887, 0.99725163), (0.99943763, 0.9966276), (0.9959763, 0.9983381), (0.9985947, 0.99763155), (0.9973217, 0.99822545), (0.9969874, 0.9988342), (0.9995124, 0.99667203), (0.99601597, 0.99840504), (0.99864364, 0.9976726), (0.9986909, 0.99771225), (0.99824816, 0.99824816), (0.99609274, 0.9985347), (0.9987363, 0.99775046), (0.99613017, 0.99859786), (0.99963135, 0.9967427), (0.99877995, 0.9977871), (0.9961666, 0.9986594), (0.9996892, 0.9967771), (0.99946153, 0.99743), (0.9962374, 0.99877894), (0.999716, 0.996793), (0.999518, 0.99747), (0.9987115, 0.99803835), (0.99912196, 0.99776316), (0.99763155, 0.9985947), (0.99706, 0.99893725), (0.9976726, 0.99864364), (0.9971283, 0.9990343), (0.9997644, 0.9968218), (0.9995675, 0.99750507), (0.99771225, 0.9986909), (0.9997864, 0.9968349), (0.99635166, 0.998972), (0.99775046, 0.9987363), (0.99719226, 0.9991249), (0.9998067, 0.996847), (0.9996103, 0.9975352), (0.9977871, 0.99877995), (0.99725163, 0.99920887), (0.99803835, 0.9987115), (0.99776316, 0.99912196), (0.9964139, 0.999077), (0.99984294, 0.9968685), (0.99852365, 0.99852365), (0.99644375, 0.99912757), (0.9989621, 0.99826163), (0.9991597, 0.9981062), (0.99650073, 0.99922377), (0.9991862, 0.99812853), (0.996528, 0.9992698), (0.9992108, 0.9981492), (0.99655426, 0.99931395), (0.9992335, 0.99816835), (0.99826163, 0.9989621), (0.99743, 0.99946153), (0.9966042, 0.9993981), (0.9966276, 0.99943763), (0.9996808, 0.99765825), (0.9981062, 0.9991597), (0.99747, 0.999518), (0.99667203, 0.9995124), (0.99812853, 0.9991862), (0.99750507, 0.9995675), (0.9981492, 0.9992108), (0.99816835, 0.9992335), (0.9975352, 0.9996103), (0.9967427, 0.99963135), (0.9967771, 0.9996892), (0.996793, 0.999716), (0.9968218, 0.9997644), (0.9968349, 0.9997864), (0.996847, 0.9998067), (0.9968685, 0.99984294), (0.99765825, 0.9996808), (0.9970113, 0.9970113), (0.99722815, 0.99722815), (0.9974367, 0.9974367), (0.9978036, 0.9978036), (0.9979831, 0.9979831), (0.9981502, 0.9981502), (0.99935955, 0.99721956), (0.9994224, 0.99726266), (0.99721956, 0.99935955), (0.99726266, 0.9994224), (0.99305916, 0.007229864), (0.9935908, 0.006963996), (0.9940753, 0.006721768), (0.9945623, 0.006478252), (0.9950483, 0.0062352954), (0.99552953, 0.005994636), (0.9960023, 0.00575829), (0.9964625, 0.0055281627), (0.9969064, 0.0053062136), (0.9973301, 0.0050943485), (0.9976913, 0.0049137417), (0.997998, 0.0047604167), (0.99828565, 0.004616559), (0.998553, 0.0044828965), (0.9987988, 0.00435999), (0.99902225, 0.0042482875), (0.9992227, 0.004148069), (0.9993997, 0.0040595583), (0.99955314, 0.0039828112), (0.9996831, 0.003917829), (0.99978983, 0.0038644986), (0.9998738, 0.0038224838), (0.9999358, 0.0037915052), (0.9999765, 0.0037711142), (0.9999942, 0.003762263), (0.99358463, 0.006415342), (0.99466705, 0.005332935), (0.994411, 0.004812347), (0.9945295, 0.004645689), (0.99570507, 0.0042949514), (0.99495316, 0.0040484103), (0.9950673, 0.0038872983), (0.9951809, 0.0037268589), (0.9951022, 0.0056496686), (0.9952937, 0.0035675396), (0.9953197, 0.0054951115), (0.99568546, 0.0030131717), (0.99667424, 0.00332576), (0.99591815, 0.00507054), (0.9957912, 0.0028633198), (0.9961285, 0.0049214726), (0.99589527, 0.0027157087), (0.99599755, 0.0025707865), (0.9963376, 0.004773469), (0.99654454, 0.0046270904), (0.99709326, 0.0042394362), (0.9972672, 0.0041166977), (0.9974207, 0.0040084124), (0.9968531, 0.00006716726), (0.99697274, 0.00008957503), (0.9968599, 0.00005551523), (0.9983107, 0.00069458457), (0.9984171, 0.00076993066), (0.9985199, 0.00084818975), (0.99861944, 0.0009294179), (0.9987158, 0.001013615), (0.99898636, 0.0012841888), (0.99872607, 0.0012739372), (0.9990706, 0.0013805422), (0.9991518, 0.0014800887), (0.9992301, 0.0015829402), (0.9993054, 0.0016893211), (0.99990714, 0.0030293053), (0.9999192, 0.0030220228), (0.9999414, 0.0031419042), (0.9999599, 0.003263018), (0.99575216, 0.0020401706), (0.99643725, 0.0019468423), (0.9960977, 0.0024287773), (0.996408, 0.0028634877), (0.9959722, 0.001668874), (0.99600977, 0.0016054601), (0.99652684, 0.0018197342), (0.99661016, 0.0026226044), (0.99608266, 0.0014822733), (0.99661344, 0.0016967157), (0.99611825, 0.0014222206), (0.996153, 0.0013635682), (0.996697, 0.0015781226), (0.9971364, 0.0035921321), (0.997571, 0.0039024795), (0.9962206, 0.0012494008), (0.9967772, 0.0014641791), (0.99625313, 0.0011943337), (0.9969928, 0.0021665504), (0.9973773, 0.0033899022), (0.998053, 0.00356289), (0.9963164, 0.0010875607), (0.9970447, 0.0010844236), (0.9970437, 0.0021059373), (0.99709374, 0.0020463327), (0.9975393, 0.0024607084), (0.99714273, 0.0019878484), (0.9971907, 0.0019306527), (0.9964246, 0.0009048254), (0.99647963, 0.0008118892), (0.99711037, 0.0009912633), (0.9965061, 0.00076724176), (0.9978333, 0.0030072895), (0.99818724, 0.0034682732), (0.9979595, 0.004248007), (0.9965316, 0.00072421884), (0.99717206, 0.000903761), (0.99789745, 0.0029534549), (0.9983169, 0.0033769056), (0.9979603, 0.0029006847), (0.9965804, 0.0006419263), (0.99802196, 0.0028489789), (0.99844164, 0.0032891233), (0.9975173, 0.0015414859), (0.99660593, 0.00059890345), (0.99723583, 0.0008134017), (0.9983381, 0.0040236497), (0.99665433, 0.0005174512), (0.99822545, 0.0026782877), (0.9988342, 0.0030126115), (0.99840504, 0.003984044), (0.9976639, 0.0013667614), (0.99770176, 0.0013216657), (0.99824816, 0.0017518387), (0.9985347, 0.0039072414), (0.9977383, 0.0012781947), (0.99672747, 0.00039432058), (0.99859786, 0.0038698204), (0.9977773, 0.0012317547), (0.9986594, 0.0038334078), (0.9967691, 0.00032435235), (0.9974183, 0.00055504026), (0.99678814, 0.00029230924), (0.997466, 0.0004876489), (0.99877894, 0.003762599), (0.99803185, 0.0012957848), (0.9977527, 0.00089115667), (0.9985947, 0.0023684443), (0.99893725, 0.0029400103), (0.99864364, 0.002327382), (0.9990343, 0.0028716666), (0.996822, 0.00023528149), (0.99750704, 0.0004296128), (0.9986909, 0.0022877203), (0.99683726, 0.00020968063), (0.998972, 0.0036483195), (0.9987363, 0.0022495151), (0.9991249, 0.0028077485), (0.99685097, 0.00018654461), (0.99754155, 0.0003808199), (0.99877995, 0.0022128785), (0.99920887, 0.0027483678), (0.9987115, 0.0019616315), (0.99912196, 0.0022368548), (0.999077, 0.0035861381), (0.9985176, 0.0014824414), (0.99687505, 0.00014604258), (0.99912757, 0.0035562238), (0.99825674, 0.0010433054), (0.99809986, 0.00084785366), (0.99922377, 0.003499252), (0.99812627, 0.0008165388), (0.9992698, 0.0034719706), (0.99815047, 0.0007877448), (0.99931395, 0.0034457534), (0.99817246, 0.00076152774), (0.9989621, 0.0017383941), (0.99946153, 0.002569946), (0.9993981, 0.0033957842), (0.99943763, 0.003372368), (0.99766, 0.00031690177), (0.9991597, 0.001893792), (0.999518, 0.0025300044), (0.9995124, 0.0033279445), (0.9991862, 0.0018714402), (0.9995675, 0.002494936), (0.9992108, 0.001850769), (0.9992335, 0.0018316665), (0.9996103, 0.0024647417), (0.99963135, 0.0032573042), (0.9996892, 0.0032229084), (0.999716, 0.0032069988), (0.9997644, 0.0031782049), (0.9997864, 0.0031650963), (0.9998067, 0.0031530522), (0.99984294, 0.0031314846), (0.9996808, 0.002341723), (0.99701136, 0.002988635), (0.9972282, 0.002771784), (0.99743676, 0.0025632237), (0.9977313, 0.0022686739), (0.9979152, 0.002084818), (0.9980872, 0.0019127826), (0.9972046, 0.0006622614), (0.9972487, 0.00059789506), (0.99935955, 0.002780467), (0.9994224, 0.0027373321)] (
+                        interpolation = "vertex"
+                    )
+                    int[] primvars:st:indices = None
+                    uniform token subsetFamily:materialBind:familyType = "nonOverlapping"
+
+                    def GeomSubset "LidPrint" (
+                        prepend apiSchemas = ["MaterialBindingAPI"]
+                    )
+                    {
+                        uniform token elementType = "face"
+                        uniform token familyName = "materialBind"
+                        int[] indices = [502, 503, 504, 505, 506, 507, 508, 509, 510, 511, 512, 513, 514, 515, 516, 517, 518, 519, 520, 521, 522, 523, 524, 526, 562, 563, 564, 565, 566, 567, 568, 569, 570, 571, 572, 573, 574, 575, 576, 577, 578, 579, 580, 581, 582, 583, 584, 585, 586, 587, 588, 589, 590, 591, 592, 593, 594, 595, 596, 597, 599, 600, 601, 602, 607, 608, 609, 613, 614, 615, 617, 618, 622, 623, 975, 976, 977, 978, 979, 980, 981, 982, 983, 984, 985, 986, 987, 988, 989, 990, 991, 992, 993, 994, 995, 996, 997, 998, 1035, 1036, 1037, 1038, 1039, 1040, 1041, 1042, 1043, 1044, 1045, 1046, 1047, 1048, 1049, 1050, 1051, 1052, 1053, 1054, 1055, 1056, 1057, 1058, 1059, 1060, 1061, 1062, 1063, 1064, 1065, 1067, 1068, 1070, 1071, 1072, 1073, 1077, 1078, 1079, 1080, 1081, 1082, 1084, 1085, 1088, 1090, 1445, 1446, 1447, 1448, 1449, 1450, 1451, 1452, 1453, 1454, 1455, 1456, 1457, 1458, 1459, 1460, 1461, 1462, 1499, 1500, 1501, 1502, 1503, 1504, 1505, 1506, 1507, 1508, 1509, 1510, 1511, 1512, 1513, 1514, 1515, 1516, 1517, 1518, 1519, 1520, 1521, 1522, 1523, 1524, 1525, 1526, 1527, 1528, 1529, 1531, 1533, 1534, 1535, 1536, 1537, 1542, 1543, 1546, 1547, 1548, 1550, 1551, 1906, 1907, 1908, 1909, 1910, 1911, 1912, 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1924, 1960, 1961, 1962, 1963, 1964, 1965, 1966, 1967, 1968, 1969, 1970, 1971, 1972, 1973, 1974, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1988, 1989, 1990, 1992, 1993, 1994, 1995, 1996, 2001, 2002, 2003, 2004, 2008, 2009, 2013, 2014, 2015, 2017, 2018, 2370, 2371]
+                        rel material:binding = </World/Materials/SDGS_LidPrint> (
+                            bindMaterialAs = "strongerThanDescendants"
+                        )
+                    }
+                }
+            }
+        }
+    }
+
+    over "Lighting"
+    {
+        over "SideLamp"
+        {
+            over "ClampTop"
+            {
+                token visibility = "inherited"
+            }
+
+            over "ClampBack"
+            {
+                token visibility = "inherited"
+            }
+
+            over "ClampFoot"
+            {
+                token visibility = "inherited"
+            }
+
+            over "ClampScrew"
+            {
+                token visibility = "inherited"
+            }
+
+            over "Hinge0"
+            {
+                token visibility = "inherited"
+            }
+
+            over "Pin0"
+            {
+                token visibility = "inherited"
+            }
+
+            over "Hinge1"
+            {
+                token visibility = "inherited"
+            }
+
+            over "Pin1"
+            {
+                token visibility = "inherited"
+            }
+
+            over "Hinge2"
+            {
+                token visibility = "inherited"
+            }
+
+            over "Pin2"
+            {
+                token visibility = "inherited"
+            }
+
+            over "Link0_0"
+            {
+                token visibility = "inherited"
+            }
+
+            over "Link0_1"
+            {
+                token visibility = "inherited"
+            }
+
+            over "Link1_0"
+            {
+                token visibility = "inherited"
+            }
+
+            over "Link1_1"
+            {
+                token visibility = "inherited"
+            }
+
+            over "SpringPin0"
+            {
+                token visibility = "inherited"
+            }
+
+            over "SpringPin1"
+            {
+                token visibility = "inherited"
+            }
+
+            over "TensionSpring0"
+            {
+                token visibility = "inherited"
+            }
+
+            over "TensionSpring1"
+            {
+                token visibility = "inherited"
+            }
+
+            over "HeadSwivel"
+            {
+                token visibility = "inherited"
+            }
+
+            over "Head"
+            {
+                over "Housing"
+                {
+                    token visibility = "inherited"
+                }
+
+                over "Diffuser"
+                {
+                    token visibility = "inherited"
+                }
+
+                def Cube "DiffuserEdge" (
+                    prepend apiSchemas = ["MaterialBindingAPI"]
+                )
+                {
+                    rel material:binding = </World/Materials/LampDiffuser> (
+                        bindMaterialAs = "strongerThanDescendants"
+                    )
+                    double size = 1
+                    float3 xformOp:scale = (0.407, 0.0015, 0.007)
+                    double3 xformOp:translate = (0, 0.022, -0.005)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+                }
+            }
+        }
+    }
+
+    over "Materials"
+    {
+        def Material "SDGS_Bench"
+        {
+            token outputs:surface.connect = </World/Materials/SDGS_Bench/Surface.outputs:surface>
+
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (1, 1, 1)
+                color3f inputs:diffuseColor.connect = </World/Materials/SDGS_Bench/Photo.outputs:rgb>
+                float inputs:metallic = 0
+                float inputs:roughness = 0.44
+                token outputs:surface
+            }
+
+            def Shader "UV"
+            {
+                uniform token info:id = "UsdPrimvarReader_float2"
+                token inputs:varname = "st"
+                float2 outputs:result
+            }
+
+            def Shader "Photo"
+            {
+                uniform token info:id = "UsdUVTexture"
+                asset inputs:file = @textures/bench.png@
+                float4 inputs:scale = (1, 1, 1, 1)
+                token inputs:sourceColorSpace = "sRGB"
+                float2 inputs:st.connect = </World/Materials/SDGS_Bench/UV.outputs:result>
+                token inputs:wrapS = "repeat"
+                token inputs:wrapT = "repeat"
+                color3f outputs:rgb
+            }
+        }
+
+        def Material "SDGS_WhiteLaminate"
+        {
+            token outputs:surface.connect = </World/Materials/SDGS_WhiteLaminate/Surface.outputs:surface>
+
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.9, 0.9, 0.9)
+                color3f inputs:diffuseColor.connect = </World/Materials/SDGS_WhiteLaminate/Photo.outputs:rgb>
+                float inputs:metallic = 0
+                float inputs:roughness = 0.56
+                token outputs:surface
+            }
+
+            def Shader "UV"
+            {
+                uniform token info:id = "UsdPrimvarReader_float2"
+                token inputs:varname = "st"
+                float2 outputs:result
+            }
+
+            def Shader "Photo"
+            {
+                uniform token info:id = "UsdUVTexture"
+                asset inputs:file = @textures/laminate.png@
+                float4 inputs:scale = (0.9, 0.9, 0.9, 1)
+                token inputs:sourceColorSpace = "sRGB"
+                float2 inputs:st.connect = </World/Materials/SDGS_WhiteLaminate/UV.outputs:result>
+                token inputs:wrapS = "repeat"
+                token inputs:wrapT = "repeat"
+                color3f outputs:rgb
+            }
+        }
+
+        def Material "SDGS_LidPrint"
+        {
+            token outputs:surface.connect = </World/Materials/SDGS_LidPrint/Surface.outputs:surface>
+
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.8, 0.88, 0.8)
+                color3f inputs:diffuseColor.connect = </World/Materials/SDGS_LidPrint/Photo.outputs:rgb>
+                float inputs:metallic = 0
+                float inputs:roughness = 0.5
+                token outputs:surface
+            }
+
+            def Shader "UV"
+            {
+                uniform token info:id = "UsdPrimvarReader_float2"
+                token inputs:varname = "st"
+                float2 outputs:result
+            }
+
+            def Shader "Photo"
+            {
+                uniform token info:id = "UsdUVTexture"
+                asset inputs:file = @textures/lid.png@
+                float4 inputs:scale = (0.8, 0.88, 0.8, 1)
+                token inputs:sourceColorSpace = "sRGB"
+                float2 inputs:st.connect = </World/Materials/SDGS_LidPrint/UV.outputs:result>
+                token inputs:wrapS = "repeat"
+                token inputs:wrapT = "repeat"
+                color3f outputs:rgb
+            }
+        }
+
+        over "Board"
+        {
+            over "Preview"
+            {
+                color3f inputs:diffuseColor = (0.06, 0.067, 0.08)
+                float inputs:roughness = 0.53
+            }
+        }
+
+        def Material "SDGS_SideWall"
+        {
+            token outputs:surface.connect = </World/Materials/SDGS_SideWall/Surface.outputs:surface>
+
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.91, 0.9, 0.87)
+                float inputs:metallic = 0
+                float inputs:roughness = 0.9
+                token outputs:surface
+            }
+        }
+
+        def Material "SDGS_RearWall"
+        {
+            token outputs:surface.connect = </World/Materials/SDGS_RearWall/Surface.outputs:surface>
+
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.49, 0.52, 0.53)
+                float inputs:metallic = 0
+                float inputs:roughness = 0.9
+                token outputs:surface
+            }
+        }
+
+        def Material "SDGS_GreyFloor"
+        {
+            token outputs:surface.connect = </World/Materials/SDGS_GreyFloor/Surface.outputs:surface>
+
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.36, 0.39, 0.42)
+                color3f inputs:diffuseColor.connect = </World/Materials/SDGS_GreyFloor/Photo.outputs:rgb>
+                float inputs:metallic = 0
+                float inputs:roughness = 0.82
+                token outputs:surface
+            }
+
+            def Shader "UV"
+            {
+                uniform token info:id = "UsdPrimvarReader_float2"
+                token inputs:varname = "st"
+                float2 outputs:result
+            }
+
+            def Shader "Photo"
+            {
+                uniform token info:id = "UsdUVTexture"
+                asset inputs:file = @textures/floor.png@
+                float4 inputs:scale = (0.36, 0.39, 0.42, 1)
+                token inputs:sourceColorSpace = "sRGB"
+                float2 inputs:st.connect = </World/Materials/SDGS_GreyFloor/UV.outputs:result>
+                token inputs:wrapS = "repeat"
+                token inputs:wrapT = "repeat"
+                color3f outputs:rgb
+            }
+        }
+
+        def Material "SDGS_Skirting"
+        {
+            token outputs:surface.connect = </World/Materials/SDGS_Skirting/Surface.outputs:surface>
+
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.073, 0.07, 0.064)
+                float inputs:metallic = 0
+                float inputs:roughness = 0.62
+                token outputs:surface
+            }
+        }
+
+        def Material "SDGS_DoorFrame"
+        {
+            token outputs:surface.connect = </World/Materials/SDGS_DoorFrame/Surface.outputs:surface>
+
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.155, 0.103, 0.061)
+                float inputs:metallic = 0
+                float inputs:roughness = 0.66
+                token outputs:surface
+            }
+        }
+
+        def Material "SDGS_OakDoor"
+        {
+            token outputs:surface.connect = </World/Materials/SDGS_OakDoor/Surface.outputs:surface>
+
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (1, 1, 1)
+                color3f inputs:diffuseColor.connect = </World/Materials/SDGS_OakDoor/Photo.outputs:rgb>
+                float inputs:metallic = 0
+                float inputs:roughness = 0.64
+                token outputs:surface
+            }
+
+            def Shader "UV"
+            {
+                uniform token info:id = "UsdPrimvarReader_float2"
+                token inputs:varname = "st"
+                float2 outputs:result
+            }
+
+            def Shader "Photo"
+            {
+                uniform token info:id = "UsdUVTexture"
+                asset inputs:file = @textures/door.png@
+                float4 inputs:scale = (1, 1, 1, 1)
+                token inputs:sourceColorSpace = "sRGB"
+                float2 inputs:st.connect = </World/Materials/SDGS_OakDoor/UV.outputs:result>
+                token inputs:wrapS = "repeat"
+                token inputs:wrapT = "repeat"
+                color3f outputs:rgb
+            }
+        }
+    }
+}
+

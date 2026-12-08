@@ -1,0 +1,98 @@
+parameter,unit,source,value,passes,trials,criterion,measurement
+installation_and_side_lamp,mm; gain,observed reference with simulated variations,"[[0.0, 0.0], 0.85]",0,200,full task,
+installation_and_side_lamp,mm; gain,observed reference with simulated variations,"[[0.0, 0.0], 1.0]",0,200,full task,
+installation_and_side_lamp,mm; gain,observed reference with simulated variations,"[[0.0, 0.0], 1.15]",0,200,full task,
+installation_and_side_lamp,mm; gain,observed reference with simulated variations,"[[-5.0, 0.0], 0.85]",0,200,full task,
+installation_and_side_lamp,mm; gain,observed reference with simulated variations,"[[-5.0, 0.0], 1.0]",0,200,full task,
+installation_and_side_lamp,mm; gain,observed reference with simulated variations,"[[-5.0, 0.0], 1.15]",0,200,full task,
+installation_and_side_lamp,mm; gain,observed reference with simulated variations,"[[5.0, 0.0], 0.85]",0,200,full task,
+installation_and_side_lamp,mm; gain,observed reference with simulated variations,"[[5.0, 0.0], 1.0]",0,200,full task,
+installation_and_side_lamp,mm; gain,observed reference with simulated variations,"[[5.0, 0.0], 1.15]",0,200,full task,
+installation_and_side_lamp,mm; gain,observed reference with simulated variations,"[[0.0, -5.0], 0.85]",0,200,full task,
+installation_and_side_lamp,mm; gain,observed reference with simulated variations,"[[0.0, -5.0], 1.0]",0,200,full task,
+installation_and_side_lamp,mm; gain,observed reference with simulated variations,"[[0.0, -5.0], 1.15]",0,200,full task,
+installation_and_side_lamp,mm; gain,observed reference with simulated variations,"[[0.0, 5.0], 0.85]",0,200,full task,
+installation_and_side_lamp,mm; gain,observed reference with simulated variations,"[[0.0, 5.0], 1.0]",0,200,full task,
+installation_and_side_lamp,mm; gain,observed reference with simulated variations,"[[0.0, 5.0], 1.15]",0,200,full task,
+dense_release_x,µm,single-axis displacement on calibrated CPU CCD,-80,0,2,"D8 release, positive floor contact and 0.6 s stable seating","{""A"": {""passed"": false, ""centered_control_passed"": true, ""minimum_separation_um"": -98.27832400333136}, ""B"": {""passed"": false, ""centered_control_passed"": true, ""minimum_separation_um"": -25.610948796384037}}"
+dense_release_x,µm,single-axis displacement on calibrated CPU CCD,-40,0,2,"D8 release, positive floor contact and 0.6 s stable seating","{""A"": {""passed"": false, ""centered_control_passed"": true, ""minimum_separation_um"": -5.9914855228271335}, ""B"": {""passed"": false, ""centered_control_passed"": true, ""minimum_separation_um"": -6.467914772656513}}"
+dense_release_x,µm,single-axis displacement on calibrated CPU CCD,0,2,2,"D8 release, positive floor contact and 0.6 s stable seating","{""A"": {""passed"": true, ""centered_control_passed"": true, ""minimum_separation_um"": 0.0}, ""B"": {""passed"": true, ""centered_control_passed"": true, ""minimum_separation_um"": 0.0}}"
+dense_release_x,µm,single-axis displacement on calibrated CPU CCD,40,0,2,"D8 release, positive floor contact and 0.6 s stable seating","{""A"": {""passed"": false, ""centered_control_passed"": true, ""minimum_separation_um"": -10.868407116504386}, ""B"": {""passed"": false, ""centered_control_passed"": true, ""minimum_separation_um"": -11.54239089373732}}"
+dense_release_x,µm,single-axis displacement on calibrated CPU CCD,80,0,2,"D8 release, positive floor contact and 0.6 s stable seating","{""A"": {""passed"": false, ""centered_control_passed"": true, ""minimum_separation_um"": -23.84817344136536}, ""B"": {""passed"": false, ""centered_control_passed"": true, ""minimum_separation_um"": -25.997665943577886}}"
+blur_x_px,px,synthetic on native RGB,1,10,10,last-frame marker RMS <= 1 px,
+blur_x_px,px,synthetic on native RGB,3,10,10,last-frame marker RMS <= 1 px,
+blur_x_px,px,synthetic on native RGB,5,10,10,last-frame marker RMS <= 1 px,
+blur_x_px,px,synthetic on native RGB,9,5,10,last-frame marker RMS <= 1 px,
+blur_y_px,px,synthetic on native RGB,1,10,10,last-frame marker RMS <= 1 px,
+blur_y_px,px,synthetic on native RGB,3,10,10,last-frame marker RMS <= 1 px,
+blur_y_px,px,synthetic on native RGB,5,10,10,last-frame marker RMS <= 1 px,
+blur_y_px,px,synthetic on native RGB,9,3,10,last-frame marker RMS <= 1 px,
+exposure_ev,ev,synthetic on native RGB,-1.0,10,10,last-frame marker RMS <= 1 px,
+exposure_ev,ev,synthetic on native RGB,-0.5,10,10,last-frame marker RMS <= 1 px,
+exposure_ev,ev,synthetic on native RGB,0.0,10,10,last-frame marker RMS <= 1 px,
+exposure_ev,ev,synthetic on native RGB,0.5,10,10,last-frame marker RMS <= 1 px,
+exposure_ev,ev,synthetic on native RGB,1.0,10,10,last-frame marker RMS <= 1 px,
+noise_sd_dn,dn,synthetic on native RGB,0.0,10,10,last-frame marker RMS <= 1 px,
+noise_sd_dn,dn,synthetic on native RGB,1.0,10,10,last-frame marker RMS <= 1 px,
+noise_sd_dn,dn,synthetic on native RGB,2.0,10,10,last-frame marker RMS <= 1 px,
+noise_sd_dn,dn,synthetic on native RGB,4.0,10,10,last-frame marker RMS <= 1 px,
+noise_sd_dn,dn,synthetic on native RGB,8.0,10,10,last-frame marker RMS <= 1 px,
+heatmap_bias_x,mm,simulated fixture coordinates,-5.0,662,3000,center inside fixed crop and ray in addressed physical cell,"{""shift_px_min_median_max"": [16.31417294311561, 19.873282358861125, 25.763509086686422]}"
+heatmap_bias_x,mm,simulated fixture coordinates,-3.0,2901,3000,center inside fixed crop and ray in addressed physical cell,"{""shift_px_min_median_max"": [9.782381973524911, 11.844671348131728, 15.423535521430747]}"
+heatmap_bias_x,mm,simulated fixture coordinates,3.0,3000,3000,center inside fixed crop and ray in addressed physical cell,"{""shift_px_min_median_max"": [9.607180116197576, 11.590204618648265, 15.320632318042902]}"
+heatmap_bias_x,mm,simulated fixture coordinates,5.0,3000,3000,center inside fixed crop and ray in addressed physical cell,"{""shift_px_min_median_max"": [15.916946210314425, 19.196448294803528, 25.528877971232333]}"
+heatmap_bias_y,mm,simulated fixture coordinates,-5.0,2750,3000,center inside fixed crop and ray in addressed physical cell,"{""shift_px_min_median_max"": [15.080389074277528, 20.63375100928697, 27.261402902363397]}"
+heatmap_bias_y,mm,simulated fixture coordinates,-3.0,3000,3000,center inside fixed crop and ray in addressed physical cell,"{""shift_px_min_median_max"": [9.109848087979193, 12.414698399733028, 16.354198689759063]}"
+heatmap_bias_y,mm,simulated fixture coordinates,3.0,3000,3000,center inside fixed crop and ray in addressed physical cell,"{""shift_px_min_median_max"": [9.299288876142985, 12.460330999637115, 16.34638616283661]}"
+heatmap_bias_y,mm,simulated fixture coordinates,5.0,3000,3000,center inside fixed crop and ray in addressed physical cell,"{""shift_px_min_median_max"": [15.606897914510206, 20.77896689269279, 27.239674059028488]}"
+hand_eye_translation_mm_x,mm,synthetic residual,-3.0,,,coupled survey and tracking reprojection,"{""n"": 200, ""minimum"": 0.009950935978213787, ""median"": 0.14482304116821137, ""maximum"": 27.312370106292104}"
+hand_eye_translation_mm_x,mm,synthetic residual,-1.0,,,coupled survey and tracking reprojection,"{""n"": 200, ""minimum"": 0.0033160898699762472, ""median"": 0.048265129982860866, ""maximum"": 9.054635260302913}"
+hand_eye_translation_mm_x,mm,synthetic residual,1.0,,,coupled survey and tracking reprojection,"{""n"": 200, ""minimum"": 0.0033152015562477894, ""median"": 0.048255916429695754, ""maximum"": 9.005682257113616}"
+hand_eye_translation_mm_x,mm,synthetic residual,3.0,,,coupled survey and tracking reprojection,"{""n"": 200, ""minimum"": 0.009942941155756686, ""median"": 0.1447401191775027, ""maximum"": 26.871767180647538}"
+hand_eye_translation_mm_y,mm,synthetic residual,-3.0,,,coupled survey and tracking reprojection,"{""n"": 200, ""minimum"": 4.276775683379171, ""median"": 6.662694528556166, ""maximum"": 27.0034087923205}"
+hand_eye_translation_mm_y,mm,synthetic residual,-1.0,,,coupled survey and tracking reprojection,"{""n"": 200, ""minimum"": 1.4132766953620441, ""median"": 2.195491256335792, ""maximum"": 9.025869347373073}"
+hand_eye_translation_mm_y,mm,synthetic residual,1.0,,,coupled survey and tracking reprojection,"{""n"": 200, ""minimum"": 1.4011724474871317, ""median"": 2.171388197520024, ""maximum"": 9.050738726970964}"
+hand_eye_translation_mm_y,mm,synthetic residual,3.0,,,coupled survey and tracking reprojection,"{""n"": 200, ""minimum"": 4.167821330033113, ""median"": 6.438781332675026, ""maximum"": 27.227236597923095}"
+hand_eye_translation_mm_z,mm,synthetic residual,-3.0,,,coupled survey and tracking reprojection,"{""n"": 200, ""minimum"": 3.301230284726972, ""median"": 8.069323922412735, ""maximum"": 10.170206732157922}"
+hand_eye_translation_mm_z,mm,synthetic residual,-1.0,,,coupled survey and tracking reprojection,"{""n"": 200, ""minimum"": 1.1009274549073138, ""median"": 2.6989515973100944, ""maximum"": 3.406946044152124}"
+hand_eye_translation_mm_z,mm,synthetic residual,1.0,,,coupled survey and tracking reprojection,"{""n"": 200, ""minimum"": 1.1014453016114365, ""median"": 2.707832766705562, ""maximum"": 3.4239920607394048}"
+hand_eye_translation_mm_z,mm,synthetic residual,3.0,,,coupled survey and tracking reprojection,"{""n"": 200, ""minimum"": 3.3058909071176408, ""median"": 8.150320824715221, ""maximum"": 10.323628524457222}"
+hand_eye_rotation_deg_x,deg,synthetic residual,-1.0,,,coupled survey and tracking reprojection,"{""n"": 200, ""minimum"": 9.237367802570784, ""median"": 14.836638685182269, ""maximum"": 49.008349370267695}"
+hand_eye_rotation_deg_x,deg,synthetic residual,-0.25,,,coupled survey and tracking reprojection,"{""n"": 200, ""minimum"": 2.4268807436047823, ""median"": 3.829972706936526, ""maximum"": 12.254383163154468}"
+hand_eye_rotation_deg_x,deg,synthetic residual,0.25,,,coupled survey and tracking reprojection,"{""n"": 200, ""minimum"": 2.509045215707917, ""median"": 3.922432857149732, ""maximum"": 12.26609369167246}"
+hand_eye_rotation_deg_x,deg,synthetic residual,1.0,,,coupled survey and tracking reprojection,"{""n"": 200, ""minimum"": 10.553699448998454, ""median"": 16.364516860850244, ""maximum"": 49.19589889419859}"
+hand_eye_rotation_deg_y,deg,synthetic residual,-1.0,,,coupled survey and tracking reprojection,"{""n"": 200, ""minimum"": 18.851327927277374, ""median"": 29.510478747146898, ""maximum"": 46.762545889046066}"
+hand_eye_rotation_deg_y,deg,synthetic residual,-0.25,,,coupled survey and tracking reprojection,"{""n"": 200, ""minimum"": 4.824294294196155, ""median"": 7.3239442507508485, ""maximum"": 11.789272376821582}"
+hand_eye_rotation_deg_y,deg,synthetic residual,0.25,,,coupled survey and tracking reprojection,"{""n"": 200, ""minimum"": 4.902643376106957, ""median"": 7.283286533806661, ""maximum"": 11.867122464944583}"
+hand_eye_rotation_deg_y,deg,synthetic residual,1.0,,,coupled survey and tracking reprojection,"{""n"": 200, ""minimum"": 20.106419783258463, ""median"": 28.895931731010545, ""maximum"": 48.01256147334156}"
+hand_eye_rotation_deg_z,deg,synthetic residual,-1.0,,,coupled survey and tracking reprojection,"{""n"": 200, ""minimum"": 0.9362973706154105, ""median"": 5.466309502075312, ""maximum"": 15.689762282769234}"
+hand_eye_rotation_deg_z,deg,synthetic residual,-0.25,,,coupled survey and tracking reprojection,"{""n"": 200, ""minimum"": 0.2343603867119262, ""median"": 1.359222967891042, ""maximum"": 3.9420624086005778}"
+hand_eye_rotation_deg_z,deg,synthetic residual,0.25,,,coupled survey and tracking reprojection,"{""n"": 200, ""minimum"": 0.23456038472828197, ""median"": 1.3591910757990773, ""maximum"": 3.954955674889288}"
+hand_eye_rotation_deg_z,deg,synthetic residual,1.0,,,coupled survey and tracking reprojection,"{""n"": 200, ""minimum"": 0.9394967642743075, ""median"": 5.442755662939501, ""maximum"": 15.896011708095536}"
+scan_lateral_x_mm,mm,simulated held transform,-2,1,1,isolated scanner rotation clearance,"[[-1.015314262327021, 3.287056910821456, -107.9742209782734], [0.37081677899307786, 20.39478443395673, -91.5870502008473]]"
+scan_lateral_x_mm,mm,simulated held transform,-1,1,1,isolated scanner rotation clearance,"[[-0.9353718695257855, 4.273652676059103, -106.98664681650932], [0.29087419900016354, 19.408177346188694, -92.43348027053871]]"
+scan_lateral_x_mm,mm,simulated held transform,0,1,1,isolated scanner rotation clearance,"[[-0.8557279103051756, 5.256798506097121, -106.00233628611865], [0.21122941231834294, 18.425070647387855, -93.27991034023013]]"
+scan_lateral_x_mm,mm,simulated held transform,1,1,1,isolated scanner rotation clearance,"[[-0.7764821347329559, 6.234889955597514, -105.0234328260691], [0.13197792090667917, 17.446921132426066, -94.12634040992155]]"
+scan_lateral_x_mm,mm,simulated held transform,2,1,1,isolated scanner rotation clearance,"[[-0.6979291689173766, 7.20430875431848, -104.05284411448156], [0.05343019071895119, 16.477552566774804, -94.97277047961298]]"
+scan_tilt_y_deg,deg,simulated held transform,-3,1,1,isolated scanner rotation clearance,"[[-0.9796467921499123, 4.106869522770388, -107.15720056244834], [0.2739914465978328, 19.578954212543973, -92.28981878405958]]"
+scan_tilt_y_deg,deg,simulated held transform,-1,1,1,isolated scanner rotation clearance,"[[-0.8902071092437569, 4.873674157176407, -106.38656527384717], [0.23890842133785992, 18.808540157809333, -92.94942405058111]]"
+scan_tilt_y_deg,deg,simulated held transform,0,1,1,isolated scanner rotation clearance,"[[-0.8557279103051756, 5.256798506097121, -106.00233628611865], [0.21122941231834294, 18.425070647387855, -93.27991034023013]]"
+scan_tilt_y_deg,deg,simulated held transform,1,1,1,isolated scanner rotation clearance,"[[-0.8281086164706984, 5.639973705760278, -105.619401613101], [0.1768089588363754, 18.042272138865364, -93.61071821791211]]"
+scan_tilt_y_deg,deg,simulated held transform,3,1,1,isolated scanner rotation clearance,"[[-0.7935337686972889, 6.403738620897779, -104.85769464998684], [0.0878856010691903, 17.282154219344548, -94.27289560097418]]"
+lateral_x_mm,mm,same slot and replica in fresh baseline and varied GPU runs,-0.08,0,0,retains baseline endpoint fit,"{""pairs"": 8, ""baseline_pass"": 0, ""varied_pass"": 0, ""interpretation"": ""no positive baseline for this setting""}"
+lateral_x_mm,mm,same slot and replica in fresh baseline and varied GPU runs,-0.04,0,0,retains baseline endpoint fit,"{""pairs"": 8, ""baseline_pass"": 0, ""varied_pass"": 0, ""interpretation"": ""no positive baseline for this setting""}"
+lateral_x_mm,mm,same slot and replica in fresh baseline and varied GPU runs,0.04,0,0,retains baseline endpoint fit,"{""pairs"": 8, ""baseline_pass"": 0, ""varied_pass"": 0, ""interpretation"": ""no positive baseline for this setting""}"
+lateral_x_mm,mm,same slot and replica in fresh baseline and varied GPU runs,0.08,0,0,retains baseline endpoint fit,"{""pairs"": 8, ""baseline_pass"": 0, ""varied_pass"": 0, ""interpretation"": ""no positive baseline for this setting""}"
+lean_y_deg,deg,same slot and replica in fresh baseline and varied GPU runs,-1.0,0,0,retains baseline endpoint fit,"{""pairs"": 8, ""baseline_pass"": 0, ""varied_pass"": 0, ""interpretation"": ""no positive baseline for this setting""}"
+lean_y_deg,deg,same slot and replica in fresh baseline and varied GPU runs,-0.25,0,0,retains baseline endpoint fit,"{""pairs"": 8, ""baseline_pass"": 0, ""varied_pass"": 0, ""interpretation"": ""no positive baseline for this setting""}"
+lean_y_deg,deg,same slot and replica in fresh baseline and varied GPU runs,0.25,0,0,retains baseline endpoint fit,"{""pairs"": 8, ""baseline_pass"": 0, ""varied_pass"": 0, ""interpretation"": ""no positive baseline for this setting""}"
+lean_y_deg,deg,same slot and replica in fresh baseline and varied GPU runs,1.0,0,0,retains baseline endpoint fit,"{""pairs"": 8, ""baseline_pass"": 0, ""varied_pass"": 0, ""interpretation"": ""no positive baseline for this setting""}"
+neighbors,"requested count, limited by available neighbors",same slot and replica in fresh baseline and varied GPU runs,0.0,0,0,retains baseline endpoint fit,"{""pairs"": 8, ""baseline_pass"": 0, ""varied_pass"": 0, ""interpretation"": ""no positive baseline for this setting""}"
+neighbors,"requested count, limited by available neighbors",same slot and replica in fresh baseline and varied GPU runs,4.0,0,0,retains baseline endpoint fit,"{""pairs"": 8, ""baseline_pass"": 0, ""varied_pass"": 0, ""interpretation"": ""no positive baseline for this setting""}"
+friction_scale,multiplier,same slot and replica in fresh baseline and varied GPU runs,0.75,0,0,retains baseline lift and final endpoint fit,"{""pairs"": 8, ""baseline_pass"": 0, ""varied_pass"": 0, ""interpretation"": ""no positive baseline for this setting""}"
+friction_scale,multiplier,same slot and replica in fresh baseline and varied GPU runs,1.25,0,0,retains baseline lift and final endpoint fit,"{""pairs"": 8, ""baseline_pass"": 0, ""varied_pass"": 0, ""interpretation"": ""no positive baseline for this setting""}"
+pd_scale,multiplier,same slot and replica in fresh baseline and varied GPU runs,0.75,0,0,retains baseline lift and final endpoint fit,"{""pairs"": 8, ""baseline_pass"": 0, ""varied_pass"": 0, ""interpretation"": ""no positive baseline for this setting""}"
+pd_scale,multiplier,same slot and replica in fresh baseline and varied GPU runs,1.25,0,0,retains baseline lift and final endpoint fit,"{""pairs"": 8, ""baseline_pass"": 0, ""varied_pass"": 0, ""interpretation"": ""no positive baseline for this setting""}"
+rgb_frame_age,ms,real insertion logs,,,31,measured exposure-frame availability age,"{""n"": 31, ""minimum"": 0.5996229992888402, ""median"": 16.98458499959088, ""maximum"": 33.124862999102334}"
+camera_rate,Hz,real insertion logs,,,7,frame numbers and source time,"[29.97838739967127, 29.978139868623256, 29.978097592767078, 29.97821702088082, 29.97708871122914, 29.977487400453263, 29.97773010867213]"
+command_round_trip,ms,unmeasured,,,0,no matched command/acknowledgement timestamps,

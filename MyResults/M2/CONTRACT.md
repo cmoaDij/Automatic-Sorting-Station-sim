@@ -1,0 +1,5 @@
+# M2 development contract
+
+Use the clean M1 USD, both ten-by-ten racks and their existing physical calibration. Use a single local GPU for the native parallel prescreen and the fourth-channel observation. Assess the primary wrist camera, approach and scan connectivity, dense-neighbour contact and opposite-arm reach. The scientific unit for catalog admission is a complete XY installation and light combination covering all 200 addresses. Retain failed and unevaluated conditions. No policy training, sealed evaluation or robot commands are part of this run.
+
+The real photographs have one fixed lamp. The nominal installation is the observed reference. Extra XY offsets and light gains used for sensitivity tests are simulated. Record physical reinstall offsets and repeated hand-eye observations separately when available. The real insertion logs can supply frame ages and station feedback. Preserve the 3,840 Hz M1 contact profile. The GPU rigid-body solver and the calibrated continuous-collision CPU solver must be identified separately in evidence. A GPU screening result cannot override the calibrated contact result.

@@ -10,6 +10,7 @@ build/
 .DS_Store
 .env.local
 /.venv/
+/.venv-phyagentos/
 .claude/worktrees/
 
 

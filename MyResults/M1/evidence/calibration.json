@@ -1,0 +1,412 @@
+{
+  "operating_scene_sha256": "3a86ac6dd10373391e0d4163e0db5da947fde32988369ad32ef35c3599d7bc40",
+  "simulator_parameters": {
+    "boxes": [
+      {
+        "body": "/World/Workstation/SpareBox",
+        "lid": "/World/Workstation/SpareBoxLid",
+        "hinge": "/World/Workstation/SpareBoxHinge",
+        "pivot_world_m": [
+          0.646,
+          0.426888686839001,
+          0.9078055942698398
+        ],
+        "open_deg": 125.00000000000004,
+        "body_mass_kg": 0.12634953754745767,
+        "lid_mass_kg": 0.05019491909479257
+      },
+      {
+        "body": "/World/Workstation/Box_A",
+        "lid": "/World/Workstation/Box_ALid",
+        "hinge": "/World/Workstation/Box_AHinge",
+        "pivot_world_m": [
+          0.135,
+          0.01988868683900089,
+          0.9008055942698396
+        ],
+        "open_deg": 125.00000000000004,
+        "body_mass_kg": 0.12634953754745767,
+        "lid_mass_kg": 0.05019491909479257
+      },
+      {
+        "body": "/World/Workstation/Box_B",
+        "lid": "/World/Workstation/Box_BLid",
+        "hinge": "/World/Workstation/Box_BHinge",
+        "pivot_world_m": [
+          0.325,
+          0.01988868683900089,
+          0.9008055942698396
+        ],
+        "open_deg": 125.00000000000004,
+        "body_mass_kg": 0.12634953754745767,
+        "lid_mass_kg": 0.05019491909479257
+      }
+    ],
+    "profile": {
+      "hz": 3840,
+      "position_iterations": 32,
+      "velocity_iterations": 8
+    },
+    "primary_stiffness_scale": 3.119872763856634,
+    "divider_stiffness_prior_N_m": 44309.49265890555,
+    "parent": "../../../real2sim/configs/automatic_sorting_station/versions/v2/eight_lobe_socket/open/automatic_sorting_station.usda",
+    "splat_source": "../sdgs.ply",
+    "contact_skin_m": 9e-05,
+    "rest_skin_m": 2e-06,
+    "floor_rest_skin_m": 1.2e-05,
+    "foot_rest_skin_m": 5e-06,
+    "background": "../sdgs.usdz"
+  },
+  "hardware_parameter_evidence": {
+    "primary_gain": "common proportional scale fitted to 8 retry-plane endpoints under simulated gravity and a 3.5 g payload; 4 group-held-out checks",
+    "divider": "fixed beam-model prior, sensitivity tested; no measured load-deflection curve",
+    "physical_seating": "all 19 physical_success fields are null"
+  },
+  "profiles": {
+    "operating_replay": {
+      "n": 19,
+      "matching": 19,
+      "clear": 7,
+      "blocked": 12,
+      "supported_final_floor_um": [
+        16.94061270876221,
+        17.093953944828655
+      ],
+      "blocked_reached_floor": 0,
+      "clear_with_negative_separation": 0,
+      "overlap_trials": 5,
+      "worst_reported_overlap_um": 21.87408972531557,
+      "worst_trial": "5aabacb8b3f71be37296_attempt_002",
+      "min_floor_clearance_um": 16.5987925919292,
+      "min_seated_shaft_clearance_um": 41.360460132305356,
+      "hz": 3840,
+      "position_iterations": 32,
+      "velocity_iterations": 8,
+      "contact_skin_m": 9.000000136438757e-05,
+      "divider_stiffness_N_m": 44309.4921875
+    },
+    "operating_controls": {
+      "n": 9,
+      "matching": 9,
+      "clear": 6,
+      "blocked": 3,
+      "supported_final_floor_um": [
+        17.041967864488832,
+        17.07962855357695
+      ],
+      "blocked_reached_floor": 0,
+      "clear_with_negative_separation": 0,
+      "overlap_trials": 0,
+      "worst_reported_overlap_um": 0.0,
+      "worst_trial": "A1_center",
+      "min_floor_clearance_um": 16.585682035975825,
+      "min_seated_shaft_clearance_um": 7.36970666628204,
+      "hz": 3840,
+      "position_iterations": 32,
+      "velocity_iterations": 8,
+      "contact_skin_m": 9.000000136438757e-05,
+      "divider_stiffness_N_m": 44309.4921875
+    },
+    "coarse_replay": {
+      "n": 19,
+      "matching": 19,
+      "clear": 7,
+      "blocked": 12,
+      "supported_final_floor_um": [
+        13.859634877655402,
+        13.99915737913815
+      ],
+      "blocked_reached_floor": 0,
+      "clear_with_negative_separation": 0,
+      "overlap_trials": 5,
+      "worst_reported_overlap_um": 94.30533100385219,
+      "worst_trial": "5aabacb8b3f71be37296_attempt_002",
+      "min_floor_clearance_um": 13.509773350683929,
+      "min_seated_shaft_clearance_um": 46.08542235939265,
+      "hz": 480,
+      "position_iterations": 32,
+      "velocity_iterations": 8,
+      "contact_skin_m": 9.000000136438757e-05,
+      "divider_stiffness_N_m": 44309.4921875
+    },
+    "refined_replay": {
+      "n": 19,
+      "matching": 19,
+      "clear": 7,
+      "blocked": 12,
+      "supported_final_floor_um": [
+        13.921750099878116,
+        14.122436016613532
+      ],
+      "blocked_reached_floor": 0,
+      "clear_with_negative_separation": 0,
+      "overlap_trials": 6,
+      "worst_reported_overlap_um": 44.0114235971123,
+      "worst_trial": "c994fba60a8a1cc83f07_attempt_002",
+      "min_floor_clearance_um": 13.749842918686639,
+      "min_seated_shaft_clearance_um": 46.214428066759275,
+      "hz": 960,
+      "position_iterations": 64,
+      "velocity_iterations": 16,
+      "contact_skin_m": 9.000000136438757e-05,
+      "divider_stiffness_N_m": 44309.4921875
+    },
+    "weak_walls": {
+      "n": 19,
+      "matching": 19,
+      "clear": 7,
+      "blocked": 12,
+      "supported_final_floor_um": [
+        13.940999682604538,
+        14.039506735692015
+      ],
+      "blocked_reached_floor": 0,
+      "clear_with_negative_separation": 0,
+      "overlap_trials": 5,
+      "worst_reported_overlap_um": 167.7563996054232,
+      "worst_trial": "5aabacb8b3f71be37296_attempt_002",
+      "min_floor_clearance_um": 13.52067508358576,
+      "min_seated_shaft_clearance_um": 46.151997055287644,
+      "hz": 480,
+      "position_iterations": 32,
+      "velocity_iterations": 8,
+      "contact_skin_m": 9.000000136438757e-05,
+      "divider_stiffness_N_m": 22154.74609375
+    },
+    "coarse_controls": {
+      "n": 9,
+      "matching": 9,
+      "clear": 6,
+      "blocked": 3,
+      "supported_final_floor_um": [
+        13.925760085447408,
+        14.043472907964565
+      ],
+      "blocked_reached_floor": 0,
+      "clear_with_negative_separation": 0,
+      "overlap_trials": 0,
+      "worst_reported_overlap_um": 0.0,
+      "worst_trial": "A1_center",
+      "min_floor_clearance_um": 13.476463589737891,
+      "min_seated_shaft_clearance_um": 7.298749015610152,
+      "hz": 480,
+      "position_iterations": 32,
+      "velocity_iterations": 8,
+      "contact_skin_m": 9.000000136438757e-05,
+      "divider_stiffness_N_m": 44309.4921875
+    },
+    "finer_stress": {
+      "n": 2,
+      "matching": 2,
+      "clear": 0,
+      "blocked": 2,
+      "supported_final_floor_um": [
+        null,
+        null
+      ],
+      "blocked_reached_floor": 1,
+      "clear_with_negative_separation": 0,
+      "overlap_trials": 2,
+      "worst_reported_overlap_um": 5.9441549637995195,
+      "worst_trial": "5aabacb8b3f71be37296_attempt_002",
+      "min_floor_clearance_um": 16.508452244084342,
+      "min_seated_shaft_clearance_um": null,
+      "hz": 7680,
+      "position_iterations": 64,
+      "velocity_iterations": 16,
+      "contact_skin_m": 9.000000136438757e-05,
+      "divider_stiffness_N_m": 44309.4921875
+    },
+    "finer_gap": {
+      "n": 1,
+      "matching": 0,
+      "clear": 0,
+      "blocked": 1,
+      "supported_final_floor_um": [
+        null,
+        null
+      ],
+      "blocked_reached_floor": 0,
+      "clear_with_negative_separation": 0,
+      "overlap_trials": 1,
+      "worst_reported_overlap_um": 5.132792466611136,
+      "worst_trial": "K10_inside_gap",
+      "min_floor_clearance_um": 18920.555937702906,
+      "min_seated_shaft_clearance_um": null,
+      "hz": 7680,
+      "position_iterations": 64,
+      "velocity_iterations": 16,
+      "contact_skin_m": 9.000000136438757e-05,
+      "divider_stiffness_N_m": 44309.4921875
+    },
+    "operating_soft": {
+      "n": 1,
+      "matching": 1,
+      "clear": 0,
+      "blocked": 1,
+      "supported_final_floor_um": [
+        null,
+        null
+      ],
+      "blocked_reached_floor": 0,
+      "clear_with_negative_separation": 0,
+      "overlap_trials": 1,
+      "worst_reported_overlap_um": 51.33470403961837,
+      "worst_trial": "5aabacb8b3f71be37296_attempt_002",
+      "min_floor_clearance_um": 20482.33228358546,
+      "min_seated_shaft_clearance_um": null,
+      "hz": 3840,
+      "position_iterations": 32,
+      "velocity_iterations": 8,
+      "contact_skin_m": 9.000000136438757e-05,
+      "divider_stiffness_N_m": 22154.74609375
+    },
+    "mid_operating": {
+      "n": 2,
+      "matching": 2,
+      "clear": 1,
+      "blocked": 1,
+      "supported_final_floor_um": [
+        17.068064031910275,
+        17.068064031910275
+      ],
+      "blocked_reached_floor": 0,
+      "clear_with_negative_separation": 0,
+      "overlap_trials": 1,
+      "worst_reported_overlap_um": 25.021778128575534,
+      "worst_trial": "c994fba60a8a1cc83f07_attempt_002",
+      "min_floor_clearance_um": 16.994910591792284,
+      "min_seated_shaft_clearance_um": 7.301014513857486,
+      "hz": 1920,
+      "position_iterations": 32,
+      "velocity_iterations": 8,
+      "contact_skin_m": 9.000000136438757e-05,
+      "divider_stiffness_N_m": 44309.4921875,
+      "target_box_clamped": false
+    },
+    "clamped_refinement": {
+      "n": 2,
+      "matching": 2,
+      "clear": 1,
+      "blocked": 1,
+      "supported_final_floor_um": [
+        17.006890126094326,
+        17.006890126094326
+      ],
+      "blocked_reached_floor": 0,
+      "clear_with_negative_separation": 0,
+      "overlap_trials": 1,
+      "worst_reported_overlap_um": 5.605631940852618,
+      "worst_trial": "c994fba60a8a1cc83f07_attempt_002",
+      "min_floor_clearance_um": 15.45716936193417,
+      "min_seated_shaft_clearance_um": 7.4982461126882685,
+      "hz": 7680,
+      "position_iterations": 64,
+      "velocity_iterations": 16,
+      "contact_skin_m": 9.000000136438757e-05,
+      "divider_stiffness_N_m": 44309.4921875,
+      "target_box_clamped": true
+    }
+  },
+  "drive": {
+    "parent_fit": {
+      "n": 8,
+      "rmse_3d_mm": 0.7363652134276785
+    },
+    "parent_held_out": {
+      "n": 4,
+      "rmse_3d_mm": 0.629624034066059
+    },
+    "gravity_fit": {
+      "n": 8,
+      "rmse_3d_mm": 1.4795837189654295
+    },
+    "gravity_held_out": {
+      "n": 4,
+      "rmse_3d_mm": 1.2638190197623416
+    },
+    "fitted_fit": {
+      "n": 8,
+      "rmse_3d_mm": 0.2831528589746174
+    },
+    "fitted_held_out": {
+      "n": 4,
+      "rmse_3d_mm": 0.2998859906248323
+    }
+  },
+  "inventory": {
+    "tubes": 115,
+    "floor_colliders": 3,
+    "hinges": 3,
+    "cells": {
+      "Box_A": 100,
+      "Box_B": 100,
+      "SpareBox": 100
+    }
+  },
+  "selected_runs": {
+    "runtime": "proof",
+    "drive": "oper_drive",
+    "mechanisms": "oper_mech",
+    "profiles": {
+      "operating_replay": [
+        "oper_B8",
+        "oper_E9",
+        "oper_J5",
+        "oper_D4",
+        "oper_C10",
+        "oper_F6",
+        "oper_J2"
+      ],
+      "operating_controls": [
+        "oper_ctrl_A1",
+        "oper_ctrl_K10",
+        "oper_ctrl_C10"
+      ],
+      "coarse_replay": [
+        "release_attempts"
+      ],
+      "refined_replay": [
+        "release_refined_replay"
+      ],
+      "weak_walls": [
+        "release_soft_walls"
+      ],
+      "coarse_controls": [
+        "release_contact",
+        "smallgap480"
+      ],
+      "finer_stress": [
+        "fine_E9",
+        "fine_J2"
+      ],
+      "finer_gap": [
+        "fine_K10"
+      ],
+      "operating_soft": [
+        "oper_soft_E9"
+      ],
+      "mid_operating": [
+        "mid_K10",
+        "mid_J2"
+      ],
+      "clamped_refinement": [
+        "clamp_K10",
+        "clamp_J2"
+      ]
+    },
+    "diagnostics": [
+      "bevel1920",
+      "b1920a",
+      "b1920b",
+      "b1920c",
+      "high_control_a",
+      "high_control_b",
+      "seg_gap",
+      "seg_stress1",
+      "seg_stress2",
+      "tip_block",
+      "tip_clear"
+    ]
+  }
+}

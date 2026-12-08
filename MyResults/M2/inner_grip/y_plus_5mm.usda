@@ -1,0 +1,9 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    subLayers = [
+        @gripper.usda@,
+        @../y_plus_5mm.usda@
+    ]
+)
+

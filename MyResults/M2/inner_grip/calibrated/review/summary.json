@@ -1,0 +1,29 @@
+{
+  "scope": "Nominal full-stock local return to the same vacated seat",
+  "addresses": 200,
+  "native_attempts": 377,
+  "held": 196,
+  "placements": 196,
+  "inside_after_placement": 144,
+  "bystander_exit": 0,
+  "non_target_finger_contact": 0,
+  "native_attempts_with_neighbor_exit": 0,
+  "baseline_passes": 97,
+  "passed": 118,
+  "rack_passes": {
+    "A": 56,
+    "B": 62
+  },
+  "scene_sha256": {
+    "MyResults/M2/inner_grip/calibrated/cap_geometry.usda": "f8cef4caa4ba83503f4ec488f8defdae6c787c99eb040a9deae0a7edd53f318d",
+    "MyResults/M2/inner_grip/calibrated/contact_geometry.usda": "742ee89d3d89d4be500ed0c930ef3e4249e3f8cd0d92ae693832d2954c03b3d8",
+    "MyResults/M2/inner_grip/calibrated/station.usda": "b310c7bf3b714c3fe567bfbc3bf89eaaffd18cbafce355366a9705cc4066678d",
+    "MyResults/M2/inner_grip/calibrated/x_minus_5mm.usda": "442b3a00a50b2c9207dd1d0289c534fce0be37eacbad029da5e26087b37beab8",
+    "MyResults/M2/inner_grip/calibrated/x_plus_5mm.usda": "20d93d0c61c3f5a53d99b7f72a74daafd6a51cc04977eda821ee35b63fa2b4a8",
+    "MyResults/M2/inner_grip/calibrated/y_minus_5mm.usda": "53feed5728239614fe95129e6d7b7aa3f6e3340c233482e8a3cd836177738f0c",
+    "MyResults/M2/inner_grip/calibrated/y_plus_5mm.usda": "86219528c74d00372e5740c022204cf3a33d5a158ef9d8cb412ff9069915545e"
+  },
+  "baseline_routes_sha256": "22fb7d16678bc78ae9eba2c5422e55e00a9d92784fba03a326ad07afc66c74ef",
+  "controller": "scripted joint trajectories, CPU PhysX CCD at 3840 Hz",
+  "admission": "Local development evidence; the full sorting/box exchange gate is separate."
+}
