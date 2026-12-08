@@ -1,0 +1,46 @@
+{
+  "split": "dev",
+  "round": 3,
+  "simulation": "Isaac Sim 5.1, CPU PhysX, RTX camera",
+  "skills": {
+    "pick": {
+      "success": 60,
+      "scheduled": 62,
+      "rate": 0.967741935483871,
+      "distinct_addresses": 62,
+      "per_address": 1,
+      "worst_successful_wrist_error_deg": 0.0231396998218401,
+      "failures": [
+        {
+          "source": "D1",
+          "destination": "J10",
+          "seed": 111150051,
+          "error": "MotionError: The observed source rim disagrees with its registered cell."
+        },
+        {
+          "source": "F4",
+          "destination": "H4",
+          "seed": 111150023,
+          "error": "MotionError: Unexpected PhysX contact: {'actors': ['/World/Workstation/Robot/gripper_link2', '/World/Tubes/Rack_A_R06_C05'], 'normal_force_N': 1.9717061751241332}."
+        }
+      ],
+      "max_successful_return_error_mm": 0.00661127786785498
+    },
+    "place": {
+      "success": 47,
+      "scheduled": 47,
+      "rate": 1.0,
+      "distinct_addresses": 47,
+      "per_address": 1,
+      "worst_successful_wrist_error_deg": 0.021176053843074766,
+      "failures": [],
+      "held_starts": 47,
+      "successful_lk_frames_range": [
+        501,
+        568
+      ],
+      "max_seated_xy_error_mm": 1.4885328466242767
+    }
+  },
+  "both_above_90_percent": true
+}

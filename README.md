@@ -1,5 +1,8 @@
 # Real2Worlds2Real: Scaling Self-Improving Agentic Real2Sim2Real for Robot Manipulation
 
+**Automatic sorting station.** [Clone and run on a new workstation](LOCAL_SETUP.md#install-on-a-new-workstation).
+The checkout contains the dual Piper-X station, portable V1 and V2 scenes, the M1 and M2 scene revisions, and policy replay assets.
+
 Code for the paper
 (<a href="https://real2worlds2real.github.io" target="_blank" rel="noopener noreferrer">project page</a> · <a href="https://arxiv.org/abs/2611.31098" target="_blank" rel="noopener noreferrer">arXiv:2611.31098</a>).
 
@@ -17,6 +20,17 @@ layered skills and tools it selects as needed, inspects the evidence each step p
 Simulation success is intermediate evidence; real validation is run and reported by people.
 
 Start a reconstruction with the [agent module workflow](end_to_end/docs/reconstruction.md). One `astra-e2e` run can use calibrated cameras and poses, individual object workers, native physics checks and scene assembly. Choose an object, scene or policy handover as the goal.
+
+For the dual Piper-X automatic sorting station in this checkout, start with its [code and operating guide](tasks/automatic_sorting_station/README.md). See the [V1/V2 scene comparison and versioned training guide](tasks/automatic_sorting_station/docs/scene_versions.md) for the December workstation. The application also covers the measured V4 teaching setup, vial and box skills, and [PhyAgentOS task and experience records](tasks/automatic_sorting_station/station_agent/README.md).
+
+## Policy directory
+
+| Where you are working | Available methods | Start here |
+| --- | --- | --- |
+| Automatic sorting station | RGB-only PPO for instructed vial pickup, separate ReinFlow pickup and placement, box ACT, grip residuals and scripted experts | [Code, training entry points and weights](tasks/automatic_sorting_station/policies/README.md) · [Results and recordings](tasks/automatic_sorting_station/docs/results.md#policy-results) |
+| General policy-development station | Site-provided point-cloud ACT trainer, residual TD3, programmed policies and stage composition | [Methods and site requirements](policy_development/docs/station_harness.md#methods-tools) · [runtime implementations](policy_development/runtime/) |
+| Reconstructed manipulation scenes | LeRobot and upstream Diffusion Policy, OpenPI adapters for pick-and-place, and the LeHome garment adapter | [Pick-and-place data and training](real2sim/docs/policy/pick_place.md) · [policy adapters](real2sim/src/calibrated_scene_reconstruction/policy/) · [garment adapter](real2sim/src/calibrated_scene_reconstruction/tasks/lehome/policy.py) |
+| End-to-end training on an accepted reconstruction | Behavior cloning by ridge regression or a small neural network on the bound world's vector observations and actions | [Training contract](end_to_end/unified/BOUND_TRAINING.md) · [policy packaging](end_to_end/unified/package_bound_policy.py) |
 
 ## Demos
 
@@ -107,10 +121,9 @@ The default Vega 1P with Sharpa hands and the standard Franka Panda are included
 - The agent does not operate the real robot. Every record keeps real validation pending until a person has run it.
 - A twin is evidence about one capture. Scale comes from legal evidence in the capture, never from the task's true
   dimensions; a simulation score never justifies changing geometry, friction or success definitions.
-- Task-specific policy-development code (task specifications, simulator backends of hand-authored tasks, real-robot
-  workers) is not part of this release. Supply it as your own task directory in the
-  [station harness format](policy_development/docs/station_harness.md#what-is-generic-and-what-a-task-supplies). This repository holds the
-  task-independent parts and the path from a twin to a station.
+- The shared policy-development harness takes site-specific tasks and workers in the
+  [station harness format](policy_development/docs/station_harness.md#what-is-generic-and-what-a-task-supplies).
+  The [sorting-station application](tasks/automatic_sorting_station/) has its own Isaac runner and development evidence.
 
 ## License
 

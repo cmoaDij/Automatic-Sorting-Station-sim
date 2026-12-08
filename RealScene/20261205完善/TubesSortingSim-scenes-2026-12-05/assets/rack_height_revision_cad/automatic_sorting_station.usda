@@ -1,0 +1,285 @@
+#usda 1.0
+(
+    customLayerData = {
+        double dividerTopOffsetFromOuterRimM = -0.018
+        string geometryRevision = "Supplied STEP divider grid"
+        string sourceStep = "隔板10x10-0.45.STEP"
+    }
+    defaultPrim = "World"
+    metersPerUnit = 1
+    subLayers = [
+        @../rack_height_revision/automatic_sorting_station.usda@
+    ]
+    upAxis = "Z"
+)
+
+over "World"
+{
+    over "Workstation"
+    {
+        over "Rack_A"
+        {
+            over "Dividers"
+            {
+                over "X_01" (
+                    active = false
+                )
+                {
+                }
+
+                over "Y_01" (
+                    active = false
+                )
+                {
+                }
+
+                over "X_02" (
+                    active = false
+                )
+                {
+                }
+
+                over "Y_02" (
+                    active = false
+                )
+                {
+                }
+
+                over "X_03" (
+                    active = false
+                )
+                {
+                }
+
+                over "Y_03" (
+                    active = false
+                )
+                {
+                }
+
+                over "X_04" (
+                    active = false
+                )
+                {
+                }
+
+                over "Y_04" (
+                    active = false
+                )
+                {
+                }
+
+                over "X_05" (
+                    active = false
+                )
+                {
+                }
+
+                over "Y_05" (
+                    active = false
+                )
+                {
+                }
+
+                over "X_06" (
+                    active = false
+                )
+                {
+                }
+
+                over "Y_06" (
+                    active = false
+                )
+                {
+                }
+
+                over "X_07" (
+                    active = false
+                )
+                {
+                }
+
+                over "Y_07" (
+                    active = false
+                )
+                {
+                }
+
+                over "X_08" (
+                    active = false
+                )
+                {
+                }
+
+                over "Y_08" (
+                    active = false
+                )
+                {
+                }
+
+                over "X_09" (
+                    active = false
+                )
+                {
+                }
+
+                over "Y_09" (
+                    active = false
+                )
+                {
+                }
+
+                def Xform "CADGrid"
+                {
+                    double3 xformOp:translate = (0, 0, -0.018)
+                    uniform token[] xformOpOrder = ["xformOp:translate"]
+
+                    over "Surface" (
+                        prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI"]
+                        prepend references = @./divider_10x10.usdc@</Divider/Surface>
+                    )
+                    {
+                        rel material:binding = </World/Materials/Divider>
+                        rel material:binding:physics = </World/Materials/Divider>
+                        uniform token physics:approximation = "none"
+                        float physxCollision:contactOffset = 0.00013
+                        float physxCollision:restOffset = 0
+                    }
+                }
+            }
+        }
+
+        over "Rack_B"
+        {
+            over "Dividers"
+            {
+                over "X_01" (
+                    active = false
+                )
+                {
+                }
+
+                over "Y_01" (
+                    active = false
+                )
+                {
+                }
+
+                over "X_02" (
+                    active = false
+                )
+                {
+                }
+
+                over "Y_02" (
+                    active = false
+                )
+                {
+                }
+
+                over "X_03" (
+                    active = false
+                )
+                {
+                }
+
+                over "Y_03" (
+                    active = false
+                )
+                {
+                }
+
+                over "X_04" (
+                    active = false
+                )
+                {
+                }
+
+                over "Y_04" (
+                    active = false
+                )
+                {
+                }
+
+                over "X_05" (
+                    active = false
+                )
+                {
+                }
+
+                over "Y_05" (
+                    active = false
+                )
+                {
+                }
+
+                over "X_06" (
+                    active = false
+                )
+                {
+                }
+
+                over "Y_06" (
+                    active = false
+                )
+                {
+                }
+
+                over "X_07" (
+                    active = false
+                )
+                {
+                }
+
+                over "Y_07" (
+                    active = false
+                )
+                {
+                }
+
+                over "X_08" (
+                    active = false
+                )
+                {
+                }
+
+                over "Y_08" (
+                    active = false
+                )
+                {
+                }
+
+                over "X_09" (
+                    active = false
+                )
+                {
+                }
+
+                over "Y_09" (
+                    active = false
+                )
+                {
+                }
+
+                def Xform "CADGrid"
+                {
+                    double3 xformOp:translate = (0, 0, -0.018)
+                    uniform token[] xformOpOrder = ["xformOp:translate"]
+
+                    over "Surface" (
+                        prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI"]
+                        prepend references = @./divider_10x10.usdc@</Divider/Surface>
+                    )
+                    {
+                        rel material:binding = </World/Materials/Divider>
+                        rel material:binding:physics = </World/Materials/Divider>
+                        uniform token physics:approximation = "none"
+                        float physxCollision:contactOffset = 0.00013
+                        float physxCollision:restOffset = 0
+                    }
+                }
+            }
+        }
+    }
+}
+

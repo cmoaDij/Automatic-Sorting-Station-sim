@@ -1,0 +1,76 @@
+{
+  "split": "sealed",
+  "round": 3,
+  "simulation": "Isaac Sim 5.1, CPU PhysX, RTX camera",
+  "skills": {
+    "pick": {
+      "success": 117,
+      "scheduled": 124,
+      "rate": 0.9435483870967742,
+      "distinct_addresses": 62,
+      "per_address": 2,
+      "worst_successful_wrist_error_deg": 0.025175063872760046,
+      "failures": [
+        {
+          "source": "K1",
+          "destination": "E4",
+          "seed": 156255693,
+          "error": "MotionError: The observed source rim disagrees with its registered cell."
+        },
+        {
+          "source": "D1",
+          "destination": "C7",
+          "seed": 156255649,
+          "error": "TrackingLost: The tracked arc is inconsistent with a vial mouth."
+        },
+        {
+          "source": "B4",
+          "destination": "F1",
+          "seed": 156255689,
+          "error": "MotionError: The tracked cap moved outside its registered cell."
+        },
+        {
+          "source": "D6",
+          "destination": "A5",
+          "seed": 156255663,
+          "error": "MotionError: The tracked arc is inconsistent with a vial mouth."
+        },
+        {
+          "source": "K8",
+          "destination": "B1",
+          "seed": 156255652,
+          "error": "MotionError: Unexpected PhysX contact: {'actors': ['/World/Workstation/Robot/gripper_link2', '/World/Tubes/Rack_A_R10_C09'], 'normal_force_N': 1.8286330646739801}."
+        },
+        {
+          "source": "J2",
+          "destination": "D6",
+          "seed": 156255673,
+          "error": "MotionError: Unexpected PhysX contact: {'actors': ['/World/Workstation/Robot/gripper_link2', '/World/Tubes/Rack_A_R09_C03'], 'normal_force_N': 6.522682136150625}."
+        },
+        {
+          "source": "E9",
+          "destination": "E5",
+          "seed": 156255668,
+          "error": "MotionError: The tracked arc is inconsistent with a vial mouth."
+        }
+      ],
+      "max_successful_return_error_mm": 0.006769404048574291
+    },
+    "place": {
+      "success": 94,
+      "scheduled": 94,
+      "rate": 1.0,
+      "distinct_addresses": 47,
+      "per_address": 2,
+      "worst_successful_wrist_error_deg": 0.02114203955714287,
+      "failures": [],
+      "held_starts": 94,
+      "successful_lk_frames_range": [
+        500,
+        570
+      ],
+      "max_seated_xy_error_mm": 1.3771039312302538
+    }
+  },
+  "both_above_90_percent": true
+}

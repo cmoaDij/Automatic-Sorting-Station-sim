@@ -1,0 +1,22 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    subLayers = [
+        @./red_box_white_table.usda@
+    ]
+    upAxis = "Z"
+)
+
+over "World"
+{
+    def DiskLight "RedBoxGraspFill"
+    {
+        color3f inputs:color = (1, 1, 1)
+        float inputs:intensity = 3200
+        bool inputs:normalize = false
+        float inputs:radius = 0.25
+        double3 xformOp:translate = (0.21555, 0.07436, 1.25)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+}
