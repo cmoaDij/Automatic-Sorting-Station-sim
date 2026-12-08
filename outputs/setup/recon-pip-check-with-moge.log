@@ -1,0 +1,4 @@
+Using Python 3.11.13 environment at: real2sim/envs/recon
+Checked 231 packages in 4ms
+Found 1 incompatibility
+The package `moge` requires `flex-gemm @ git+https://github.com/JeffreyXiang/FlexGEMM.git@b2fadb29d41846c7981ade6801ffc689fae119cf`, but it's not installed

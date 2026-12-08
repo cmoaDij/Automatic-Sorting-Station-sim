@@ -1,0 +1,38 @@
+{
+  "scene": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/real2sim/sessions/automatic_sorting_station/cad_revision_04/automatic_sorting_station.usdz",
+  "source_sha256": "334726b00b79c7b65d43f781132154aa2f5f7e1b9fa515ff0784eba10c2047c3",
+  "method": "RTX RGB render product and OpenCV QRCodeDetector",
+  "reading_view": "/World/Workstation/BarcodeScanner/ReadingView",
+  "working_distance_m": 0.07,
+  "cases": {
+    "empty": {
+      "expected": null,
+      "decoded": null,
+      "distance_m": null,
+      "image": "empty.png",
+      "passed": true
+    },
+    "vial_a": {
+      "expected": "A0101",
+      "decoded": "A0101",
+      "distance_m": 0.07,
+      "image": "vial_a.png",
+      "passed": true
+    },
+    "turned_away": {
+      "expected": null,
+      "decoded": null,
+      "distance_m": 0.07,
+      "image": "turned_away.png",
+      "passed": true
+    },
+    "vial_b": {
+      "expected": "B0101",
+      "decoded": "B0101",
+      "distance_m": 0.095,
+      "image": "vial_b.png",
+      "passed": true
+    }
+  },
+  "ok": true
+}

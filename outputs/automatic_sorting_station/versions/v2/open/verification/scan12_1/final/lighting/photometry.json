@@ -1,0 +1,73 @@
+{
+  "camera_sample": "5aabacb8b3f71be37296_attempt_003",
+  "regions_xywh": {
+    "left_insert": [
+      35,
+      140,
+      100,
+      120
+    ],
+    "right_insert": [
+      315,
+      110,
+      83,
+      98
+    ],
+    "dark_support": [
+      485,
+      300,
+      86,
+      70
+    ]
+  },
+  "grayscale": "OpenCV BGR2GRAY, 8-bit",
+  "real_medians": {
+    "observations/attempt_001/precontact.png": {
+      "left_insert": 254.0,
+      "right_insert": 210.0,
+      "dark_support": 54.0
+    },
+    "observations/attempt_001/retry_plane.png": {
+      "left_insert": 254.0,
+      "right_insert": 210.0,
+      "dark_support": 54.0
+    },
+    "observations/attempt_002/precontact.png": {
+      "left_insert": 254.0,
+      "right_insert": 210.0,
+      "dark_support": 53.0
+    },
+    "observations/attempt_002/retry_plane.png": {
+      "left_insert": 254.0,
+      "right_insert": 211.0,
+      "dark_support": 54.0
+    },
+    "observations/attempt_003/precontact.png": {
+      "left_insert": 254.0,
+      "right_insert": 210.0,
+      "dark_support": 54.0
+    }
+  },
+  "rendered_medians": {
+    "previous_v2": {
+      "left_insert": 16.0,
+      "right_insert": 7.0,
+      "dark_support": 39.0
+    },
+    "episode2_gain_0.5": {
+      "left_insert": 251.0,
+      "right_insert": 159.0,
+      "dark_support": 26.0
+    },
+    "episode2_gain_1": {
+      "left_insert": 254.0,
+      "right_insert": 192.0,
+      "dark_support": 43.0
+    },
+    "episode2_gain_2": {
+      "left_insert": 255.0,
+      "right_insert": 224.0,
+      "dark_support": 74.0
+    }
+  }
+}

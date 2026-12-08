@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "entry": {
+    "id": "station_grip_force_residual_rl",
+    "problem": "Recover incipient airborne slip of a 100-vial green box while preserving its original grasp and release guards.",
+    "context": {
+      "station": "automatic_sorting_station",
+      "backend": "Isaac Sim 5.1 PhysX and paired D435",
+      "loaded_vials": 100,
+      "development_only": true
+    },
+    "procedure": [
+      "Align qualified D435 observations with measured gripper encoder frames and the reference taken when the grasp settled.",
+      "Export pre-stop windows by whole source run. Treat unsuccessful carry traces as recovery starts rather than imitation action labels.",
+      "Fit a bounded force response from recorded native action pulses. Learn discrete pressure offsets on local rollouts and refine observed state-actions with native Bellman updates.",
+      "Constrain the Q output with the existing grip, motion, and release checks. Audit commanded and delivered force separately.",
+      "Compare a frozen no-residual run with closed-loop learning trials and a separate physically stationary force-response interval."
+    ],
+    "applicability": "Bounded force compensation for the observed downward-slip regime of the green-box carry, after the shared loaded trial-lift gate.",
+    "limitations": [
+      "The grip-force effect on slip remains a range of model assumptions in pretraining. Calibration and actual reward transitions cover one native horizontal neighborhood.",
+      "The original-source pilot postponed the first slip stop after detection but still met the unchanged two-millimeter guard before docking.",
+      "The calibrated residual with a guarded short hold passed horizontal transport to hover and stopped on the jaw-gap guard during tilt. Full stable docking and physical transfer remain unverified.",
+      "The successful milestone data include synchronized camera and commanded motion only within verified subsequences."
+    ],
+    "negative_results": [
+      "native_baseline_coupled_01 | The carried box slipped 2.54 mm / 2.46\u00b0 in the opposed grippers.",
+      "native_pulses_horizontal_02 | Box tracking became stale or uncertain while the two grippers were closed.",
+      "native_learned_coupled_02 | The carried box slipped 2.62 mm / 2.62\u00b0 in the opposed grippers.",
+      "native_learned_original_03 | The carried box slipped 2.00 mm / 2.08\u00b0 in the opposed grippers.",
+      "native_refined_coupled_01 | The carried box slipped 2.01 mm / 1.95\u00b0 in the opposed grippers.",
+      "native_refined_fixed_01 | The D435 did not confirm that the trial lift cleared the source.",
+      "native_refined_hold_01 | The opposed jaw gap changed 1.50 mm (limit 1.50 mm)."
+    ],
+    "transfer_rationale": "The same physical geometry, actuators, and station acceptance apply. A force-only residual can respond while the load still has verified contact. Safely holding briefly can provide time for measured clamp force to rise. Neither controller resolves all subsequent clamp-geometry or optical conditions.",
+    "evidence": [
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/grip_residual_study_01/research.md",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/grip_residual_study_01/evaluation_contract.md",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/grip_residual_study_01/failure_windows.json",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/grip_residual_study_01/native_horizontal_transitions_01/force_response.json",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/grip_residual_study_01/native_horizontal_transitions_01/native_transitions.json",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/grip_residual_study_01/native_refined_q_01/policy.json",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/grip_residual_study_01/native_refined_q_01/training.json",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/grip_residual_study_01/native_final_receipt.json",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/grip_residual_study_01/original_source_slip_and_force.png",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/grip_residual_study_01/original_native_event_comparison.json",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/grip_residual_study_01/full_load_demonstrations.json",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/grip_residual_study_01/unit_tests_final.txt",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/grip_residual_study_01/native_refined_hold_01/sorting_cycle_partial.mp4",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/grip_residual_study_01/native_learned_original_03/sorting_cycle_partial.mp4"
+    ],
+    "validation_runs": []
+  },
+  "files": {
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/grip_residual_study_01/research.md": "e7acbb660d1e675a647e8c2ceae2c8737758465eb7279277748ee695f03fd37e",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/grip_residual_study_01/evaluation_contract.md": "ce6816371c3f6b5ec10d0ee79864b71431b436f6d6cef2d9b4d51e76a586e288",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/grip_residual_study_01/failure_windows.json": "f90744a8b87d8216d8a8d63b78bbad0d1a7f8b029c1bd8f9c07e17aedbe2b504",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/grip_residual_study_01/native_horizontal_transitions_01/force_response.json": "1a80984a0c29e506691b486a2b2c9d45b633a847ff3203d9b6da6e917c92b967",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/grip_residual_study_01/native_horizontal_transitions_01/native_transitions.json": "9e0aae2f6605017be0b8528eb8d4bca255dae10bc851c65939e19f7b31bcd7ca",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/grip_residual_study_01/native_refined_q_01/policy.json": "6028835f4cefbcdfcdbf8887fd34a93136c62b20c78f5158d2ea39787fe2d87b",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/grip_residual_study_01/native_refined_q_01/training.json": "1ec479526f4b730a8f14adb8d2cb3d91c22ddcd11ffe171dadd72c6733f626a7",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/grip_residual_study_01/native_final_receipt.json": "f0bbf8049e1d16bba4a2caad7cbec7a3157b5fac895a3734567295f210153f33",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/grip_residual_study_01/original_source_slip_and_force.png": "2ec85ca0d02d1dff3b934587d8e9cd921d5134a946e946cff5ccd2e773ec0b92",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/grip_residual_study_01/original_native_event_comparison.json": "d7a86cd23a9392324d43cdcaf850b253a9a5f4daf36fe0450535a80c22bb6be7",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/grip_residual_study_01/full_load_demonstrations.json": "b40b6d0e303840fec4f79b805d468ac9b2732e21440c87b5ce9938420df3675d",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/grip_residual_study_01/unit_tests_final.txt": "5145a3c3966ca42b9c2d4e8ce3659f1fa18cdeae12e73c476219d947e1247af5",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/grip_residual_study_01/native_refined_hold_01/sorting_cycle_partial.mp4": "d62348144055cc014f590b2d6705f186aaf29f63b34c09cd5815ccec7f21c6ce",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/grip_residual_study_01/native_learned_original_03/sorting_cycle_partial.mp4": "ee059c9a39374efdd40011f6a36505627157ea5a507c222f89fc4e82e4db00a8"
+  },
+  "validations": [],
+  "status": "candidate",
+  "scope": "procedural_only; source geometry, dimensions and fits are not reusable evidence"
+}

@@ -1,0 +1,14 @@
+{
+  "layout": "transport-fill",
+  "simulator": "Isaac Sim 5.1",
+  "physics": "CPU PhysX",
+  "renderer": "RTX",
+  "steps": 240,
+  "time_s": 1.0083333859220147,
+  "counts": {
+    "Rack_A": 0,
+    "Rack_B": 53
+  },
+  "max_vial_displacement_mm": 0.0009480278322371305,
+  "max_vial_speed_mm_s": 2.7542472817003727
+}

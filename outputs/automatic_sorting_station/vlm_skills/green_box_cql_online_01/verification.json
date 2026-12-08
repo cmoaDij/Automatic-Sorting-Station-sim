@@ -1,0 +1,152 @@
+{
+  "offline_updates": 2400,
+  "offline_runs": 15,
+  "offline_training_sha256": "b7eb23b0869f24dde66c9bbb75c8a0909648ecdf4c63954a5a5da5a71c6e39a1",
+  "online_protocol_sha256": "013c85947ae62ac097c2fbb676b067334a61ea249d82cb1d5d4a20ffc4c30656",
+  "offline_transitions": 113,
+  "training_device": "cuda:1",
+  "gpu": "NVIDIA RTX 5880 Ada Generation",
+  "render_gpus": [
+    2,
+    3,
+    4
+  ],
+  "backend": "Isaac Sim 5.1, PhysX CPU and RTX",
+  "rounds": [
+    {
+      "parent_policy_sha256": "b0d5b405ccf6762ca1c7f884e07f0c14271b933216b21cbcb96c464aaa169298",
+      "policy_sha256": "6a9970e0ae51909f792aa39e3c88169d586164c1e866e0512bcd038a0b16cb93",
+      "fresh_transitions": 21,
+      "online_pool": 21,
+      "updates": 128,
+      "offline_draws": 4096,
+      "online_draws": 4096,
+      "mean_td_loss": 0.07349341362714767,
+      "net_target_optimizer_rng_exactly_reproduced_on_cuda": true
+    },
+    {
+      "parent_policy_sha256": "6a9970e0ae51909f792aa39e3c88169d586164c1e866e0512bcd038a0b16cb93",
+      "policy_sha256": "67bc1792f05776fe1c8ab23466f99ac2e78609a67bb729bab21bc83b2263ac2f",
+      "fresh_transitions": 23,
+      "online_pool": 44,
+      "updates": 128,
+      "offline_draws": 4096,
+      "online_draws": 4096,
+      "mean_td_loss": 0.04146796464920044,
+      "net_target_optimizer_rng_exactly_reproduced_on_cuda": true
+    }
+  ],
+  "online_updates": 256,
+  "online_transitions": 44,
+  "eligible_online_decisions": 20,
+  "greedy_choices_changed_offline_to_online": 12,
+  "training_status_counts": {
+    "paused": 6
+  },
+  "training_cases": [
+    {
+      "run": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/green_box_cql_online_01/online/round_00/worker_00_retry_01",
+      "mode": "epsilon_greedy",
+      "phase": "lift_box",
+      "status": "paused",
+      "reason": "The carried box slipped 2.05 mm / 0.17\u00b0 in the opposed grippers.",
+      "entered_carry": false,
+      "entered_seating": false,
+      "native_peak_rise_mm_for_audit": 0.06085634231567383
+    },
+    {
+      "run": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/green_box_cql_online_01/online/round_00/worker_01_retry_01",
+      "mode": "epsilon_greedy",
+      "phase": "lift_box",
+      "status": "paused",
+      "reason": "The carried box slipped 2.45 mm / 0.07\u00b0 in the opposed grippers.",
+      "entered_carry": false,
+      "entered_seating": false,
+      "native_peak_rise_mm_for_audit": 0.09268522262573242
+    },
+    {
+      "run": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/green_box_cql_online_01/online/round_00/worker_02_retry_01",
+      "mode": "epsilon_greedy",
+      "phase": "lift_box",
+      "status": "paused",
+      "reason": "The carried box slipped 2.44 mm / 0.11\u00b0 in the opposed grippers.",
+      "entered_carry": false,
+      "entered_seating": false,
+      "native_peak_rise_mm_for_audit": 0.028908252716064453
+    },
+    {
+      "run": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/green_box_cql_online_01/online/round_01/worker_00",
+      "mode": "epsilon_greedy",
+      "phase": "lift_box",
+      "status": "paused",
+      "reason": "The carried box slipped 2.39 mm / 0.11\u00b0 in the opposed grippers.",
+      "entered_carry": false,
+      "entered_seating": false,
+      "native_peak_rise_mm_for_audit": 0.148773193359375
+    },
+    {
+      "run": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/green_box_cql_online_01/online/round_01/worker_01",
+      "mode": "epsilon_greedy",
+      "phase": "lift_box",
+      "status": "paused",
+      "reason": "The carried box slipped 2.45 mm / 0.21\u00b0 in the opposed grippers.",
+      "entered_carry": false,
+      "entered_seating": false,
+      "native_peak_rise_mm_for_audit": 0.14495849609375
+    },
+    {
+      "run": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/green_box_cql_online_01/online/round_01/worker_02",
+      "mode": "epsilon_greedy",
+      "phase": "lift_box",
+      "status": "paused",
+      "reason": "The carried box slipped 2.32 mm / 0.12\u00b0 in the opposed grippers.",
+      "entered_carry": false,
+      "entered_seating": false,
+      "native_peak_rise_mm_for_audit": 0.07343292236328125
+    }
+  ],
+  "development_cases": [
+    {
+      "run": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/green_box_cql_online_01/online/validation_00/zero_residual",
+      "mode": "zero_residual",
+      "phase": "lift_box",
+      "status": "paused",
+      "reason": "The carried box slipped 2.48 mm / 0.08\u00b0 in the opposed grippers.",
+      "entered_carry": false,
+      "entered_seating": false,
+      "native_peak_rise_mm_for_audit": 0.12809038162231445
+    },
+    {
+      "run": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/green_box_cql_online_01/online/validation_00/offline_greedy",
+      "mode": "offline_greedy",
+      "phase": "lift_box",
+      "status": "paused",
+      "reason": "The carried box slipped 2.58 mm / 0.11\u00b0 in the opposed grippers.",
+      "entered_carry": false,
+      "entered_seating": false,
+      "native_peak_rise_mm_for_audit": 0.027179718017578125
+    },
+    {
+      "run": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/green_box_cql_online_01/online/validation_00/online_greedy",
+      "mode": "online_greedy",
+      "phase": "lift_box",
+      "status": "paused",
+      "reason": "The carried box slipped 2.51 mm / 0.13\u00b0 in the opposed grippers.",
+      "entered_carry": false,
+      "entered_seating": false,
+      "native_peak_rise_mm_for_audit": 0.41860342025756836
+    }
+  ],
+  "real_validation": "pending",
+  "verified_code_sha256": {
+    "train_online_dqn.py": "de553ceb3bb08c3b6dfc9a630c4e57306fd0baa592a28adef4671ab5f5e96ce0",
+    "train_vision_torque_residual.py": "0636dfb23e4c55ca82da5bd851274376419fe810b844f1faf2c9a4c4acfa58a0",
+    "native_residual.py": "2497dbce675f313f9bfdccbc58eccb8f296639f16f86108d7d1fe2ba2b315f92",
+    "vision_torque_residual.py": "f0ff9c84871aff1ab7cd1f005314c06f58418cc64b65d4585d19cca7b3f2616f",
+    "isaac_vision_torque.py": "3725242bea4e6f3b0f019d3dcbd49d66d555a9f9cf1e1115d64e093e157bab40",
+    "isaac_box_drive.py": "93179f4262888264e2d1084424e3a6c28daa529de1fa90c53961499c69a8ceb8",
+    "run.py": "5d6500e5e174c02b515dff70dec3cfbaea025d8de0ecf20a525dbc3c092abd67",
+    "training_device.py": "7f1c88ac9b9a01e4ed1ecfe54715d7e3e6d576a75e5eb978d0b30cc767581c2b",
+    "v4_skills.py": "d8620e08e6c627a8420859cd5d63cd271fe089445bee40b45dcb375bb4194248"
+  }
+}

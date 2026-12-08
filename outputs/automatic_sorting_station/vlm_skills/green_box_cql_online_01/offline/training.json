@@ -1,0 +1,360 @@
+{
+  "algorithm": "offline double DQN with conservative Q regularization",
+  "cql_weight": 0.2,
+  "reward_settings": {
+    "interval_s": 0.1,
+    "slip_scale_mm": 2.0,
+    "downward_slip_weight": 0.2,
+    "slip_increase_per_mm": 0.8,
+    "infeed_weight": 0.16,
+    "max_infeed_mm_per_arm": 0.15,
+    "verified_installation": 1.0,
+    "failed_installation": -3.0,
+    "clip": [
+      -8.0,
+      1.0
+    ],
+    "discount_per_interval": 0.94
+  },
+  "training_device": "cuda:1",
+  "training_device_name": "NVIDIA RTX 5880 Ada Generation",
+  "reward": "RGB-D relative slip, executed closure cost and green-box transfer outcome",
+  "seed": 2784,
+  "updates": 2400,
+  "parameters": 725,
+  "training": [
+    {
+      "run": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/green_box_ppo_01/round_00/nearer_1",
+      "sha256": "d0cbc1e88e55edfc16e374eec30d632c2bce831c79025af4d33de5301b837a1d",
+      "executed_actions_sha256": "18c4fb8b5f514c48d40746d8b984d07c6517b6b84d1c04b52570a7a33e7f9258",
+      "outcome_sha256": "497f96257522d135cb9be7fa925e6f1c9dc5ffb1ab18de2c0de4743b16773dd1",
+      "samples": 15,
+      "outcome": "paused",
+      "transitions": 8,
+      "terminal_transitions": 1,
+      "possible_interventions": 4,
+      "actions": {
+        "2": 3,
+        "0": 2,
+        "3": 1,
+        "4": 2
+      },
+      "visual_pose_source": "surface geometry"
+    },
+    {
+      "run": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/green_box_ppo_01/round_00/nearer_3",
+      "sha256": "d14c6529d216368d47e96fb4c562d485afb3bcbe1306b981b6ee5a3b77f58b2d",
+      "executed_actions_sha256": "35ea179ebbc182f75547a3f53352f1e6aeac58eca7b02d6814829b68f38f05d6",
+      "outcome_sha256": "4f6bd05cd7f0a4367567a79e9f757822da3b2c43541672a9a6cd374114f5b973",
+      "samples": 14,
+      "outcome": "paused",
+      "transitions": 7,
+      "terminal_transitions": 1,
+      "possible_interventions": 3,
+      "actions": {
+        "4": 1,
+        "1": 4,
+        "3": 1,
+        "2": 1
+      },
+      "visual_pose_source": "surface geometry"
+    },
+    {
+      "run": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/green_box_ppo_01/round_00/original_0",
+      "sha256": "40ce68a63ef54e90732d9506f08a60b95a9898c6d97035d7c4e27fa930309d82",
+      "executed_actions_sha256": "02b8297595c15df5c57eb75ee587751116e2067eaf2434c42d2a0d4694ae09bb",
+      "outcome_sha256": "7f3103301d7c71f231e95bcf321591d115f1da377299cf773fedbf6a0a8b892a",
+      "samples": 12,
+      "outcome": "paused",
+      "transitions": 7,
+      "terminal_transitions": 1,
+      "possible_interventions": 3,
+      "actions": {
+        "0": 1,
+        "4": 2,
+        "2": 2,
+        "3": 1,
+        "1": 1
+      },
+      "visual_pose_source": "surface geometry"
+    },
+    {
+      "run": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/green_box_ppo_01/round_00/original_2",
+      "sha256": "7dedc1979de2684a24fb528d839717d3a19c826a81855a2c66edef7a44409506",
+      "executed_actions_sha256": "c6d4a5eca7970012ca64d06039a80f7e6c96e08bb9548e44ce8f05e0ab02aef3",
+      "outcome_sha256": "0488e201392b28ff794babe4d4e4e57d6498ae0fd8a2d01f1869dea7a54948a6",
+      "samples": 12,
+      "outcome": "paused",
+      "transitions": 7,
+      "terminal_transitions": 1,
+      "possible_interventions": 3,
+      "actions": {
+        "1": 2,
+        "2": 2,
+        "3": 1,
+        "4": 2
+      },
+      "visual_pose_source": "surface geometry"
+    },
+    {
+      "run": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/green_box_ppo_01/round_00/original_4",
+      "sha256": "a89a86923ac67bd886d0511b735e61965cb70789b1937d5e95a34c86c63bd175",
+      "executed_actions_sha256": "85adbae60ed512ac7e35aa7f7441643575306ba0a79a4f0cbeef9c62239bde88",
+      "outcome_sha256": "08982e8d0245a3ec184f94ddb13a76eecfefb44661105bce93f50614258b1ffc",
+      "samples": 14,
+      "outcome": "paused",
+      "transitions": 9,
+      "terminal_transitions": 1,
+      "possible_interventions": 5,
+      "actions": {
+        "3": 3,
+        "0": 2,
+        "1": 1,
+        "4": 2,
+        "2": 1
+      },
+      "visual_pose_source": "surface geometry"
+    },
+    {
+      "run": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/green_box_ppo_01/campaign/round_00/worker_00",
+      "sha256": "d9a99557ec633bc300984a9e2efcad36813af4d239170c6d00759feb3f0bd554",
+      "executed_actions_sha256": "5e57daa5e0c237fc979a169905b4172020727b7974114b9b33d7be89da98c27c",
+      "outcome_sha256": "e128846c0767f5cfedbe64b763c0c94bc2a97ffffd641be2ab8aaced46e81ecc",
+      "samples": 12,
+      "outcome": "paused",
+      "transitions": 7,
+      "terminal_transitions": 1,
+      "possible_interventions": 3,
+      "actions": {
+        "2": 2,
+        "0": 2,
+        "3": 3
+      },
+      "visual_pose_source": "surface geometry"
+    },
+    {
+      "run": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/green_box_ppo_01/campaign/round_00/worker_01",
+      "sha256": "e43755841d97b6e58fb192adac1268fcd136e5eb7d7356412296f68d02102cd6",
+      "executed_actions_sha256": "4a5069dfc792a843de5badf5bbe80e3ff032d3cf13b9c89c55c04e31a981086d",
+      "outcome_sha256": "1e7d49cee43c39a100e73465f8c9c1c02a6381b1d1c506d384438d24adae220d",
+      "samples": 14,
+      "outcome": "paused",
+      "transitions": 7,
+      "terminal_transitions": 1,
+      "possible_interventions": 3,
+      "actions": {
+        "0": 3,
+        "4": 2,
+        "1": 2
+      },
+      "visual_pose_source": "surface geometry"
+    },
+    {
+      "run": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/green_box_ppo_01/campaign/round_00/worker_02",
+      "sha256": "9307088e3c8a859912ff45a6ad49c23423650861c6a7aab9ed4897d660876f77",
+      "executed_actions_sha256": "6e2c1970a323689303909b7f11313defbeddf1d5c5f1fc2c76bd2ee809932888",
+      "outcome_sha256": "861ffcfdb783316bed27a30215895c2c8a5dc5dbb7dbbb43e5aeaa65ce789520",
+      "samples": 13,
+      "outcome": "paused",
+      "transitions": 8,
+      "terminal_transitions": 1,
+      "possible_interventions": 4,
+      "actions": {
+        "3": 1,
+        "0": 6,
+        "4": 1
+      },
+      "visual_pose_source": "surface geometry"
+    },
+    {
+      "run": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/green_box_ppo_01/campaign/round_00/worker_03",
+      "sha256": "01fcf54a0216aaab70a73ad18c35c90c5a5f8d29405a394865a743280f0138db",
+      "executed_actions_sha256": "f283f6cb7eb57c89df7fb504301b1e67f509e1cea230b469c81931f38523de74",
+      "outcome_sha256": "90a709442d8412f435a48dfbbf8203a84e64e3d26780e7d4e02f69d6e2845622",
+      "samples": 14,
+      "outcome": "paused",
+      "transitions": 7,
+      "terminal_transitions": 1,
+      "possible_interventions": 3,
+      "actions": {
+        "1": 1,
+        "3": 1,
+        "4": 3,
+        "0": 2
+      },
+      "visual_pose_source": "surface geometry"
+    },
+    {
+      "run": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/green_box_ppo_01/campaign/round_00/worker_04",
+      "sha256": "a3d7796ba6712f4e7f69616f98da2bee92d1c0b288464a3ba3c2968cb13fa85a",
+      "executed_actions_sha256": "66327589f73aaf036969fc78348f04a70cd3686e072ad704476fff1d2fc4db5c",
+      "outcome_sha256": "cb08251837c75c6a062be8719d17eee3fb7c9e07245c7d0494105fdcbeec5239",
+      "samples": 12,
+      "outcome": "paused",
+      "transitions": 7,
+      "terminal_transitions": 1,
+      "possible_interventions": 3,
+      "actions": {
+        "0": 2,
+        "2": 3,
+        "1": 1,
+        "4": 1
+      },
+      "visual_pose_source": "surface geometry"
+    },
+    {
+      "run": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/green_box_ppo_01/campaign/round_01/worker_00",
+      "sha256": "1defde83507d9b9e3e85610b530ef3bbaa4dcfaa26acf7b23f6c1d4f97d991ef",
+      "executed_actions_sha256": "bb7758da3e46310503845bffd585f03369dbb8e89a4b2bbbce8b8721adcff6c5",
+      "outcome_sha256": "2314e006d479d3c6ccba9ed0f290068ca29ebaac28534d292af39e4ab6be2f6b",
+      "samples": 14,
+      "outcome": "paused",
+      "transitions": 7,
+      "terminal_transitions": 1,
+      "possible_interventions": 3,
+      "actions": {
+        "2": 3,
+        "1": 2,
+        "4": 1,
+        "0": 1
+      },
+      "visual_pose_source": "surface geometry"
+    },
+    {
+      "run": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/green_box_ppo_01/campaign/round_01/worker_01",
+      "sha256": "a26fc744d721422f9ba2d1894524cd9b735f055c886bcbc46be58a4cd825aea8",
+      "executed_actions_sha256": "79a2b6ddacc31e30e47d97060f8ea9ac0b1d39540d5276c9bc63ede66d7a42fe",
+      "outcome_sha256": "55c8d8ea4ba5d50ebab6678cb1556bb98b26796a054f12d52cbc45fbe22b1bef",
+      "samples": 13,
+      "outcome": "paused",
+      "transitions": 8,
+      "terminal_transitions": 1,
+      "possible_interventions": 4,
+      "actions": {
+        "3": 1,
+        "2": 1,
+        "4": 4,
+        "0": 1,
+        "1": 1
+      },
+      "visual_pose_source": "surface geometry"
+    },
+    {
+      "run": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/green_box_ppo_01/campaign/round_01/worker_02",
+      "sha256": "4da030fe4b41ae8d05fd26a716ad0fd16ea7c64911a4f6721c86e8d126d7d0a8",
+      "executed_actions_sha256": "78bfef346b74ed8a7cd015315882eaa98189f4a7998a144d77f2b75e968a9adc",
+      "outcome_sha256": "4b3a2aa79ffa28bda84d0f0358b2ce5e3391c4f91e88e5b21e4e8e8de5d9371e",
+      "samples": 16,
+      "outcome": "paused",
+      "transitions": 9,
+      "terminal_transitions": 1,
+      "possible_interventions": 4,
+      "actions": {
+        "4": 2,
+        "1": 2,
+        "2": 2,
+        "3": 2,
+        "0": 1
+      },
+      "visual_pose_source": "surface geometry"
+    },
+    {
+      "run": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/green_box_ppo_01/campaign/round_01/worker_03",
+      "sha256": "6b317e1c068d7584c8db2969f51d3a80263f2e27bf7bceab25f4cd7bae666adb",
+      "executed_actions_sha256": "003c7f5d19f740dc4b82be1157397b07cc7394208db24cdeeb34c24a0956c832",
+      "outcome_sha256": "cafd85ff46ccb46fcbc6d47f7164ef98d7b5e4db739c85d7687912a917dee105",
+      "samples": 13,
+      "outcome": "paused",
+      "transitions": 8,
+      "terminal_transitions": 1,
+      "possible_interventions": 4,
+      "actions": {
+        "0": 3,
+        "1": 3,
+        "2": 2
+      },
+      "visual_pose_source": "surface geometry"
+    },
+    {
+      "run": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/green_box_ppo_01/campaign/round_01/worker_04",
+      "sha256": "600e8a017575409ac68a2916bfc39300ea39a308216f447b26af46bb1c749c5d",
+      "executed_actions_sha256": "72cb8f15b3bd711df32efb5a60ac1f3f1c7280e761199eea9bbd3f56e57d54d9",
+      "outcome_sha256": "4532c67900f9b770ff7b9f973d1f38a4b0676eb54e6d53f354a0840a0c4d7281",
+      "samples": 14,
+      "outcome": "paused",
+      "transitions": 7,
+      "terminal_transitions": 1,
+      "possible_interventions": 3,
+      "actions": {
+        "0": 4,
+        "3": 2,
+        "4": 1
+      },
+      "visual_pose_source": "surface geometry"
+    }
+  ],
+  "validation": [
+    {
+      "run": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/green_box_ppo_01/campaign/validation_00/zero_residual",
+      "sha256": "ec1da294de263c84e94f7d4f10c7966397f6af198db3e75f75c6f4e9cd486a48",
+      "executed_actions_sha256": "b7661eeb55fb0efac17928fcb5d01fda5dd8b8f0de22e8d400ff961caed9a39e",
+      "outcome_sha256": "56a394293ec890ca73cf17f5e37c35420f790dfcf3eef9941b24b500c99eea73",
+      "samples": 13,
+      "outcome": "paused",
+      "transitions": 7,
+      "terminal_transitions": 1,
+      "possible_interventions": 3,
+      "actions": {
+        "0": 7
+      },
+      "visual_pose_source": "surface geometry"
+    }
+  ],
+  "loss_trace": [
+    {
+      "update": 300,
+      "loss": 0.38018763065338135
+    },
+    {
+      "update": 600,
+      "loss": 0.3453935384750366
+    },
+    {
+      "update": 900,
+      "loss": 0.32652997970581055
+    },
+    {
+      "update": 1200,
+      "loss": 0.3022008538246155
+    },
+    {
+      "update": 1500,
+      "loss": 0.2906795144081116
+    },
+    {
+      "update": 1800,
+      "loss": 0.2816755771636963
+    },
+    {
+      "update": 2100,
+      "loss": 0.27268460392951965
+    },
+    {
+      "update": 2400,
+      "loss": 0.26541900634765625
+    }
+  ],
+  "held_episode_bellman_mae": 1.064670205116272,
+  "held_episode_action_counts_mm": {
+    "0.0": 5,
+    "0.1": 1,
+    "0.03": 1
+  },
+  "cpu_guard_and_inference_us": {
+    "p50": 21.814,
+    "p95": 31.28825,
+    "p99": 40.44425000000001
+  },
+  "checkpoint_sha256": "b0d5b405ccf6762ca1c7f884e07f0c14271b933216b21cbcb96c464aaa169298",
+  "peak_cuda_memory_bytes": 18170368
+}

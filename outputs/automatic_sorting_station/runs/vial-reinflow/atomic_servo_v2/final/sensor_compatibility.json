@@ -1,0 +1,10 @@
+{
+  "original_source": "source",
+  "repaired_source": "sensor_source",
+  "file": "perception/station_vision.py",
+  "original_sha256": "a5cd11c8d1d52a21edd5c56e2fb2c024e50e433a46dace14b6651d112fcd67fc",
+  "repaired_sha256": "6f0b45641b7f44a3792aa239bf41cdf088dcdd587aab6104852630e25de2edfb",
+  "reason": "During an ambiguous empty-cell survey the commissioning wrist camera has K but lacks the StationVision inverse cache. Unproject the same measured depth using inverse(K) for both public calibration interfaces. Policy tensors, weights, scene, reward, contact guards and physical judgments are identical.",
+  "first_occurrence": "online_ppo01/place_52009/report.json",
+  "evaluation_rule": "Keep every scheduled expert attempt. Freeze the corrected camera implementation before the single learned-policy test."
+}

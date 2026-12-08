@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "entry": {
+    "id": "station_loaded_box_contact_and_rgbd",
+    "problem": "Commission opposed handling and hinged lids for the yellow and fully loaded green sorting boxes.",
+    "context": {
+      "station": "automatic_sorting_station",
+      "backend": "Isaac Sim 5.1 and PhysX CPU",
+      "development_only": true
+    },
+    "procedure": [
+      "Compare source-support force, both contact vectors and measured flange rise at the trial lift.",
+      "Fit range planes to oblique body and lid tags and verify the hinge relative to the observed body.",
+      "Screen a side-edge pushing arc and wait for the passive open stop before measuring all vial rims."
+    ],
+    "applicability": "Dual Piper-X station with this dock, hinge and independent green load geometry.",
+    "limitations": [
+      "The 100-vial box has yet to pass the lift and dock stages.",
+      "The open-lid mechanism evidence starts with an independently pre-seated payload.",
+      "Transfer to the physical station and model authorization are pending."
+    ],
+    "negative_results": [
+      "Lift rate guard, lower contacts, higher preload and lower payload mass did not verify a lift.",
+      "An overhead-only D435 view clipped the open green lid tag."
+    ],
+    "transfer_rationale": "Use individual force components and body movement to qualify lift. Use multiple visible metric features to distinguish a stable seat from an occluded one.",
+    "evidence": [
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/box_contact_research.md",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/v4_lid_03/report.json",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/v4_lid_03/skills.jsonl",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/loaded_return_01/report.json",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/loaded_return_04/report.json",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/loaded_return_05/report.json",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/loaded_return_06/report.json",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/green_load_control_01/report.json",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/green_contact_study/yaw_projection.json",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/green_contact_study/two_wrist_view/contrast_replay.json",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/closed_view_study/wrist_view_screen.json",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/green_opening_study/native_sensor_trial_02/native_probe_report.json",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/rgbd_acceptance_replay.json"
+    ],
+    "validation_runs": []
+  },
+  "files": {
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/box_contact_research.md": "c0a47f8c67294d1cd7482a6267e87530631d1ed3a7f07e0470df5d4d3e019afc",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/v4_lid_03/report.json": "26c45d5c7a72f9aaa47fe9d9666c4fe29d3ac41369409ae313bcd2accf0de155",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/v4_lid_03/skills.jsonl": "d380cdb4c68cda61c432c4b3adf306c6a65cfde7ba426daa9586cb251fc75480",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/loaded_return_01/report.json": "315555111c6caabc6db0a44aa5514a492748a268d0588ea375f9d94b4c8be4f1",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/loaded_return_04/report.json": "69fe017b7e236c7147c6879147744917511978300f3889058135de2c642b3934",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/loaded_return_05/report.json": "6577f038049eeb0cf135f40bc1ad5089ef709a7c7c62293526a6c37e3c41b968",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/loaded_return_06/report.json": "9332e6a474b9e0bbacadd0975d3ffdfad316908c74f560ad7be8a5eb5ca0c0b6",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/green_load_control_01/report.json": "06f6624ce934484e4ea8ef08f540a4925ed5fcd81b71bdb0330818609b7a9693",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/green_contact_study/yaw_projection.json": "af833950c6725b77bd1aaa628e2c3709178e32cb580066f9d71f8d508e8c6c08",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/green_contact_study/two_wrist_view/contrast_replay.json": "d6176506571c3d814f962931e84bf0ce0371c72655ea347def45d8ffd81d0f32",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/closed_view_study/wrist_view_screen.json": "440590796a9c9508a0e91b23271707c59c584ce8a22c0224fc8a9ba70a36f4ad",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/green_opening_study/native_sensor_trial_02/native_probe_report.json": "b762760c6f55cada40274c3d3b44112c7e1256e46bf7f6ffe9c43af02f6d1be2",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/rgbd_acceptance_replay.json": "9ffd866e1ea063ba467acd67352b0bb44f631828935930f868994ffe2a67f6c9"
+  },
+  "validations": [],
+  "status": "candidate",
+  "scope": "procedural_only; source geometry, dimensions and fits are not reusable evidence"
+}

@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "entry": {
+    "id": "station_loaded_box_contact_and_rgbd",
+    "problem": "Maintain the loaded green box through the transition from a qualified two-hand hovering carry to dock-edge pitch.",
+    "context": {
+      "station": "automatic_sorting_station",
+      "development_only": true,
+      "backend": "Isaac Sim 5.1 PhysX and rendered D435",
+      "loaded_vials": 100,
+      "stock_grippers": 2
+    },
+    "procedure": [
+      "Separate horizontal transport from rotation. Retain the qualified wrist attitudes while translating to a measured hover center.",
+      "Continue checking the original clamped jaw widths, pad reference, grip force and frame freshness. Bounded aperture commands can stabilize width while the existing measurements still authorize each movement.",
+      "Compare transport pressure settings in the same staged load. Record the physical stop so a later corrective profile addresses the active failure rather than changing the acceptance tolerance.",
+      "Screen the smallest supported dock angle with the existing floor, apertures, and 100-vial center of mass. Verify actual supported pose and signed load before transferring either hand."
+    ],
+    "applicability": "The qualified symmetric grip at the original model dock and separate edge-start validation fixture.",
+    "limitations": [
+      "The 342.3 mm hover pass begins with the audited prepositioned edge fixture. The original-start run qualified trial lift and stopped earlier in the carry.",
+      "The tilt paused at 13.28 degrees when the second jaw exceeded the original relative aperture limit by approximately 0.002 mm.",
+      "The earlier support angle and wider actuator command bounds are geometry and static load results. Native placement, loss of payload, and stable final release remain unverified."
+    ],
+    "negative_results": [
+      "green_edge_rgb_dock_anchor_04 paused: The opposed jaw gap changed 1.50 mm (limit 1.50 mm).",
+      "green_edge_rgb_dock_anchor_05 paused: The opposed jaw gap changed 1.50 mm (limit 1.50 mm)."
+    ],
+    "transfer_rationale": "A common pair of D435 and gripper gates admitted horizontal carry to a repeat-confirmed hover center. The observed remaining limitation is now tilt-dependent aperture change. A separately screened earlier dock contact can shorten that critical unsupported segment.",
+    "evidence": [
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/validation_summary_18.json",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/box_pose_study/dock_carry_followup.md",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/box_pose_study/earlier_dock_support_screen.json",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/box_pose_study/screen_earlier_dock_support.py",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/box_pose_study/green_edge_rgb_dock_anchor_04/report.json",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/box_pose_study/green_edge_rgb_dock_anchor_04/skills.jsonl",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/box_pose_study/green_edge_rgb_dock_anchor_04/sorting_cycle_partial.mp4",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/box_pose_study/green_edge_rgb_dock_anchor_04/depth_grip_log.jsonl",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/box_pose_study/green_edge_rgb_dock_anchor_04/stop_frame.png",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/box_pose_study/green_edge_rgb_dock_anchor_05/report.json",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/box_pose_study/green_edge_rgb_dock_anchor_05/skills.jsonl",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/box_pose_study/green_edge_rgb_dock_anchor_05/sorting_cycle_partial.mp4",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/box_pose_study/green_edge_rgb_dock_anchor_05/depth_grip_log.jsonl",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/box_pose_study/green_edge_rgb_dock_anchor_05/stop_frame.png"
+    ],
+    "validation_runs": []
+  },
+  "files": {
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/validation_summary_18.json": "d02454e9c190c891b2ea1db0f2b49a0504b5f7a6463d18e65c4089822ff40c0b",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/box_pose_study/dock_carry_followup.md": "c8623f190f6589551095553f5878696c64caf643fc56cc42f37f26c830e6b621",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/box_pose_study/earlier_dock_support_screen.json": "a64d03457c591ed7ad94b7c84d4194f168d0000ec0ae12366843b41287162a8e",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/box_pose_study/screen_earlier_dock_support.py": "b0982005d4f5c5ac7ba01c3accdf8f127de742c08cfeb0d6615c7929a1502f8f",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/box_pose_study/green_edge_rgb_dock_anchor_04/report.json": "1c3cbdb81bccccebf22f5fb8a19bd980d49738a11c60e482955281830c243263",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/box_pose_study/green_edge_rgb_dock_anchor_04/skills.jsonl": "2b1e2b3df633df30f0b5d404ac88e1478dda5122e213d354f24b7e6b4ce8260e",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/box_pose_study/green_edge_rgb_dock_anchor_04/sorting_cycle_partial.mp4": "bf9baa8d39aa755da97c309ee475e64158d9569c35dfe7931e417e633de1f8d7",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/box_pose_study/green_edge_rgb_dock_anchor_04/depth_grip_log.jsonl": "e5b020c65dcbd42efcfc1978f5564574ae24e64e34c3106067499dc33d0a7b7e",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/box_pose_study/green_edge_rgb_dock_anchor_04/stop_frame.png": "22fdd419288eb78e53d563e4a5d6223a9fe70fbdd75bda3f2f6c1bc0ef9e3904",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/box_pose_study/green_edge_rgb_dock_anchor_05/report.json": "8003c9a5beeb74620ea70d52e523f7de66b305fa3edfaf9635e8ae8ad1c50d2b",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/box_pose_study/green_edge_rgb_dock_anchor_05/skills.jsonl": "27f16ae1a53359ecea667153e6981d61901454df58c36a9db2f17df38c3a043f",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/box_pose_study/green_edge_rgb_dock_anchor_05/sorting_cycle_partial.mp4": "2f5968453ec3e79adde28e652e78820099c860b56945cbd9eac1fbc2d6f29b85",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/box_pose_study/green_edge_rgb_dock_anchor_05/depth_grip_log.jsonl": "700786756dd438d339cc7d530ad7d27f4dec6db3c774255d40d48606cc56c435",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/box_pose_study/green_edge_rgb_dock_anchor_05/stop_frame.png": "17e9d16cc18794c49175bacbf37183a84750dc16de904286262fc9f99686aac5"
+  },
+  "validations": [],
+  "status": "candidate",
+  "scope": "procedural_only; source geometry, dimensions and fits are not reusable evidence"
+}

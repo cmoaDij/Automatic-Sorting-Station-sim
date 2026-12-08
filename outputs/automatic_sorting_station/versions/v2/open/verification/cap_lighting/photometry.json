@@ -1,0 +1,163 @@
+{
+  "source_directory": "RealScene/20261205完善/光照和试管盒完善",
+  "photos": {
+    "front": "场景正面.jpg",
+    "side": "场景侧面.jpg",
+    "box1": "盒1光照.jpg",
+    "box2": "盒2光照.jpg"
+  },
+  "resolution": [
+    960,
+    720
+  ],
+  "renderer": "Isaac Sim 5.1 RTX",
+  "physics": "96 CPU PhysX steps",
+  "grayscale": "Median of all pixels in six 7 x 7 patches per box, OpenCV 8-bit BGR2GRAY.",
+  "patch_centers_xy": {
+    "red": [
+      [
+        272,
+        450
+      ],
+      [
+        97,
+        595
+      ],
+      [
+        132,
+        520
+      ],
+      [
+        222,
+        500
+      ],
+      [
+        222,
+        570
+      ],
+      [
+        202,
+        425
+      ]
+    ],
+    "yellow": [
+      [
+        568,
+        615
+      ],
+      [
+        473,
+        465
+      ],
+      [
+        448,
+        600
+      ],
+      [
+        608,
+        465
+      ],
+      [
+        493,
+        545
+      ],
+      [
+        638,
+        640
+      ]
+    ]
+  },
+  "lamp_settings": {
+    "1.0": {
+      "profile": "cap_lighting",
+      "scale": 1.0,
+      "intensities": {
+        "/World/Lighting/Ambient": 650.0,
+        "/World/Lighting/Key": 520.0,
+        "/World/Lighting/WorkbenchFill": 540.0,
+        "/World/Lighting/Episode2TaskLight": 0.0,
+        "/World/Lighting/SideLamp/Head/Emitter": 26000.0,
+        "/World/Lighting/SideLamp/Head/RackBounce": 15000.0
+      },
+      "side_light_scale": 1.0
+    },
+    "0.0": {
+      "profile": "cap_lighting",
+      "scale": 1.0,
+      "intensities": {
+        "/World/Lighting/Ambient": 650.0,
+        "/World/Lighting/Key": 520.0,
+        "/World/Lighting/WorkbenchFill": 540.0,
+        "/World/Lighting/Episode2TaskLight": 0.0,
+        "/World/Lighting/SideLamp/Head/Emitter": 0.0,
+        "/World/Lighting/SideLamp/Head/RackBounce": 0.0
+      },
+      "side_light_scale": 0.0
+    },
+    "2.0": {
+      "profile": "cap_lighting",
+      "scale": 1.0,
+      "intensities": {
+        "/World/Lighting/Ambient": 650.0,
+        "/World/Lighting/Key": 520.0,
+        "/World/Lighting/WorkbenchFill": 540.0,
+        "/World/Lighting/Episode2TaskLight": 0.0,
+        "/World/Lighting/SideLamp/Head/Emitter": 52000.0,
+        "/World/Lighting/SideLamp/Head/RackBounce": 30000.0
+      },
+      "side_light_scale": 2.0
+    }
+  },
+  "medians": {
+    "real_box2": {
+      "red": 158.0,
+      "yellow": 186.5
+    },
+    "previous_box2": {
+      "red": 180.5,
+      "yellow": 213.0
+    },
+    "current_box2_0": {
+      "red": 21.0,
+      "yellow": 41.0
+    },
+    "current_box2_1": {
+      "red": 137.0,
+      "yellow": 198.0
+    },
+    "current_box2_2": {
+      "red": 172.0,
+      "yellow": 206.0
+    }
+  },
+  "previous_scene": "real2sim/configs/automatic_sorting_station/versions/v2/side_lamp",
+  "current_scene": "real2sim/configs/automatic_sorting_station/versions/v2/cap_lighting",
+  "cap_contrast": {
+    "view": "box2",
+    "resolution": [
+      1920,
+      1440
+    ],
+    "metric": "Per-cap median grayscale of rim minus socket floor, 0-255.",
+    "previous": {
+      "Rack_A": {
+        "count": 62,
+        "median_rim_minus_floor": -1.0
+      },
+      "Rack_B": {
+        "count": 53,
+        "median_rim_minus_floor": -1.0
+      }
+    },
+    "current": {
+      "Rack_A": {
+        "count": 62,
+        "median_rim_minus_floor": 35.0
+      },
+      "Rack_B": {
+        "count": 53,
+        "median_rim_minus_floor": 36.0
+      }
+    }
+  }
+}

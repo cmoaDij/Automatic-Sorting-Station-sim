@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "entry": {
+    "id": "station_vision_torque_residual_full_load",
+    "problem": "Learn small opposed infeed for downward slip using fixed side RGB-D, both wrists, and rotary joint torque without direct grip sensing.",
+    "context": {
+      "station": "automatic_sorting_station",
+      "backend": "Isaac Sim 5.1 CPU PhysX and RTX",
+      "loaded_vials": 100,
+      "development_only": true,
+      "policy_actions_mm": [
+        0,
+        0.03,
+        0.06,
+        0.1,
+        0.15
+      ]
+    },
+    "procedure": [
+      "Author a calibrated side RGB-D view in the simulator. Observe closed-lid and body tags with aligned depth.",
+      "Anchor each camera estimate and the twelve joint efforts at stable contact. Compare the box to the two gripper contact points on subsequent frames.",
+      "Collect bounded randomized infeed during the native full-load transfer. Use PhysX relative displacement and the applied infeed dose only for the slip reward.",
+      "Train a 725-parameter offline Double DQN with a conservative action-value penalty. Verify runtime gating, action bounds and CPU latency with the exported NumPy weights.",
+      "Replay the original wrist stop and run the frozen checkpoint from independent simulator executions. Preserve the existing lift, collision, pose, seating and release gates."
+    ],
+    "applicability": "Downward slip monitoring and bounded opposed infeed during staged-edge lift and carry of the modeled 100-vial green box.",
+    "limitations": [
+      "The frozen candidate used 532 transitions from one randomized full-load staged-edge run with a physical slip guard stop. The independent no-residual case stopped before horizontal carry.",
+      "The frozen network has two active closed-loop runs. One reached the angular approach to the dock and stopped before release. Full seating and recovery success have not been demonstrated.",
+      "The simulator's base contact executor and verification require contact and support telemetry. No physical camera, effort or release commissioning has been performed.",
+      "The six low-displacement correction requests across the two frozen trials include visual false positives. The two-sensor transport baseline and larger start coverage remain absent.",
+      "The CPU checkpoint timing covers the computation. Camera transport and physical actuation require separate measurement."
+    ],
+    "negative_results": [
+      "native_explore_03 | The carried box slipped 2.05 mm / 1.98\u00b0 in the opposed grippers.",
+      "native_staged_baseline | The D435 did not confirm that the trial lift cleared the source.",
+      "native_learned_01 | Unexpected PhysX contact: {'actors': ['/World/Workstation/RobotOpposite/gripper_link2', '/World/Workstation/WhiteTransferTable/Top'], 'normal_force_N': 0.40824749507009983}.",
+      "native_learned_02 | The carried box slipped 2.55 mm / 2.25\u00b0 in the opposed grippers.",
+      "native_learned_03 | Box tracking became stale or uncertain while the two grippers were closed.",
+      "act_full_baseline | Load slip 13.5 mm, tilt 2.4 deg.",
+      "Restored airborne hold fixtures could not preserve all 100 vials and were excluded from training and performance comparisons."
+    ],
+    "transfer_rationale": "The residual uses camera images, encoder geometry and rotary-joint effort. It issues a rate-limited motion correction that a commissioned arm controller can apply. The native side view and placement oracles remain simulator-specific.",
+    "evidence": [
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/vision_torque_residual_01/research.md",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/vision_torque_residual_01/station_with_side_d455/side_d455_calibration.json",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/vision_torque_residual_01/side_d455_full_load_sequence.jpg",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/vision_torque_residual_01/old_wrist_stop_replay.json",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/vision_torque_residual_01/dqn_candidate_02/training.json",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/vision_torque_residual_01/dqn_candidate_02/policy.json",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/vision_torque_residual_01/perception_cpu_benchmark.json",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/vision_torque_residual_01/native_comparison.json",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/vision_torque_residual_01/closed_loop_residual.png",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/vision_torque_residual_01/native_explore_03/report.json",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/vision_torque_residual_01/native_staged_baseline/report.json",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/vision_torque_residual_01/native_learned_02/report.json",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/vision_torque_residual_01/native_learned_03/report.json",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/vision_torque_residual_01/act_full_baseline/report.json",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/vision_torque_residual_01/side_at_dock_stop.json"
+    ],
+    "validation_runs": []
+  },
+  "files": {
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/vision_torque_residual_01/research.md": "c8acd8e9700e78faddc262f619f3c47ba29da55e2d2eae5b8b28ed2a2eb70978",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/vision_torque_residual_01/station_with_side_d455/side_d455_calibration.json": "97dc0cd34677cb397380a90c09d17dbb939b34cac973f6445aeb3f2c7df87f40",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/vision_torque_residual_01/side_d455_full_load_sequence.jpg": "2dd3d60628f2f733c7db1555337e1caed2169edd82698096ce6b967bfea15c52",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/vision_torque_residual_01/old_wrist_stop_replay.json": "0231b498ef6e68dd618b551f4eb9ae89f591fbfc926c324c057b5b6c5e0760f7",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/vision_torque_residual_01/dqn_candidate_02/training.json": "7fe5cd5bc06d63231a209ee925e1529a4502e72cc313f5f08ab94e15c5bc6117",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/vision_torque_residual_01/dqn_candidate_02/policy.json": "be1ad430668d3d51b01e429bb792a8e97042e3a34f4a00f534a705e2bea7d2a5",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/vision_torque_residual_01/perception_cpu_benchmark.json": "12b5acdaa2e389b884f78a756bf6ea753787fc8b0f368d17946297b5a0f41d88",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/vision_torque_residual_01/native_comparison.json": "2e5d82a42f1db65724800c4cce9c5419de25f209df0a7da12c1687441ea8317e",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/vision_torque_residual_01/closed_loop_residual.png": "cd1d2b3cecce913081580b31b70936961560f1e1f29ac84021e89b52ca52cc7f",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/vision_torque_residual_01/native_explore_03/report.json": "a8a1566c495246a76426d9aa72328fef35e7e4c7ee4553365db1afbd73150d99",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/vision_torque_residual_01/native_staged_baseline/report.json": "1381edcbd09438d1b569a32fffe9221af2d75ec30784486db744566d1bf4e048",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/vision_torque_residual_01/native_learned_02/report.json": "d10492ba27c611befb4edb038bb26689db41265fc678f0cdc4c73694f4ee300a",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/vision_torque_residual_01/native_learned_03/report.json": "1e645dd5aa512560d64f5bf1d6bd54d36c7ac7991a5345933f563f21052c2551",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/vision_torque_residual_01/act_full_baseline/report.json": "7a19e5acfaff52f528991b4d297344751fb5d448b3b75f54d8cf31ab924d3e05",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/vision_torque_residual_01/side_at_dock_stop.json": "3f1c8170ac37b620ff9b0e6daa919a2fdc09e43e20440d75ff164c86f839b541"
+  },
+  "validations": [],
+  "status": "candidate",
+  "scope": "procedural_only; source geometry, dimensions and fits are not reusable evidence"
+}

@@ -1,0 +1,169 @@
+{
+  "source": "https://modelscope.cn/models/facebook/sam-3d-objects",
+  "upstream": "https://huggingface.co/facebook/sam-3d-objects/tree/2e73555018d2741ccd486e56c24fac41155a1dc6",
+  "destination": "real2sim/third_party/sam-3d-objects/checkpoints/hf",
+  "files": [
+    {
+      "remote": "checkpoints/pipeline.yaml",
+      "path": "pipeline.yaml",
+      "bytes": 3548,
+      "sha256": "53c3d226b21df85c0bb3d16e6e4fa63abde0d6167525765eb929d02bfa9d358c",
+      "git_blob": "0703a2eb4045418f1d6e38053712105d03f90d88",
+      "lfs": false
+    },
+    {
+      "remote": "checkpoints/slat_decoder_gs.ckpt",
+      "path": "slat_decoder_gs.ckpt",
+      "bytes": 171476155,
+      "sha256": "f8077c36a06eaf890dd93cda1937411f793dea1eb80b3dd9329f2038ba84a111",
+      "git_blob": "5a36371eaa8b504f6d3210fdf00ac8e8d72683bc",
+      "lfs": true
+    },
+    {
+      "remote": "checkpoints/slat_decoder_gs.yaml",
+      "path": "slat_decoder_gs.yaml",
+      "bytes": 576,
+      "sha256": "53f054e02a0c185f0a6885d30bb6ca0ec92efe0a98148688e7f05f7c26afe670",
+      "git_blob": "10683b1bd592e1db70eb7070a3365b536ad0ba9e",
+      "lfs": false
+    },
+    {
+      "remote": "checkpoints/slat_decoder_gs_4.ckpt",
+      "path": "slat_decoder_gs_4.ckpt",
+      "bytes": 170269801,
+      "sha256": "731a0eceaa47945b52aa27f650d695b2aea9cc70945751e5609e5cb5b49f0186",
+      "git_blob": "f59fba1a23cf9a1ad7835b0f622e71fe01e4a2f6",
+      "lfs": true
+    },
+    {
+      "remote": "checkpoints/slat_decoder_gs_4.yaml",
+      "path": "slat_decoder_gs_4.yaml",
+      "bytes": 575,
+      "sha256": "3d1dfd4c56cdac56f30e0cf5eb310d4df973fe25c60ac0a462c86ca4e3bf8b48",
+      "git_blob": "ef89609e6f0cf5a12398a5d5f000687bf6693916",
+      "lfs": false
+    },
+    {
+      "remote": "checkpoints/slat_decoder_mesh.ckpt",
+      "path": "slat_decoder_mesh.ckpt",
+      "bytes": 363726862,
+      "sha256": "85907b37b67d8ce5b099a96629bdcfbd873eb407dee6b3aa9a75deb15038db33",
+      "git_blob": "49b72a3de8080e4980438f492dd941eca96ccf67",
+      "lfs": true
+    },
+    {
+      "remote": "checkpoints/slat_decoder_mesh.pt",
+      "path": "slat_decoder_mesh.pt",
+      "bytes": 363728714,
+      "sha256": "93333fcd57a3e36ded0b3bca6969e05ce2b35142029dadab514f41df46d2f985",
+      "git_blob": "4767af85b40f027dcd1f6059522f1be1e4cbe3fa",
+      "lfs": true
+    },
+    {
+      "remote": "checkpoints/slat_decoder_mesh.yaml",
+      "path": "slat_decoder_mesh.yaml",
+      "bytes": 300,
+      "sha256": "8f46952764aa985c50109a56f0b4f07625cdb06457aaded74957d26f3520c69e",
+      "git_blob": "74735a4b9ba1fbd76b8d1a56f27b6ebe63aeafc9",
+      "lfs": false
+    },
+    {
+      "remote": "checkpoints/slat_encoder.ckpt",
+      "path": "slat_encoder.ckpt",
+      "bytes": 173263986,
+      "sha256": "6485623145535f42c8afa4cbb68ab9953e54e2f0c1cb1eaf95dcb41051e10181",
+      "git_blob": "461b1c82487670b9e16080774460f55db27dd592",
+      "lfs": true
+    },
+    {
+      "remote": "checkpoints/slat_encoder.yaml",
+      "path": "slat_encoder.yaml",
+      "bytes": 268,
+      "sha256": "ca80da7f1395a2acef9c6cea30ec3ccc89321ef890c644860f316a4ef1e8ebdb",
+      "git_blob": "595fe5c60af4398e7b5ebbcec7b954364b51ae56",
+      "lfs": false
+    },
+    {
+      "remote": "checkpoints/slat_generator.ckpt",
+      "path": "slat_generator.ckpt",
+      "bytes": 4906537684,
+      "sha256": "91529bde8e7daa12d09618a66c319e3a5a6398db6b23b958cedcb1c3f28faabb",
+      "git_blob": "105cb187b9ec704ac254e17a5190c16e2be84317",
+      "lfs": true
+    },
+    {
+      "remote": "checkpoints/slat_generator.yaml",
+      "path": "slat_generator.yaml",
+      "bytes": 1986,
+      "sha256": "53029fadff6fe34a0344381a16d64d65d0567d603484952712e8969319559c4e",
+      "git_blob": "859964b5e87666122a7137f6dc9934444d6182ca",
+      "lfs": false
+    },
+    {
+      "remote": "checkpoints/ss_decoder.ckpt",
+      "path": "ss_decoder.ckpt",
+      "bytes": 147609242,
+      "sha256": "6dac1cd7b7fda5a38e0614fadae441f1794f80e39ea2981f1ac8aff0a7e99340",
+      "git_blob": "e9a1a9fc9e881163b78b4033dc4d7ca3d7b4014d",
+      "lfs": true
+    },
+    {
+      "remote": "checkpoints/ss_decoder.yaml",
+      "path": "ss_decoder.yaml",
+      "bytes": 244,
+      "sha256": "baacff269b664f84f7aa1896ebd66128065f6568cdb88d419d5c3d2ccb4193ae",
+      "git_blob": "7982f7ff6cdb4bebcad49404ba03476fa69f4c6b",
+      "lfs": false
+    },
+    {
+      "remote": "checkpoints/ss_encoder.ckpt",
+      "path": "ss_encoder.ckpt",
+      "bytes": 119085402,
+      "sha256": "dcc47810ac568b11fe6e4821ea1c8d6b960dfbda3e5f68e94c19f44b3bf9e83b",
+      "git_blob": "67a98d185878ea83fa256401d407d7a4d66dcb42",
+      "lfs": true
+    },
+    {
+      "remote": "checkpoints/ss_encoder.safetensors",
+      "path": "ss_encoder.safetensors",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "lfs": false
+    },
+    {
+      "remote": "checkpoints/ss_encoder.yaml",
+      "path": "ss_encoder.yaml",
+      "bytes": 231,
+      "sha256": "d3df5e18b2cbe87697d319adce0fe7e4fb6266809ad9d2f8c502761739bc4a06",
+      "git_blob": "2a882b6ecbc1ba38853303eef3b79f8151303361",
+      "lfs": false
+    },
+    {
+      "remote": "checkpoints/ss_generator.ckpt",
+      "path": "ss_generator.ckpt",
+      "bytes": 6690136964,
+      "sha256": "225f40479e4cff4f39d6fa14c55be3abad1475bf55b61af3bec1e19ed2f6c146",
+      "git_blob": "22fb7b40c378df44e3736a763c9a764fde8fe1ed",
+      "lfs": true
+    },
+    {
+      "remote": "checkpoints/ss_generator.yaml",
+      "path": "ss_generator.yaml",
+      "bytes": 5076,
+      "sha256": "3c265448bca7c057f94e3ef56adea3a895a10bcd9f15f992a41dd03fa35412cd",
+      "git_blob": "35df0ea780c4c6f6eaf490c1a828ad054d4f9f0b",
+      "lfs": false
+    },
+    {
+      "remote": "LICENSE",
+      "path": "LICENSE",
+      "bytes": 8204,
+      "sha256": "b3a5a0e2d973ab80e6610ccf1cffc40756050d0ace3cd4fec879b3ec290b2e9b",
+      "git_blob": "e58d758cc3d92e6d1a57b52f7e4d203d02a67e98",
+      "lfs": false
+    }
+  ],
+  "transport": "direct HTTPS, proxy variables unset and aria2 proxy disabled",
+  "verified_at_utc": "2026-11-27T10:34:30.153525+00:00"
+}

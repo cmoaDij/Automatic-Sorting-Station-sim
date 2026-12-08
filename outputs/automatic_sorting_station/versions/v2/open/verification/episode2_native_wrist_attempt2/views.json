@@ -1,0 +1,164 @@
+{
+  "scene": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/real2sim/configs/automatic_sorting_station/versions/v2/eight_lobe_socket/open/automatic_sorting_station.usda",
+  "sample": "5aabacb8b3f71be37296_attempt_002",
+  "photo": "observations/attempt_002/precontact.png",
+  "source_slot": "D4",
+  "destination_slot": "E9",
+  "camera": "/World/Workstation/Robot/flange_link/SDKFlange/WristCamera/OpticalView",
+  "image_wh": [
+    640,
+    480
+  ],
+  "recorded_flange_pose_m_rad": [
+    0.387407,
+    -0.117952,
+    0.21966999999999998,
+    -3.139201552514561,
+    -0.0007155849933176752,
+    -1.5717562578834936
+  ],
+  "grid_registration_world_shift_m": [
+    0.0035433440523694433,
+    -0.008970141620538292,
+    0.004155966134064621
+  ],
+  "grid_reprojection_mean_errors": {
+    "fit_attempt_1": {
+      "before_px": 46.07479125625359,
+      "after_px": 1.1357244493298124
+    },
+    "check_attempt_3": {
+      "before_px": 48.66229343379553,
+      "after_px": 3.7558586084040044
+    }
+  },
+  "flange_target_world": [
+    [
+      0.9997728688820485,
+      0.01256143166131474,
+      -0.017216883631354797,
+      0.3770774798312139
+    ],
+    [
+      0.012749351969379544,
+      -0.9998598675320208,
+      0.010848931892572376,
+      -0.04547883510299423
+    ],
+    [
+      -0.017078192870393295,
+      -0.01106597187177482,
+      -0.9997929183560034,
+      1.0413665010018949
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "flange_measured_world": [
+    [
+      0.9997732810666374,
+      0.012534242533391998,
+      -0.017212763559767245,
+      0.37707891563263096
+    ],
+    [
+      0.012723728819345408,
+      -0.9998591640036448,
+      0.010943440175013815,
+      -0.04546932213786269
+    ],
+    [
+      -0.017073171649757465,
+      -0.0111599696256958,
+      -0.9997919593034199,
+      1.041373779256902
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "wrist_measured_world": [
+    [
+      0.9999321579084105,
+      0.004625081231457983,
+      -0.01069056613247332,
+      0.36476752312187505
+    ],
+    [
+      0.001492028469116384,
+      0.8593726650729023,
+      0.5113476277216357,
+      0.03348240274031285
+    ],
+    [
+      0.011552204624127854,
+      -0.5113288874580628,
+      0.859307462680979,
+      1.0041142143173551
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "recorded_width_m": 0.007209999999999999,
+  "simulated_drive_m": 0.007252776529639959,
+  "held_source_pose": "Kinematically staged upright using the earlier insertion replay",
+  "staged_bottom_in_flange_m": [
+    -0.00559,
+    0.0005,
+    0.152485
+  ],
+  "grayscale_medians": {
+    "photo": {
+      "left_insert": 254.0,
+      "right_insert": 210.0,
+      "dark_support": 53.0
+    },
+    "matched_default": {
+      "left_insert": 242.0,
+      "right_insert": 216.0,
+      "dark_support": 166.0
+    },
+    "v2_wrist_episode2": {
+      "left_insert": 253.0,
+      "right_insert": 210.0,
+      "dark_support": 132.0
+    },
+    "v2_wrist": {
+      "left_insert": 253.0,
+      "right_insert": 121.0,
+      "dark_support": 127.0
+    }
+  },
+  "vials_in_station": 115,
+  "simulator": "Isaac Sim 5.1, RTX color, CPU PhysX",
+  "wrist_intrinsics_px": [
+    [
+      617.526306,
+      0,
+      325.299713
+    ],
+    [
+      0,
+      616.990845,
+      231.087509
+    ],
+    [
+      0,
+      0,
+      1
+    ]
+  ],
+  "rack_reference_cell": "B8",
+  "reference_visibility": "One seated vial visible in the yellow rack for the matched image"
+}

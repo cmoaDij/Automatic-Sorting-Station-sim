@@ -1,0 +1,344 @@
+{
+  "backend": "Isaac Sim 5.1 with PhysX and rendered D435",
+  "scope": "Continuous original-start simulated check",
+  "mass_kg": 0.5224083010107279,
+  "green_vials_at_start": 100,
+  "full_replacements_verified": 0,
+  "cases": [
+    {
+      "case": "default_v4",
+      "full_replacement_verified": false,
+      "h2_placed": true,
+      "yellow_closed": true,
+      "yellow_on_table": true,
+      "yellow_details": {
+        "observation_id": "box_obs_006",
+        "box_evidence": {
+          "location": "WhiteTable",
+          "position_m": [
+            0.7280842026224743,
+            0.12288667028355334,
+            0.8999296207064024
+          ],
+          "lid_deg": 0.01507092060550747,
+          "stable": true,
+          "lid_stable": true,
+          "occupied_slots": null
+        },
+        "lifted_m": 0.028048782030106745,
+        "slip_m": 0.0009012080765870896,
+        "grip_stable": true,
+        "stable_at_goal_before_release": true
+      },
+      "green_trial_lift_verified": false,
+      "green_hover_verified": false,
+      "green_dock_supported_before_release": false,
+      "green_opened": false,
+      "green_occupied_slots_verified": false,
+      "occupied_slots_count": null,
+      "last_green_normal_N": [
+        9.447804248775356,
+        8.884229864925146
+      ],
+      "last_green_vertical_N": [
+        -2.030674321940751,
+        -1.5298383057233877
+      ],
+      "residual_observations": 0,
+      "positive_grip_offsets": 0,
+      "results": [
+        {
+          "event": "result",
+          "status": "verified",
+          "skill": "pick_vial",
+          "details": {
+            "observation_id": "obs_003",
+            "lifted_m": 0.05000805567702156,
+            "grip_stable": true
+          },
+          "args": {
+            "source_slot": "Rack_A/F1",
+            "observation_id": "obs_001"
+          }
+        },
+        {
+          "event": "result",
+          "status": "verified",
+          "skill": "place_vial",
+          "details": {
+            "observation_id": "obs_006",
+            "target": {
+              "state": "occupied",
+              "center_m": [
+                0.280618652487436,
+                -0.08099944120725501,
+                0.8300000000000001
+              ],
+              "top_error_m": 3.776205594442639e-05,
+              "xy_error_m": 0.00031619117020274297,
+              "top_stable": true
+            }
+          },
+          "args": {
+            "target_slot": "Rack_B/H2",
+            "observation_id": "obs_004"
+          }
+        },
+        {
+          "event": "result",
+          "status": "verified",
+          "skill": "close_lid",
+          "details": {
+            "observation_id": "box_obs_003",
+            "box_evidence": {
+              "location": "Dock_B",
+              "position_m": [
+                0.26222375087606986,
+                0.012550870917292067,
+                0.8300242612981908
+              ],
+              "lid_deg": -0.05085450819722597,
+              "stable": true,
+              "lid_stable": true,
+              "occupied_slots": null
+            }
+          },
+          "args": {
+            "box": "YellowBox",
+            "observation_id": "box_obs_001"
+          }
+        },
+        {
+          "event": "result",
+          "status": "verified",
+          "skill": "move_box_bimanual",
+          "details": {
+            "observation_id": "box_obs_006",
+            "box_evidence": {
+              "location": "WhiteTable",
+              "position_m": [
+                0.7280842026224743,
+                0.12288667028355334,
+                0.8999296207064024
+              ],
+              "lid_deg": 0.01507092060550747,
+              "stable": true,
+              "lid_stable": true,
+              "occupied_slots": null
+            },
+            "lifted_m": 0.028048782030106745,
+            "slip_m": 0.0009012080765870896,
+            "grip_stable": true,
+            "stable_at_goal_before_release": true
+          },
+          "args": {
+            "box": "YellowBox",
+            "destination": "WhiteTable",
+            "observation_id": "box_obs_004"
+          }
+        },
+        {
+          "event": "result",
+          "status": "paused",
+          "skill": "move_box_bimanual",
+          "details": {
+            "reason": "Opposed grip fell below the trial-lift limit ([7.48, 7.56] N)."
+          },
+          "args": {
+            "box": "GreenBox",
+            "destination": "Dock_B",
+            "observation_id": "box_obs_007"
+          }
+        }
+      ],
+      "first_stopped_skill": {
+        "event": "result",
+        "status": "paused",
+        "skill": "move_box_bimanual",
+        "details": {
+          "reason": "Opposed grip fell below the trial-lift limit ([7.48, 7.56] N)."
+        },
+        "args": {
+          "box": "GreenBox",
+          "destination": "Dock_B",
+          "observation_id": "box_obs_007"
+        }
+      },
+      "terminal_state": "lift_box",
+      "error": "V4 skill controller paused. See skills.jsonl for the observed state.",
+      "video": {
+        "path": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/full_load_replacement_validation_01/default_v4/sorting_cycle_partial.mp4",
+        "sha256": "da2059d79239b6a2e4e29754e85299cbf328747d78b4b35f732d4847a3631d45",
+        "decoded_frames": 2085
+      }
+    },
+    {
+      "case": "edge_hold_diagnostic",
+      "full_replacement_verified": false,
+      "h2_placed": true,
+      "yellow_closed": true,
+      "yellow_on_table": true,
+      "yellow_details": {
+        "observation_id": "box_obs_006",
+        "box_evidence": {
+          "location": "WhiteTable",
+          "position_m": [
+            0.7281601154444421,
+            0.12297773332418052,
+            0.9004698796376323
+          ],
+          "lid_deg": 0.01576423937539912,
+          "stable": true,
+          "lid_stable": true,
+          "occupied_slots": null
+        },
+        "lifted_m": 0.02856420839290541,
+        "slip_m": 0.0009554856481528952,
+        "grip_stable": true,
+        "stable_at_goal_before_release": true
+      },
+      "green_trial_lift_verified": false,
+      "green_hover_verified": false,
+      "green_dock_supported_before_release": false,
+      "green_opened": false,
+      "green_occupied_slots_verified": false,
+      "occupied_slots_count": null,
+      "last_green_normal_N": [
+        11.868886612355709,
+        11.80500365793705
+      ],
+      "last_green_vertical_N": [
+        1.7612235176784452,
+        1.8068905753898434
+      ],
+      "residual_observations": 0,
+      "positive_grip_offsets": 0,
+      "results": [
+        {
+          "event": "result",
+          "status": "verified",
+          "skill": "pick_vial",
+          "details": {
+            "observation_id": "obs_003",
+            "lifted_m": 0.05000868671957691,
+            "grip_stable": true
+          },
+          "args": {
+            "source_slot": "Rack_A/F1",
+            "observation_id": "obs_001"
+          }
+        },
+        {
+          "event": "result",
+          "status": "verified",
+          "skill": "place_vial",
+          "details": {
+            "observation_id": "obs_006",
+            "target": {
+              "state": "occupied",
+              "center_m": [
+                0.280618647431777,
+                -0.0809994094417646,
+                0.8300000000000001
+              ],
+              "top_error_m": 3.79337232618987e-05,
+              "xy_error_m": 0.0002668286049832189,
+              "top_stable": true
+            }
+          },
+          "args": {
+            "target_slot": "Rack_B/H2",
+            "observation_id": "obs_004"
+          }
+        },
+        {
+          "event": "result",
+          "status": "verified",
+          "skill": "close_lid",
+          "details": {
+            "observation_id": "box_obs_003",
+            "box_evidence": {
+              "location": "Dock_B",
+              "position_m": [
+                0.26222245203837174,
+                0.012554713624738117,
+                0.8302544718654887
+              ],
+              "lid_deg": -0.04630015772361841,
+              "stable": true,
+              "lid_stable": true,
+              "occupied_slots": null
+            }
+          },
+          "args": {
+            "box": "YellowBox",
+            "observation_id": "box_obs_001"
+          }
+        },
+        {
+          "event": "result",
+          "status": "verified",
+          "skill": "move_box_bimanual",
+          "details": {
+            "observation_id": "box_obs_006",
+            "box_evidence": {
+              "location": "WhiteTable",
+              "position_m": [
+                0.7281601154444421,
+                0.12297773332418052,
+                0.9004698796376323
+              ],
+              "lid_deg": 0.01576423937539912,
+              "stable": true,
+              "lid_stable": true,
+              "occupied_slots": null
+            },
+            "lifted_m": 0.02856420839290541,
+            "slip_m": 0.0009554856481528952,
+            "grip_stable": true,
+            "stable_at_goal_before_release": true
+          },
+          "args": {
+            "box": "YellowBox",
+            "destination": "WhiteTable",
+            "observation_id": "box_obs_004"
+          }
+        },
+        {
+          "event": "result",
+          "status": "paused",
+          "skill": "move_box_bimanual",
+          "details": {
+            "reason": "The opposed wrist cameras did not confirm the box pose on the table."
+          },
+          "args": {
+            "box": "GreenBox",
+            "destination": "Dock_B",
+            "observation_id": "box_obs_007"
+          }
+        }
+      ],
+      "first_stopped_skill": {
+        "event": "result",
+        "status": "paused",
+        "skill": "move_box_bimanual",
+        "details": {
+          "reason": "The opposed wrist cameras did not confirm the box pose on the table."
+        },
+        "args": {
+          "box": "GreenBox",
+          "destination": "Dock_B",
+          "observation_id": "box_obs_007"
+        }
+      },
+      "terminal_state": "grip_box",
+      "error": "V4 skill controller paused. See skills.jsonl for the observed state.",
+      "video": {
+        "path": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/full_load_replacement_validation_01/edge_hold_diagnostic/sorting_cycle_partial.mp4",
+        "sha256": "91c1d185f28f59f76f8470b2a8e301416a074503af59081d3edd256007bc5c56",
+        "decoded_frames": 1419
+      }
+    }
+  ],
+  "physical_robot_validated": false
+}

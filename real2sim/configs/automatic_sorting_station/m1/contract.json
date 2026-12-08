@@ -1,0 +1,12 @@
+{
+  "milestone": "M1",
+  "scene_parent": "December V2 eight_lobe_socket/open",
+  "scene_images": "SDGS场景图片",
+  "motion_source": "insertion_training/insertion_training/episode{1..7}/training",
+  "target": "one metric dual Piper-X sorting station, PhysX contacts and a registered Gaussian background",
+  "nominal_dimensions_mm": {"opening": 12.095, "body": 12.0, "maximum_cap": 12.1},
+  "validation": ["held-out photo views", "all 19 hardware attempt records", "edge and corner contact controls", "time step and solver iteration refinement", "actor-only observation and independent measurement"],
+  "authority": "local reconstruction and simulator experiments",
+  "light_labels": "one user-confirmed fixed real side lamp; lighting and exposure variation in simulation only",
+  "parameter_lock": "requires identifiable contact and joint response; retain numerical and physical calibration results separately"
+}

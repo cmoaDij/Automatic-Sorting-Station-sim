@@ -1,0 +1,125 @@
+{
+  "sha": "960306819f45006ca3f903aa046bed32c509679a",
+  "node_id": "C_kwDOAx-RRdoAKDk2MDMwNjgxOWY0NTAwNmNhM2Y5MDNhYTA0NmJlZDMyYzUwOTY3OWE",
+  "commit": {
+    "author": {
+      "name": "Nir-Az",
+      "email": "nir.azkiel@realsenseai.com",
+      "date": "2026-11-15T14:29:08Z"
+    },
+    "committer": {
+      "name": "Nir-Az",
+      "email": "nir.azkiel@realsenseai.com",
+      "date": "2026-11-15T14:29:08Z"
+    },
+    "message": "4.59.2",
+    "tree": {
+      "sha": "aee54e0278e9d32ce2a2b1adaf4a7f5d3d65646b",
+      "url": "https://api.github.com/repos/realsenseai/realsense-ros/git/trees/aee54e0278e9d32ce2a2b1adaf4a7f5d3d65646b"
+    },
+    "url": "https://api.github.com/repos/realsenseai/realsense-ros/git/commits/960306819f45006ca3f903aa046bed32c509679a",
+    "comment_count": 0,
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    }
+  },
+  "url": "https://api.github.com/repos/realsenseai/realsense-ros/commits/960306819f45006ca3f903aa046bed32c509679a",
+  "html_url": "https://github.com/realsenseai/realsense-ros/commit/960306819f45006ca3f903aa046bed32c509679a",
+  "comments_url": "https://api.github.com/repos/realsenseai/realsense-ros/commits/960306819f45006ca3f903aa046bed32c509679a/comments",
+  "author": {
+    "login": "Nir-Az",
+    "id": 64067618,
+    "node_id": "MDQ6VXNlcjY0MDY3NjE4",
+    "avatar_url": "https://avatars.githubusercontent.com/u/64067618?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/Nir-Az",
+    "html_url": "https://github.com/Nir-Az",
+    "followers_url": "https://api.github.com/users/Nir-Az/followers",
+    "following_url": "https://api.github.com/users/Nir-Az/following{/other_user}",
+    "gists_url": "https://api.github.com/users/Nir-Az/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/Nir-Az/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/Nir-Az/subscriptions",
+    "organizations_url": "https://api.github.com/users/Nir-Az/orgs",
+    "repos_url": "https://api.github.com/users/Nir-Az/repos",
+    "events_url": "https://api.github.com/users/Nir-Az/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/Nir-Az/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false
+  },
+  "committer": {
+    "login": "Nir-Az",
+    "id": 64067618,
+    "node_id": "MDQ6VXNlcjY0MDY3NjE4",
+    "avatar_url": "https://avatars.githubusercontent.com/u/64067618?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/Nir-Az",
+    "html_url": "https://github.com/Nir-Az",
+    "followers_url": "https://api.github.com/users/Nir-Az/followers",
+    "following_url": "https://api.github.com/users/Nir-Az/following{/other_user}",
+    "gists_url": "https://api.github.com/users/Nir-Az/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/Nir-Az/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/Nir-Az/subscriptions",
+    "organizations_url": "https://api.github.com/users/Nir-Az/orgs",
+    "repos_url": "https://api.github.com/users/Nir-Az/repos",
+    "events_url": "https://api.github.com/users/Nir-Az/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/Nir-Az/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false
+  },
+  "parents": [
+    {
+      "sha": "6688a6eb4fde85f4babb736bad0d69ba8e83271f",
+      "url": "https://api.github.com/repos/realsenseai/realsense-ros/commits/6688a6eb4fde85f4babb736bad0d69ba8e83271f",
+      "html_url": "https://github.com/realsenseai/realsense-ros/commit/6688a6eb4fde85f4babb736bad0d69ba8e83271f"
+    }
+  ],
+  "stats": {
+    "total": 12,
+    "additions": 6,
+    "deletions": 6
+  },
+  "files": [
+    {
+      "sha": "f21eebb6545b20717899be3699c528036f4e7ddd",
+      "filename": "realsense2_camera/CHANGELOG.rst",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2,
+      "changes": 4,
+      "blob_url": "https://github.com/realsenseai/realsense-ros/blob/960306819f45006ca3f903aa046bed32c509679a/realsense2_camera%2FCHANGELOG.rst",
+      "raw_url": "https://github.com/realsenseai/realsense-ros/raw/960306819f45006ca3f903aa046bed32c509679a/realsense2_camera%2FCHANGELOG.rst",
+      "contents_url": "https://api.github.com/repos/realsenseai/realsense-ros/contents/realsense2_camera%2FCHANGELOG.rst?ref=960306819f45006ca3f903aa046bed32c509679a",
+      "patch": "@@ -2,8 +2,8 @@\n Changelog for package realsense2_camera\n ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n \n-Forthcoming\n------------\n+4.59.2 (2026-11-15)\n+-------------------\n * Push 4.59.2 release into ros2-master (`#3596 <https://github.com/realsenseai/realsense-ros/issues/3596>`_)\n * Freeze 4.59.2: bump version (`#3586 <https://github.com/realsenseai/realsense-ros/issues/3586>`_)\n * Update version to 4.59.2"
+    },
+    {
+      "sha": "12c12ef07e445672bec9cbbe85c52b56c174126f",
+      "filename": "realsense2_camera_msgs/CHANGELOG.rst",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2,
+      "changes": 4,
+      "blob_url": "https://github.com/realsenseai/realsense-ros/blob/960306819f45006ca3f903aa046bed32c509679a/realsense2_camera_msgs%2FCHANGELOG.rst",
+      "raw_url": "https://github.com/realsenseai/realsense-ros/raw/960306819f45006ca3f903aa046bed32c509679a/realsense2_camera_msgs%2FCHANGELOG.rst",
+      "contents_url": "https://api.github.com/repos/realsenseai/realsense-ros/contents/realsense2_camera_msgs%2FCHANGELOG.rst?ref=960306819f45006ca3f903aa046bed32c509679a",
+      "patch": "@@ -2,8 +2,8 @@\n Changelog for package realsense2_camera_msgs\n ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n \n-Forthcoming\n------------\n+4.59.2 (2026-11-15)\n+-------------------\n * Push 4.59.2 release into ros2-master (`#3596 <https://github.com/realsenseai/realsense-ros/issues/3596>`_)\n * Freeze 4.59.2: bump version (`#3586 <https://github.com/realsenseai/realsense-ros/issues/3586>`_)\n * Update version to 4.59.2"
+    },
+    {
+      "sha": "c4ce484f8aaccb4320937c4c17e03add1d9417c3",
+      "filename": "realsense2_description/CHANGELOG.rst",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2,
+      "changes": 4,
+      "blob_url": "https://github.com/realsenseai/realsense-ros/blob/960306819f45006ca3f903aa046bed32c509679a/realsense2_description%2FCHANGELOG.rst",
+      "raw_url": "https://github.com/realsenseai/realsense-ros/raw/960306819f45006ca3f903aa046bed32c509679a/realsense2_description%2FCHANGELOG.rst",
+      "contents_url": "https://api.github.com/repos/realsenseai/realsense-ros/contents/realsense2_description%2FCHANGELOG.rst?ref=960306819f45006ca3f903aa046bed32c509679a",
+      "patch": "@@ -2,8 +2,8 @@\n Changelog for package realsense2_description\n ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n \n-Forthcoming\n------------\n+4.59.2 (2026-11-15)\n+-------------------\n * Push 4.59.2 release into ros2-master (`#3596 <https://github.com/realsenseai/realsense-ros/issues/3596>`_)\n * Freeze 4.59.2: bump version (`#3586 <https://github.com/realsenseai/realsense-ros/issues/3586>`_)\n * Update version to 4.59.2"
+    }
+  ]
+}

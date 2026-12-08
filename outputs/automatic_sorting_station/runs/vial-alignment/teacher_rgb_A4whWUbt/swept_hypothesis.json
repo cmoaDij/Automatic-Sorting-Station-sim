@@ -1,0 +1,21 @@
+{
+  "baseline": "comparison/comparison.json",
+  "cause_to_test": "Centering the true bottom at release ignores the shaft and the grip estimate used to plan the descent. Three completed RGB alignments were stopped at divider Y_02.",
+  "change": "Use the midpoint of the swept shaft centerlines for the current native pose and the grasp estimate used by the same planner as privileged teacher state and reward.",
+  "controls": [
+    "same scene, rack, dimensions, physical contacts, grasp and collision margins",
+    "same teacher optimizer, 100 sampled actions, training seed 17 and two RGB DAgger rounds",
+    "same independently verified seating rules; the student receives only wrist and overview RGB"
+  ],
+  "comparisons": {
+    "development_repeat": [
+      101,
+      202
+    ],
+    "fresh_development_starts": [
+      303,
+      404
+    ]
+  },
+  "real_validation": "pending"
+}

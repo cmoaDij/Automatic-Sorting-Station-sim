@@ -1,0 +1,130 @@
+I20261128 09:44:35.550969 131873565038144 feature_extraction.cc:498] === Feature extraction ===
+I20261128 09:44:35.552816 131873422362176 sift.cc:764] Creating SIFT CPU feature extractor
+I20261128 09:44:35.553026 131873397184064 sift.cc:764] Creating SIFT CPU feature extractor
+I20261128 09:44:35.553054 131873413969472 sift.cc:764] Creating SIFT CPU feature extractor
+I20261128 09:44:35.553106 131873388791360 sift.cc:764] Creating SIFT CPU feature extractor
+I20261128 09:44:35.553175 131873380398656 sift.cc:764] Creating SIFT CPU feature extractor
+I20261128 09:44:35.553175 131873405576768 sift.cc:764] Creating SIFT CPU feature extractor
+I20261128 09:44:35.553257 131873372005952 sift.cc:764] Creating SIFT CPU feature extractor
+I20261128 09:44:35.553332 131873363613248 sift.cc:764] Creating SIFT CPU feature extractor
+I20261128 09:44:35.553393 131873355220544 sift.cc:764] Creating SIFT CPU feature extractor
+I20261128 09:44:35.553435 131873346827840 sift.cc:764] Creating SIFT CPU feature extractor
+I20261128 09:44:35.553481 131873338435136 sift.cc:764] Creating SIFT CPU feature extractor
+I20261128 09:44:35.553561 131873321649728 sift.cc:764] Creating SIFT CPU feature extractor
+I20261128 09:44:35.553641 131873304864320 sift.cc:764] Creating SIFT CPU feature extractor
+I20261128 09:44:35.553679 131873296471616 sift.cc:764] Creating SIFT CPU feature extractor
+I20261128 09:44:35.553696 131873313257024 sift.cc:764] Creating SIFT CPU feature extractor
+I20261128 09:44:35.553750 131873330042432 sift.cc:764] Creating SIFT CPU feature extractor
+I20261128 09:44:43.655541 131873288078912 feature_extraction.cc:270] Processed file [1/4]
+I20261128 09:44:43.656276 131873288078912 feature_extraction.cc:273]   Name:            000.jpg
+I20261128 09:44:43.656292 131873288078912 feature_extraction.cc:282]   Dimensions:      4096 x 3072
+I20261128 09:44:43.656303 131873288078912 feature_extraction.cc:285]   Camera:          #1 - SIMPLE_RADIAL
+I20261128 09:44:43.656321 131873288078912 feature_extraction.cc:289]   Focal Length:    2721.52px (Prior)
+I20261128 09:44:43.656364 131873288078912 feature_extraction.cc:294]   Features:        11054 (SIFT)
+I20261128 09:44:43.656813 131873288078912 feature_extraction.cc:315]   Gravity:         X=0.000, Y=1.000, Z=0.000
+I20261128 09:44:44.762332 131873288078912 feature_extraction.cc:270] Processed file [2/4]
+I20261128 09:44:44.762421 131873288078912 feature_extraction.cc:273]   Name:            003.jpg
+I20261128 09:44:44.762433 131873288078912 feature_extraction.cc:282]   Dimensions:      4096 x 3072
+I20261128 09:44:44.762445 131873288078912 feature_extraction.cc:285]   Camera:          #1 - SIMPLE_RADIAL
+I20261128 09:44:44.762463 131873288078912 feature_extraction.cc:289]   Focal Length:    2721.52px (Prior)
+I20261128 09:44:44.762484 131873288078912 feature_extraction.cc:294]   Features:        10298 (SIFT)
+I20261128 09:44:44.762603 131873288078912 feature_extraction.cc:315]   Gravity:         X=0.000, Y=1.000, Z=0.000
+I20261128 09:44:45.047813 131873288078912 feature_extraction.cc:270] Processed file [3/4]
+I20261128 09:44:45.047901 131873288078912 feature_extraction.cc:273]   Name:            002.jpg
+I20261128 09:44:45.047913 131873288078912 feature_extraction.cc:282]   Dimensions:      4096 x 3072
+I20261128 09:44:45.047923 131873288078912 feature_extraction.cc:285]   Camera:          #1 - SIMPLE_RADIAL
+I20261128 09:44:45.047935 131873288078912 feature_extraction.cc:289]   Focal Length:    2721.52px (Prior)
+I20261128 09:44:45.047957 131873288078912 feature_extraction.cc:294]   Features:        11033 (SIFT)
+I20261128 09:44:45.048065 131873288078912 feature_extraction.cc:315]   Gravity:         X=0.000, Y=1.000, Z=0.000
+I20261128 09:44:45.238258 131873288078912 feature_extraction.cc:270] Processed file [4/4]
+I20261128 09:44:45.238334 131873288078912 feature_extraction.cc:273]   Name:            001.jpg
+I20261128 09:44:45.238346 131873288078912 feature_extraction.cc:282]   Dimensions:      4096 x 3072
+I20261128 09:44:45.238356 131873288078912 feature_extraction.cc:285]   Camera:          #1 - SIMPLE_RADIAL
+I20261128 09:44:45.238368 131873288078912 feature_extraction.cc:289]   Focal Length:    2721.52px (Prior)
+I20261128 09:44:45.238440 131873288078912 feature_extraction.cc:294]   Features:        10633 (SIFT)
+I20261128 09:44:45.238530 131873288078912 feature_extraction.cc:315]   Gravity:         X=0.000, Y=1.000, Z=0.000
+I20261128 09:44:45.334905 131873565038144 timer.cc:90] Elapsed time: 0.163 [minutes]
+I20261128 09:44:45.382577 131873565038144 feature_matching.cc:196] === Feature matching & geometric verification ===
+I20261128 09:44:45.383184 131873531467328 sift.cc:1685] Creating SIFT CPU feature matcher
+I20261128 09:44:45.383477 131873472718400 sift.cc:1685] Creating SIFT CPU feature matcher
+I20261128 09:44:45.383491 131873296471616 sift.cc:1685] Creating SIFT CPU feature matcher
+I20261128 09:44:45.383562 131873489503808 sift.cc:1685] Creating SIFT CPU feature matcher
+I20261128 09:44:45.383187 131873288078912 sift.cc:1685] Creating SIFT CPU feature matcher
+I20261128 09:44:45.383331 131873556645440 sift.cc:1685] Creating SIFT CPU feature matcher
+I20261128 09:44:45.383358 131873497896512 sift.cc:1685] Creating SIFT CPU feature matcher
+I20261128 09:44:45.383660 131873539860032 sift.cc:1685] Creating SIFT CPU feature matcher
+I20261128 09:44:45.383425 131873514681920 sift.cc:1685] Creating SIFT CPU feature matcher
+I20261128 09:44:45.383443 131873506289216 sift.cc:1685] Creating SIFT CPU feature matcher
+I20261128 09:44:45.383486 131873464325696 sift.cc:1685] Creating SIFT CPU feature matcher
+I20261128 09:44:45.383564 131873481111104 sift.cc:1685] Creating SIFT CPU feature matcher
+I20261128 09:44:45.383610 131873304864320 sift.cc:1685] Creating SIFT CPU feature matcher
+I20261128 09:44:45.383675 131873455932992 sift.cc:1685] Creating SIFT CPU feature matcher
+I20261128 09:44:45.383704 131873523074624 sift.cc:1685] Creating SIFT CPU feature matcher
+I20261128 09:44:45.383229 131873548252736 sift.cc:1685] Creating SIFT CPU feature matcher
+I20261128 09:44:45.384929 131873565038144 pairing.cc:181] Generating exhaustive image pairs...
+I20261128 09:44:45.384939 131873565038144 pairing.cc:214] Processing block [1/1, 1/1]
+I20261128 09:44:45.963884 131873565038144 feature_matching.cc:218] in 0.579s
+I20261128 09:44:45.963927 131873565038144 timer.cc:90] Elapsed time: 0.010 [minutes]
+I20261128 09:44:45.990031 131878171522880 incremental_pipeline.cc:353] Loading database
+I20261128 09:44:45.990154 131878171522880 database_cache.cc:82] Loading rigs...
+I20261128 09:44:45.990212 131878171522880 database_cache.cc:92]  1 in 0.000s
+I20261128 09:44:45.990229 131878171522880 database_cache.cc:100] Loading cameras...
+I20261128 09:44:45.990257 131878171522880 database_cache.cc:118]  1 in 0.000s
+I20261128 09:44:45.990267 131878171522880 database_cache.cc:126] Loading frames...
+I20261128 09:44:45.990322 131878171522880 database_cache.cc:136]  4 in 0.000s
+I20261128 09:44:45.990331 131878171522880 database_cache.cc:144] Loading matches...
+I20261128 09:44:45.990403 131878171522880 database_cache.cc:163]  6 in 0.000s
+I20261128 09:44:45.990413 131878171522880 database_cache.cc:171] Loading images...
+I20261128 09:44:45.995028 131878171522880 database_cache.cc:268]  4 in 0.005s (connected 4, loaded 4)
+I20261128 09:44:45.995056 131878171522880 database_cache.cc:282] Loading pose priors...
+I20261128 09:44:45.995087 131878171522880 database_cache.cc:290]  4 in 0.000s
+I20261128 09:44:45.995097 131878171522880 database_cache.cc:298] Building correspondence graph...
+I20261128 09:44:45.996990 131878171522880 database_cache.cc:327]  in 0.002s (ignored 0)
+I20261128 09:44:45.997010 131878171522880 timer.cc:90] Elapsed time: 0.000 [minutes]
+I20261128 09:44:45.998000 131878171522880 incremental_pipeline.cc:465] Finding good initial image pair
+I20261128 09:44:46.009107 131878171522880 incremental_pipeline.cc:492] Registering initial image pair #4 and #2
+I20261128 09:44:46.011587 131878171522880 incremental_pipeline.cc:510] Global bundle adjustment
+I20261128 09:44:46.324107 131878171522880 incremental_pipeline.cc:88] Retriangulation and Global bundle adjustment
+I20261128 09:44:46.324608 131878171522880 incremental_pipeline.cc:826] Keeping successful reconstruction
+I20261128 09:44:46.326477 131878171522880 incremental_pipeline.cc:465] Finding good initial image pair
+I20261128 09:44:46.327919 131878171522880 incremental_pipeline.cc:472] => No good initial image pair found.
+I20261128 09:44:46.327927 131878171522880 incremental_pipeline.cc:800] Discarding reconstruction due to no initial pair
+I20261128 09:44:46.327944 131878171522880 incremental_pipeline.cc:429] => Relaxing the initialization constraints.
+I20261128 09:44:46.328137 131878171522880 incremental_pipeline.cc:465] Finding good initial image pair
+I20261128 09:44:46.329328 131878171522880 incremental_pipeline.cc:472] => No good initial image pair found.
+I20261128 09:44:46.329335 131878171522880 incremental_pipeline.cc:800] Discarding reconstruction due to no initial pair
+I20261128 09:44:46.329347 131878171522880 incremental_pipeline.cc:442] => Relaxing the initialization constraints.
+I20261128 09:44:46.329511 131878171522880 incremental_pipeline.cc:465] Finding good initial image pair
+I20261128 09:44:46.330847 131878171522880 incremental_pipeline.cc:472] => No good initial image pair found.
+I20261128 09:44:46.330855 131878171522880 incremental_pipeline.cc:800] Discarding reconstruction due to no initial pair
+I20261128 09:44:46.330868 131878171522880 incremental_pipeline.cc:429] => Relaxing the initialization constraints.
+I20261128 09:44:46.331022 131878171522880 incremental_pipeline.cc:465] Finding good initial image pair
+I20261128 09:44:46.332092 131878171522880 incremental_pipeline.cc:472] => No good initial image pair found.
+I20261128 09:44:46.332099 131878171522880 incremental_pipeline.cc:800] Discarding reconstruction due to no initial pair
+I20261128 09:44:46.332110 131878171522880 incremental_pipeline.cc:442] => Relaxing the initialization constraints.
+I20261128 09:44:46.332258 131878171522880 incremental_pipeline.cc:465] Finding good initial image pair
+I20261128 09:44:46.333138 131878171522880 incremental_pipeline.cc:472] => No good initial image pair found.
+I20261128 09:44:46.333144 131878171522880 incremental_pipeline.cc:800] Discarding reconstruction due to no initial pair
+I20261128 09:44:46.333156 131878171522880 timer.cc:90] Elapsed time: 0.006 [minutes]
+{
+  "registered_images": 2,
+  "points3d": 35,
+  "mean_reprojection_error_px": 0.29089456734607894,
+  "mean_track_length": 2.0,
+  "cameras": [
+    {
+      "camera_id": 1,
+      "model": "SIMPLE_RADIAL",
+      "width": 4096,
+      "height": 3072,
+      "params": [
+        2579.3514654749592,
+        2048.0,
+        1536.0,
+        -0.02370263683644013
+      ],
+      "params_info": "f, cx, cy, k",
+      "prior_focal_length": true
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "scope": "New demonstration recordings in Isaac Sim 5.1. Each occupied rack row contributes one position; left, middle and right columns and K8 are represented. The locations and fresh seeds are fixed in advance of capture. Keep every executed outcome.",
+  "timing": "Synchronized from the first pickup-policy observation, at original simulation speed, until the physical result. An ended pane holds its final frame for comparison.",
+  "view": "Fixed external RGB view for the viewer; wrist RGB with the optically measured target outline. The PPO actor uses the original two wrist color frames only.",
+  "scene": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/bench_v2_development/white_table_vial_station/automatic_sorting_station.usda",
+  "scene_sha256": "d483aebb1847d955bce1e780973e70dc137b469519bb436fbb0d92d388977df6",
+  "horizon": 8,
+  "arms": {
+    "upright": {
+      "frozen_source": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/runs/goal-pick-ppo/rgb_lk_upright_01/sealed/source/tasks/automatic_sorting_station",
+      "actor": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/runs/goal-pick-ppo/rgb_lk_upright_01/weights/actor.ts",
+      "sha256": "9c9f835fd2e956655b632638d94f3e8f6d09eae45fdc295aa9f044656789ad57"
+    },
+    "free": {
+      "frozen_source": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/runs/goal-pick-ppo/rgb_lk_free_01/sealed/source/tasks/automatic_sorting_station",
+      "actor": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/runs/goal-pick-ppo/rgb_lk_free_01/weights/actor.ts",
+      "sha256": "a4f582052d0b1f0885fb43c7c3d00d6a80601f3601654ea8844d772f9ef38274"
+    }
+  },
+  "cases": [
+    {
+      "skill": "pick",
+      "source": "A1",
+      "destination": "H2",
+      "pair": [
+        "A1",
+        "B1"
+      ],
+      "seed": 48260000,
+      "scene_seed": 48260000
+    },
+    {
+      "skill": "pick",
+      "source": "B10",
+      "destination": "H2",
+      "pair": [
+        "A10",
+        "B10"
+      ],
+      "seed": 48260002,
+      "scene_seed": 48260002
+    },
+    {
+      "skill": "pick",
+      "source": "C4",
+      "destination": "H2",
+      "pair": [
+        "C4",
+        "C5"
+      ],
+      "seed": 48260004,
+      "scene_seed": 48260004
+    },
+    {
+      "skill": "pick",
+      "source": "D8",
+      "destination": "H2",
+      "pair": [
+        "D8",
+        "E7"
+      ],
+      "seed": 48260006,
+      "scene_seed": 48260006
+    },
+    {
+      "skill": "pick",
+      "source": "E2",
+      "destination": "H2",
+      "pair": [
+        "D2",
+        "E2"
+      ],
+      "seed": 48260008,
+      "scene_seed": 48260008
+    },
+    {
+      "skill": "pick",
+      "source": "F5",
+      "destination": "H2",
+      "pair": [
+        "F5",
+        "F6"
+      ],
+      "seed": 48260010,
+      "scene_seed": 48260010
+    },
+    {
+      "skill": "pick",
+      "source": "G10",
+      "destination": "H2",
+      "pair": [
+        "F10",
+        "G10"
+      ],
+      "seed": 48260012,
+      "scene_seed": 48260012
+    },
+    {
+      "skill": "pick",
+      "source": "H1",
+      "destination": "H2",
+      "pair": [
+        "G1",
+        "H1"
+      ],
+      "seed": 48260014,
+      "scene_seed": 48260014
+    },
+    {
+      "skill": "pick",
+      "source": "J3",
+      "destination": "H2",
+      "pair": [
+        "J2",
+        "J3"
+      ],
+      "seed": 48260016,
+      "scene_seed": 48260016
+    },
+    {
+      "skill": "pick",
+      "source": "K8",
+      "destination": "H2",
+      "pair": [
+        "K7",
+        "K8"
+      ],
+      "seed": 48260018,
+      "scene_seed": 48260018
+    }
+  ]
+}

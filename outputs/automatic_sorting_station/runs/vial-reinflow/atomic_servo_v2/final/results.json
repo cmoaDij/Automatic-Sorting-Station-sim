@@ -1,0 +1,173 @@
+{
+  "backend": "Isaac Sim 5.1 CPU PhysX, RTX wrist camera, CUDA learning",
+  "physical_validation": "pending",
+  "measured_local_tilt": {
+    "expert": {
+      "base_down": {
+        "min_deg": 0.0,
+        "median_deg": 0.0,
+        "max_deg": 0.0
+      },
+      "gravity": {
+        "min_deg": 1.1308444193939025,
+        "median_deg": 1.1332329102657264,
+        "max_deg": 1.135696618193768
+      }
+    },
+    "policy_test": {
+      "base_down": {
+        "min_deg": 0.0,
+        "median_deg": 0.0,
+        "max_deg": 0.0
+      },
+      "gravity": {
+        "min_deg": 1.1308745273903003,
+        "median_deg": 1.1332324958907538,
+        "max_deg": 1.135739233589707
+      }
+    }
+  },
+  "coverage": "One reset per eligible expert slot. Place starts with a verified physical F1 grasp. All scheduled resets count.",
+  "counts": {
+    "pick": {
+      "expert": {
+        "passed": 61,
+        "attempted": 62,
+        "before_first_action": 0,
+        "failed_slots": [
+          "F6"
+        ]
+      },
+      "development_il": {
+        "passed": 8,
+        "attempted": 10,
+        "before_first_action": 0,
+        "failed_slots": [
+          "K8",
+          "D4"
+        ]
+      },
+      "development_ppo": {
+        "passed": 8,
+        "attempted": 10,
+        "before_first_action": 0,
+        "failed_slots": [
+          "E6",
+          "K8"
+        ]
+      },
+      "policy_test": {
+        "passed": 16,
+        "attempted": 20,
+        "before_first_action": 0,
+        "failed_slots": [
+          "G1",
+          "K8",
+          "A8",
+          "G10"
+        ]
+      },
+      "preceding_expert": {
+        "passed": 54,
+        "attempted": 62,
+        "before_first_action": 0,
+        "failed_slots": [
+          "G1",
+          "E1",
+          "A1",
+          "D2",
+          "F9",
+          "C4",
+          "K8",
+          "E6"
+        ]
+      }
+    },
+    "place": {
+      "expert": {
+        "passed": 48,
+        "attempted": 48,
+        "before_first_action": 0,
+        "failed_slots": []
+      },
+      "development_il": {
+        "passed": 9,
+        "attempted": 10,
+        "before_first_action": 0,
+        "failed_slots": [
+          "C10"
+        ]
+      },
+      "development_ppo": {
+        "passed": 9,
+        "attempted": 10,
+        "before_first_action": 0,
+        "failed_slots": [
+          "C10"
+        ]
+      },
+      "policy_test": {
+        "passed": 19,
+        "attempted": 20,
+        "before_first_action": 0,
+        "failed_slots": [
+          "A8"
+        ]
+      },
+      "preceding_expert": {
+        "passed": 48,
+        "attempted": 48,
+        "before_first_action": 0,
+        "failed_slots": []
+      }
+    }
+  },
+  "training": {
+    "pick": {
+      "il": {
+        "episodes_with_decisions": 108,
+        "rows": 540,
+        "updates": 1400,
+        "n_slots_with_decisions": 61,
+        "checkpoint_sha256": "0a1afa142382bc53eaa45ddf25f7f2b9fad03f1e18eccc7923dc542a4a0404e2"
+      },
+      "ppo_01": {
+        "episodes_with_decisions": 12,
+        "rows": 58,
+        "updates": 5,
+        "n_slots_with_decisions": 12,
+        "checkpoint_sha256": "34ef5a2223e1cc9287bb5b5f2a1fcecc1e76c27c4af67f99bdc70c99ae520a9b"
+      },
+      "ppo_02": {
+        "episodes_with_decisions": 12,
+        "rows": 52,
+        "updates": 5,
+        "n_slots_with_decisions": 12,
+        "checkpoint_sha256": "7e07881ccbed2a3746be4534e8d77e95ab208c2a0699f41565f2087d9bb23649"
+      }
+    },
+    "place": {
+      "il": {
+        "episodes_with_decisions": 85,
+        "rows": 425,
+        "updates": 1400,
+        "n_slots_with_decisions": 46,
+        "checkpoint_sha256": "81ee0ca52c7b554679a13db65560683bd80342e641e1e378166749d3cff6a5d7"
+      },
+      "ppo_01": {
+        "episodes_with_decisions": 12,
+        "rows": 58,
+        "updates": 5,
+        "n_slots_with_decisions": 12,
+        "checkpoint_sha256": "605f2e8b96f7d4490df99eca9b0a7f6d0c58cf1c1add7167b8752fdf97496cb3"
+      },
+      "ppo_02": {
+        "episodes_with_decisions": 12,
+        "rows": 60,
+        "updates": 5,
+        "n_slots_with_decisions": 12,
+        "checkpoint_sha256": "f49c6ffb3484213a0d68a254736a1e81c4f52dd290eba687442d6b7a84bdfe39"
+      }
+    }
+  }
+}

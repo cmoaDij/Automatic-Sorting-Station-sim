@@ -1,0 +1,42 @@
+{
+  "seed": 17,
+  "attempt": 0,
+  "sample_seed": 17,
+  "scene_sha256": "d483aebb1847d955bce1e780973e70dc137b469519bb436fbb0d92d388977df6",
+  "source": "Rack_A/F1",
+  "code_sha256": {
+    "experiment.py": "d8bbb68b5bbb8993d3a53ce8f1af82d22e4ce7708702841e0cfe969ea62bfeeb",
+    "policies.py": "039ee29661934032242541beedb805d9d2e1c243600ae54714841ea60f24489d"
+  },
+  "target": "Rack_B/H2",
+  "action_mm": 1.6,
+  "start_range_mm": 1.8,
+  "empty_fixture_slot": true,
+  "initial_vial_yaw_deg": 0.0,
+  "qr_label_yaw_deg": 0.0,
+  "envelope_mm": 4.0,
+  "camera_order": [
+    "wrist",
+    "overview"
+  ],
+  "image_size": [
+    320,
+    240
+  ],
+  "rgb_gain_range": [
+    0.9,
+    1.1
+  ],
+  "rgb_bias_range": [
+    -5.0,
+    5.0
+  ],
+  "clearance_mm": 1.1475000000000002,
+  "teacher_updates": 10,
+  "teacher_reference": "swept_shaft",
+  "episodes_per_update": 5,
+  "expert_episodes": 10,
+  "dagger_episodes_per_round": 6,
+  "deployment_steps": 3,
+  "scope": "Simulated lateral control above one vacant slot; native guarded descent and release."
+}

@@ -1,0 +1,222 @@
+[
+  {
+    "skill": "pick",
+    "pair": [
+      "F8",
+      "F9"
+    ],
+    "source": "F8",
+    "destination": "H2",
+    "seed": 62000000,
+    "scene_seed": 62000000
+  },
+  {
+    "skill": "pick",
+    "pair": [
+      "F8",
+      "F9"
+    ],
+    "source": "F9",
+    "destination": "H2",
+    "seed": 62000001,
+    "scene_seed": 62000000
+  },
+  {
+    "skill": "pick",
+    "pair": [
+      "A4",
+      "A5"
+    ],
+    "source": "A4",
+    "destination": "H2",
+    "seed": 62000002,
+    "scene_seed": 62000002
+  },
+  {
+    "skill": "pick",
+    "pair": [
+      "A4",
+      "A5"
+    ],
+    "source": "A5",
+    "destination": "H2",
+    "seed": 62000003,
+    "scene_seed": 62000002
+  },
+  {
+    "skill": "pick",
+    "pair": [
+      "D2",
+      "E2"
+    ],
+    "source": "D2",
+    "destination": "H2",
+    "seed": 62000004,
+    "scene_seed": 62000004
+  },
+  {
+    "skill": "pick",
+    "pair": [
+      "D2",
+      "E2"
+    ],
+    "source": "E2",
+    "destination": "H2",
+    "seed": 62000005,
+    "scene_seed": 62000004
+  },
+  {
+    "skill": "pick",
+    "pair": [
+      "J2",
+      "J3"
+    ],
+    "source": "J2",
+    "destination": "H2",
+    "seed": 62000006,
+    "scene_seed": 62000006
+  },
+  {
+    "skill": "pick",
+    "pair": [
+      "J2",
+      "J3"
+    ],
+    "source": "J3",
+    "destination": "H2",
+    "seed": 62000007,
+    "scene_seed": 62000006
+  },
+  {
+    "skill": "pick",
+    "pair": [
+      "F5",
+      "F6"
+    ],
+    "source": "F5",
+    "destination": "H2",
+    "seed": 62000008,
+    "scene_seed": 62000008
+  },
+  {
+    "skill": "pick",
+    "pair": [
+      "F5",
+      "F6"
+    ],
+    "source": "F6",
+    "destination": "H2",
+    "seed": 62000009,
+    "scene_seed": 62000008
+  },
+  {
+    "skill": "pick",
+    "pair": [
+      "B6",
+      "C7"
+    ],
+    "source": "B6",
+    "destination": "H2",
+    "seed": 62000010,
+    "scene_seed": 62000010
+  },
+  {
+    "skill": "pick",
+    "pair": [
+      "B6",
+      "C7"
+    ],
+    "source": "C7",
+    "destination": "H2",
+    "seed": 62000011,
+    "scene_seed": 62000010
+  },
+  {
+    "skill": "pick",
+    "pair": [
+      "G1",
+      "H1"
+    ],
+    "source": "G1",
+    "destination": "H2",
+    "seed": 62000012,
+    "scene_seed": 62000012
+  },
+  {
+    "skill": "pick",
+    "pair": [
+      "G1",
+      "H1"
+    ],
+    "source": "H1",
+    "destination": "H2",
+    "seed": 62000013,
+    "scene_seed": 62000012
+  },
+  {
+    "skill": "pick",
+    "pair": [
+      "K7",
+      "K8"
+    ],
+    "source": "K7",
+    "destination": "H2",
+    "seed": 62000014,
+    "scene_seed": 62000014
+  },
+  {
+    "skill": "pick",
+    "pair": [
+      "K7",
+      "K8"
+    ],
+    "source": "K8",
+    "destination": "H2",
+    "seed": 62000015,
+    "scene_seed": 62000014
+  },
+  {
+    "skill": "pick",
+    "pair": [
+      "H9",
+      "J10"
+    ],
+    "source": "H9",
+    "destination": "H2",
+    "seed": 62000016,
+    "scene_seed": 62000016
+  },
+  {
+    "skill": "pick",
+    "pair": [
+      "H9",
+      "J10"
+    ],
+    "source": "J10",
+    "destination": "H2",
+    "seed": 62000017,
+    "scene_seed": 62000016
+  },
+  {
+    "skill": "pick",
+    "pair": [
+      "F10",
+      "G10"
+    ],
+    "source": "F10",
+    "destination": "H2",
+    "seed": 62000018,
+    "scene_seed": 62000018
+  },
+  {
+    "skill": "pick",
+    "pair": [
+      "F10",
+      "G10"
+    ],
+    "source": "G10",
+    "destination": "H2",
+    "seed": 62000019,
+    "scene_seed": 62000018
+  }
+]

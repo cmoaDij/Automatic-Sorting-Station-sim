@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "entry": {
+    "id": "station_loaded_box_contact_and_rgbd",
+    "problem": "Transfer a fully loaded box from its source support and independently prove both hands unload at the goal.",
+    "context": {
+      "station": "automatic_sorting_station",
+      "backend": "Isaac Sim 5.1 and PhysX CPU",
+      "development_only": true
+    },
+    "procedure": [
+      "Measure the signed force contributions of both hands before confirming that a box is unloaded. Opposing residual forces can sum to zero.",
+      "Use the earliest contributing encoder and force timestamps and two settled D435 estimates in pre-release verification.",
+      "Measure hand traction and the source support reaction over contiguous windows. A momentary full-weight hand sample does not establish source departure.",
+      "Record lateral and vertical pad displacement before the carry begins, and compare independent D435 estimates at the calibrated box center and grasp sites.",
+      "Run numerical refinement without modifying physical material, geometry, actuator settings or decision thresholds. Record which iteration counts changed.",
+      "Replay stored raw images before replacing a camera gate. Reprojection across both cameras and diagnostic native accuracy are separate measures."
+    ],
+    "applicability": "The calibrated opposed Piper-X grippers and D435 views of this 100-vial replacement fixture.",
+    "limitations": [
+      "Independent native box attempts start from their designated source fixtures.",
+      "The joint-reprojection replay covers eight paired observations and seven native reference poses.",
+      "Live model and physical robot evidence remain pending separate authorization and a commissioned workstation."
+    ],
+    "negative_results": [
+      "Faster hand transfer reached full weight for one window while the table kept supporting the box.",
+      "The first pressure-reserve attempt stopped on inconsistent camera orientation before exercising added squeeze.",
+      "The repeated pressure-reserve case ended in lift_box.",
+      "An increase in solver iterations did not establish sustained positive traction in the measured condition.",
+      "Height compensation activated only during carry reacted too late for the measured trial displacement.",
+      "The second yellow pad-following case ended in lift_box.",
+      "The green finger-height change evened traction at each hand without raising total support to the payload weight."
+    ],
+    "transfer_rationale": "Measure both individual loads and supported body pose. This distinguishes a true release condition from load cancellation, and a transient burst from stable support transfer.",
+    "evidence": [
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/departure_force_study/README.md",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/validation_summary_06.json",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/departure_force_study/native_departure_measurements.json",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/departure_force_study/stereo_box_replay.json",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/departure_force_study/yellow_contact_following_01/carried_contact.jsonl",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/departure_force_study/yellow_airborne_contact_02/carried_contact.jsonl",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/departure_force_study/green_finer_solver_01/report.json",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/departure_force_study/green_pressure_reserve_02/resolved_contacts.jsonl",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/departure_force_study/green_faster_transfer_01/resolved_contacts.jsonl",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/departure_force_study/green_finger_balance_01/report.json",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/departure_force_study/native_force_transfer.png",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/validation_summary_05.json"
+    ],
+    "validation_runs": []
+  },
+  "files": {
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/departure_force_study/README.md": "3713b7022d01efefbe8341d7fca58edb7003f59f7c093965c3c5590e46cc2e1b",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/validation_summary_06.json": "74aa416a242c4c3c7fe7c55167f8c3c78d13415c5f578c0daab86502dfc22069",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/departure_force_study/native_departure_measurements.json": "2233607544f13aa82e531e88aceb97ee16f3c5f26f87c9b936341b688c2d1cbc",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/departure_force_study/stereo_box_replay.json": "26e4e4cba8189be58001f3cae37fc386e63de4137ce6dc3d678a1fed46749da8",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/departure_force_study/yellow_contact_following_01/carried_contact.jsonl": "bcc1ac026db83570c2a0c568219573ec007acd5ac9f0f9cfde2d3499612313ee",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/departure_force_study/yellow_airborne_contact_02/carried_contact.jsonl": "a313215384cea28d6d0b5e52878612c6715ddb866af6adecba9b541bebe6b894",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/departure_force_study/green_finer_solver_01/report.json": "79cfd8ef4e3f474db13e8b31bfef2e5a277c885e749d9975b8712f80bc6bba7c",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/departure_force_study/green_pressure_reserve_02/resolved_contacts.jsonl": "6bd5ded487992e4b5e3b523d1c7d8135f19a9c3325ab93ed44889b5d0f5d01ea",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/departure_force_study/green_faster_transfer_01/resolved_contacts.jsonl": "9d48ade1df5f651f4e9b0199b8632057f26b46d946f9b9e251be724ca0b6a41c",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/departure_force_study/green_finger_balance_01/report.json": "e0078b6846b2193e3ba6b8ac2efc3e534f1a56c4153464ae04ddfa38722959fb",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/departure_force_study/native_force_transfer.png": "bfe182d9d0036eb816edce6700ee7ef6c586808d9c0ec84639e6647e98babc51",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/validation_summary_05.json": "ebe205a37fd470df98775d4ec0c41634784c6293d04b344419acf101a5635f69"
+  },
+  "validations": [],
+  "status": "candidate",
+  "scope": "procedural_only; source geometry, dimensions and fits are not reusable evidence"
+}

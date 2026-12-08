@@ -1,0 +1,194 @@
+{
+  "parent_policy_sha256": "6a9970e0ae51909f792aa39e3c88169d586164c1e866e0512bcd038a0b16cb93",
+  "offline_manifest_sha256": "b7eb23b0869f24dde66c9bbb75c8a0909648ecdf4c63954a5a5da5a71c6e39a1",
+  "online_replay": [
+    {
+      "run": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/green_box_cql_online_01/online/round_00/worker_00_retry_01",
+      "sha256": "6fe7f116ba65fb8587713c04430cf5771f9cbb843f7edf20652698bfb5a62129",
+      "executed_actions_sha256": "e357bb69a610f9c31736d63695a7e1f37aefa0d787446fd426dd4a0e10cd1103",
+      "outcome_sha256": "8b234c9c6c0c93affce8d7b5918c561395d2bf85fcbfc3815fc31522ae9534bc",
+      "samples": 12,
+      "outcome": "paused",
+      "transitions": 7,
+      "terminal_transitions": 1,
+      "possible_interventions": 3,
+      "actions": {
+        "0": 6,
+        "3": 1
+      },
+      "visual_pose_source": "surface geometry"
+    },
+    {
+      "run": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/green_box_cql_online_01/online/round_00/worker_01_retry_01",
+      "sha256": "35ad99a3dcf6f0f87501ef1d0d993e94a992f832a46ec6c16ba7c4cdc58e3581",
+      "executed_actions_sha256": "85d232bfbd9ae100887911572c444147a2afe26111a19db209cc5c104d0ad74b",
+      "outcome_sha256": "74e6c92272e6221d82384daa278578196883468f74da42fe3ad395aa12da24b4",
+      "samples": 14,
+      "outcome": "paused",
+      "transitions": 7,
+      "terminal_transitions": 1,
+      "possible_interventions": 3,
+      "actions": {
+        "0": 7
+      },
+      "visual_pose_source": "surface geometry"
+    },
+    {
+      "run": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/green_box_cql_online_01/online/round_00/worker_02_retry_01",
+      "sha256": "4a34af50fb5920cceef0e8865faa71519b9e03a078636725ca6186958e1ee18c",
+      "executed_actions_sha256": "200ef1f9d5810b5e7b0cd65508ce3cea68c100c1a6a13c7f9e445363d7f0f5cd",
+      "outcome_sha256": "554761558f3122ee644a11d8906ef1828b5f3fa7eea375e82e980bc138c21ff4",
+      "samples": 12,
+      "outcome": "paused",
+      "transitions": 7,
+      "terminal_transitions": 1,
+      "possible_interventions": 3,
+      "actions": {
+        "0": 5,
+        "1": 1,
+        "4": 1
+      },
+      "visual_pose_source": "surface geometry"
+    },
+    {
+      "run": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/green_box_cql_online_01/online/round_01/worker_00",
+      "sha256": "fef51d05ecdeed4a08d3872741815febab0fe1d935860e2fe4987ae56f7c0523",
+      "executed_actions_sha256": "a21dc5424474e9db37622c2486471c9f5d5c35043a710643dc07f489a0e00ff6",
+      "outcome_sha256": "81570ed5d3994548d75b8588e38fabdb396067b35d650d43d70fd8a5a51646b9",
+      "samples": 15,
+      "outcome": "paused",
+      "transitions": 8,
+      "terminal_transitions": 1,
+      "possible_interventions": 4,
+      "actions": {
+        "0": 5,
+        "1": 1,
+        "2": 1,
+        "4": 1
+      },
+      "visual_pose_source": "surface geometry"
+    },
+    {
+      "run": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/green_box_cql_online_01/online/round_01/worker_01",
+      "sha256": "c95887a8a923e8995f5fbcc3097474a255006eff626412223e1524ae70de3ccf",
+      "executed_actions_sha256": "77006f39dcaff0352421e61cb44f82b1fb1708242281ad553c991ce7abab592a",
+      "outcome_sha256": "d052601f0f73f156aa502627cf90ffc8ee604beb7a3e911f4610d05c20ba8149",
+      "samples": 12,
+      "outcome": "paused",
+      "transitions": 7,
+      "terminal_transitions": 1,
+      "possible_interventions": 3,
+      "actions": {
+        "0": 7
+      },
+      "visual_pose_source": "surface geometry"
+    },
+    {
+      "run": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/green_box_cql_online_01/online/round_01/worker_02",
+      "sha256": "28ae3d104d333798b11ad28ac08efae3d136963d4b4f1a081087776a5722138c",
+      "executed_actions_sha256": "25b542bad24e9cedb37e5594ca18b521f798c5ba8cf7ed1b3a8123218fd6cca6",
+      "outcome_sha256": "7d8b2e652ce62026dc7f2b48f7712a9ba16c1a01de7a978f87fb4b30883c2952",
+      "samples": 15,
+      "outcome": "paused",
+      "transitions": 8,
+      "terminal_transitions": 1,
+      "possible_interventions": 4,
+      "actions": {
+        "0": 4,
+        "1": 2,
+        "3": 1,
+        "4": 1
+      },
+      "visual_pose_source": "surface geometry"
+    }
+  ],
+  "collection": [
+    {
+      "run": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/green_box_cql_online_01/online/round_01/worker_00",
+      "scene": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/markerless_box_01/staged_calibrated/automatic_sorting_station.usda",
+      "mode": "epsilon_greedy",
+      "gpu": 2,
+      "returncode": 1,
+      "log": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/green_box_cql_online_01/online/round_01/worker_00.log",
+      "outcome": {
+        "schema": 2,
+        "box": "GreenBox",
+        "status": "paused",
+        "phase": "lift_box",
+        "simulation_s": 28.5,
+        "reason": "The carried box slipped 2.39 mm / 0.11\u00b0 in the opposed grippers.",
+        "samples": 15,
+        "executed_actions": 8,
+        "visual_pose_source": "surface geometry",
+        "dqn": {
+          "policy_sha256": "6a9970e0ae51909f792aa39e3c88169d586164c1e866e0512bcd038a0b16cb93",
+          "sampling_seed": 5103,
+          "epsilon": 0.3
+        }
+      }
+    },
+    {
+      "run": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/green_box_cql_online_01/online/round_01/worker_01",
+      "scene": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/green_box_observable_01/staged_station/automatic_sorting_station.usda",
+      "mode": "epsilon_greedy",
+      "gpu": 3,
+      "returncode": 1,
+      "log": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/green_box_cql_online_01/online/round_01/worker_01.log",
+      "outcome": {
+        "schema": 2,
+        "box": "GreenBox",
+        "status": "paused",
+        "phase": "lift_box",
+        "simulation_s": 30.541666666666668,
+        "reason": "The carried box slipped 2.45 mm / 0.21\u00b0 in the opposed grippers.",
+        "samples": 12,
+        "executed_actions": 7,
+        "visual_pose_source": "surface geometry",
+        "dqn": {
+          "policy_sha256": "6a9970e0ae51909f792aa39e3c88169d586164c1e866e0512bcd038a0b16cb93",
+          "sampling_seed": 5104,
+          "epsilon": 0.3
+        }
+      }
+    },
+    {
+      "run": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/green_box_cql_online_01/online/round_01/worker_02",
+      "scene": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/markerless_box_01/staged_calibrated/automatic_sorting_station.usda",
+      "mode": "epsilon_greedy",
+      "gpu": 4,
+      "returncode": 1,
+      "log": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/green_box_cql_online_01/online/round_01/worker_02.log",
+      "outcome": {
+        "schema": 2,
+        "box": "GreenBox",
+        "status": "paused",
+        "phase": "lift_box",
+        "simulation_s": 28.5,
+        "reason": "The carried box slipped 2.32 mm / 0.12\u00b0 in the opposed grippers.",
+        "samples": 15,
+        "executed_actions": 8,
+        "visual_pose_source": "surface geometry",
+        "dqn": {
+          "policy_sha256": "6a9970e0ae51909f792aa39e3c88169d586164c1e866e0512bcd038a0b16cb93",
+          "sampling_seed": 5105,
+          "epsilon": 0.3
+        }
+      }
+    }
+  ],
+  "offline_transitions": 113,
+  "online_transitions": 44,
+  "fresh_transitions": 23,
+  "updates_before": 128,
+  "algorithm": "Double DQN",
+  "cql_weight": 0.0,
+  "updates_after": 256,
+  "mean_td_loss": 0.04146796464920044,
+  "offline_draws": 4096,
+  "online_draws": 4096,
+  "policy_sha256": "67bc1792f05776fe1c8ab23466f99ac2e78609a67bb729bab21bc83b2263ac2f",
+  "learner_sha256": "fd33463ca90c7d275a1fa169ab6f213542dad0e5b40894376215347912b271e3",
+  "training_device": "cuda:1",
+  "training_device_name": "NVIDIA RTX 5880 Ada Generation",
+  "peak_cuda_memory_bytes": 18251776
+}

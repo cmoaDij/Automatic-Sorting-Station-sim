@@ -1,0 +1,33 @@
+{
+  "model": "RealSense D435",
+  "source_commit": "960306819f45006ca3f903aa046bed32c509679a",
+  "source_mesh": "https://github.com/realsenseai/realsense-ros/blob/960306819f45006ca3f903aa046bed32c509679a/realsense2_description/meshes/d435.dae",
+  "source_optical_frames": "https://github.com/realsenseai/realsense-ros/blob/960306819f45006ca3f903aa046bed32c509679a/realsense2_description/urdf/_d435.urdf.xacro",
+  "source_license": "https://github.com/realsenseai/realsense-ros/blob/960306819f45006ca3f903aa046bed32c509679a/LICENSE",
+  "sha256": {
+    "d435.dae": "42f3b66f47a1f8f425a2e4dc07c1d9c283183167d8441f520a15623d98f9bf78",
+    "_d435.urdf.xacro": "ae3f57e8d38b3a6d5cc9de059e4afe545e4b895717d638b75d2ad0642cfb7f1b",
+    "LICENSE": "7092398b52290edddcb41c6e2297f4c6343eb315ea6c83edfdbeea2a73adfbdb",
+    "d435.usdc": "04791235e1fffde17c1f98089eda523c3ec73ef9c013a37ae6ae3fde9a998041"
+  },
+  "size_m": [
+    0.08991430699825287,
+    0.025054700672626495,
+    0.02499999850988388
+  ],
+  "asset_axes": "+X right, +Y forward, +Z up, origin at housing centre",
+  "optical_centers_m": {
+    "OpticalView": [
+      -0.032457049265503884,
+      0.013327350336313248,
+      -0.0
+    ],
+    "DepthView": [
+      -0.017457049265503885,
+      0.013327350336313248,
+      -0.0
+    ]
+  },
+  "cad_mesh_count": 18,
+  "converter": "Blender 4.5.15 LTS"
+}

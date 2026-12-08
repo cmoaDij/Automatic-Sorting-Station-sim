@@ -1,0 +1,143 @@
+{
+  "skill": "place",
+  "mode": "ppo",
+  "device": "cuda:3",
+  "previous_sha256": "605f2e8b96f7d4490df99eca9b0a7f6d0c58cf1c1add7167b8752fdf97496cb3",
+  "checkpoint_sha256": "f49c6ffb3484213a0d68a254736a1e81c4f52dd290eba687442d6b7a84bdfe39",
+  "seed": 92,
+  "updates": 5,
+  "trials": [
+    {
+      "trial": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/runs/vial-reinflow/atomic_servo_v2/final/online_ppo02_place/place_53001",
+      "seed": 53001,
+      "steps": 5,
+      "training_rows": 5,
+      "success": true
+    },
+    {
+      "trial": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/runs/vial-reinflow/atomic_servo_v2/final/online_ppo02_place/place_53003",
+      "seed": 53003,
+      "steps": 5,
+      "training_rows": 5,
+      "success": true
+    },
+    {
+      "trial": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/runs/vial-reinflow/atomic_servo_v2/final/online_ppo02_place/place_53005",
+      "seed": 53005,
+      "steps": 5,
+      "training_rows": 5,
+      "success": true
+    },
+    {
+      "trial": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/runs/vial-reinflow/atomic_servo_v2/final/online_ppo02_place/place_53007",
+      "seed": 53007,
+      "steps": 5,
+      "training_rows": 5,
+      "success": true
+    },
+    {
+      "trial": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/runs/vial-reinflow/atomic_servo_v2/final/online_ppo02_place/place_53009",
+      "seed": 53009,
+      "steps": 5,
+      "training_rows": 5,
+      "success": true
+    },
+    {
+      "trial": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/runs/vial-reinflow/atomic_servo_v2/final/online_ppo02_place/place_53011",
+      "seed": 53011,
+      "steps": 5,
+      "training_rows": 5,
+      "success": true
+    },
+    {
+      "trial": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/runs/vial-reinflow/atomic_servo_v2/final/online_ppo02_place/place_53013",
+      "seed": 53013,
+      "steps": 5,
+      "training_rows": 5,
+      "success": true
+    },
+    {
+      "trial": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/runs/vial-reinflow/atomic_servo_v2/final/online_ppo02_place/place_53015",
+      "seed": 53015,
+      "steps": 5,
+      "training_rows": 5,
+      "success": true
+    },
+    {
+      "trial": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/runs/vial-reinflow/atomic_servo_v2/final/online_ppo02_place/place_53017",
+      "seed": 53017,
+      "steps": 5,
+      "training_rows": 5,
+      "success": true
+    },
+    {
+      "trial": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/runs/vial-reinflow/atomic_servo_v2/final/online_ppo02_place/place_53019",
+      "seed": 53019,
+      "steps": 5,
+      "training_rows": 5,
+      "success": true
+    },
+    {
+      "trial": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/runs/vial-reinflow/atomic_servo_v2/final/online_ppo02_place/place_53021",
+      "seed": 53021,
+      "steps": 5,
+      "training_rows": 5,
+      "success": true
+    },
+    {
+      "trial": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/runs/vial-reinflow/atomic_servo_v2/final/online_ppo02_place/place_53023",
+      "seed": 53023,
+      "steps": 5,
+      "training_rows": 5,
+      "success": true
+    }
+  ],
+  "training_rows": 60,
+  "transitions": 60,
+  "action_frame": "flange",
+  "history": [
+    {
+      "initial_max_absolute_joint_logp_discrepancy": 7.62939453125e-06
+    },
+    {
+      "update": 1,
+      "policy_loss": -5.563100557992584e-08,
+      "value_loss": 0.00659973407164216,
+      "grad_norm": 13.160594940185547,
+      "mean_ratio": 1.0,
+      "clip_fraction": 0.0
+    },
+    {
+      "update": 2,
+      "policy_loss": -0.01724809966981411,
+      "value_loss": 0.003635343397036195,
+      "grad_norm": 3.4833195209503174,
+      "mean_ratio": 0.9682278037071228,
+      "clip_fraction": 0.5666667222976685
+    },
+    {
+      "update": 3,
+      "policy_loss": -0.020700698718428612,
+      "value_loss": 0.0017783157527446747,
+      "grad_norm": 2.617077589035034,
+      "mean_ratio": 0.945212721824646,
+      "clip_fraction": 0.6833333969116211
+    },
+    {
+      "update": 4,
+      "policy_loss": -0.02204185351729393,
+      "value_loss": 0.0017499747918918729,
+      "grad_norm": 3.141062021255493,
+      "mean_ratio": 0.9341945052146912,
+      "clip_fraction": 0.6500000357627869
+    },
+    {
+      "update": 5,
+      "policy_loss": -0.0232704970985651,
+      "value_loss": 0.0028132752049714327,
+      "grad_norm": 4.131063938140869,
+      "mean_ratio": 0.9291719198226929,
+      "clip_fraction": 0.6833333969116211
+    }
+  ]
+}

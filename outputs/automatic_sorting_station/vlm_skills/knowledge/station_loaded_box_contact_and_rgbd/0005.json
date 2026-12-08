@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "entry": {
+    "id": "station_loaded_box_contact_and_rgbd",
+    "problem": "Qualify local guarded vial seating, opposed support departure and synchronized loaded transfer.",
+    "context": {
+      "station": "automatic_sorting_station",
+      "backend": "Isaac Sim 5.1 with PhysX CPU",
+      "development_only": true,
+      "full_green_native_load_kg": 0.5224083010107279
+    },
+    "procedure": [
+      "Stop descent from the live motion callback. Require sample continuity through the motion endpoint before opening the jaws.",
+      "Measure exposure age and encoder synchronization separately using the station monotonic clock on hardware.",
+      "Use the observed neighboring dividers in each RGB-D frame to establish the seat reference. Use the unobstructed color signal to corroborate depth and the cap.",
+      "Inspect the opposed carried geometry before adjusting load transfer. Model the calibrated grippers and both arms along with the closed box and its distinct vial shapes.",
+      "Track normal force, signed vertical traction, encoder pad motion and D435 rise before allowing the trial lift and carry.",
+      "Check the freshness of both the gripping and support evidence after settling and before releasing the box."
+    ],
+    "applicability": "The calibrated dual Piper-X station with D435 wrist views and opposed grip on the loaded box sides.",
+    "limitations": [
+      "Station transport exercised local synthetic Responses decisions with the real SDK. Live model authorization and the physical station are pending.",
+      "Independent green lid opening starts with the full replacement box already seated in the dock.",
+      "The latest integrated terminal phase is paused. The geometry screen assumes no slip and ends at the approach hover."
+    ],
+    "negative_results": [
+      "The first guarded integration's stable vial was rejected by the single global fiducial's lateral estimate. Local divider corroboration resolved the replay while preserving genuinely decentered failures.",
+      "The slower yellow carry onset still exceeded the relative rotation gate after the accepted trial.",
+      "Damping the supported green squeeze reduced pressure oscillation without producing the full initial traction target.",
+      "The supported yellow acquisition did not hold upward traction. Small mirrored green wrist-pitch offsets left downward force at every measured sample.",
+      "Latest balanced green experiment ended paused at lift_box."
+    ],
+    "transfer_rationale": "Referencing a vial and its dividers within each capture limits the effect of global marker error. Independent mechanical force and pad evidence distinguishes a feasible route from a grasp that can physically follow it.",
+    "evidence": [
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/static_traction_study/README.md",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/validation_summary_05.json",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/static_traction_study/vial_seating_replay.json",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/static_traction_study/loaded_route_geometry.json",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/static_traction_study/depth_plane_replay.json",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/static_traction_study/integrated_local_dividers_01/report.json",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/static_traction_study/integrated_local_dividers_01/skills.jsonl",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/static_traction_study/integrated_hardened_01/report.json",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/static_traction_study/green_upward_grip_01/supported_traction.jsonl",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/static_traction_study/green_upward_damped_01/supported_traction.jsonl",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/static_traction_study/yellow_supported_departure_01/report.json",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/static_traction_study/green_pitch_response_01/pitch_force_trace.jsonl",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/static_traction_study/green_supported_balance_01/support_and_departure.jsonl",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/green_opening_controller_01/report.json",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/responses_transport_replay_04.json"
+    ],
+    "validation_runs": []
+  },
+  "files": {
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/static_traction_study/README.md": "39de0802615c7d26621745382839254917b9126707d0e38c896cdb3ea489ae44",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/validation_summary_05.json": "ebe205a37fd470df98775d4ec0c41634784c6293d04b344419acf101a5635f69",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/static_traction_study/vial_seating_replay.json": "fb98616d581994f3c61fdcbc7ce6e9a24c9de3dea6e34b6f68a6addac6161e84",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/static_traction_study/loaded_route_geometry.json": "2118fd4e726cb1f9ef7f4d6702f32a20c681104768728723a636e985bfdaf231",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/static_traction_study/depth_plane_replay.json": "9e54098c2f743a0400119c5ec786718987e9de7ab28e2104f8a08369839d6ba9",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/static_traction_study/integrated_local_dividers_01/report.json": "3ae027a998c00bd3617ffeb1a8b18ae7b0017257b58c0390acc37d6bc6a877d5",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/static_traction_study/integrated_local_dividers_01/skills.jsonl": "a35034b749b0a7697c201ac41272a740547c23cf14d2125d1d9b10ccc3a9a8ee",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/static_traction_study/integrated_hardened_01/report.json": "d90b178074d13f4da37ab8dfb9392046c0a52235b2e6dd2c73bac2b5a61e06e6",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/static_traction_study/green_upward_grip_01/supported_traction.jsonl": "8ecbc4740122f30224a8784ae46d5821c0da2c2dbe140d41c40ba64a61f0ec0c",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/static_traction_study/green_upward_damped_01/supported_traction.jsonl": "784ed861f59b2be0774cc71115ffd309f9d0df9fb5d72f4d504099dd92ba04d7",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/static_traction_study/yellow_supported_departure_01/report.json": "eebee4e8de0f2b16f242e1f0e064ddab9059003c5dc888fd6a8ff58e3ec569a6",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/static_traction_study/green_pitch_response_01/pitch_force_trace.jsonl": "aad52b78ac7b7086794b03ebec86e005152e7d6e1682ac6eb7ff1b550e47e361",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/static_traction_study/green_supported_balance_01/support_and_departure.jsonl": "95c0d11b411df1545d01966cafc93f0c490475cf07ee2e6fd0e740de0a635d06",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/green_opening_controller_01/report.json": "a5d5a9fd8eee001f9d0e6d22ac4b496d3d1583dc29d1d513c4d8600ab45eb1fb",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/responses_transport_replay_04.json": "3bca85c8c48a52decc9103f225e0b450cd07770e2f4c1ee390d1ae0f6ce5127c"
+  },
+  "validations": [],
+  "status": "candidate",
+  "scope": "procedural_only; source geometry, dimensions and fits are not reusable evidence"
+}

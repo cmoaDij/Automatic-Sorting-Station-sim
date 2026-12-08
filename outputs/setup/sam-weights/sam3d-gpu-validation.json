@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "backend": "CUDA",
+  "exercise": "repository SAM 3D Objects worker",
+  "image": "real2sim/third_party/sam-3d-objects/notebook/images/137444513_Livingroom-graphic81/image.png",
+  "reference_mask": "real2sim/third_party/sam-3d-objects/notebook/images/137444513_Livingroom-graphic81/0.png",
+  "pointmap": "synthetic per-pixel 3D points generated from a pinhole-camera model",
+  "mesh_vertices": 5638,
+  "mesh_triangles": 9442,
+  "mesh_has_texture": true,
+  "gaussians": 613120,
+  "glb": "outputs/setup/sam-weights/sam3d-gpu-sample/raw.glb",
+  "ply": "outputs/setup/sam-weights/sam3d-gpu-sample/splat.ply",
+  "log": "outputs/setup/sam-weights/sam3d-gpu-validation-cached.log"
+}

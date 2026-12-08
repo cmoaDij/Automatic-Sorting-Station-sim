@@ -1,0 +1,112 @@
+{
+  "scene": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/real2sim/sessions/automatic_sorting_station/prototype/automatic_sorting_station.usdz",
+  "source_sha256": "e97d36f4125b3b0c8631714be6f07b4aaa9fafaa01c722822a3b40294cd090a8",
+  "isaac_sim": "5.1.0",
+  "backend": "PhysX CPU",
+  "ok": true,
+  "racks": {
+    "Rack_A": {
+      "rows": 10,
+      "columns": 10,
+      "open_wells": 100,
+      "solid_separators": 180,
+      "guide_top_z_m": 0.8170000001899899,
+      "base_z_m": 0.766
+    },
+    "Rack_B": {
+      "rows": 10,
+      "columns": 10,
+      "open_wells": 100,
+      "solid_separators": 180,
+      "guide_top_z_m": 0.8170000001899899,
+      "base_z_m": 0.766
+    }
+  },
+  "release_test": {
+    "steps": 480,
+    "dt_s": 0.004166666666666667,
+    "tubes": [
+      {
+        "tube": "/World/Tubes/Tube_01",
+        "slot": "/World/Workstation/Rack_A/Slots/R02_C03",
+        "release_xyz_m": [
+          -0.20800000000000002,
+          0.095,
+          0.8390000001899899
+        ],
+        "settled_xyz_m": [
+          -0.20716175436973572,
+          0.09609109908342361,
+          0.7660000324249268
+        ],
+        "xy_error_m": 0.001375918946197429,
+        "base_height_error_m": 3.2424926743601645e-08,
+        "tilt_degrees": 2.7793216705322266,
+        "linear_speed_m_s": 3.9568803913425654e-05,
+        "passed": true
+      },
+      {
+        "tube": "/World/Tubes/Tube_02",
+        "slot": "/World/Workstation/Rack_A/Slots/R03_C06",
+        "release_xyz_m": [
+          -0.148,
+          0.07500000000000001,
+          0.8390000001899899
+        ],
+        "settled_xyz_m": [
+          -0.14719270169734955,
+          0.07619185000658035,
+          0.7660000324249268
+        ],
+        "xy_error_m": 0.0014395266540248044,
+        "base_height_error_m": 3.2424926743601645e-08,
+        "tilt_degrees": 2.8519721031188965,
+        "linear_speed_m_s": 4.344049375504255e-05,
+        "passed": true
+      },
+      {
+        "tube": "/World/Tubes/Tube_03",
+        "slot": "/World/Workstation/Rack_A/Slots/R07_C04",
+        "release_xyz_m": [
+          -0.188,
+          -0.0049999999999999975,
+          0.8390000001899899
+        ],
+        "settled_xyz_m": [
+          -0.18711458146572113,
+          -0.00395449623465538,
+          0.7660000324249268
+        ],
+        "xy_error_m": 0.0013700525917621977,
+        "base_height_error_m": 3.2424926743601645e-08,
+        "tilt_degrees": 2.759885549545288,
+        "linear_speed_m_s": 4.718252966995351e-05,
+        "passed": true
+      },
+      {
+        "tube": "/World/Tubes/Tube_04",
+        "slot": "/World/Workstation/Rack_B/Slots/R06_C07",
+        "release_xyz_m": [
+          0.188,
+          0.015000000000000001,
+          0.8390000001899899
+        ],
+        "settled_xyz_m": [
+          0.18887633085250854,
+          0.016032624989748,
+          0.765999972820282
+        ],
+        "xy_error_m": 0.001354352292614595,
+        "base_height_error_m": -2.717971803178898e-08,
+        "tilt_degrees": 2.7412400245666504,
+        "linear_speed_m_s": 6.126375228632241e-05,
+        "passed": true
+      }
+    ]
+  },
+  "preview_images": [
+    "overview.png",
+    "rack_detail.png",
+    "overhead.png"
+  ]
+}

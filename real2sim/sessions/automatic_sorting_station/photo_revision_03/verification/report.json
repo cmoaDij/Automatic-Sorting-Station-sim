@@ -1,0 +1,163 @@
+{
+  "scene": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/real2sim/sessions/automatic_sorting_station/photo_revision_03/automatic_sorting_station.usdz",
+  "source_sha256": "08107deb271b33df60a770688fd853328c650df67a764e8e99bc68960bd1e454",
+  "isaac_sim": "5.1.0",
+  "backend": "PhysX CPU",
+  "ok": true,
+  "layout": {
+    "rack_y_m": [
+      -0.0485,
+      -0.0485
+    ],
+    "marker_y_m": [
+      0.0,
+      0.0
+    ],
+    "angle_to_worktop_axes_deg": {
+      "Rack_A": 0.0,
+      "Rack_B": 0.0,
+      "Markers/Marker_03": 0.0,
+      "Markers/Marker_04": 0.0,
+      "BarcodeScanner": 0.0,
+      "RobotMount/Plate": 0.0
+    },
+    "removed_groups": [
+      "DeskBoom",
+      "RearSupplies"
+    ],
+    "unique_qr_labels": 116,
+    "d435": {
+      "cad_mesh_count": 18,
+      "housing_size_m": [
+        0.08991430994543066,
+        0.025054727947203925,
+        0.02500000184611885
+      ]
+    }
+  },
+  "racks": {
+    "Rack_A": {
+      "rows": 10,
+      "columns": 10,
+      "open_wells": 100,
+      "dividers_checked": 180
+    },
+    "Rack_B": {
+      "rows": 10,
+      "columns": 10,
+      "open_wells": 100,
+      "dividers_checked": 180
+    }
+  },
+  "vials": {
+    "loaded_by_rack": {
+      "Rack_A": 62,
+      "Rack_B": 54
+    },
+    "settle_steps": 480,
+    "settle_dt_s": 0.004166666666666667,
+    "released_vials": [
+      {
+        "slot": "/World/Workstation/Rack_A/Slots/R01_C01",
+        "xy_error_m": 2.6984646325728777e-07,
+        "height_error_m": 6.832122801947449e-07
+      },
+      {
+        "slot": "/World/Workstation/Rack_A/Slots/R10_C10",
+        "xy_error_m": 3.085771317308818e-07,
+        "height_error_m": 7.428169249701355e-07
+      },
+      {
+        "slot": "/World/Workstation/Rack_B/Slots/R01_C01",
+        "xy_error_m": 2.589011912594492e-07,
+        "height_error_m": 6.832122801947449e-07
+      },
+      {
+        "slot": "/World/Workstation/Rack_B/Slots/R10_C06",
+        "xy_error_m": 6.129434434874742e-07,
+        "height_error_m": 9.216308592963074e-07
+      }
+    ],
+    "max_xy_error_m": 8.221572674658321e-07,
+    "max_height_error_m": 1.1004447936224793e-06,
+    "max_tilt_deg": 0.0,
+    "max_speed_m_s": 0.0036102167796343565,
+    "passed": true
+  },
+  "arm": {
+    "model": "AgileX Piper-X",
+    "arm_joints": [
+      "joint1",
+      "joint2",
+      "joint3",
+      "joint4",
+      "joint5",
+      "joint6"
+    ],
+    "all_dofs": [
+      "joint1",
+      "joint2",
+      "joint3",
+      "joint4",
+      "joint5",
+      "joint6",
+      "gripper",
+      "gripper_joint1",
+      "gripper_joint2"
+    ],
+    "fixed_base_drift_m": 0.0,
+    "initial_home_error_deg": 2.7906458267308505e-06,
+    "probe_targets_deg": [
+      4.204500004649162,
+      3.0000000000000004,
+      -8.208799839019775,
+      49.472801208496094,
+      -5.210299968719482,
+      94.1240005493164
+    ],
+    "probe_measured_deg": [
+      4.204419136047363,
+      2.9999308586120605,
+      -8.208650588989258,
+      49.47226333618164,
+      -5.210232257843018,
+      94.12269592285156
+    ],
+    "probe_max_error_deg": 0.001302692007717378,
+    "return_max_error_deg": 0.001294945296475692,
+    "passed": true
+  },
+  "gripper": {
+    "open_target_m": [
+      0.028000134766101838,
+      0.014000067383050919,
+      -0.014000067383050919
+    ],
+    "open_measured_m": [
+      0.028000468388199806,
+      0.014062166213989258,
+      -0.013992240652441978
+    ],
+    "return_max_error_m": 6.738025695085526e-05,
+    "passed": true
+  },
+  "preview_images": [
+    "overview.png",
+    "overhead.png",
+    "rackdetail.png",
+    "view_01.png",
+    "view_02.png",
+    "view_03.png",
+    "view_04.png"
+  ],
+  "d435_capture": {
+    "rgb_image": "d435_rgb.png",
+    "depth_image": "d435_depth.png",
+    "depth_channel": "distance_to_image_plane",
+    "valid_depth_fraction": 1.0,
+    "depth_range_m": [
+      0.2800014019012451,
+      1.2593995332717896
+    ]
+  }
+}

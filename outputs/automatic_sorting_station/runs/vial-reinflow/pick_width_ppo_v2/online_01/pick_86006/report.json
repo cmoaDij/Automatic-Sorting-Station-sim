@@ -1,0 +1,462 @@
+{
+  "backend": "Isaac Sim 5.1 CPU PhysX and RTX",
+  "mode": "sample",
+  "seed": 86006,
+  "skill": "pick",
+  "source": "K8",
+  "destination": "H2",
+  "scene": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/bench_v2_development/white_table_vial_station/automatic_sorting_station.usda",
+  "scene_sha256": "d483aebb1847d955bce1e780973e70dc137b469519bb436fbb0d92d388977df6",
+  "gpu": 6,
+  "place_start": "staged",
+  "atomic_servo": true,
+  "completed": true,
+  "ok": true,
+  "code_sha256": {
+    "atomic_cases.py": "aaf04061ba874cd4e5b6afe3d77bca170c95032dd422dd4c63b1ad6c5d3a5569",
+    "__init__.py": "c1f6789f66a4bd177d4e0de806e283c0e71d0e5a0c73d38b5e20d9befc30e2df",
+    "appearance.py": "6f4715d6e0895390cf2b04413b0ca761c692a83a85be612ed473223b87353105",
+    "insertion_comparison.py": "46283310541f8815fe1b161bc6a6d73f8731a25a148dceb2e3e6821c1a19faf8",
+    "insertion_replay.py": "990148a833e64b7f3e53e21435cd5067cc0f8d669f15994ff4a897e7ab0cbf56",
+    "train_reinflow.py": "30d729e80c968ac91dd1555dedab2c8a9567f093236b2238dfcda7940f42eeae",
+    "goal_image.py": "8e1a7c064787179bbd22121cdad9f85d7e34fd47a7660f51ea128f00a99299e0",
+    "native_skill.py": "9bef9c6f4a8adcfe8b9c01472d3e257a27c853989cab91ac8a23fa38026eeceb",
+    "atomic_servo.py": "8b3b66d601c6a1228c403a44aa5c29cb3f55a4e43fe536703b1d687bc042a25c",
+    "reinflow.py": "729f3e73ff528545f53ef43766b957b8e53fc1008bd8d99d2b55a2defdd4ce9a",
+    "insertion_pairs.py": "f01505b87fabe95c94b4d48a564da3b1ab9992fd007b619ac7b0ec324b707e27",
+    "campaign.py": "146f97a4ba787e570bdccbbb03c1601ad7e84d851dc0d745a1fb860f055dd71e",
+    "native_run.py": "cf6cc103f7c8389a00befeab6398d0ad92a153df3f4d09c4c6b58c352c3b8b12",
+    "summarize.py": "de04dc708dff01cc11ab9060daad22c64fc3d8bc407489c7627852bbd8d4a5b2",
+    "test_reinflow.py": "07b7f348ddc40f78c05c35ccfa441098d903c84468ea714ada0500cb9a767b2a",
+    "grasp_clearance.py": "5dc4950c76816cbe6271c480e0f4bfb84eb5a4c566c2ba8c4aca993cdd194c27",
+    "real_visual.py": "2501ce80d62751aaca8a8ac38a716ba57504d8b0a1c17760db85dcc1df200f97",
+    "v4_sequence.py": "3c051c0ac6912b9cba8102ff898e5e5e9970a5491f1e88f22c74905ed5f997b8",
+    "place_vial.py": "4f6ede5da098307f5eb3ca839800c074d16d5a5329307f37528f16ffd8250204"
+  },
+  "prepared_fixture": {
+    "vacant_slot": "Rack_B/H2",
+    "removed_tube": "/World/Tubes/Rack_B_R08_C02"
+  },
+  "rack_lid_opening_deg": {
+    "Rack_A": 125.0,
+    "Rack_B": 125.0
+  },
+  "wrist_camera": {
+    "mount_axial_offset_mm": 6.0,
+    "optical_offset_from_calibration_mm": 0.0,
+    "front_direction_world": [
+      -0.0,
+      1.0,
+      -0.0
+    ],
+    "sdk_flange_from_color_optical": [
+      [
+        0.9995272057492854,
+        -0.024288463248171632,
+        0.018852997641447336,
+        -0.010667902000000035
+      ],
+      [
+        0.01091265159364648,
+        0.8534872477247117,
+        0.5209994549003791,
+        -0.078679104
+      ],
+      [
+        -0.028745069181024412,
+        -0.5205473931587201,
+        0.8533487753981014,
+        0.03832772999999978
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "samples": {}
+  },
+  "initial_vial_yaw_deg": 0.0,
+  "qr_label_yaw_deg": 0.0,
+  "inspection": {},
+  "appearance": {
+    "seed": 86006,
+    "attributes": {
+      "/World/Lighting/Ambient.inputs:intensity": 519.1350670086293,
+      "/World/Lighting/Key.inputs:intensity": 674.8755871112181,
+      "/World/Lighting/WorkbenchFill.inputs:intensity": 1297.8376675215734,
+      "/World/Lighting/WorkbenchFill.inputs:width": 0.78,
+      "/World/Lighting/WorkbenchFill.inputs:height": 0.6,
+      "/World/Lighting/WorkbenchFill.xformOp:translate": [
+        0.07,
+        -0.13,
+        1.53
+      ],
+      "/World/Lighting/WorkbenchFill.inputs:color": [
+        1.0,
+        0.963946521282196,
+        0.9100000262260437
+      ],
+      "/World/Materials/Divider/Preview.inputs:diffuseColor": [
+        0.8899999856948853,
+        0.8700000047683716,
+        0.7799999713897705
+      ],
+      "/World/Materials/Divider/Preview.inputs:roughness": 0.58,
+      "/World/Materials/Divider/Preview.inputs:emissiveColor": [
+        0.06499999761581421,
+        0.05900000035762787,
+        0.041999999433755875
+      ]
+    }
+  },
+  "real_tcp_alignment": {
+    "original_tip_depth_m": 0.12517899635631596,
+    "target_tip_depth_m": 0.113,
+    "basis": "V4 physical TCP from the workstation geometry record"
+  },
+  "ik": {
+    "algorithm": "EAIK",
+    "decomposition": "6R-THREE_INNER_PARALLEL"
+  },
+  "opposite_arm": {
+    "path": "/World/Workstation/RobotOpposite",
+    "role": "standby",
+    "support": "/World/Workstation/OppositeRobotMount",
+    "gripper": "AgileX Piper-X stock",
+    "planning_collision_shapes": 13,
+    "dof_count": 9,
+    "base_world_m": [
+      0.25693342089653015,
+      0.514595091342926,
+      0.7820000052452087
+    ],
+    "axis_to_rack_edge_m": 0.40000001653030254,
+    "standby_gripper_drive_m": 0.03999999910593033,
+    "max_angular_joint_drift_rad": 0.0
+  },
+  "collision_model": {
+    "robot_shapes": 13,
+    "fixture_shapes": 103,
+    "vial_shapes": 228,
+    "margin_mm": 0.12,
+    "sample_checks": 648
+  },
+  "gripper": {
+    "calibrated_clamp_center_in_flange_m": [
+      -0.0064868061583634225,
+      0.0012082805532120369,
+      0.11300000000000006
+    ],
+    "model_zero_gap_mm": -1.4247423206492638e-06,
+    "simulated_hold_effort_per_finger_N": 0.5,
+    "finger_coupling": {
+      "natural_frequency_per_s": 60.0,
+      "damping_ratio": 1.2
+    },
+    "peak_relative_displacement_mm": 0.09114133479739746,
+    "peak_displacement_in_flange_mm": [
+      0.09058056651888964,
+      0.008766917818012896,
+      -0.005004787018761742
+    ]
+  },
+  "states": [],
+  "vision": {},
+  "motion_timing": {
+    "mode": "V4 phase percentages",
+    "full_scale_cartesian_m_s": 0.24,
+    "full_scale_joint_rad_s": 1.8,
+    "unloaded_ramp_time_s": 0.18,
+    "loaded_ramp_time_s": 0.34,
+    "velocity_feedforward": true
+  },
+  "initial_joints_rad": [
+    0.084352,
+    1.411099,
+    -1.955659,
+    1.534197,
+    0.055187,
+    0.053477
+  ],
+  "fk_start_error_mm": 0.0004218712795286014,
+  "feedback": {
+    "joint_effort": "six measured PhysX joint efforts in trajectory.csv",
+    "motor_current": "no motor electrical model in the USD articulation"
+  },
+  "v4_settings": {
+    "move_percent": {
+      "observation_transport": 30,
+      "tracking_and_xy": 20,
+      "vertical": 10,
+      "scan_move": 30,
+      "scan_joint_6": 30
+    },
+    "flange_heights_mm_base": {
+      "rough": 193,
+      "tracked_high": 223,
+      "grasp": 177,
+      "lift": 227,
+      "placement_high": 250,
+      "press": 190
+    },
+    "pd_Kp_m_per_px": 0.00015,
+    "pd_Kd_m_s_per_px": 6.25e-06,
+    "target_pixels": {
+      "destination": [
+        338.0,
+        317.0
+      ],
+      "source": [
+        339.63,
+        343.31
+      ]
+    },
+    "placement_parallax_px_raw_minus_teaching": [
+      0.0,
+      0.0
+    ]
+  },
+  "skills": {
+    "pick": {
+      "phases": [
+        {
+          "name": "align",
+          "binding": "detection",
+          "target_px": [
+            340.56664619611394,
+            362.4009567748117
+          ],
+          "projected_px": [
+            339.0367365994719,
+            360.59747953179436
+          ],
+          "lk_vectors": 0,
+          "observed_s": 9.833333333333334,
+          "requested_mm": [
+            -0.8307960033416748,
+            -0.2602628469467163,
+            193.00100708007812,
+            7.892238140106201
+          ],
+          "reached_base_xyz_mm": [
+            320.45230088005854,
+            81.09685136501649,
+            193.0121106962529
+          ],
+          "measured_tilt_from_base_down_deg": 0.0,
+          "measured_tilt_from_gravity_deg": 1.1346627379830767,
+          "feedback": {
+            "time_s": 10.870833333333334,
+            "j2_current_a": -0.0003424286551307887,
+            "jaw_force_n": 0.0,
+            "jaw_gap_m": 0.007885063504981419
+          }
+        },
+        {
+          "name": "align",
+          "binding": "lk",
+          "target_px": [
+            339.2306781785358,
+            359.1033798705148
+          ],
+          "projected_px": [
+            337.6356799175369,
+            357.27668384809976
+          ],
+          "lk_vectors": 16,
+          "observed_s": 10.870833333333334,
+          "requested_mm": [
+            0.12798646092414856,
+            -0.09963969886302948,
+            193.05862426757812,
+            7.401905059814453
+          ],
+          "reached_base_xyz_mm": [
+            320.5825011649209,
+            80.9968432645656,
+            193.06086634828267
+          ],
+          "measured_tilt_from_base_down_deg": 0.0,
+          "measured_tilt_from_gravity_deg": 1.1341319943811496,
+          "feedback": {
+            "time_s": 11.820833333333333,
+            "j2_current_a": -4.546036961983191e-06,
+            "jaw_force_n": 0.0,
+            "jaw_gap_m": 0.007401712676691433
+          }
+        },
+        {
+          "name": "descend",
+          "binding": "lk",
+          "target_px": [
+            338.6993061082233,
+            359.4392868529367
+          ],
+          "projected_px": [
+            337.0824506135358,
+            357.62675060587003
+          ],
+          "lk_vectors": 16,
+          "observed_s": 11.820833333333333,
+          "requested_mm": [
+            0.011546107940375805,
+            -0.0039858222007751465,
+            178.65452575683594,
+            7.767108917236328
+          ],
+          "reached_base_xyz_mm": [
+            320.58964482495344,
+            80.99280393117026,
+            178.641585961397
+          ],
+          "measured_tilt_from_base_down_deg": 0.0,
+          "measured_tilt_from_gravity_deg": 1.1316494538966915,
+          "feedback": {
+            "time_s": 12.8125,
+            "j2_current_a": 0.0004002517962362617,
+            "jaw_force_n": 0.0,
+            "jaw_gap_m": 0.007399837924348732
+          }
+        },
+        {
+          "name": "close",
+          "binding": "lk",
+          "target_px": [
+            342.1147876756061,
+            420.60913243399136
+          ],
+          "projected_px": [
+            340.9739974899051,
+            418.2137594673671
+          ],
+          "lk_vectors": 6,
+          "observed_s": 12.8125,
+          "requested_mm": [
+            -0.04241352900862694,
+            -0.02239023521542549,
+            178.61216735839844,
+            5.905089855194092
+          ],
+          "reached_base_xyz_mm": [
+            320.59291652952834,
+            80.99251811864295,
+            178.65168861699755
+          ],
+          "measured_tilt_from_base_down_deg": 0.0,
+          "measured_tilt_from_gravity_deg": 1.132732521450657,
+          "feedback": {
+            "time_s": 14.487499999999999,
+            "j2_current_a": 0.0006011086516082287,
+            "jaw_force_n": 0.5189679530572894,
+            "jaw_gap_m": 0.005749099394487759
+          }
+        },
+        {
+          "name": "lift",
+          "binding": "projection",
+          "target_px": [
+            340.97150339742996,
+            418.1962215199072
+          ],
+          "projected_px": [
+            340.97150339742996,
+            418.1962215199072
+          ],
+          "lk_vectors": 0,
+          "observed_s": 14.487499999999999,
+          "requested_mm": [
+            0.3898348808288574,
+            0.8857920169830322,
+            229.80633544921875,
+            5.887402057647705
+          ],
+          "reached_base_xyz_mm": [
+            320.9807210153681,
+            81.87771329579127,
+            229.80897054484262
+          ],
+          "measured_tilt_from_base_down_deg": 0.0,
+          "measured_tilt_from_gravity_deg": 1.1335319562272315,
+          "feedback": {
+            "time_s": 17.170833333333334,
+            "j2_current_a": -0.001823355327360332,
+            "jaw_force_n": 0.5195979851026241,
+            "jaw_gap_m": 0.005756415398972651
+          }
+        }
+      ],
+      "success": true,
+      "slot": "K8",
+      "contact_interlock": {
+        "sample_window_s": 0.07,
+        "max_sample_gap_s": 0.015,
+        "j2_slope_a_s": 0.65,
+        "jaw_force_change_n": 0.04,
+        "descent_speed_m_s": 0.005,
+        "coincidence_window_s": 0.2,
+        "release_height_m": 0.188
+      },
+      "grasp_plan": {
+        "yaw_deg": 0.0,
+        "tip_in_flange_m": [
+          -0.0064868061583634225,
+          0.0012082805532120369,
+          0.11300000000000006
+        ],
+        "entry_gap_mm": 7.2,
+        "close_gap_mm": 5.8999999999999995,
+        "swept_start_envelope": true,
+        "neighbor_clearance_mm": 0.19009050654265813
+      },
+      "start_xy_jitter_mm": [
+        0.4783766752157314,
+        -0.05267400798081496
+      ],
+      "local_start_s": 9.833333333333334,
+      "grasp_feedback": {
+        "time_s": 14.487499999999999,
+        "j2_current_a": 0.0006011086516082287,
+        "jaw_force_n": 0.5189679530572894,
+        "jaw_gap_m": 0.005749099394487759
+      },
+      "physical_lift_m": 0.05120044946670532,
+      "confirmed_grip": true,
+      "other_vials_max_displacement_mm": 0.00044610254108675427,
+      "local_end_s": 17.170833333333334,
+      "entry_width_reward": {
+        "decision_index": 1,
+        "measured_gap_mm": 7.401712676691433,
+        "neighbor_clearance_mm": 0.11877430577275572,
+        "required_clearance_mm": 0.19009050654265813,
+        "width_error_mm": 0.14263240153980483,
+        "cost": 0.09603163102233686
+      }
+    }
+  },
+  "survey": {
+    "Rack_A/K8": "occupied",
+    "Rack_B/H2": "empty"
+  },
+  "destination_registration": {
+    "rms_px": 0.9258173950142539,
+    "unconstrained_rms_px": 0.8794977921222455,
+    "unconstrained_top_z_m": 0.8295152337904342,
+    "center_m": [
+      0.2805468257885826,
+      -0.0811354640919482,
+      0.8300000000000001
+    ],
+    "translation_noise_m": 0.0006922659612193287
+  },
+  "task_success": true,
+  "contact_peaks_N": {
+    "pad": 0.86767793511835
+  },
+  "last_state": "lift_clear",
+  "max_vertical_error_deg": 0.0,
+  "max_joint_tracking_error_rad": 0.0001999253365148057,
+  "max_pick_yaw_error_deg": 0.0,
+  "max_place_yaw_error_deg": 0.0
+}

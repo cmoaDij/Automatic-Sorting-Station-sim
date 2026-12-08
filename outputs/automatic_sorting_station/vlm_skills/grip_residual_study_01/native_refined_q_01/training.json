@@ -1,0 +1,263 @@
+{
+  "backend": "Trace-conditioned local surrogate with an explicit range of clamp-to-slip effects",
+  "dataset_sha256": "f90744a8b87d8216d8a8d63b78bbad0d1a7f8b029c1bd8f9c07e17aedbe2b504",
+  "seed": 4811,
+  "training_episodes": 18000,
+  "counts_by_split": {
+    "train": 34,
+    "test": 7
+  },
+  "source_cases_by_split": {
+    "train": [
+      "green_edge_rgb_dock_anchor_03",
+      "green_edge_rgb_dock_anchor_04",
+      "green_edge_rgb_dock_anchor_06",
+      "green_edge_rgb_dock_anchor_08"
+    ],
+    "test": [
+      "green_edge_rgb_dock_anchor_07",
+      "green_original_rgb_slide_margin_01"
+    ]
+  },
+  "transitions_observed_by_learning": 134315,
+  "visited_state_actions": 250,
+  "native_refined_state_actions": 18,
+  "force_response_range_per_100ms": [
+    0.27342275023441265,
+    0.5934227502344127
+  ],
+  "force_response_input": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/grip_residual_study_01/native_horizontal_transitions_01/force_response.json",
+  "slip_velocity_suppression_hypotheses_mm_s_per_N": [
+    0.0,
+    0.65,
+    1.25,
+    2.1,
+    3.25,
+    4.6
+  ],
+  "rollout_comparison": {
+    "train": {
+      "zero": {
+        "outcomes": {
+          "guard": 560,
+          "stable": 1485,
+          "not_stable": 675
+        },
+        "by_source": {
+          "green_edge_rgb_dock_anchor_03": {
+            "guard": 240
+          },
+          "green_edge_rgb_dock_anchor_04": {
+            "stable": 125,
+            "not_stable": 35
+          },
+          "green_edge_rgb_dock_anchor_06": {
+            "stable": 320
+          },
+          "green_edge_rgb_dock_anchor_08": {
+            "stable": 1040,
+            "not_stable": 640,
+            "guard": 320
+          }
+        },
+        "mean_force_dose_N_s": 0.0,
+        "p95_peak_drift_mm": 2.42689091689412
+      },
+      "first_reaction_only": {
+        "outcomes": {
+          "guard": 560,
+          "stable": 1485,
+          "not_stable": 675
+        },
+        "by_source": {
+          "green_edge_rgb_dock_anchor_03": {
+            "guard": 240
+          },
+          "green_edge_rgb_dock_anchor_04": {
+            "stable": 125,
+            "not_stable": 35
+          },
+          "green_edge_rgb_dock_anchor_06": {
+            "stable": 320
+          },
+          "green_edge_rgb_dock_anchor_08": {
+            "stable": 1040,
+            "not_stable": 640,
+            "guard": 320
+          }
+        },
+        "mean_force_dose_N_s": 0.010517555074197988,
+        "p95_peak_drift_mm": 2.42689091689412
+      },
+      "fixed_0_7_N": {
+        "outcomes": {
+          "guard": 435,
+          "stable": 1600,
+          "not_stable": 685
+        },
+        "by_source": {
+          "green_edge_rgb_dock_anchor_03": {
+            "guard": 115,
+            "stable": 115,
+            "not_stable": 10
+          },
+          "green_edge_rgb_dock_anchor_04": {
+            "stable": 125,
+            "not_stable": 35
+          },
+          "green_edge_rgb_dock_anchor_06": {
+            "stable": 320
+          },
+          "green_edge_rgb_dock_anchor_08": {
+            "stable": 1040,
+            "not_stable": 640,
+            "guard": 320
+          }
+        },
+        "mean_force_dose_N_s": 0.28365842515900913,
+        "p95_peak_drift_mm": 2.30480502116505
+      },
+      "fixed_1_4_N": {
+        "outcomes": {
+          "guard": 364,
+          "stable": 1658,
+          "not_stable": 698
+        },
+        "by_source": {
+          "green_edge_rgb_dock_anchor_03": {
+            "guard": 67,
+            "stable": 173
+          },
+          "green_edge_rgb_dock_anchor_04": {
+            "stable": 125,
+            "not_stable": 35
+          },
+          "green_edge_rgb_dock_anchor_06": {
+            "stable": 320
+          },
+          "green_edge_rgb_dock_anchor_08": {
+            "stable": 1040,
+            "not_stable": 663,
+            "guard": 297
+          }
+        },
+        "mean_force_dose_N_s": 0.5590692294580678,
+        "p95_peak_drift_mm": 2.2992475673625594
+      },
+      "learned": {
+        "outcomes": {
+          "guard": 527,
+          "not_stable": 682,
+          "stable": 1511
+        },
+        "by_source": {
+          "green_edge_rgb_dock_anchor_03": {
+            "guard": 207,
+            "not_stable": 7,
+            "stable": 26
+          },
+          "green_edge_rgb_dock_anchor_04": {
+            "stable": 125,
+            "not_stable": 35
+          },
+          "green_edge_rgb_dock_anchor_06": {
+            "stable": 320
+          },
+          "green_edge_rgb_dock_anchor_08": {
+            "stable": 1040,
+            "not_stable": 640,
+            "guard": 320
+          }
+        },
+        "mean_force_dose_N_s": 0.10651554513754474,
+        "p95_peak_drift_mm": 2.3700896322805645
+      }
+    },
+    "test": {
+      "zero": {
+        "outcomes": {
+          "stable": 320,
+          "guard": 240
+        },
+        "by_source": {
+          "green_edge_rgb_dock_anchor_07": {
+            "stable": 320
+          },
+          "green_original_rgb_slide_margin_01": {
+            "guard": 240
+          }
+        },
+        "mean_force_dose_N_s": 0.0,
+        "p95_peak_drift_mm": 2.0213778674196745
+      },
+      "first_reaction_only": {
+        "outcomes": {
+          "stable": 376,
+          "guard": 184
+        },
+        "by_source": {
+          "green_edge_rgb_dock_anchor_07": {
+            "stable": 320
+          },
+          "green_original_rgb_slide_margin_01": {
+            "guard": 184,
+            "stable": 56
+          }
+        },
+        "mean_force_dose_N_s": 0.02585241191306456,
+        "p95_peak_drift_mm": 2.028095025796704
+      },
+      "fixed_0_7_N": {
+        "outcomes": {
+          "stable": 502,
+          "guard": 58
+        },
+        "by_source": {
+          "green_edge_rgb_dock_anchor_07": {
+            "stable": 320
+          },
+          "green_original_rgb_slide_margin_01": {
+            "guard": 58,
+            "stable": 182
+          }
+        },
+        "mean_force_dose_N_s": 0.28077756940968823,
+        "p95_peak_drift_mm": 2.009336058264978
+      },
+      "fixed_1_4_N": {
+        "outcomes": {
+          "stable": 517,
+          "guard": 43
+        },
+        "by_source": {
+          "green_edge_rgb_dock_anchor_07": {
+            "stable": 320
+          },
+          "green_original_rgb_slide_margin_01": {
+            "guard": 43,
+            "stable": 197
+          }
+        },
+        "mean_force_dose_N_s": 0.585171448672827,
+        "p95_peak_drift_mm": 2.00870717488033
+      },
+      "learned": {
+        "outcomes": {
+          "stable": 449,
+          "guard": 111
+        },
+        "by_source": {
+          "green_edge_rgb_dock_anchor_07": {
+            "stable": 320
+          },
+          "green_original_rgb_slide_margin_01": {
+            "guard": 111,
+            "stable": 129
+          }
+        },
+        "mean_force_dose_N_s": 0.13159915264785327,
+        "p95_peak_drift_mm": 2.0189168795237182
+      }
+    }
+  }
+}

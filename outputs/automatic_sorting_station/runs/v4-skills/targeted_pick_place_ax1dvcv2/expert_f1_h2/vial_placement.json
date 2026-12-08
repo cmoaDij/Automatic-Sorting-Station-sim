@@ -1,0 +1,21 @@
+{
+  "state": "placed_verified",
+  "source_slot": "Rack_A/F1",
+  "target_slot": "Rack_B/H2",
+  "observation_id": "obs_006",
+  "held": false,
+  "source_state": "empty",
+  "target": {
+    "state": "occupied",
+    "center_m": [
+      0.28061867328037177,
+      -0.08099940401886195,
+      0.8300000000000001
+    ],
+    "top_error_m": 3.860488466191081e-05,
+    "xy_error_m": 0.00035781188724871946,
+    "top_stable": true,
+    "vial_in_opening": true
+  },
+  "simulation_placement_confirmed": true
+}

@@ -1,0 +1,217 @@
+[3gH    H    H    H    H    H    H    H    H    H    H    H    H    H    H    H    H    H    H    H   [INFO] Using python from: /data/HHQ/LJH/Automatic-Sorting-Station-sim/real2sim/.tools/IsaacLab-2.3.0/_isaac_sim/python.sh
+[Info] [carb] Logging to file: /data/HHQ/LJH/Automatic-Sorting-Station-sim/real2sim/envs/isaac51/lib/python3.11/site-packages/isaacsim/kit/logs/Kit/Isaac-Sim/5.1/kit_20261127_164252.log
+2026-11-27T08:42:52Z [107ms] [Warning] [omni.usd_config.extension] Enable omni.materialx.libs extension to use MaterialX
+2026-11-27T08:42:53Z [666ms] [Warning] [omni.platforminfo.plugin] failed to open the default display.  Can't verify X Server version.
+2026-11-27T08:42:53Z [915ms] [Warning] [carb] Acquiring non optional plugin interface which is not listed as dependency: [omni::physx::IPhysxBenchmarks v1.0] (plugin: <default plugin>), by client: omni.physics.physx.plugin. Add it to CARB_PLUGIN_IMPL_DEPS() macro of a client.
+2026-11-27T08:42:53Z [1,257ms] [Warning] [omni.isaac.dynamic_control] omni.isaac.dynamic_control is deprecated as of Isaac Sim 4.5. No action is needed from end-users.
+2026-11-27T08:43:03Z [11,275ms] [Warning] [carb.cudainterop.plugin] CUDA_VISIBLE_DEVICES environment variable is set.
+2026-11-27T08:43:03Z [11,275ms] [Warning] [carb.cudainterop.plugin] Note CUDA device enumeration and Omniverse device enumeration are different.
+2026-11-27T08:43:03Z [11,275ms] [Warning] [carb.cudainterop.plugin] Setting CUDA_VISIBLE_DEVICES can lead to undesired behavior or crashes.
+2026-11-27T08:43:04Z [11,778ms] [Warning] [gpu.foundation.plugin] Skipping NVIDIA GPU due CUDA being in bad state: NVIDIA RTX 5880 Ada Generation
+2026-11-27T08:43:04Z [11,778ms] [Warning] [gpu.foundation.plugin] Please restart your system if CUDA is known to work in your system.
+2026-11-27T08:43:04Z [11,779ms] [Warning] [gpu.foundation.plugin] Skipping NVIDIA GPU due CUDA being in bad state: NVIDIA RTX 5880 Ada Generation
+2026-11-27T08:43:04Z [11,779ms] [Warning] [gpu.foundation.plugin] Please restart your system if CUDA is known to work in your system.
+2026-11-27T08:43:04Z [11,780ms] [Warning] [gpu.foundation.plugin] Skipping NVIDIA GPU due CUDA being in bad state: NVIDIA RTX 5880 Ada Generation
+2026-11-27T08:43:04Z [11,780ms] [Warning] [gpu.foundation.plugin] Please restart your system if CUDA is known to work in your system.
+2026-11-27T08:43:04Z [11,782ms] [Warning] [gpu.foundation.plugin] Skipping NVIDIA GPU due CUDA being in bad state: NVIDIA RTX 5880 Ada Generation
+2026-11-27T08:43:04Z [11,783ms] [Warning] [gpu.foundation.plugin] Please restart your system if CUDA is known to work in your system.
+2026-11-27T08:43:04Z [11,785ms] [Warning] [gpu.foundation.plugin] Skipping NVIDIA GPU due CUDA being in bad state: NVIDIA RTX 5880 Ada Generation
+2026-11-27T08:43:04Z [11,785ms] [Warning] [gpu.foundation.plugin] Please restart your system if CUDA is known to work in your system.
+2026-11-27T08:43:04Z [11,789ms] [Warning] [gpu.foundation.plugin] Skipping NVIDIA GPU due CUDA being in bad state: NVIDIA RTX 5880 Ada Generation
+2026-11-27T08:43:04Z [11,789ms] [Warning] [gpu.foundation.plugin] Please restart your system if CUDA is known to work in your system.
+2026-11-27T08:43:04Z [11,792ms] [Warning] [gpu.foundation.plugin] Skipping NVIDIA GPU due CUDA being in bad state: NVIDIA RTX 5880 Ada Generation
+2026-11-27T08:43:04Z [11,792ms] [Warning] [gpu.foundation.plugin] Please restart your system if CUDA is known to work in your system.
+2026-11-27T08:43:04Z [11,793ms] [Warning] [gpu.foundation.plugin] Skipping NVIDIA GPU due CUDA being in bad state: NVIDIA RTX 5880 Ada Generation
+2026-11-27T08:43:04Z [11,793ms] [Warning] [gpu.foundation.plugin] Please restart your system if CUDA is known to work in your system.
+2026-11-27T08:43:04Z [11,794ms] [Warning] [gpu.foundation.plugin] Skipping NVIDIA GPU due CUDA being in bad state: NVIDIA RTX 5880 Ada Generation
+2026-11-27T08:43:04Z [11,794ms] [Warning] [gpu.foundation.plugin] Please restart your system if CUDA is known to work in your system.
+2026-11-27T08:43:04Z [11,794ms] [Warning] [gpu.foundation.plugin] Skipping NVIDIA GPU due CUDA being in bad state: NVIDIA RTX 5880 Ada Generation
+2026-11-27T08:43:04Z [11,794ms] [Warning] [gpu.foundation.plugin] Please restart your system if CUDA is known to work in your system.
+2026-11-27T08:43:04Z [11,794ms] [Warning] [gpu.foundation.plugin] Skipping NVIDIA GPU due CUDA being in bad state: NVIDIA RTX 5880 Ada Generation
+2026-11-27T08:43:04Z [11,794ms] [Warning] [gpu.foundation.plugin] Please restart your system if CUDA is known to work in your system.
+2026-11-27T08:43:04Z [11,794ms] [Warning] [gpu.foundation.plugin] Skipping NVIDIA GPU due CUDA being in bad state: NVIDIA RTX 5880 Ada Generation
+2026-11-27T08:43:04Z [11,794ms] [Warning] [gpu.foundation.plugin] Please restart your system if CUDA is known to work in your system.
+2026-11-27T08:43:04Z [11,794ms] [Warning] [gpu.foundation.plugin] Skipping NVIDIA GPU due CUDA being in bad state: NVIDIA RTX 5880 Ada Generation
+2026-11-27T08:43:04Z [11,794ms] [Warning] [gpu.foundation.plugin] Please restart your system if CUDA is known to work in your system.
+2026-11-27T08:43:04Z [11,794ms] [Warning] [gpu.foundation.plugin] Skipping NVIDIA GPU due CUDA being in bad state: NVIDIA RTX 5880 Ada Generation
+2026-11-27T08:43:04Z [11,794ms] [Warning] [gpu.foundation.plugin] Please restart your system if CUDA is known to work in your system.
+2026-11-27T08:43:04Z [11,794ms] [Warning] [gpu.foundation.plugin] Skipping NVIDIA GPU due CUDA being in bad state: NVIDIA RTX 5880 Ada Generation
+2026-11-27T08:43:04Z [11,794ms] [Warning] [gpu.foundation.plugin] Please restart your system if CUDA is known to work in your system.
+2026-11-27T08:43:04Z [11,794ms] [Warning] [gpu.foundation.plugin] Skipping NVIDIA GPU due CUDA being in bad state: NVIDIA RTX 5880 Ada Generation
+2026-11-27T08:43:04Z [11,794ms] [Warning] [gpu.foundation.plugin] Please restart your system if CUDA is known to work in your system.
+2026-11-27T08:43:04Z [11,794ms] [Warning] [gpu.foundation.plugin] Skipping NVIDIA GPU due CUDA being in bad state: NVIDIA RTX 5880 Ada Generation
+2026-11-27T08:43:04Z [11,794ms] [Warning] [gpu.foundation.plugin] Please restart your system if CUDA is known to work in your system.
+2026-11-27T08:43:04Z [11,794ms] [Warning] [gpu.foundation.plugin] Skipping NVIDIA GPU due CUDA being in bad state: NVIDIA RTX 5880 Ada Generation
+2026-11-27T08:43:04Z [11,794ms] [Warning] [gpu.foundation.plugin] Please restart your system if CUDA is known to work in your system.
+2026-11-27T08:43:04Z [11,796ms] [Warning] [gpu.foundation.plugin] activeGpu 0 is not compatible with current foundation settings.
+
+|---------------------------------------------------------------------------------------------|
+| Driver Version: 580.178.04    | Graphics API: Vulkan
+|=============================================================================================|
+| GPU | Name                             | Active | LDA | GPU Memory | Vendor-ID | LUID       |
+|     |                                  |        |     |            | Device-ID | UUID       |
+|     |                                  |        |     |            | Bus-ID    |            |
+|---------------------------------------------------------------------------------------------|
+| 0   | NVIDIA RTX 5880 Ada Generation   |        |     | 49386   MB | 10de      | 0          |
+|     |                                  |        |     |            | 26b3      | 1f8a72b4.. |
+|     |                                  |        |     |            | 1f        |            |
+|---------------------------------------------------------------------------------------------|
+| 1   | NVIDIA RTX 5880 Ada Generation   |        |     | 49386   MB | 10de      | 0          |
+|     |                                  |        |     |            | 26b3      | f7101fde.. |
+|     |                                  |        |     |            | 21        |            |
+|---------------------------------------------------------------------------------------------|
+| 2   | NVIDIA RTX 5880 Ada Generation   |        |     | 49386   MB | 10de      | 0          |
+|     |                                  |        |     |            | 26b3      | 6e8b2d04.. |
+|     |                                  |        |     |            | 40        |            |
+|---------------------------------------------------------------------------------------------|
+| 3   | NVIDIA RTX 5880 Ada Generation   |        |     | 49386   MB | 10de      | 0          |
+|     |                                  |        |     |            | 26b3      | 6f729481.. |
+|     |                                  |        |     |            | 41        |            |
+|---------------------------------------------------------------------------------------------|
+| 4   | NVIDIA RTX 5880 Ada Generation   |        |     | 49386   MB | 10de      | 0          |
+|     |                                  |        |     |            | 26b3      | 90447281.. |
+|     |                                  |        |     |            | 42        |            |
+|---------------------------------------------------------------------------------------------|
+| 5   | NVIDIA RTX 5880 Ada Generation   |        |     | 49386   MB | 10de      | 0          |
+|     |                                  |        |     |            | 26b3      | d73d995c.. |
+|     |                                  |        |     |            | ad        |            |
+|---------------------------------------------------------------------------------------------|
+| 6   | NVIDIA RTX 5880 Ada Generation   |        |     | 49386   MB | 10de      | 0          |
+|     |                                  |        |     |            | 26b3      | 5f9d4caf.. |
+|     |                                  |        |     |            | ae        |            |
+|---------------------------------------------------------------------------------------------|
+| 7   | NVIDIA RTX 5880 Ada Generation   |        |     | 49386   MB | 10de      | 0          |
+|     |                                  |        |     |            | 26b3      | 3e352b61.. |
+|     |                                  |        |     |            | bc        |            |
+|---------------------------------------------------------------------------------------------|
+| 8   | NVIDIA RTX 5880 Ada Generation   |        |     | 49386   MB | 10de      | 0          |
+|     |                                  |        |     |            | 26b3      | b603defc.. |
+|     |                                  |        |     |            | bd        |            |
+|---------------------------------------------------------------------------------------------|
+| 9   | NVIDIA RTX 5880 Ada Generation   |        |     | 49386   MB | 10de      | 0          |
+|     |                                  |        |     |            | 26b3      | d86528b1.. |
+|     |                                  |        |     |            | be        |            |
+|=============================================================================================|
+| OS: 22.04.5 LTS (Jammy Jellyfish) ubuntu, Version: 22.04.5, Kernel: 6.8.0-138-generic
+| Processor: Intel(R) Xeon(R) Platinum 8457C
+| Cores: 96 | Logical Cores: 192
+|---------------------------------------------------------------------------------------------|
+| Total Memory (MB): 1031703 | Free Memory: 988075
+| Total Page/Swap (MB): 2047 | Free Page/Swap: 132
+|---------------------------------------------------------------------------------------------|
+2026-11-27T08:43:05Z [12,727ms] [Error] [gpu.foundation.plugin] No device could be created. Some known system issues:
+- The driver is not installed properly and requires a clean re-install.
+- Your GPUs do not support RayTracing: DXR or Vulkan ray_tracing, or hardware is excluded due to performance.
+- The driver cannot enumerate any GPU: driver, display, TCC mode or a docker issue. For Vulkan, test it with Vulkaninfo tool from Vulkan SDK, instead of nvidia-smi.
+- For Ubuntu, it requires server-xorg-core 1.20.7+ and a display to work without --no-window.
+- For Linux dockers, the setup is not complete. Install the latest driver, xServer and NVIDIA container runtime.
+
+2026-11-27T08:43:05Z [12,825ms] [Error] [gpu.foundation.plugin] Invalid getDeviceInfo parameters.
+[INFO][AppLauncher]: Using device: cuda:0
+[INFO][AppLauncher]: Loading experience file: /data/HHQ/LJH/Automatic-Sorting-Station-sim/real2sim/.tools/IsaacLab-2.3.0/apps/isaaclab.python.headless.kit
+PHYSX_SMOKE_OK lab=2.3 steps=240 z=0.050000011920928955 joints=[[0.34999731183052063]]
+2026-11-27T08:43:05Z [12,825ms] [Warning] [omni.physx.foundation.plugin] PhysXFoundation: Couldn't get driver version, failed to getDeviceInfo
+2026-11-27T08:43:05Z [12,825ms] [Warning] [omni.physx.foundation.plugin] PhysXFoundation: Unable to get IGpuFoundation, GpuDevices or Graphics!
+2026-11-27T08:43:07Z [15,505ms] [Warning] [omni.physx.foundation.plugin] PhysXFoundation: Calling createGpuFoundation without first releasing already acquired instances with releaseGpuFoundation!
+2026-11-27T08:43:08Z [16,050ms] [Warning] [gpu.foundation.plugin] Skipping NVIDIA GPU due CUDA being in bad state: NVIDIA RTX 5880 Ada Generation
+2026-11-27T08:43:08Z [16,050ms] [Warning] [gpu.foundation.plugin] Please restart your system if CUDA is known to work in your system.
+2026-11-27T08:43:08Z [16,064ms] [Warning] [gpu.foundation.plugin] Skipping NVIDIA GPU due CUDA being in bad state: NVIDIA RTX 5880 Ada Generation
+2026-11-27T08:43:08Z [16,064ms] [Warning] [gpu.foundation.plugin] Please restart your system if CUDA is known to work in your system.
+2026-11-27T08:43:08Z [16,067ms] [Warning] [gpu.foundation.plugin] Skipping NVIDIA GPU due CUDA being in bad state: NVIDIA RTX 5880 Ada Generation
+2026-11-27T08:43:08Z [16,067ms] [Warning] [gpu.foundation.plugin] Please restart your system if CUDA is known to work in your system.
+2026-11-27T08:43:08Z [16,068ms] [Warning] [gpu.foundation.plugin] Skipping NVIDIA GPU due CUDA being in bad state: NVIDIA RTX 5880 Ada Generation
+2026-11-27T08:43:08Z [16,068ms] [Warning] [gpu.foundation.plugin] Please restart your system if CUDA is known to work in your system.
+2026-11-27T08:43:08Z [16,069ms] [Warning] [gpu.foundation.plugin] Skipping NVIDIA GPU due CUDA being in bad state: NVIDIA RTX 5880 Ada Generation
+2026-11-27T08:43:08Z [16,069ms] [Warning] [gpu.foundation.plugin] Please restart your system if CUDA is known to work in your system.
+2026-11-27T08:43:08Z [16,071ms] [Warning] [gpu.foundation.plugin] Skipping NVIDIA GPU due CUDA being in bad state: NVIDIA RTX 5880 Ada Generation
+2026-11-27T08:43:08Z [16,071ms] [Warning] [gpu.foundation.plugin] Please restart your system if CUDA is known to work in your system.
+2026-11-27T08:43:08Z [16,072ms] [Warning] [gpu.foundation.plugin] Skipping NVIDIA GPU due CUDA being in bad state: NVIDIA RTX 5880 Ada Generation
+2026-11-27T08:43:08Z [16,072ms] [Warning] [gpu.foundation.plugin] Please restart your system if CUDA is known to work in your system.
+2026-11-27T08:43:08Z [16,073ms] [Warning] [gpu.foundation.plugin] Skipping NVIDIA GPU due CUDA being in bad state: NVIDIA RTX 5880 Ada Generation
+2026-11-27T08:43:08Z [16,073ms] [Warning] [gpu.foundation.plugin] Please restart your system if CUDA is known to work in your system.
+2026-11-27T08:43:08Z [16,073ms] [Warning] [gpu.foundation.plugin] Skipping NVIDIA GPU due CUDA being in bad state: NVIDIA RTX 5880 Ada Generation
+2026-11-27T08:43:08Z [16,073ms] [Warning] [gpu.foundation.plugin] Please restart your system if CUDA is known to work in your system.
+2026-11-27T08:43:08Z [16,074ms] [Warning] [gpu.foundation.plugin] Skipping NVIDIA GPU due CUDA being in bad state: NVIDIA RTX 5880 Ada Generation
+2026-11-27T08:43:08Z [16,074ms] [Warning] [gpu.foundation.plugin] Please restart your system if CUDA is known to work in your system.
+2026-11-27T08:43:08Z [16,074ms] [Warning] [gpu.foundation.plugin] Skipping NVIDIA GPU due CUDA being in bad state: NVIDIA RTX 5880 Ada Generation
+2026-11-27T08:43:08Z [16,074ms] [Warning] [gpu.foundation.plugin] Please restart your system if CUDA is known to work in your system.
+2026-11-27T08:43:08Z [16,074ms] [Warning] [gpu.foundation.plugin] Skipping NVIDIA GPU due CUDA being in bad state: NVIDIA RTX 5880 Ada Generation
+2026-11-27T08:43:08Z [16,074ms] [Warning] [gpu.foundation.plugin] Please restart your system if CUDA is known to work in your system.
+2026-11-27T08:43:08Z [16,074ms] [Warning] [gpu.foundation.plugin] Skipping NVIDIA GPU due CUDA being in bad state: NVIDIA RTX 5880 Ada Generation
+2026-11-27T08:43:08Z [16,074ms] [Warning] [gpu.foundation.plugin] Please restart your system if CUDA is known to work in your system.
+2026-11-27T08:43:08Z [16,074ms] [Warning] [gpu.foundation.plugin] Skipping NVIDIA GPU due CUDA being in bad state: NVIDIA RTX 5880 Ada Generation
+2026-11-27T08:43:08Z [16,074ms] [Warning] [gpu.foundation.plugin] Please restart your system if CUDA is known to work in your system.
+2026-11-27T08:43:08Z [16,074ms] [Warning] [gpu.foundation.plugin] Skipping NVIDIA GPU due CUDA being in bad state: NVIDIA RTX 5880 Ada Generation
+2026-11-27T08:43:08Z [16,074ms] [Warning] [gpu.foundation.plugin] Please restart your system if CUDA is known to work in your system.
+2026-11-27T08:43:08Z [16,074ms] [Warning] [gpu.foundation.plugin] Skipping NVIDIA GPU due CUDA being in bad state: NVIDIA RTX 5880 Ada Generation
+2026-11-27T08:43:08Z [16,074ms] [Warning] [gpu.foundation.plugin] Please restart your system if CUDA is known to work in your system.
+2026-11-27T08:43:08Z [16,074ms] [Warning] [gpu.foundation.plugin] Skipping NVIDIA GPU due CUDA being in bad state: NVIDIA RTX 5880 Ada Generation
+2026-11-27T08:43:08Z [16,074ms] [Warning] [gpu.foundation.plugin] Please restart your system if CUDA is known to work in your system.
+2026-11-27T08:43:08Z [16,074ms] [Warning] [gpu.foundation.plugin] Skipping NVIDIA GPU due CUDA being in bad state: NVIDIA RTX 5880 Ada Generation
+2026-11-27T08:43:08Z [16,074ms] [Warning] [gpu.foundation.plugin] Please restart your system if CUDA is known to work in your system.
+2026-11-27T08:43:08Z [16,076ms] [Warning] [gpu.foundation.plugin] activeGpu 0 is not compatible with current foundation settings.
+
+|---------------------------------------------------------------------------------------------|
+| Driver Version: 580.178.04    | Graphics API: Vulkan
+|=============================================================================================|
+| GPU | Name                             | Active | LDA | GPU Memory | Vendor-ID | LUID       |
+|     |                                  |        |     |            | Device-ID | UUID       |
+|     |                                  |        |     |            | Bus-ID    |            |
+|---------------------------------------------------------------------------------------------|
+| 0   | NVIDIA RTX 5880 Ada Generation   |        |     | 49386   MB | 10de      | 0          |
+|     |                                  |        |     |            | 26b3      | 1f8a72b4.. |
+|     |                                  |        |     |            | 1f        |            |
+|---------------------------------------------------------------------------------------------|
+| 1   | NVIDIA RTX 5880 Ada Generation   |        |     | 49386   MB | 10de      | 0          |
+|     |                                  |        |     |            | 26b3      | f7101fde.. |
+|     |                                  |        |     |            | 21        |            |
+|---------------------------------------------------------------------------------------------|
+| 2   | NVIDIA RTX 5880 Ada Generation   |        |     | 49386   MB | 10de      | 0          |
+|     |                                  |        |     |            | 26b3      | 6e8b2d04.. |
+|     |                                  |        |     |            | 40        |            |
+|---------------------------------------------------------------------------------------------|
+| 3   | NVIDIA RTX 5880 Ada Generation   |        |     | 49386   MB | 10de      | 0          |
+|     |                                  |        |     |            | 26b3      | 6f729481.. |
+|     |                                  |        |     |            | 41        |            |
+|---------------------------------------------------------------------------------------------|
+| 4   | NVIDIA RTX 5880 Ada Generation   |        |     | 49386   MB | 10de      | 0          |
+|     |                                  |        |     |            | 26b3      | 90447281.. |
+|     |                                  |        |     |            | 42        |            |
+|---------------------------------------------------------------------------------------------|
+| 5   | NVIDIA RTX 5880 Ada Generation   |        |     | 49386   MB | 10de      | 0          |
+|     |                                  |        |     |            | 26b3      | d73d995c.. |
+|     |                                  |        |     |            | ad        |            |
+|---------------------------------------------------------------------------------------------|
+| 6   | NVIDIA RTX 5880 Ada Generation   |        |     | 49386   MB | 10de      | 0          |
+|     |                                  |        |     |            | 26b3      | 5f9d4caf.. |
+|     |                                  |        |     |            | ae        |            |
+|---------------------------------------------------------------------------------------------|
+| 7   | NVIDIA RTX 5880 Ada Generation   |        |     | 49386   MB | 10de      | 0          |
+|     |                                  |        |     |            | 26b3      | 3e352b61.. |
+|     |                                  |        |     |            | bc        |            |
+|---------------------------------------------------------------------------------------------|
+| 8   | NVIDIA RTX 5880 Ada Generation   |        |     | 49386   MB | 10de      | 0          |
+|     |                                  |        |     |            | 26b3      | b603defc.. |
+|     |                                  |        |     |            | bd        |            |
+|---------------------------------------------------------------------------------------------|
+| 9   | NVIDIA RTX 5880 Ada Generation   |        |     | 49386   MB | 10de      | 0          |
+|     |                                  |        |     |            | 26b3      | d86528b1.. |
+|     |                                  |        |     |            | be        |            |
+|=============================================================================================|
+| OS: 22.04.5 LTS (Jammy Jellyfish) ubuntu, Version: 22.04.5, Kernel: 6.8.0-138-generic
+| Processor: Intel(R) Xeon(R) Platinum 8457C
+| Cores: 96 | Logical Cores: 192
+|---------------------------------------------------------------------------------------------|
+| Total Memory (MB): 1031703 | Free Memory: 986803
+| Total Page/Swap (MB): 2047 | Free Page/Swap: 132
+|---------------------------------------------------------------------------------------------|
+2026-11-27T08:43:09Z [16,979ms] [Error] [gpu.foundation.plugin] No device could be created. Some known system issues:
+- The driver is not installed properly and requires a clean re-install.
+- Your GPUs do not support RayTracing: DXR or Vulkan ray_tracing, or hardware is excluded due to performance.
+- The driver cannot enumerate any GPU: driver, display, TCC mode or a docker issue. For Vulkan, test it with Vulkaninfo tool from Vulkan SDK, instead of nvidia-smi.
+- For Ubuntu, it requires server-xorg-core 1.20.7+ and a display to work without --no-window.
+- For Linux dockers, the setup is not complete. Install the latest driver, xServer and NVIDIA container runtime.
+
+2026-11-27T08:43:09Z [17,075ms] [Error] [gpu.foundation.plugin] Invalid getDeviceInfo parameters.
+2026-11-27T08:43:09Z [17,075ms] [Warning] [omni.physx.foundation.plugin] PhysXFoundation: Couldn't get driver version, failed to getDeviceInfo
+2026-11-27T08:43:09Z [17,075ms] [Warning] [omni.physx.foundation.plugin] PhysXFoundation: Unable to get IGpuFoundation, GpuDevices or Graphics!

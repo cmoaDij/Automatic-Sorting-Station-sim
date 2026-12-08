@@ -1,0 +1,31 @@
+{
+  "base_xyz_m": [
+    0.29178255365734246,
+    0.025475868690463532,
+    0.31217645501168734
+  ],
+  "skill_poses": {
+    "pick": {
+      "base_xyz_m": [
+        0.29178255365734246,
+        0.025475868690463532,
+        0.31217645501168734
+      ],
+      "fixed_yaw_deg": 180.0,
+      "source_in_frame": 45,
+      "destination_in_frame": 40,
+      "minimum_target_margin_px": -62.751373851310476
+    },
+    "place": {
+      "base_xyz_m": [
+        0.29178255365734246,
+        0.025475868690463532,
+        0.31217645501168734
+      ],
+      "fixed_yaw_deg": -158.0,
+      "source_in_frame": 31,
+      "destination_in_frame": 47,
+      "minimum_target_margin_px": 27.905713400070567
+    }
+  }
+}

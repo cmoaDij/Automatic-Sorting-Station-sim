@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "entry": {
+    "id": "station_loaded_box_contact_and_rgbd",
+    "problem": "Maintain continuous calibrated box observations as the load enters the dock shadow after the early supported-angle approach.",
+    "context": {
+      "station": "automatic_sorting_station",
+      "development_only": true,
+      "backend": "Isaac Sim 5.1 PhysX and rendered D435",
+      "loaded_vials": 100
+    },
+    "procedure": [
+      "Keep the original pad slip, jaw width and force acceptance when changing the jaw command envelope in a geometrically screened segment.",
+      "Preserve threshold-qualified measured hover, pitch and descent as different evidence. Record the exact observed lower-edge distance from the dock surface and signed forces for each.",
+      "Validate strongly asymmetric shadow by inspecting the raw paired images and comparing two bounded exposures with the original reprojection, marker and conditioning tests.",
+      "Exercise positive held frames, absent opposite views, repeated views, blank depth and perturbed sensor seeds. Do not authorize motion from rendered ground truth."
+    ],
+    "applicability": "Near-wrist pose observations of the closed green load on the existing stock-finger station.",
+    "limitations": [
+      "The native edge-start run reached about 63 mm above the nominal floor and then stopped on camera uncertainty. The hands still bore the full load.",
+      "The isolated-shadow refit was qualified on three recorded pairs with no more than 0.290 mm center and 0.194 degree rotation error against the native witness. Continuous validation is a separate test.",
+      "The reference scene and original physical wrist exposure, vibration and force response require hardware acceptance."
+    ],
+    "negative_results": [
+      "Box tracking became stale or uncertain while the two grippers were closed."
+    ],
+    "transfer_rationale": "The stock aperture kept clearance through the previously interrupted suspended tilt when the motion used a screened earlier contact path. At the new stop measured pose uncertainty tracks asymmetric illumination, and a bounded two-exposure refit recovers the missing contour with both views present.",
+    "evidence": [
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/validation_summary_19.json",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/box_pose_study/dock_descent_followup.md",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/box_pose_study/dock_shadow_refit_replay.json",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/box_pose_study/dock_shadow_refit.py",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/box_pose_study/replay_dock_shadow.py",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/box_pose_study/green_edge_rgb_dock_anchor_06/report.json",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/box_pose_study/green_edge_rgb_dock_anchor_06/skills.jsonl",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/box_pose_study/green_edge_rgb_dock_anchor_06/dock_stop_wrist_0.jpg",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/box_pose_study/green_edge_rgb_dock_anchor_06/dock_stop_wrist_1.jpg",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/box_pose_study/green_edge_rgb_dock_anchor_06/sorting_cycle_partial.mp4"
+    ],
+    "validation_runs": []
+  },
+  "files": {
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/validation_summary_19.json": "ceb094b6ec2001c2e38d22ecb43a23a150d692337272ee41969fd9ca6409c174",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/box_pose_study/dock_descent_followup.md": "2eb77249b48dadc740e1292c4d06ac2d01bf63959fa6569af53f10bd644a7a57",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/box_pose_study/dock_shadow_refit_replay.json": "a40979a1e139f3c26349033e05ec8158d624ec49963568cadb5cfb0585bd02ff",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/box_pose_study/dock_shadow_refit.py": "dd628facebe7c1b6947d656c49d2d003768c833f8eb62982b4072ae46644c161",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/box_pose_study/replay_dock_shadow.py": "a388891adae8342c3f49c55f8f83eb18990236bca738862e1c256379190ff740",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/box_pose_study/green_edge_rgb_dock_anchor_06/report.json": "60448165f854ed8bb69291f5b485eb2bbe8637b3076463d756db87f2f22882d8",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/box_pose_study/green_edge_rgb_dock_anchor_06/skills.jsonl": "434fd6c9874534f2886395caafc5ae164c7124b497caac726cfa9b90d54ee160",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/box_pose_study/green_edge_rgb_dock_anchor_06/dock_stop_wrist_0.jpg": "0200f284d8d93fd3cf2c89c8fb936d44e766a26be6ed82b1de318f679e0d8c8b",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/box_pose_study/green_edge_rgb_dock_anchor_06/dock_stop_wrist_1.jpg": "3cc33d21733b5ed7f9dc145d556582754f73e6f2a3ad2da2b7aa85be07e402b8",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/box_pose_study/green_edge_rgb_dock_anchor_06/sorting_cycle_partial.mp4": "ffbbdff5e9d7cbdedf9c55ed509b05159544154967064a27643b0a0207a0741b"
+  },
+  "validations": [],
+  "status": "candidate",
+  "scope": "procedural_only; source geometry, dimensions and fits are not reusable evidence"
+}

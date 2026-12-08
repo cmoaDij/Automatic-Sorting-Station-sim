@@ -1,0 +1,335 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    subLayers = [
+        @../lighting.usda@,
+        @../../side_lamp/transport/automatic_sorting_station.usda@
+    ]
+    upAxis = "Z"
+)
+
+over "World"
+{
+    over "Tubes"
+    {
+        over "Rack_B_R01_C01" (
+            prepend references = @../vial_appearance.usda@
+        )
+        {
+        }
+
+        over "Rack_B_R01_C03" (
+            prepend references = @../vial_appearance.usda@
+        )
+        {
+        }
+
+        over "Rack_B_R01_C04" (
+            prepend references = @../vial_appearance.usda@
+        )
+        {
+        }
+
+        over "Rack_B_R01_C06" (
+            prepend references = @../vial_appearance.usda@
+        )
+        {
+        }
+
+        over "Rack_B_R01_C07" (
+            prepend references = @../vial_appearance.usda@
+        )
+        {
+        }
+
+        over "Rack_B_R01_C09" (
+            prepend references = @../vial_appearance.usda@
+        )
+        {
+        }
+
+        over "Rack_B_R02_C02" (
+            prepend references = @../vial_appearance.usda@
+        )
+        {
+        }
+
+        over "Rack_B_R02_C03" (
+            prepend references = @../vial_appearance.usda@
+        )
+        {
+        }
+
+        over "Rack_B_R02_C04" (
+            prepend references = @../vial_appearance.usda@
+        )
+        {
+        }
+
+        over "Rack_B_R02_C05" (
+            prepend references = @../vial_appearance.usda@
+        )
+        {
+        }
+
+        over "Rack_B_R02_C07" (
+            prepend references = @../vial_appearance.usda@
+        )
+        {
+        }
+
+        over "Rack_B_R02_C08" (
+            prepend references = @../vial_appearance.usda@
+        )
+        {
+        }
+
+        over "Rack_B_R03_C01" (
+            prepend references = @../vial_appearance.usda@
+        )
+        {
+        }
+
+        over "Rack_B_R03_C04" (
+            prepend references = @../vial_appearance.usda@
+        )
+        {
+        }
+
+        over "Rack_B_R03_C05" (
+            prepend references = @../vial_appearance.usda@
+        )
+        {
+        }
+
+        over "Rack_B_R03_C06" (
+            prepend references = @../vial_appearance.usda@
+        )
+        {
+        }
+
+        over "Rack_B_R03_C09" (
+            prepend references = @../vial_appearance.usda@
+        )
+        {
+        }
+
+        over "Rack_B_R04_C01" (
+            prepend references = @../vial_appearance.usda@
+        )
+        {
+        }
+
+        over "Rack_B_R04_C03" (
+            prepend references = @../vial_appearance.usda@
+        )
+        {
+        }
+
+        over "Rack_B_R04_C07" (
+            prepend references = @../vial_appearance.usda@
+        )
+        {
+        }
+
+        over "Rack_B_R04_C08" (
+            prepend references = @../vial_appearance.usda@
+        )
+        {
+        }
+
+        over "Rack_B_R04_C09" (
+            prepend references = @../vial_appearance.usda@
+        )
+        {
+        }
+
+        over "Rack_B_R04_C10" (
+            prepend references = @../vial_appearance.usda@
+        )
+        {
+        }
+
+        over "Rack_B_R05_C01" (
+            prepend references = @../vial_appearance.usda@
+        )
+        {
+        }
+
+        over "Rack_B_R05_C03" (
+            prepend references = @../vial_appearance.usda@
+        )
+        {
+        }
+
+        over "Rack_B_R05_C07" (
+            prepend references = @../vial_appearance.usda@
+        )
+        {
+        }
+
+        over "Rack_B_R05_C10" (
+            prepend references = @../vial_appearance.usda@
+        )
+        {
+        }
+
+        over "Rack_B_R06_C02" (
+            prepend references = @../vial_appearance.usda@
+        )
+        {
+        }
+
+        over "Rack_B_R06_C08" (
+            prepend references = @../vial_appearance.usda@
+        )
+        {
+        }
+
+        over "Rack_B_R06_C09" (
+            prepend references = @../vial_appearance.usda@
+        )
+        {
+        }
+
+        over "Rack_B_R07_C01" (
+            prepend references = @../vial_appearance.usda@
+        )
+        {
+        }
+
+        over "Rack_B_R07_C02" (
+            prepend references = @../vial_appearance.usda@
+        )
+        {
+        }
+
+        over "Rack_B_R07_C03" (
+            prepend references = @../vial_appearance.usda@
+        )
+        {
+        }
+
+        over "Rack_B_R07_C04" (
+            prepend references = @../vial_appearance.usda@
+        )
+        {
+        }
+
+        over "Rack_B_R07_C07" (
+            prepend references = @../vial_appearance.usda@
+        )
+        {
+        }
+
+        over "Rack_B_R07_C09" (
+            prepend references = @../vial_appearance.usda@
+        )
+        {
+        }
+
+        over "Rack_B_R07_C10" (
+            prepend references = @../vial_appearance.usda@
+        )
+        {
+        }
+
+        over "Rack_B_R08_C02" (
+            prepend references = @../vial_appearance.usda@
+        )
+        {
+        }
+
+        over "Rack_B_R08_C03" (
+            prepend references = @../vial_appearance.usda@
+        )
+        {
+        }
+
+        over "Rack_B_R08_C05" (
+            prepend references = @../vial_appearance.usda@
+        )
+        {
+        }
+
+        over "Rack_B_R08_C06" (
+            prepend references = @../vial_appearance.usda@
+        )
+        {
+        }
+
+        over "Rack_B_R08_C07" (
+            prepend references = @../vial_appearance.usda@
+        )
+        {
+        }
+
+        over "Rack_B_R08_C08" (
+            prepend references = @../vial_appearance.usda@
+        )
+        {
+        }
+
+        over "Rack_B_R08_C10" (
+            prepend references = @../vial_appearance.usda@
+        )
+        {
+        }
+
+        over "Rack_B_R09_C03" (
+            prepend references = @../vial_appearance.usda@
+        )
+        {
+        }
+
+        over "Rack_B_R09_C04" (
+            prepend references = @../vial_appearance.usda@
+        )
+        {
+        }
+
+        over "Rack_B_R09_C05" (
+            prepend references = @../vial_appearance.usda@
+        )
+        {
+        }
+
+        over "Rack_B_R09_C07" (
+            prepend references = @../vial_appearance.usda@
+        )
+        {
+        }
+
+        over "Rack_B_R09_C09" (
+            prepend references = @../vial_appearance.usda@
+        )
+        {
+        }
+
+        over "Rack_B_R10_C01" (
+            prepend references = @../vial_appearance.usda@
+        )
+        {
+        }
+
+        over "Rack_B_R10_C03" (
+            prepend references = @../vial_appearance.usda@
+        )
+        {
+        }
+
+        over "Rack_B_R10_C05" (
+            prepend references = @../vial_appearance.usda@
+        )
+        {
+        }
+
+        over "Rack_B_R10_C06" (
+            prepend references = @../vial_appearance.usda@
+        )
+        {
+        }
+    }
+}
+

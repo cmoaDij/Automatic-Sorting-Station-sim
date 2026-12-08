@@ -1,0 +1,27 @@
+{
+  "passed": true,
+  "backend": "CUDA",
+  "offline": true,
+  "gpu": "NVIDIA RTX 5880 Ada Generation",
+  "image": "real2sim/third_party/sam-3d-objects/notebook/images/137444513_Livingroom-graphic81/image.png",
+  "reference_mask": "real2sim/third_party/sam-3d-objects/notebook/images/137444513_Livingroom-graphic81/0.png",
+  "image_wh": [
+    1024,
+    768
+  ],
+  "reference_mask_channel": "alpha",
+  "reference_foreground_fraction": 0.11436971028645833,
+  "prompt_mode": "bounding box",
+  "box_xyxy": [
+    31,
+    367,
+    520,
+    671
+  ],
+  "scores": [
+    0.9905408620834351
+  ],
+  "iou_with_reference": [
+    0.9815366289458011
+  ]
+}

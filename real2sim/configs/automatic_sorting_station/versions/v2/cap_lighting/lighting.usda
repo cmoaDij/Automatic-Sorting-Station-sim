@@ -1,0 +1,45 @@
+#usda 1.0
+
+over "World"
+{
+    over "Lighting" (
+        customData = {
+            string stationLightProfile = "cap_lighting"
+        }
+    )
+    {
+        over "Ambient"
+        {
+            custom float inputs:intensity = 650
+        }
+
+        over "Key"
+        {
+            custom float inputs:intensity = 520
+        }
+
+        over "WorkbenchFill"
+        {
+            custom float inputs:intensity = 540
+        }
+
+        over "SideLamp"
+        {
+            over "Head"
+            {
+                over "Emitter"
+                {
+                    custom float inputs:intensity = 26000
+                    custom float inputs:specular = 0.25
+                }
+
+                over "RackBounce"
+                {
+                    custom float inputs:intensity = 15000
+                    custom float inputs:specular = 0
+                }
+            }
+        }
+    }
+}
+

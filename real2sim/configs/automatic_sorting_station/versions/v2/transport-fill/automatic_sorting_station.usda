@@ -1,0 +1,11 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    subLayers = [
+        @../fixture.usdc@,
+        @../../../../../../RealScene/20261205完善/TubesSortingSim-scenes-2026-12-05/03-red-box-transport/red_box_white_table_fill.usda@
+    ]
+    upAxis = "Z"
+)
+

@@ -1,0 +1,11 @@
+{
+  "objective": "Broaden only training-time aperture exploration and continue pickup PPO with the same measured clearance reward. No teacher actions or labels.",
+  "hypothesis": "On three first-round training states the inner 90% of the sampled entry widths covered approximately 0.10 mm, far below the 0.60 mm difference between commissioned entry settings. Broader support may allow on-policy return to distinguish safe openings.",
+  "parent": "outputs/automatic_sorting_station/runs/vial-reinflow/pick_width_ppo_v1/weights/ppo_03/policy.pt",
+  "parent_sha256": "eae8ed8be42c1cd9621db891ed8f537a321045fbb8837c0e9ec729a0f11a2382",
+  "scene": "outputs/automatic_sorting_station/bench_v2_development/white_table_vial_station/automatic_sorting_station.usda",
+  "extra_pick_entry_std_mm": 0.3,
+  "exploration": "During stochastic alignment decisions combine the existing transition noise with independent aperture noise in quadrature. Scale the extra normalized width noise to 0.30 mm per flow step, half the commissioned width span. Replay this distribution in the PPO likelihood. Deterministic transition means and all initial network weights remain identical.",
+  "collection": "Four new on-policy batches of 20 each on the previously specified open training slot distributions. Five full-actor PPO steps per batch; keep the existing clipping, reward, controller and physical judge.",
+  "evaluation": "Use the same 20 paired open development cases used for the original actor and the first continuation. Count all scheduled cases; preserve the sealed evaluation. Compare the fourth checkpoint and report any regression. Simulation only."
+}

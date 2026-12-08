@@ -1,0 +1,13 @@
+Warning: in _ReportErrors at line 3326 of /opt/USD/pxr/usd/usd/stage.cpp -- In </piper/gripper_link/visuals>: Unresolved reference prim path @/data/HHQ/LJH/Automatic-Sorting-Station-sim/real2sim/sessions/automatic_sorting_station/piper_urdf_import/configuration/robot_physics.usd@</visuals/gripper_link> introduced by @/data/HHQ/LJH/Automatic-Sorting-Station-sim/real2sim/sessions/automatic_sorting_station/piper_urdf_import/configuration/robot_base.usd@</piper/gripper_link/visuals> (instantiating stage on stage @/data/HHQ/LJH/Automatic-Sorting-Station-sim/real2sim/sessions/automatic_sorting_station/piper_urdf_import/robot.usd@ <0x1a0efbc0>)
+Warning: in _ReportErrors at line 3326 of /opt/USD/pxr/usd/usd/stage.cpp -- In </piper/gripper_link/visuals>: Unresolved reference prim path @/data/HHQ/LJH/Automatic-Sorting-Station-sim/real2sim/sessions/automatic_sorting_station/piper_urdf_import/configuration/robot_physics.usd@</visuals/gripper_link> introduced by @/data/HHQ/LJH/Automatic-Sorting-Station-sim/real2sim/sessions/automatic_sorting_station/piper_urdf_import/configuration/robot_base.usd@</piper/gripper_link/visuals> (recomposing stage on stage @/data/HHQ/LJH/Automatic-Sorting-Station-sim/real2sim/sessions/automatic_sorting_station/piper_urdf_import/robot.usd@ <0x1a0efbc0>)
+Traceback (most recent call last):
+  File "/data/HHQ/LJH/Automatic-Sorting-Station-sim/real2sim/configs/automatic_sorting_station/agent/build_observed_station.py", line 450, in <module>
+    main()
+  File "/data/HHQ/LJH/Automatic-Sorting-Station-sim/real2sim/configs/automatic_sorting_station/agent/build_observed_station.py", line 443, in main
+    build_scene(stage_root, json.loads(args.config.read_text()), json.loads(args.calibration.read_text()),
+  File "/data/HHQ/LJH/Automatic-Sorting-Station-sim/real2sim/configs/automatic_sorting_station/agent/build_observed_station.py", line 421, in build_scene
+    build_robot(stage, config, table_z, look)
+  File "/data/HHQ/LJH/Automatic-Sorting-Station-sim/real2sim/configs/automatic_sorting_station/agent/build_observed_station.py", line 314, in build_robot
+    pose.AddOrientOp(opSuffix="station").Set(rot)
+pxr.Tf.ErrorException: 
+	Error in 'pxrInternal_v0_26_11__pxrReserved__::UsdStage::_SetValue' at line 2056 in file /opt/USD/pxr/usd/usd/stage.cpp : 'Type mismatch for </World/Workstation/Robot.xformOp:orient:station>: expected 'GfQuatf', got 'GfQuatd''

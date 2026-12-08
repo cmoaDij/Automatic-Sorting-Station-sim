@@ -1,0 +1,746 @@
+[
+  {
+    "skill": "pick",
+    "pair": [
+      "A7",
+      "A8"
+    ],
+    "source": "A7",
+    "destination": "H2",
+    "seed": 8070000,
+    "scene_seed": 8070000,
+    "noise_scale": 0.2
+  },
+  {
+    "skill": "pick",
+    "pair": [
+      "A7",
+      "A8"
+    ],
+    "source": "A8",
+    "destination": "H2",
+    "seed": 8070001,
+    "scene_seed": 8070000,
+    "noise_scale": 0.2
+  },
+  {
+    "skill": "pick",
+    "pair": [
+      "C4",
+      "C5"
+    ],
+    "source": "C4",
+    "destination": "H2",
+    "seed": 8070002,
+    "scene_seed": 8070002,
+    "noise_scale": 1.0
+  },
+  {
+    "skill": "pick",
+    "pair": [
+      "C4",
+      "C5"
+    ],
+    "source": "C5",
+    "destination": "H2",
+    "seed": 8070003,
+    "scene_seed": 8070002,
+    "noise_scale": 1.0
+  },
+  {
+    "skill": "pick",
+    "pair": [
+      "H4",
+      "H5"
+    ],
+    "source": "H4",
+    "destination": "H2",
+    "seed": 8070004,
+    "scene_seed": 8070004,
+    "noise_scale": 0.2
+  },
+  {
+    "skill": "pick",
+    "pair": [
+      "H4",
+      "H5"
+    ],
+    "source": "H5",
+    "destination": "H2",
+    "seed": 8070005,
+    "scene_seed": 8070004,
+    "noise_scale": 0.2
+  },
+  {
+    "skill": "pick",
+    "pair": [
+      "A4",
+      "A5"
+    ],
+    "source": "A4",
+    "destination": "H2",
+    "seed": 8070006,
+    "scene_seed": 8070006,
+    "noise_scale": 1.0
+  },
+  {
+    "skill": "pick",
+    "pair": [
+      "A4",
+      "A5"
+    ],
+    "source": "A5",
+    "destination": "H2",
+    "seed": 8070007,
+    "scene_seed": 8070006,
+    "noise_scale": 1.0
+  },
+  {
+    "skill": "pick",
+    "pair": [
+      "K7",
+      "K8"
+    ],
+    "source": "K7",
+    "destination": "H2",
+    "seed": 8070008,
+    "scene_seed": 8070008,
+    "noise_scale": 0.2
+  },
+  {
+    "skill": "pick",
+    "pair": [
+      "K7",
+      "K8"
+    ],
+    "source": "K8",
+    "destination": "H2",
+    "seed": 8070009,
+    "scene_seed": 8070008,
+    "noise_scale": 0.2
+  },
+  {
+    "skill": "pick",
+    "pair": [
+      "F1",
+      "G2"
+    ],
+    "source": "F1",
+    "destination": "H2",
+    "seed": 8070010,
+    "scene_seed": 8070010,
+    "noise_scale": 1.0
+  },
+  {
+    "skill": "pick",
+    "pair": [
+      "F1",
+      "G2"
+    ],
+    "source": "G2",
+    "destination": "H2",
+    "seed": 8070011,
+    "scene_seed": 8070010,
+    "noise_scale": 1.0
+  },
+  {
+    "skill": "pick",
+    "pair": [
+      "D2",
+      "E2"
+    ],
+    "source": "D2",
+    "destination": "H2",
+    "seed": 8070012,
+    "scene_seed": 8070012,
+    "noise_scale": 0.2
+  },
+  {
+    "skill": "pick",
+    "pair": [
+      "D2",
+      "E2"
+    ],
+    "source": "E2",
+    "destination": "H2",
+    "seed": 8070013,
+    "scene_seed": 8070012,
+    "noise_scale": 0.2
+  },
+  {
+    "skill": "pick",
+    "pair": [
+      "D1",
+      "E1"
+    ],
+    "source": "D1",
+    "destination": "H2",
+    "seed": 8070014,
+    "scene_seed": 8070014,
+    "noise_scale": 1.0
+  },
+  {
+    "skill": "pick",
+    "pair": [
+      "D1",
+      "E1"
+    ],
+    "source": "E1",
+    "destination": "H2",
+    "seed": 8070015,
+    "scene_seed": 8070014,
+    "noise_scale": 1.0
+  },
+  {
+    "skill": "pick",
+    "pair": [
+      "F8",
+      "F9"
+    ],
+    "source": "F8",
+    "destination": "H2",
+    "seed": 8070016,
+    "scene_seed": 8070016,
+    "noise_scale": 0.2
+  },
+  {
+    "skill": "pick",
+    "pair": [
+      "F8",
+      "F9"
+    ],
+    "source": "F9",
+    "destination": "H2",
+    "seed": 8070017,
+    "scene_seed": 8070016,
+    "noise_scale": 0.2
+  },
+  {
+    "skill": "pick",
+    "pair": [
+      "H7",
+      "J6"
+    ],
+    "source": "H7",
+    "destination": "H2",
+    "seed": 8070018,
+    "scene_seed": 8070018,
+    "noise_scale": 1.0
+  },
+  {
+    "skill": "pick",
+    "pair": [
+      "H7",
+      "J6"
+    ],
+    "source": "J6",
+    "destination": "H2",
+    "seed": 8070019,
+    "scene_seed": 8070018,
+    "noise_scale": 1.0
+  },
+  {
+    "skill": "pick",
+    "pair": [
+      "A9",
+      "B8"
+    ],
+    "source": "A9",
+    "destination": "H2",
+    "seed": 8070020,
+    "scene_seed": 8070020,
+    "noise_scale": 0.2
+  },
+  {
+    "skill": "pick",
+    "pair": [
+      "A9",
+      "B8"
+    ],
+    "source": "B8",
+    "destination": "H2",
+    "seed": 8070021,
+    "scene_seed": 8070020,
+    "noise_scale": 0.2
+  },
+  {
+    "skill": "pick",
+    "pair": [
+      "F5",
+      "F6"
+    ],
+    "source": "F5",
+    "destination": "H2",
+    "seed": 8070022,
+    "scene_seed": 8070022,
+    "noise_scale": 1.0
+  },
+  {
+    "skill": "pick",
+    "pair": [
+      "F5",
+      "F6"
+    ],
+    "source": "F6",
+    "destination": "H2",
+    "seed": 8070023,
+    "scene_seed": 8070022,
+    "noise_scale": 1.0
+  },
+  {
+    "skill": "pick",
+    "pair": [
+      "D6",
+      "E6"
+    ],
+    "source": "D6",
+    "destination": "H2",
+    "seed": 8070024,
+    "scene_seed": 8070024,
+    "noise_scale": 0.2
+  },
+  {
+    "skill": "pick",
+    "pair": [
+      "D6",
+      "E6"
+    ],
+    "source": "E6",
+    "destination": "H2",
+    "seed": 8070025,
+    "scene_seed": 8070024,
+    "noise_scale": 0.2
+  },
+  {
+    "skill": "pick",
+    "pair": [
+      "E10",
+      "E9"
+    ],
+    "source": "E10",
+    "destination": "H2",
+    "seed": 8070026,
+    "scene_seed": 8070026,
+    "noise_scale": 1.0
+  },
+  {
+    "skill": "pick",
+    "pair": [
+      "E10",
+      "E9"
+    ],
+    "source": "E9",
+    "destination": "H2",
+    "seed": 8070027,
+    "scene_seed": 8070026,
+    "noise_scale": 1.0
+  },
+  {
+    "skill": "pick",
+    "pair": [
+      "A10",
+      "B10"
+    ],
+    "source": "A10",
+    "destination": "H2",
+    "seed": 8070028,
+    "scene_seed": 8070028,
+    "noise_scale": 0.2
+  },
+  {
+    "skill": "pick",
+    "pair": [
+      "A10",
+      "B10"
+    ],
+    "source": "B10",
+    "destination": "H2",
+    "seed": 8070029,
+    "scene_seed": 8070028,
+    "noise_scale": 0.2
+  },
+  {
+    "skill": "pick",
+    "pair": [
+      "F3",
+      "F4"
+    ],
+    "source": "F3",
+    "destination": "H2",
+    "seed": 8070030,
+    "scene_seed": 8070030,
+    "noise_scale": 1.0
+  },
+  {
+    "skill": "pick",
+    "pair": [
+      "F3",
+      "F4"
+    ],
+    "source": "F4",
+    "destination": "H2",
+    "seed": 8070031,
+    "scene_seed": 8070030,
+    "noise_scale": 1.0
+  },
+  {
+    "skill": "pick",
+    "pair": [
+      "H8",
+      "J8"
+    ],
+    "source": "H8",
+    "destination": "H2",
+    "seed": 8070032,
+    "scene_seed": 8070032,
+    "noise_scale": 0.2
+  },
+  {
+    "skill": "pick",
+    "pair": [
+      "H8",
+      "J8"
+    ],
+    "source": "J8",
+    "destination": "H2",
+    "seed": 8070033,
+    "scene_seed": 8070032,
+    "noise_scale": 0.2
+  },
+  {
+    "skill": "pick",
+    "pair": [
+      "F10",
+      "G10"
+    ],
+    "source": "F10",
+    "destination": "H2",
+    "seed": 8070034,
+    "scene_seed": 8070034,
+    "noise_scale": 1.0
+  },
+  {
+    "skill": "pick",
+    "pair": [
+      "F10",
+      "G10"
+    ],
+    "source": "G10",
+    "destination": "H2",
+    "seed": 8070035,
+    "scene_seed": 8070034,
+    "noise_scale": 1.0
+  },
+  {
+    "skill": "pick",
+    "pair": [
+      "H9",
+      "J10"
+    ],
+    "source": "H9",
+    "destination": "H2",
+    "seed": 8070036,
+    "scene_seed": 8070036,
+    "noise_scale": 0.2
+  },
+  {
+    "skill": "pick",
+    "pair": [
+      "H9",
+      "J10"
+    ],
+    "source": "J10",
+    "destination": "H2",
+    "seed": 8070037,
+    "scene_seed": 8070036,
+    "noise_scale": 0.2
+  },
+  {
+    "skill": "pick",
+    "pair": [
+      "J2",
+      "J3"
+    ],
+    "source": "J2",
+    "destination": "H2",
+    "seed": 8070038,
+    "scene_seed": 8070038,
+    "noise_scale": 1.0
+  },
+  {
+    "skill": "pick",
+    "pair": [
+      "J2",
+      "J3"
+    ],
+    "source": "J3",
+    "destination": "H2",
+    "seed": 8070039,
+    "scene_seed": 8070038,
+    "noise_scale": 1.0
+  },
+  {
+    "skill": "pick",
+    "pair": [
+      "K1",
+      "K2"
+    ],
+    "source": "K1",
+    "destination": "H2",
+    "seed": 8070040,
+    "scene_seed": 8070040,
+    "noise_scale": 0.2
+  },
+  {
+    "skill": "pick",
+    "pair": [
+      "K1",
+      "K2"
+    ],
+    "source": "K2",
+    "destination": "H2",
+    "seed": 8070041,
+    "scene_seed": 8070040,
+    "noise_scale": 0.2
+  },
+  {
+    "skill": "pick",
+    "pair": [
+      "K4",
+      "K5"
+    ],
+    "source": "K4",
+    "destination": "H2",
+    "seed": 8070042,
+    "scene_seed": 8070042,
+    "noise_scale": 1.0
+  },
+  {
+    "skill": "pick",
+    "pair": [
+      "K4",
+      "K5"
+    ],
+    "source": "K5",
+    "destination": "H2",
+    "seed": 8070043,
+    "scene_seed": 8070042,
+    "noise_scale": 1.0
+  },
+  {
+    "skill": "pick",
+    "pair": [
+      "A3",
+      "B4"
+    ],
+    "source": "A3",
+    "destination": "H2",
+    "seed": 8070044,
+    "scene_seed": 8070044,
+    "noise_scale": 0.2
+  },
+  {
+    "skill": "pick",
+    "pair": [
+      "A3",
+      "B4"
+    ],
+    "source": "B4",
+    "destination": "H2",
+    "seed": 8070045,
+    "scene_seed": 8070044,
+    "noise_scale": 0.2
+  },
+  {
+    "skill": "pick",
+    "pair": [
+      "G1",
+      "H1"
+    ],
+    "source": "G1",
+    "destination": "H2",
+    "seed": 8070046,
+    "scene_seed": 8070046,
+    "noise_scale": 1.0
+  },
+  {
+    "skill": "pick",
+    "pair": [
+      "G1",
+      "H1"
+    ],
+    "source": "H1",
+    "destination": "H2",
+    "seed": 8070047,
+    "scene_seed": 8070046,
+    "noise_scale": 1.0
+  },
+  {
+    "skill": "pick",
+    "pair": [
+      "B6",
+      "C7"
+    ],
+    "source": "B6",
+    "destination": "H2",
+    "seed": 8070048,
+    "scene_seed": 8070048,
+    "noise_scale": 0.2
+  },
+  {
+    "skill": "pick",
+    "pair": [
+      "B6",
+      "C7"
+    ],
+    "source": "C7",
+    "destination": "H2",
+    "seed": 8070049,
+    "scene_seed": 8070048,
+    "noise_scale": 0.2
+  },
+  {
+    "skill": "pick",
+    "pair": [
+      "D3",
+      "D4"
+    ],
+    "source": "D3",
+    "destination": "H2",
+    "seed": 8070050,
+    "scene_seed": 8070050,
+    "noise_scale": 1.0
+  },
+  {
+    "skill": "pick",
+    "pair": [
+      "D3",
+      "D4"
+    ],
+    "source": "D4",
+    "destination": "H2",
+    "seed": 8070051,
+    "scene_seed": 8070050,
+    "noise_scale": 1.0
+  },
+  {
+    "skill": "pick",
+    "pair": [
+      "A1",
+      "B1"
+    ],
+    "source": "A1",
+    "destination": "H2",
+    "seed": 8070052,
+    "scene_seed": 8070052,
+    "noise_scale": 0.2
+  },
+  {
+    "skill": "pick",
+    "pair": [
+      "A1",
+      "B1"
+    ],
+    "source": "B1",
+    "destination": "H2",
+    "seed": 8070053,
+    "scene_seed": 8070052,
+    "noise_scale": 0.2
+  },
+  {
+    "skill": "pick",
+    "pair": [
+      "D8",
+      "E7"
+    ],
+    "source": "D8",
+    "destination": "H2",
+    "seed": 8070054,
+    "scene_seed": 8070054,
+    "noise_scale": 1.0
+  },
+  {
+    "skill": "pick",
+    "pair": [
+      "D8",
+      "E7"
+    ],
+    "source": "E7",
+    "destination": "H2",
+    "seed": 8070055,
+    "scene_seed": 8070054,
+    "noise_scale": 1.0
+  },
+  {
+    "skill": "pick",
+    "pair": [
+      "K10",
+      "K9"
+    ],
+    "source": "K10",
+    "destination": "H2",
+    "seed": 8070056,
+    "scene_seed": 8070056,
+    "noise_scale": 0.2
+  },
+  {
+    "skill": "pick",
+    "pair": [
+      "K10",
+      "K9"
+    ],
+    "source": "K9",
+    "destination": "H2",
+    "seed": 8070057,
+    "scene_seed": 8070056,
+    "noise_scale": 0.2
+  },
+  {
+    "skill": "pick",
+    "pair": [
+      "C10",
+      "C9"
+    ],
+    "source": "C10",
+    "destination": "H2",
+    "seed": 8070058,
+    "scene_seed": 8070058,
+    "noise_scale": 1.0
+  },
+  {
+    "skill": "pick",
+    "pair": [
+      "C10",
+      "C9"
+    ],
+    "source": "C9",
+    "destination": "H2",
+    "seed": 8070059,
+    "scene_seed": 8070058,
+    "noise_scale": 1.0
+  },
+  {
+    "skill": "pick",
+    "pair": [
+      "B2",
+      "C2"
+    ],
+    "source": "B2",
+    "destination": "H2",
+    "seed": 8070060,
+    "scene_seed": 8070060,
+    "noise_scale": 0.2
+  },
+  {
+    "skill": "pick",
+    "pair": [
+      "B2",
+      "C2"
+    ],
+    "source": "C2",
+    "destination": "H2",
+    "seed": 8070061,
+    "scene_seed": 8070060,
+    "noise_scale": 0.2
+  }
+]

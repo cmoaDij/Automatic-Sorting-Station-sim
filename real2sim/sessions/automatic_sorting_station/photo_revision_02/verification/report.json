@@ -1,0 +1,120 @@
+{
+  "scene": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/real2sim/sessions/automatic_sorting_station/photo_revision_02/automatic_sorting_station.usdz",
+  "source_sha256": "c040588e50db744eb37140673f88c9aaa99af1a355dccccb855f4c5c48eb943d",
+  "isaac_sim": "5.1.0",
+  "backend": "PhysX CPU",
+  "ok": true,
+  "racks": {
+    "Rack_A": {
+      "rows": 10,
+      "columns": 10,
+      "open_wells": 100,
+      "dividers_checked": 180
+    },
+    "Rack_B": {
+      "rows": 10,
+      "columns": 10,
+      "open_wells": 100,
+      "dividers_checked": 180
+    }
+  },
+  "vials": {
+    "loaded_by_rack": {
+      "Rack_A": 62,
+      "Rack_B": 54
+    },
+    "settle_steps": 480,
+    "settle_dt_s": 0.004166666666666667,
+    "released_vials": [
+      {
+        "slot": "/World/Workstation/Rack_A/Slots/R01_C01",
+        "xy_error_m": 2.598341554405474e-07,
+        "height_error_m": 6.236076354193543e-07
+      },
+      {
+        "slot": "/World/Workstation/Rack_A/Slots/R10_C10",
+        "xy_error_m": 5.653821131061183e-07,
+        "height_error_m": 7.428169249701355e-07
+      },
+      {
+        "slot": "/World/Workstation/Rack_B/Slots/R01_C01",
+        "xy_error_m": 5.711585134029471e-07,
+        "height_error_m": 7.428169249701355e-07
+      },
+      {
+        "slot": "/World/Workstation/Rack_B/Slots/R10_C06",
+        "xy_error_m": 6.694516008407053e-07,
+        "height_error_m": 8.620262145209168e-07
+      }
+    ],
+    "max_xy_error_m": 7.584907799429126e-07,
+    "max_height_error_m": 1.1004447936224793e-06,
+    "max_tilt_deg": 0.0,
+    "max_speed_m_s": 0.003637341782450676,
+    "passed": true
+  },
+  "arm": {
+    "model": "AgileX Piper-X",
+    "arm_joints": [
+      "joint1",
+      "joint2",
+      "joint3",
+      "joint4",
+      "joint5",
+      "joint6"
+    ],
+    "all_dofs": [
+      "joint1",
+      "joint2",
+      "joint3",
+      "joint4",
+      "joint5",
+      "joint6",
+      "gripper",
+      "gripper_joint1",
+      "gripper_joint2"
+    ],
+    "fixed_base_drift_m": 0.0,
+    "initial_home_error_deg": 2.7906458267308505e-06,
+    "probe_targets_deg": [
+      4.204500004649162,
+      3.0000000000000004,
+      -8.208799839019775,
+      49.472801208496094,
+      -5.210299968719482,
+      94.1240005493164
+    ],
+    "probe_measured_deg": [
+      4.204419136047363,
+      2.9999308586120605,
+      -8.208650588989258,
+      49.47226333618164,
+      -5.210232257843018,
+      94.12269592285156
+    ],
+    "probe_max_error_deg": 0.001302692007717378,
+    "return_max_error_deg": 0.001294945296475692,
+    "passed": true
+  },
+  "gripper": {
+    "open_target_m": [
+      0.028000134766101838,
+      0.014000067383050919,
+      -0.014000067383050919
+    ],
+    "open_measured_m": [
+      0.028000468388199806,
+      0.014062166213989258,
+      -0.013992240652441978
+    ],
+    "return_max_error_m": 6.738025695085526e-05,
+    "passed": true
+  },
+  "preview_images": [
+    "overview.png",
+    "view_01.png",
+    "view_02.png",
+    "view_03.png",
+    "view_04.png"
+  ]
+}
