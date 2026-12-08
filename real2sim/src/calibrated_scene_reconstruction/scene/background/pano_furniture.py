@@ -61,10 +61,10 @@ def furniture_vocab(cfg):
 def segment(views, vocab, thr=0.45):
     """SAM 3 instances of the vocabulary per ring view (one model load), duplicates of one piece merged."""
     import torch
-    from transformers import Sam3Model, Sam3Processor
 
-    model = Sam3Model.from_pretrained("facebook/sam3").to("cuda").eval()
-    proc = Sam3Processor.from_pretrained("facebook/sam3")
+    from calibrated_scene_reconstruction.core.perception.sam import load_sam3
+
+    model, proc = load_sam3()
     out = {}
     for name in RING:
         img = views[name][0]

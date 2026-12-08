@@ -89,10 +89,9 @@ class Judge:
               "sofa", "refrigerator", "rack"]
 
     def __init__(self):
-        from transformers import Sam3Model, Sam3Processor
+        from calibrated_scene_reconstruction.core.perception.sam import load_sam3
 
-        self.sam = Sam3Model.from_pretrained("facebook/sam3").to("cuda").eval()
-        self.proc = Sam3Processor.from_pretrained("facebook/sam3")
+        self.sam, self.proc = load_sam3()
 
     def seg(self, pil, prompts, shape):
         m = np.zeros(shape, bool)

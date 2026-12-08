@@ -126,8 +126,8 @@ def things(s, n_frames=None, output=None):
     import torch
     from PIL import Image
     from plyfile import PlyData
-    from transformers import Sam3Model, Sam3Processor
 
+    from calibrated_scene_reconstruction.core.perception.sam import load_sam3
     from calibrated_scene_reconstruction.scene.objects.object_hull import project
 
     if (s/'qa/independent_freeze.json').exists():
@@ -160,8 +160,7 @@ def things(s, n_frames=None, output=None):
     np.savez_compressed(out / "gauss.npz", X=X.astype(np.float32), opacity=op.astype(np.float32))
     img_dir = Path(str(z["source"])) / "splat" / "data" / "images"
     print(f'[inventory] {len(X)} background Gaussians; {len(indices)} registered review frames; {len(vocabulary)} object prompts', flush=True)
-    model = Sam3Model.from_pretrained("facebook/sam3", local_files_only=True).to("cuda").eval()
-    proc = Sam3Processor.from_pretrained("facebook/sam3", local_files_only=True)
+    model, proc = load_sam3(local_files_only=True)
 
     def instances(img, prompt, thr=0.4):
         inp = proc(images=Image.fromarray(img), text=prompt, return_tensors="pt").to("cuda")

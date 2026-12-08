@@ -11,6 +11,9 @@ _FILES = (
     ("notebook/inference.py",
      "a3e20615885d2b5eaf1a8af8573d271072de4e27639212317edffcddf1d39cf3",
      "8d74c93cb3b5c7308431c380d112f74969fc2fe9f2ea94755b958924ccc2c52c", (5,)),
+    ("sam3d_objects/model/backbone/dit/embedder/dino.py",
+     "78b7fee87f96fcc11049cbe0c58fe96f6ab991d4d7170b3f4d856535b5581ec1",
+     "b6fe0da99ca2ad13641e838b34f99d4e1fe924899e97f59378301fcfa656a464", (14,)),
     (_BACKBONE + "renderers/gaussian_render.py",
      "7ab7e1343393ca9b792c18636d1a654fd6d1f9a5b8f1147e6b235a9d064371d4",
      "7a699bb2af53ecc40af13ee74a7a3a072d544ced81f47e0e105201ee2df3a2ec", (72, 240)),
@@ -34,6 +37,8 @@ def configure(root: Path) -> None:
         for number in line_numbers:
             if name == "notebook/inference.py":
                 lines[number - 1] = b'os.environ.setdefault("CUDA_HOME", os.environ.get("CONDA_PREFIX", ""))\n'
+            elif name.endswith("/dino.py"):
+                lines[number - 1] = lines[number - 1].replace(b'"facebookresearch/dinov2"', b'"facebookresearch/dinov2:main"')
             else:
                 lines[number - 1] = lines[number - 1].replace(b'"inria"', b'"gsplat"')
         result = b"".join(lines)

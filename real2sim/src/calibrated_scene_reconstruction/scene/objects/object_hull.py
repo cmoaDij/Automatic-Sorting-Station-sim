@@ -42,11 +42,10 @@ class CropSam3:
     centre, else the one whose middle is nearest it within `near` px (40); a full-frame mask, or None."""
 
     def __init__(self, crop=320, threshold=0.2, near=40.0):
-        from transformers import Sam3Model, Sam3Processor
+        from calibrated_scene_reconstruction.core.perception.sam import load_sam3
 
         self.dev = "cuda" if torch.cuda.is_available() else "cpu"
-        self.model = Sam3Model.from_pretrained("facebook/sam3").to(self.dev).eval()
-        self.proc = Sam3Processor.from_pretrained("facebook/sam3")
+        self.model, self.proc = load_sam3(self.dev)
         self.crop, self.threshold, self.near = crop, threshold, near
 
     def instances(self, img, prompt, uc, vc, crop):

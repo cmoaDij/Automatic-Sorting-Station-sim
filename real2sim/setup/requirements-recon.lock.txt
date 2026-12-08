@@ -118,8 +118,8 @@ nvidia-nvjitlink-cu12==12.8.61
 nvidia-nvtx-cu12==12.8.55
 omegaconf==2.3.1
 open3d==0.20.0
-opencv-python-headless==5.0.0.93
-opencv-python==5.0.0.93
+opencv-python-headless==4.14.0.94
+opencv-python==4.14.0.94
 opentelemetry-api==1.45.0
 optree==0.20.0
 orjson==3.12.0

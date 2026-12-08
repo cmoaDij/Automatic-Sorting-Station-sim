@@ -177,10 +177,10 @@ class Judge:
 
     def __init__(self):
         from moge.model.v2 import MoGeModel
-        from transformers import Sam3Model, Sam3Processor
 
-        self.sam = Sam3Model.from_pretrained("facebook/sam3").to("cuda").eval()
-        self.proc = Sam3Processor.from_pretrained("facebook/sam3")
+        from calibrated_scene_reconstruction.core.perception.sam import load_sam3
+
+        self.sam, self.proc = load_sam3()
         self.moge = MoGeModel.from_pretrained("Ruicheng/moge-2-vitl-normal").to("cuda").eval()
 
     def segment(self, pil, prompts, shape):

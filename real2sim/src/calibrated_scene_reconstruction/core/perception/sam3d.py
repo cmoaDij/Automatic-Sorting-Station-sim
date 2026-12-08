@@ -72,12 +72,14 @@ def cap_sparse_structure(max_coords=None):
 def reconstruct(session, name, ids, inputs=None):
     import torch
     import trimesh
+    from hydra.utils import instantiate
+    from omegaconf import OmegaConf
     from PIL import Image
 
     sys.path.insert(0, str(SAM3D_DIR / "notebook"))
     sys.path.insert(0, str(SAM3D_DIR))
     os.environ.setdefault("CUDA_HOME", str(ROOT / "envs" / "cuda128"))
-    from inference import Inference
+    from inference import BLACKLIST_FILTERS, WHITELIST_FILTERS, check_hydra_safety
 
     s = Session(session)
     out_dir = s / "objects" / name
@@ -96,14 +98,21 @@ def reconstruct(session, name, ids, inputs=None):
             mask |= masks[i]
     pointmap_p3d = torch.from_numpy(pts * np.array([-1, -1, 1], dtype=np.float32))  # OpenCV -> PyTorch3D camera
 
-    inference = Inference(str(SAM3D_DIR / "checkpoints" / "hf" / "pipeline.yaml"), compile=False)
-    pipe = inference._pipeline
-    pipe.rendering_engine = "pytorch3d"
+    checkpoint_dir = SAM3D_DIR / "checkpoints" / "hf"
+    config = OmegaConf.load(checkpoint_dir / "pipeline.yaml")
+    config.workspace_dir = str(checkpoint_dir)
+    config.rendering_engine = "pytorch3d"
+    config.compile_model = False
+    # The worker always supplies a pointmap, so skip the standalone depth model.
+    config.depth_model = None
+    check_hydra_safety(config, WHITELIST_FILTERS, BLACKLIST_FILTERS)
+    pipe = instantiate(config)
     for method, model in (("sample_sparse_structure", "ss_generator"), ("sample_slat", "slat_generator")):
         gpu_only_during(pipe, method, model)
     lean_decode(pipe)
     cap_sparse_structure()
-    out = pipe.run(inference.merge_mask_to_rgba(img, mask), None, seed=42, stage1_only=False,
+    rgba = np.concatenate((img[..., :3], mask[..., None].astype(np.uint8) * 255), axis=-1)
+    out = pipe.run(rgba, None, seed=42, stage1_only=False,
                    with_mesh_postprocess=True, with_texture_baking=True, with_layout_postprocess=True,
                    use_vertex_color=False, pointmap=pointmap_p3d)
     d = out_dir

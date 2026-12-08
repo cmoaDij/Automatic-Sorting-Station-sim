@@ -114,12 +114,11 @@ def main():
     img_dir = out / "data" / "images"
     prompts = a.prompts.split(",") if a.prompts else zone_prompts(s, a.role)
     print(f"[masks] prompts {prompts}", flush=True)
-    from transformers import Sam3Model, Sam3Processor
+    from calibrated_scene_reconstruction.core.perception.sam import load_sam3
 
     share()
     dev = device()
-    model = Sam3Model.from_pretrained("facebook/sam3").to(dev).eval()
-    proc = Sam3Processor.from_pretrained("facebook/sam3")
+    model, proc = load_sam3(dev)
     # the registered frames (the ones COLMAP left out have no zone mask, and the training no pose for them)
     frames = sorted(p for p in img_dir.glob("*.jpg") if a.all_capture_frames or
                     p.with_name(p.stem + "_zone.png").exists())[::a.every]

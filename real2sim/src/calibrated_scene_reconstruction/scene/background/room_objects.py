@@ -154,10 +154,10 @@ def segment_images(images, vocab, thr=0.45):
     """SAM 3 instances of the vocabulary per image {name: rgb} (one model load); one piece answering several labels
     keeps its most confident one."""
     import torch
-    from transformers import Sam3Model, Sam3Processor
 
-    model = Sam3Model.from_pretrained("facebook/sam3").to("cuda").eval()
-    proc = Sam3Processor.from_pretrained("facebook/sam3")
+    from calibrated_scene_reconstruction.core.perception.sam import load_sam3
+
+    model, proc = load_sam3()
     out = {}
     for name, img in images.items():
         inst = []

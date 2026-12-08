@@ -70,7 +70,9 @@ def prepare(session, output, config=None):
     import cv2
     import torch
     from PIL import Image
-    from transformers import Sam3Model, Sam3Processor
+
+    from calibrated_scene_reconstruction.core.perception.sam import load_sam3
+
     if (session/'qa/independent_freeze.json').exists():
         raise ValueError('Frozen task delivery: use an environment derivative')
     config=Path(config) if config else session.config_dir/'environment_observations.json'
@@ -81,8 +83,7 @@ def prepare(session, output, config=None):
     if not out.is_relative_to(session.dir.resolve()):raise ValueError('Observation cache belongs in this session')
     out.mkdir(parents=True,exist_ok=False)
     inputs={str(p.resolve()):digest(p) for p in [camera,config,Path(__file__)]}
-    model=Sam3Model.from_pretrained('facebook/sam3',local_files_only=True).to('cuda').eval()
-    processor=Sam3Processor.from_pretrained('facebook/sam3',local_files_only=True)
+    model, processor = load_sam3(local_files_only=True)
     cached={};records=[];validity=ValidPixels(session)
     for number,request in enumerate(requests):
         entity=label(request['entity']);frame=request['frame'];prompt=request['prompt']
