@@ -1,0 +1,629 @@
+{
+  "training_layouts": 100,
+  "demonstrations_by_direction": {
+    "dock-to-table": 50,
+    "table-to-dock": 50
+  },
+  "demonstration_samples_at_20_hz": 103046,
+  "original_layout_correction": {
+    "original": {
+      "id": "table-to-dock_004",
+      "direction": "table-to-dock",
+      "green_xy_m": [
+        0.43879,
+        0.21442
+      ],
+      "yellow_xy_m": [
+        0.17451,
+        0.19251
+      ]
+    },
+    "tested": {
+      "id": "table-to-dock_004",
+      "direction": "table-to-dock",
+      "green_xy_m": [
+        0.43879,
+        0.21442
+      ],
+      "yellow_xy_m": [
+        0.17451,
+        0.195
+      ]
+    },
+    "source": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/bench_v2_development/act_100_campaign/held_out_tests/table-to-dock_004/case.json",
+    "correction": "Use an in-bounds yellow footprint. The original scene failed authoring before any policy ran."
+  },
+  "evaluations": {
+    "direct": {
+      "campaign": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/bench_v2_development/act_100_campaign/held_out_tests/campaign_report.json",
+      "counts": {
+        "dock-to-table": {
+          "verified": 0,
+          "executed": 6
+        },
+        "table-to-dock": {
+          "verified": 0,
+          "executed": 6
+        }
+      },
+      "cases": [
+        {
+          "id": "table-to-dock_002",
+          "direction": "table-to-dock",
+          "green_xy_m": [
+            0.44944,
+            0.20775
+          ],
+          "yellow_xy_m": [
+            0.17094,
+            0.19693
+          ],
+          "status": "incomplete",
+          "error": "ACT squeeze exceeded the 19 N test limit.",
+          "gpu": 8,
+          "report": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/bench_v2_development/act_100_campaign/held_out_tests/table-to-dock_002/run/report.json",
+          "video": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/bench_v2_development/act_100_campaign/held_out_tests/table-to-dock_002/run/box_transfer.mp4"
+        },
+        {
+          "id": "table-to-dock_000",
+          "direction": "table-to-dock",
+          "green_xy_m": [
+            0.43081,
+            0.20648
+          ],
+          "yellow_xy_m": [
+            0.1372,
+            0.19973
+          ],
+          "status": "incomplete",
+          "error": "ACT squeeze exceeded the 19 N test limit.",
+          "gpu": 1,
+          "report": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/bench_v2_development/act_100_campaign/held_out_tests/table-to-dock_000/run/report.json",
+          "video": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/bench_v2_development/act_100_campaign/held_out_tests/table-to-dock_000/run/box_transfer.mp4"
+        },
+        {
+          "id": "table-to-dock_001",
+          "direction": "table-to-dock",
+          "green_xy_m": [
+            0.45884,
+            0.25882
+          ],
+          "yellow_xy_m": [
+            0.15671,
+            0.25604
+          ],
+          "status": "incomplete",
+          "error": "Unexpected robot contact ['/World/Workstation/Robot/gripper_link2', '/World/Workstation/WhiteTransferTable/Top'] (8.18 N).",
+          "gpu": 4,
+          "report": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/bench_v2_development/act_100_campaign/held_out_tests/table-to-dock_001/run/report.json",
+          "video": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/bench_v2_development/act_100_campaign/held_out_tests/table-to-dock_001/run/box_transfer.mp4"
+        },
+        {
+          "id": "table-to-dock_004",
+          "direction": "table-to-dock",
+          "green_xy_m": [
+            0.43879,
+            0.21442
+          ],
+          "yellow_xy_m": [
+            0.17451,
+            0.195
+          ],
+          "status": "incomplete",
+          "error": "ACT squeeze exceeded the 19 N test limit.",
+          "report": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/bench_v2_development/act_100_campaign/held_out_geometry_retests/direct/report.json",
+          "video": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/bench_v2_development/act_100_campaign/held_out_geometry_retests/direct/box_transfer.mp4",
+          "original_unbuilt_case": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/bench_v2_development/act_100_campaign/held_out_tests/table-to-dock_004/scene.log"
+        },
+        {
+          "id": "table-to-dock_003",
+          "direction": "table-to-dock",
+          "green_xy_m": [
+            0.45344,
+            0.25826
+          ],
+          "yellow_xy_m": [
+            0.14316,
+            0.25948
+          ],
+          "status": "incomplete",
+          "error": "Unexpected robot contact ['/World/Workstation/Robot/gripper_link2', '/World/Workstation/WhiteTransferTable/Top'] (11.02 N).",
+          "gpu": 8,
+          "report": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/bench_v2_development/act_100_campaign/held_out_tests/table-to-dock_003/run/report.json",
+          "video": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/bench_v2_development/act_100_campaign/held_out_tests/table-to-dock_003/run/box_transfer.mp4"
+        },
+        {
+          "id": "dock-to-table_002",
+          "direction": "dock-to-table",
+          "green_xy_m": [
+            0.44859,
+            0.20641
+          ],
+          "yellow_xy_m": [
+            0.24454,
+            0.1995
+          ],
+          "status": "incomplete",
+          "error": "Collision predicted between /World/Workstation/RobotOpposite/gripper_link1/collisions/gripper_link1/node_STL_BINARY_/mesh and /World/Workstation/WhiteTransferTable/Top.",
+          "gpu": 5,
+          "report": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/bench_v2_development/act_100_campaign/held_out_tests/dock-to-table_002/run/report.json",
+          "video": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/bench_v2_development/act_100_campaign/held_out_tests/dock-to-table_002/run/box_transfer.mp4"
+        },
+        {
+          "id": "dock-to-table_000",
+          "direction": "dock-to-table",
+          "green_xy_m": [
+            0.44364,
+            0.20811
+          ],
+          "yellow_xy_m": [
+            0.25107,
+            0.20112
+          ],
+          "status": "incomplete",
+          "error": "Collision predicted between /World/Workstation/RobotOpposite/gripper_link1/collisions/gripper_link1/node_STL_BINARY_/mesh and /World/Workstation/WhiteTransferTable/Top.",
+          "gpu": 0,
+          "report": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/bench_v2_development/act_100_campaign/held_out_tests/dock-to-table_000/run/report.json",
+          "video": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/bench_v2_development/act_100_campaign/held_out_tests/dock-to-table_000/run/box_transfer.mp4"
+        },
+        {
+          "id": "dock-to-table_003",
+          "direction": "dock-to-table",
+          "green_xy_m": [
+            0.43766,
+            0.2594
+          ],
+          "yellow_xy_m": [
+            0.2311,
+            0.22386
+          ],
+          "status": "incomplete",
+          "error": "Collision predicted between /World/Workstation/RobotOpposite/gripper_link1/collisions/gripper_link1/node_STL_BINARY_/mesh and /World/Workstation/WhiteTransferTable/Top.",
+          "gpu": 9,
+          "report": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/bench_v2_development/act_100_campaign/held_out_tests/dock-to-table_003/run/report.json",
+          "video": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/bench_v2_development/act_100_campaign/held_out_tests/dock-to-table_003/run/box_transfer.mp4"
+        },
+        {
+          "id": "dock-to-table_004",
+          "direction": "dock-to-table",
+          "green_xy_m": [
+            0.4513,
+            0.21086
+          ],
+          "yellow_xy_m": [
+            0.22715,
+            0.20018
+          ],
+          "status": "incomplete",
+          "error": "Collision predicted between /World/Workstation/RobotOpposite/gripper_link1/collisions/gripper_link1/node_STL_BINARY_/mesh and /World/Workstation/WhiteTransferTable/Top.",
+          "gpu": 1,
+          "report": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/bench_v2_development/act_100_campaign/held_out_tests/dock-to-table_004/run/report.json",
+          "video": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/bench_v2_development/act_100_campaign/held_out_tests/dock-to-table_004/run/box_transfer.mp4"
+        },
+        {
+          "id": "table-to-dock_005",
+          "direction": "table-to-dock",
+          "green_xy_m": [
+            0.44152,
+            0.2569
+          ],
+          "yellow_xy_m": [
+            0.16151,
+            0.25523
+          ],
+          "status": "incomplete",
+          "error": "Unexpected robot contact ['/World/Workstation/Robot/gripper_link2', '/World/Workstation/WhiteTransferTable/Top'] (5.46 N).",
+          "gpu": 8,
+          "report": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/bench_v2_development/act_100_campaign/held_out_tests/table-to-dock_005/run/report.json",
+          "video": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/bench_v2_development/act_100_campaign/held_out_tests/table-to-dock_005/run/box_transfer.mp4"
+        },
+        {
+          "id": "dock-to-table_005",
+          "direction": "dock-to-table",
+          "green_xy_m": [
+            0.46129,
+            0.26128
+          ],
+          "yellow_xy_m": [
+            0.23666,
+            0.22172
+          ],
+          "status": "incomplete",
+          "error": "Collision predicted between /World/Workstation/RobotOpposite/gripper_link1/collisions/gripper_link1/node_STL_BINARY_/mesh and /World/Workstation/WhiteTransferTable/Top.",
+          "gpu": 4,
+          "report": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/bench_v2_development/act_100_campaign/held_out_tests/dock-to-table_005/run/report.json",
+          "video": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/bench_v2_development/act_100_campaign/held_out_tests/dock-to-table_005/run/box_transfer.mp4"
+        },
+        {
+          "id": "dock-to-table_001",
+          "direction": "dock-to-table",
+          "green_xy_m": [
+            0.45356,
+            0.25719
+          ],
+          "yellow_xy_m": [
+            0.2599,
+            0.22306
+          ],
+          "status": "incomplete",
+          "error": "ACT did not achieve the physical placement gate within the rollout budget.",
+          "gpu": 2,
+          "report": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/bench_v2_development/act_100_campaign/held_out_tests/dock-to-table_001/run/report.json",
+          "video": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/bench_v2_development/act_100_campaign/held_out_tests/dock-to-table_001/run/box_transfer.mp4"
+        }
+      ]
+    },
+    "contact_executor": {
+      "campaign": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/bench_v2_development/act_100_campaign/held_out_contact_tests/campaign_report.json",
+      "counts": {
+        "dock-to-table": {
+          "verified": 1,
+          "executed": 6
+        },
+        "table-to-dock": {
+          "verified": 0,
+          "executed": 6
+        }
+      },
+      "cases": [
+        {
+          "id": "table-to-dock_002",
+          "direction": "table-to-dock",
+          "green_xy_m": [
+            0.44944,
+            0.20775
+          ],
+          "yellow_xy_m": [
+            0.17094,
+            0.19693
+          ],
+          "status": "incomplete",
+          "error": "ACT did not achieve the physical placement gate within the rollout budget.",
+          "gpu": 8,
+          "report": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/bench_v2_development/act_100_campaign/held_out_contact_tests/table-to-dock_002/run/report.json",
+          "video": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/bench_v2_development/act_100_campaign/held_out_contact_tests/table-to-dock_002/run/box_transfer.mp4"
+        },
+        {
+          "id": "dock-to-table_002",
+          "direction": "dock-to-table",
+          "green_xy_m": [
+            0.44859,
+            0.20641
+          ],
+          "yellow_xy_m": [
+            0.24454,
+            0.1995
+          ],
+          "status": "incomplete",
+          "error": "Unexpected robot contact ['/World/Workstation/RobotOpposite/gripper_link1', '/World/Workstation/Rack_B/Lid'] (0.34 N).",
+          "gpu": 5,
+          "report": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/bench_v2_development/act_100_campaign/held_out_contact_tests/dock-to-table_002/run/report.json",
+          "video": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/bench_v2_development/act_100_campaign/held_out_contact_tests/dock-to-table_002/run/box_transfer.mp4"
+        },
+        {
+          "id": "table-to-dock_001",
+          "direction": "table-to-dock",
+          "green_xy_m": [
+            0.45884,
+            0.25882
+          ],
+          "yellow_xy_m": [
+            0.15671,
+            0.25604
+          ],
+          "status": "incomplete",
+          "error": "ACT did not achieve the physical placement gate within the rollout budget.",
+          "gpu": 4,
+          "report": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/bench_v2_development/act_100_campaign/held_out_contact_tests/table-to-dock_001/run/report.json",
+          "video": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/bench_v2_development/act_100_campaign/held_out_contact_tests/table-to-dock_001/run/box_transfer.mp4"
+        },
+        {
+          "id": "table-to-dock_000",
+          "direction": "table-to-dock",
+          "green_xy_m": [
+            0.43081,
+            0.20648
+          ],
+          "yellow_xy_m": [
+            0.1372,
+            0.19973
+          ],
+          "status": "incomplete",
+          "error": "ACT did not achieve the physical placement gate within the rollout budget.",
+          "gpu": 1,
+          "report": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/bench_v2_development/act_100_campaign/held_out_contact_tests/table-to-dock_000/run/report.json",
+          "video": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/bench_v2_development/act_100_campaign/held_out_contact_tests/table-to-dock_000/run/box_transfer.mp4"
+        },
+        {
+          "id": "table-to-dock_004",
+          "direction": "table-to-dock",
+          "green_xy_m": [
+            0.43879,
+            0.21442
+          ],
+          "yellow_xy_m": [
+            0.17451,
+            0.195
+          ],
+          "status": "incomplete",
+          "error": "ACT did not achieve the physical placement gate within the rollout budget.",
+          "report": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/bench_v2_development/act_100_campaign/held_out_geometry_retests/contact_executor/report.json",
+          "video": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/bench_v2_development/act_100_campaign/held_out_geometry_retests/contact_executor/box_transfer.mp4",
+          "original_unbuilt_case": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/bench_v2_development/act_100_campaign/held_out_contact_tests/table-to-dock_004/scene.log"
+        },
+        {
+          "id": "dock-to-table_003",
+          "direction": "dock-to-table",
+          "green_xy_m": [
+            0.43766,
+            0.2594
+          ],
+          "yellow_xy_m": [
+            0.2311,
+            0.22386
+          ],
+          "status": "incomplete",
+          "error": "Unexpected robot contact ['/World/Workstation/RobotOpposite/gripper_link2', '/World/Workstation/WhiteTransferTable/Top'] (21.79 N).",
+          "gpu": 9,
+          "report": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/bench_v2_development/act_100_campaign/held_out_contact_tests/dock-to-table_003/run/report.json",
+          "video": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/bench_v2_development/act_100_campaign/held_out_contact_tests/dock-to-table_003/run/box_transfer.mp4"
+        },
+        {
+          "id": "dock-to-table_001",
+          "direction": "dock-to-table",
+          "green_xy_m": [
+            0.45356,
+            0.25719
+          ],
+          "yellow_xy_m": [
+            0.2599,
+            0.22306
+          ],
+          "status": "incomplete",
+          "error": "Collision predicted between /World/Workstation/RobotOpposite/link2/collisions/link2/node_STL_BINARY_/mesh and /World/Room/RearWall.",
+          "gpu": 2,
+          "report": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/bench_v2_development/act_100_campaign/held_out_contact_tests/dock-to-table_001/run/report.json",
+          "video": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/bench_v2_development/act_100_campaign/held_out_contact_tests/dock-to-table_001/run/box_transfer.mp4"
+        },
+        {
+          "id": "table-to-dock_005",
+          "direction": "table-to-dock",
+          "green_xy_m": [
+            0.44152,
+            0.2569
+          ],
+          "yellow_xy_m": [
+            0.16151,
+            0.25523
+          ],
+          "status": "incomplete",
+          "error": "ACT did not achieve the physical placement gate within the rollout budget.",
+          "gpu": 4,
+          "report": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/bench_v2_development/act_100_campaign/held_out_contact_tests/table-to-dock_005/run/report.json",
+          "video": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/bench_v2_development/act_100_campaign/held_out_contact_tests/table-to-dock_005/run/box_transfer.mp4"
+        },
+        {
+          "id": "table-to-dock_003",
+          "direction": "table-to-dock",
+          "green_xy_m": [
+            0.45344,
+            0.25826
+          ],
+          "yellow_xy_m": [
+            0.14316,
+            0.25948
+          ],
+          "status": "incomplete",
+          "error": "ACT did not achieve the physical placement gate within the rollout budget.",
+          "gpu": 8,
+          "report": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/bench_v2_development/act_100_campaign/held_out_contact_tests/table-to-dock_003/run/report.json",
+          "video": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/bench_v2_development/act_100_campaign/held_out_contact_tests/table-to-dock_003/run/box_transfer.mp4"
+        },
+        {
+          "id": "dock-to-table_005",
+          "direction": "dock-to-table",
+          "green_xy_m": [
+            0.46129,
+            0.26128
+          ],
+          "yellow_xy_m": [
+            0.23666,
+            0.22172
+          ],
+          "status": "incomplete",
+          "error": "Unexpected robot contact ['/World/Workstation/RobotOpposite/gripper_link2', '/World/Workstation/WhiteTransferTable/Top'] (68.68 N).",
+          "gpu": 1,
+          "report": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/bench_v2_development/act_100_campaign/held_out_contact_tests/dock-to-table_005/run/report.json",
+          "video": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/bench_v2_development/act_100_campaign/held_out_contact_tests/dock-to-table_005/run/box_transfer.mp4"
+        },
+        {
+          "id": "dock-to-table_000",
+          "direction": "dock-to-table",
+          "green_xy_m": [
+            0.44364,
+            0.20811
+          ],
+          "yellow_xy_m": [
+            0.25107,
+            0.20112
+          ],
+          "status": "placed_verified",
+          "error": null,
+          "gpu": 0,
+          "report": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/bench_v2_development/act_100_campaign/held_out_contact_tests/dock-to-table_000/run/report.json",
+          "video": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/bench_v2_development/act_100_campaign/held_out_contact_tests/dock-to-table_000/run/box_transfer.mp4"
+        },
+        {
+          "id": "dock-to-table_004",
+          "direction": "dock-to-table",
+          "green_xy_m": [
+            0.4513,
+            0.21086
+          ],
+          "yellow_xy_m": [
+            0.22715,
+            0.20018
+          ],
+          "status": "incomplete",
+          "error": "The pushing finger contacted the cover during the free-space approach.",
+          "gpu": 5,
+          "report": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/bench_v2_development/act_100_campaign/held_out_contact_tests/dock-to-table_004/run/report.json",
+          "video": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/bench_v2_development/act_100_campaign/held_out_contact_tests/dock-to-table_004/run/box_transfer.mp4"
+        }
+      ]
+    },
+    "approach_proposals": {
+      "campaign": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/bench_v2_development/act_100_campaign/approach_proposals_tests/campaign_report.json",
+      "counts": {
+        "dock-to-table": {
+          "verified": 2,
+          "executed": 4
+        },
+        "table-to-dock": {
+          "verified": 3,
+          "executed": 4
+        }
+      },
+      "cases": [
+        {
+          "id": "table-to-dock_002",
+          "direction": "table-to-dock",
+          "green_xy_m": [
+            0.44483,
+            0.2069
+          ],
+          "yellow_xy_m": [
+            0.15064,
+            0.195
+          ],
+          "status": "incomplete",
+          "error": "Squeeze exceeded the 19 N test limit (19.06 N).",
+          "gpu": 5,
+          "report": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/bench_v2_development/act_100_campaign/approach_proposals_tests/table-to-dock_002/run/report.json",
+          "video": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/bench_v2_development/act_100_campaign/approach_proposals_tests/table-to-dock_002/run/box_transfer.mp4"
+        },
+        {
+          "id": "table-to-dock_000",
+          "direction": "table-to-dock",
+          "green_xy_m": [
+            0.46138,
+            0.21084
+          ],
+          "yellow_xy_m": [
+            0.17708,
+            0.19846
+          ],
+          "status": "placed_verified",
+          "error": null,
+          "gpu": 1,
+          "report": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/bench_v2_development/act_100_campaign/approach_proposals_tests/table-to-dock_000/run/report.json",
+          "video": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/bench_v2_development/act_100_campaign/approach_proposals_tests/table-to-dock_000/run/box_transfer.mp4"
+        },
+        {
+          "id": "table-to-dock_001",
+          "direction": "table-to-dock",
+          "green_xy_m": [
+            0.43178,
+            0.25885
+          ],
+          "yellow_xy_m": [
+            0.15935,
+            0.25909
+          ],
+          "status": "placed_verified",
+          "error": null,
+          "gpu": 3,
+          "report": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/bench_v2_development/act_100_campaign/approach_proposals_tests/table-to-dock_001/run/report.json",
+          "video": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/bench_v2_development/act_100_campaign/approach_proposals_tests/table-to-dock_001/run/box_transfer.mp4"
+        },
+        {
+          "id": "table-to-dock_003",
+          "direction": "table-to-dock",
+          "green_xy_m": [
+            0.44645,
+            0.26037
+          ],
+          "yellow_xy_m": [
+            0.14327,
+            0.25476
+          ],
+          "status": "placed_verified",
+          "error": null,
+          "gpu": 8,
+          "report": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/bench_v2_development/act_100_campaign/approach_proposals_tests/table-to-dock_003/run/report.json",
+          "video": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/bench_v2_development/act_100_campaign/approach_proposals_tests/table-to-dock_003/run/box_transfer.mp4"
+        },
+        {
+          "id": "dock-to-table_001",
+          "direction": "dock-to-table",
+          "green_xy_m": [
+            0.45495,
+            0.2568
+          ],
+          "yellow_xy_m": [
+            0.25378,
+            0.22123
+          ],
+          "status": "incomplete",
+          "error": "Collision predicted between /World/Workstation/RobotOpposite/link2/collisions/link2/node_STL_BINARY_/mesh and /World/Room/RearWall.",
+          "gpu": 2,
+          "report": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/bench_v2_development/act_100_campaign/approach_proposals_tests/dock-to-table_001/run/report.json",
+          "video": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/bench_v2_development/act_100_campaign/approach_proposals_tests/dock-to-table_001/run/box_transfer.mp4"
+        },
+        {
+          "id": "dock-to-table_003",
+          "direction": "dock-to-table",
+          "green_xy_m": [
+            0.44859,
+            0.25243
+          ],
+          "yellow_xy_m": [
+            0.24318,
+            0.2229
+          ],
+          "status": "incomplete",
+          "error": "Collision predicted between /World/Workstation/RobotOpposite/link2/collisions/link2/node_STL_BINARY_/mesh and /World/Room/RearWall.",
+          "gpu": 7,
+          "report": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/bench_v2_development/act_100_campaign/approach_proposals_tests/dock-to-table_003/run/report.json",
+          "video": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/bench_v2_development/act_100_campaign/approach_proposals_tests/dock-to-table_003/run/box_transfer.mp4"
+        },
+        {
+          "id": "dock-to-table_000",
+          "direction": "dock-to-table",
+          "green_xy_m": [
+            0.44065,
+            0.21388
+          ],
+          "yellow_xy_m": [
+            0.22364,
+            0.19941
+          ],
+          "status": "placed_verified",
+          "error": null,
+          "gpu": 0,
+          "report": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/bench_v2_development/act_100_campaign/approach_proposals_tests/dock-to-table_000/run/report.json",
+          "video": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/bench_v2_development/act_100_campaign/approach_proposals_tests/dock-to-table_000/run/box_transfer.mp4"
+        },
+        {
+          "id": "dock-to-table_002",
+          "direction": "dock-to-table",
+          "green_xy_m": [
+            0.45634,
+            0.21303
+          ],
+          "yellow_xy_m": [
+            0.23338,
+            0.20228
+          ],
+          "status": "placed_verified",
+          "error": null,
+          "gpu": 4,
+          "report": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/bench_v2_development/act_100_campaign/approach_proposals_tests/dock-to-table_002/run/report.json",
+          "video": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/bench_v2_development/act_100_campaign/approach_proposals_tests/dock-to-table_002/run/box_transfer.mp4"
+        }
+      ]
+    }
+  },
+  "deployed_candidate_checkpoint": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/bench_v2_development/act_100_campaign/trained_approach_proposals/policy.ts",
+  "candidate_training_report": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/bench_v2_development/act_100_campaign/trained_approach_proposals/training_report.json"
+}

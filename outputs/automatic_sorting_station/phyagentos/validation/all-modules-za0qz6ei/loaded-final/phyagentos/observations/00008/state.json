@@ -1,0 +1,57 @@
+{
+  "state": {
+    "observation_id": "box_obs_005",
+    "slots": {},
+    "boxes": {
+      "GreenBox": {
+        "location": "WhiteTable",
+        "position_m": [
+          0.6946863018782241,
+          0.23862010680124301,
+          0.9001257714071398
+        ],
+        "lid_deg": 0.0024604850375852,
+        "stable": true,
+        "lid_stable": true,
+        "occupied_slots": null
+      },
+      "YellowBox": {
+        "location": "Dock_B",
+        "position_m": [
+          0.2624997015040662,
+          0.012499460222141162,
+          0.830022089472968
+        ],
+        "lid_deg": -0.0048970322925717125,
+        "stable": true,
+        "lid_stable": true,
+        "occupied_slots": null
+      }
+    },
+    "held": false,
+    "dock_empty": null,
+    "retry_alignment_clear": null,
+    "rack_pose_world": null,
+    "planner_views": {
+      "GreenBox / opposite": 3,
+      "YellowBox / wrist": 9,
+      "opposite": 10,
+      "side": 11
+    }
+  },
+  "captured_at": 2397136.032695106,
+  "frames": {
+    "camera-frame-0": "362a0635aa70ba484fe90533a0ff8149a98fb9d54b2f2b3a4f2e130d13207d0e",
+    "camera-frame-1": "84f106ad937f45b9a646a2ef78300dda1bb8f2c049c42a36e42635d9d2b3cae3",
+    "camera-frame-2": "d057d8089c9d16ed7bb896cc8a825739f0130331b5b313464aa306be6828caec",
+    "camera-frame-3": "ceb6873d95965b11b787a767aace5a46e820c9d7a8eb76159f1ac2eed633dded",
+    "camera-frame-4": "5d6703d0a4a44662f6796cf58745bf077aea24b9aa52641a61a5ecc153175ff1",
+    "camera-frame-5": "6a0cfba7ce5a34526d53ec071bae1691a3e2a9468ace180616606560534e0d93",
+    "camera-frame-6": "77dc3fe1104ec5f326e1402992fc815387e228f958443c319299a25181fd8867",
+    "camera-frame-7": "f5c66c03f03b5da7fe74893e976677111ce71ed76c6aae934b1f8ea3701c0fb8",
+    "camera-frame-8": "80f855b7d00debfdb1a1ab1e369b3b0f7a0a51b4c155849bc61fa58d9521a6ed",
+    "camera-frame-9": "3f97212c29293278bed6d86b8048d23aa4fbb4eee69b7905b60f85c657bea55c",
+    "camera-frame-10": "029c41054c15c51ee4f516a4517c32085a9bd12df6529513d8b888e538c9f194",
+    "camera-frame-11": "004f76e927ff6e6b793c1209eaddd1fe1746c576c34f306a7599c57d4cd6e490"
+  }
+}

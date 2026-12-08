@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "entry": {
+    "id": "station_checkpoint_experience",
+    "problem": "Find relevant past problems during a sorting-station skill and recover when current evidence changes.",
+    "context": {
+      "station": "automatic_sorting_station",
+      "development_only": true,
+      "workflow": "vial-transfer",
+      "framework": "PhyAgentOS-ai 1.2.0",
+      "decision_evidence": "D435 views, controller receipts and simulator placement witness"
+    },
+    "procedure": [
+      "Track the contracted subgoals in order. Record each choice with its before observation, native receipt and any fresh measured after observation.",
+      "Index the episode outcome, subgoal, observed cause, subsequent actions and evidence references. Retrieve by subgoal, matching problem, route and recency within the current task scope.",
+      "Compare the current sensor state and image with the preceding checkpoint. For a signaled obstruction, inspect from the safe retreat. Resume the pending placement after fresh clearance or pause if the prerequisite stays unresolved.",
+      "Grant progress only after a verified local skill result with fresh supporting observations. A completed placement also needs release, the requested slot and support under the station contract."
+    ],
+    "applicability": "Development runs with the same measured sorting station, scoped workflow, camera evidence and native skill contracts. Box subgoal ordering has fixture coverage.",
+    "limitations": "The evidence is from one development scene, prescribed sensor controls and read-only model replay. Qwen assessments are advisory. Real-robot transfer and open-ended semantic retrieval have not been validated.",
+    "negative_results": [
+      "A live model run recalled a successful pickup and then paused when a predicted gripper-to-cap collision blocked motion.",
+      "A separate simulation stopped after a held vial slipped during observation. The native verifier classified it as inconclusive.",
+      "The initial replay described a held vial as already placed. A revised prompt variant timed out. Both outcomes remain in the study record.",
+      "In the final successful live model run the explanation for placement repeated the pickup rationale. The actual call and fresh measured receipt are recorded independently."
+    ],
+    "transfer_rationale": "The evidence-linked workflow can be reused where current sensor data, authorized skills and semantic outcomes are available. Each new scene and robot still needs its own observations, motion checks and physical validation.",
+    "evidence": [
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/phyagentos/validation/memory-progress-POZbAN/contract.json",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/phyagentos/validation/memory-progress-POZbAN/research.md",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/phyagentos/validation/memory-progress-POZbAN/verified-station-tests.log",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/phyagentos/validation/memory-progress-POZbAN/verified-controls/control_comparison.json",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/phyagentos/validation/memory-progress-POZbAN/ranked-cases/test_retrieval_prioritizes_an_0/first/experience_cases.json",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/phyagentos/validation/memory-progress-POZbAN/ranked-cases/test_retrieval_prioritizes_an_0/repeat/decisions.jsonl",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/phyagentos/validation/memory-progress-POZbAN/model-nominal/report.json",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/phyagentos/validation/memory-progress-POZbAN/model-recall/phyagentos/decisions.jsonl",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/phyagentos/validation/memory-progress-POZbAN/obstruction/report.json",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/phyagentos/validation/memory-progress-POZbAN/obstruction-repeat/phyagentos/task.json",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/phyagentos/validation/memory-progress-POZbAN/obstruction-isolated-ready/report.json",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/phyagentos/validation/memory-progress-POZbAN/obstruction-isolated-ready/phyagentos/decisions.jsonl",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/phyagentos/validation/memory-progress-POZbAN/obstruction-isolated-ready/phyagentos/experience_cases.json",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/phyagentos/validation/memory-progress-POZbAN/obstruction-isolated-ready/keyframes/obs_009_2.jpg",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/phyagentos/validation/memory-progress-POZbAN/model-recovery-replay.json",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/phyagentos/validation/memory-progress-POZbAN/model-recovery-final.json",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/phyagentos/validation/memory-progress-POZbAN/model-recovery-with-memory.json",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/phyagentos/validation/memory-progress-POZbAN/model-final/phyagentos/decisions.jsonl",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/phyagentos/validation/memory-progress-POZbAN/model-final-ready/report.json",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/phyagentos/validation/memory-progress-POZbAN/model-final-ready/phyagentos/decisions.jsonl",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/phyagentos/validation/memory-progress-POZbAN/model-final-ready/phyagentos/experience_cases.json",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/phyagentos/validation/memory-progress-POZbAN/model-final-ready/phyagentos/summary.json",
+      "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/phyagentos/validation/memory-progress-POZbAN/model-final-ready/keyframes/obs_006_2.jpg"
+    ],
+    "validation_runs": []
+  },
+  "files": {
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/phyagentos/validation/memory-progress-POZbAN/contract.json": "079ceb85722d34fe59018da90b6b60c08676132bf83f4ca77084b6cb06424d52",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/phyagentos/validation/memory-progress-POZbAN/research.md": "3b2cf377127c5a8a3062e7656f8eeac50821f27f9f2d7ffab9ca10ce15e97204",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/phyagentos/validation/memory-progress-POZbAN/verified-station-tests.log": "234036020eaf2851f3e212c42d679b62093d2306f9f59bb8220f44f32f5b313a",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/phyagentos/validation/memory-progress-POZbAN/verified-controls/control_comparison.json": "224bf9115bf20b8aaf6d99cc7efdbf1561155eb5300cd540c4cd4bd0427be695",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/phyagentos/validation/memory-progress-POZbAN/ranked-cases/test_retrieval_prioritizes_an_0/first/experience_cases.json": "38438ec7b0c1ad363ae9f6f1f06bdf2e2cbd7ebe50dc0faf0b0b309c873676d0",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/phyagentos/validation/memory-progress-POZbAN/ranked-cases/test_retrieval_prioritizes_an_0/repeat/decisions.jsonl": "8531f795aab5e6b90dcae94b4b06c003e609f2302e74da89a1e45bd6f507a5cd",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/phyagentos/validation/memory-progress-POZbAN/model-nominal/report.json": "978e70a89a9f73408645d339cca61a9fae1a85f3d8150d47494b83dcd18c3a7d",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/phyagentos/validation/memory-progress-POZbAN/model-recall/phyagentos/decisions.jsonl": "3bbd23899bad5c23a3f6cc0d5a8626c6ac241613200ffd1ce3a5e0e81e6994e7",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/phyagentos/validation/memory-progress-POZbAN/obstruction/report.json": "37f78a99103c55ed5bbe6633862db9ffb137a014dc7cee76646db9de8e50b478",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/phyagentos/validation/memory-progress-POZbAN/obstruction-repeat/phyagentos/task.json": "c3c1811ecf3c671e490d1d37ed6cc771a45d2a9fd7a27069535aa80684e39277",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/phyagentos/validation/memory-progress-POZbAN/obstruction-isolated-ready/report.json": "ad4ae2e093ba74702b422690dc9d5ee2d031773c702d1b19f64e3feb2220fca2",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/phyagentos/validation/memory-progress-POZbAN/obstruction-isolated-ready/phyagentos/decisions.jsonl": "55ae640db296c409850ba743fadc9c33cddb1f90164535e21dfa7a7ea7ac43cd",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/phyagentos/validation/memory-progress-POZbAN/obstruction-isolated-ready/phyagentos/experience_cases.json": "76df1dfa13869dbd352a94f5466ded170df0da10f1fc6bc20dcc8407b98e5d61",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/phyagentos/validation/memory-progress-POZbAN/obstruction-isolated-ready/keyframes/obs_009_2.jpg": "edc1717803ab43e509ad80a68b5b4bca2eba5081e83de5480b7bda523151853b",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/phyagentos/validation/memory-progress-POZbAN/model-recovery-replay.json": "889bffc0cf432d017148f4d7bff4069e5fdf279f9d6f2cd7ae3d698a71d9e5bc",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/phyagentos/validation/memory-progress-POZbAN/model-recovery-final.json": "bc64fb6221d4e5b290397024f48979bc7759f489f36becb0cd373f6a5e213fc4",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/phyagentos/validation/memory-progress-POZbAN/model-recovery-with-memory.json": "52429c476aeb4b5f151ad41557269ce8177b7317c34f4d614f178d09b80f00d2",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/phyagentos/validation/memory-progress-POZbAN/model-final/phyagentos/decisions.jsonl": "9253d786754df9ba5a0684892c2a99880a91e469ffaaf7ccfbaa4c46229becb4",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/phyagentos/validation/memory-progress-POZbAN/model-final-ready/report.json": "4b60871e9efbb84c825e7a0d25fedbf052d3b6ef7d79632ca2c5d4178d0777d9",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/phyagentos/validation/memory-progress-POZbAN/model-final-ready/phyagentos/decisions.jsonl": "37143d0c1397ea11d84ee4a19ebfc6dc40668e513dbc2ac7b3df9f1c22c37807",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/phyagentos/validation/memory-progress-POZbAN/model-final-ready/phyagentos/experience_cases.json": "b58b1e11154ffdcb00fdd92debd001a8e50684ed4846a645b29950fdd80dbe60",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/phyagentos/validation/memory-progress-POZbAN/model-final-ready/phyagentos/summary.json": "54003915580d3eba0ed64432f750ff055e54776d5cfc6bf84036b822851b5332",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/phyagentos/validation/memory-progress-POZbAN/model-final-ready/keyframes/obs_006_2.jpg": "6da46dd7e07edd12a673c250cfc02818dbcbecde5fffc26cec417d09dc5158e8"
+  },
+  "validations": [],
+  "status": "candidate",
+  "scope": "procedural_only; source geometry, dimensions and fits are not reusable evidence"
+}

@@ -1,0 +1,5 @@
+{
+  "study": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/runs/goal-pick-ppo/rgb_lk_pose_study_01",
+  "attitude": "free",
+  "development_sampling": "balanced"
+}

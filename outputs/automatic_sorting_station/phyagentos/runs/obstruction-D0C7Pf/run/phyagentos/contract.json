@@ -1,0 +1,26 @@
+{
+  "run": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/phyagentos/runs/obstruction-D0C7Pf/run/phyagentos",
+  "memory": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/phyagentos/memory",
+  "scope": {
+    "workflow": "vial-transfer",
+    "terminal": "done",
+    "scene_layer_sha256": "d483aebb1847d955bce1e780973e70dc137b469519bb436fbb0d92d388977df6",
+    "acceptance": {
+      "vial_lift_m": 0.047,
+      "vial_xy_error_m": 0.00105,
+      "vial_height_error_m": 0.00055,
+      "box_lift_m": 0.027,
+      "box_slip_m": 0.002,
+      "lid_closed_deg": 2.0,
+      "lid_open_deg": 70.0
+    },
+    "plan_inputs": {},
+    "green_placement": null,
+    "empty_fixture_slot": true
+  },
+  "offline": true,
+  "plan": null,
+  "instruction": "Transfer the requested vial into the empty destination slot.",
+  "terminal": "done",
+  "max_rounds": 16
+}

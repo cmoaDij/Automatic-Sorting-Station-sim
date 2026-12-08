@@ -1,0 +1,144 @@
+{
+  "observation": "lk-circle-rgb",
+  "attitude": "free",
+  "actor_inputs": "image",
+  "initialization_seed": 704217,
+  "initialization": "random",
+  "initial_sha256": "759306a59b8d0d81b18e6b2cdc422868f4a99563074d5196b6215a5453f0ab0f",
+  "scene": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/bench_v2_development/white_table_vial_station/automatic_sorting_station.usda",
+  "scene_sha256": "d483aebb1847d955bce1e780973e70dc137b469519bb436fbb0d92d388977df6",
+  "calibration_sha256": "01054c1b0e3a5731c41a152de88191a5912a78f5b2810fd5a58ebded66cf09db",
+  "pairs": [
+    [
+      "A1",
+      "B1"
+    ],
+    [
+      "A10",
+      "B10"
+    ],
+    [
+      "A3",
+      "B4"
+    ],
+    [
+      "A4",
+      "A5"
+    ],
+    [
+      "A7",
+      "A8"
+    ],
+    [
+      "A9",
+      "B8"
+    ],
+    [
+      "B2",
+      "C2"
+    ],
+    [
+      "B6",
+      "C7"
+    ],
+    [
+      "C10",
+      "C9"
+    ],
+    [
+      "C4",
+      "C5"
+    ],
+    [
+      "D1",
+      "E1"
+    ],
+    [
+      "D2",
+      "E2"
+    ],
+    [
+      "D3",
+      "D4"
+    ],
+    [
+      "D6",
+      "E6"
+    ],
+    [
+      "D8",
+      "E7"
+    ],
+    [
+      "E10",
+      "E9"
+    ],
+    [
+      "F1",
+      "G2"
+    ],
+    [
+      "F10",
+      "G10"
+    ],
+    [
+      "F3",
+      "F4"
+    ],
+    [
+      "F5",
+      "F6"
+    ],
+    [
+      "F8",
+      "F9"
+    ],
+    [
+      "G1",
+      "H1"
+    ],
+    [
+      "H4",
+      "H5"
+    ],
+    [
+      "H7",
+      "J6"
+    ],
+    [
+      "H8",
+      "J8"
+    ],
+    [
+      "H9",
+      "J10"
+    ],
+    [
+      "J2",
+      "J3"
+    ],
+    [
+      "K1",
+      "K2"
+    ],
+    [
+      "K10",
+      "K9"
+    ],
+    [
+      "K4",
+      "K5"
+    ],
+    [
+      "K7",
+      "K8"
+    ]
+  ],
+  "horizon": 8,
+  "objective": "Near-perfect correct instructed-vial pickup in native simulation across all occupied slots.",
+  "io": "One optical address prompt, 30 Hz RGB LK, color rim and color shaft silhouette. No depth stream.",
+  "learning": "Random initialization. On-policy PPO with privileged critic and physical reward. No expert, replay of demonstrations, or teacher interventions.",
+  "validation": "Paired target swaps from identical nominal starts and appearance. Development for selection. Freeze once before two fresh paired sweeps over all occupied cells. Count all initialization errors and motion failures.",
+  "success": "Native grip, target lift >=47 mm, other vial displacement <=0.6 mm, RGB shaft check, station collision and slip guards.",
+  "real": "No physical operations. Real-robot testing pending."
+}

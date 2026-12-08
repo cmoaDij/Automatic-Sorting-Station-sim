@@ -1,0 +1,17 @@
+﻿run,scope,start,actor_sha256,sampling,executed_actions,outcome,press_verified,trial_lift_mm,peak_grasp_slip_mm,max_abs_floor_error_after_press_mm,open_lid_deg,camera_occupied_slots,physics_active_vials,physics_vial_origins_outside,termination_reason
+observe_bottom_ppo_near_01,white_table_transfer,near,6edf3c4c8d76b5324f3ff10277a89ce5a64eba67d2d30973b803df7e15d3eb26,maximum_probability,670,verified,1,29.289,12.375,0.088240,125.032068,100,100,0,
+observe_bottom_ppo_far_01,white_table_transfer,far,6edf3c4c8d76b5324f3ff10277a89ce5a64eba67d2d30973b803df7e15d3eb26,maximum_probability,671,verified,1,29.383,12.164,0.108558,125.032047,100,100,0,
+observe_bottom_frozen_near_01,white_table_transfer,near,f307dd8062a9798726b3b2f99547ccdf9542c63a50446b2961711df4f1cfbaef,maximum_probability,671,verified,1,29.305,11.812,0.077525,125.031044,100,100,0,
+observe_bottom_frozen_far_01,white_table_transfer,far,f307dd8062a9798726b3b2f99547ccdf9542c63a50446b2961711df4f1cfbaef,maximum_probability,671,verified,1,29.392,12.241,0.069371,125.032012,100,100,0,
+observe_bottom_near_01,white_table_transfer,near,14929ca48b077e9f3c6442ac47411f08f00a78f4548be45954ccb8e7418d3337,sampled,672,verified,1,29.512,14.400,0.112386,125.032056,100,100,0,
+sill_clearance_near_01,white_table_transfer,near,14929ca48b077e9f3c6442ac47411f08f00a78f4548be45954ccb8e7418d3337,sampled,673,verified,1,29.417,16.690,0.081378,125.031736,100,100,0,
+continue_greedy_near_02,white_table_transfer,near,f307dd8062a9798726b3b2f99547ccdf9542c63a50446b2961711df4f1cfbaef,maximum_probability,671,verified,1,29.451,9.218,0.113783,125.032118,100,100,0,
+continue_greedy_far_01,white_table_transfer,far,f307dd8062a9798726b3b2f99547ccdf9542c63a50446b2961711df4f1cfbaef,maximum_probability,611,failed,0,,,,,,100,0,Box tracking became stale or uncertain while the two grippers were closed.
+centerline_occlusion_01,rail_component,rail,f307dd8062a9798726b3b2f99547ccdf9542c63a50446b2961711df4f1cfbaef,maximum_probability,429,verified,1,,,0.082833,124.953890,100,100,0,
+centerline_continue_01,rail_component,rail,14929ca48b077e9f3c6442ac47411f08f00a78f4548be45954ccb8e7418d3337,maximum_probability,360,failed,0,,,,,,100,0,Two camera views did not resolve the box at the rail.
+all_action_ppo/round_00/worker_00,white_table_transfer,near,f226ffefddaa0c4c28541a515b57399a569b30944d731350065d529c30fede25,sampled,672,failed,0,,,,,,100,0,The D435 cannot resolve GreenBox at Dock_B from a clear observation pose.
+all_action_ppo/round_00/worker_01,white_table_transfer,far,f226ffefddaa0c4c28541a515b57399a569b30944d731350065d529c30fede25,sampled,671,failed,0,,,,,,100,0,The D435 cannot resolve GreenBox at Dock_B from a clear observation pose.
+continue_online_ppo/round_00/worker_00,white_table_transfer,near,14929ca48b077e9f3c6442ac47411f08f00a78f4548be45954ccb8e7418d3337,sampled,671,failed,0,,,,,,100,0,The D435 cannot resolve GreenBox at Dock_B from a clear observation pose.
+continue_online_ppo/round_00/worker_01,white_table_transfer,far,14929ca48b077e9f3c6442ac47411f08f00a78f4548be45954ccb8e7418d3337,sampled,672,failed,0,,,,,,100,100,The D435 cannot resolve GreenBox at Dock_B from a clear observation pose.
+retained_online_ppo/round_00/worker_00,white_table_transfer,near,068178f651194c9b80ddac331c0085d75430d366757159f0ca8ebae4286fc180,sampled,675,verified,1,29.195,16.186,0.088626,125.031223,100,100,0,
+retained_online_ppo/round_00/worker_01,white_table_transfer,far,068178f651194c9b80ddac331c0085d75430d366757159f0ca8ebae4286fc180,sampled,676,verified,1,29.258,14.969,0.091310,125.032078,100,100,0,

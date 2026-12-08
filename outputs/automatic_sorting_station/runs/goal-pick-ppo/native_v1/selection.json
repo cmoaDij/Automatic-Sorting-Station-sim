@@ -1,0 +1,24 @@
+{
+  "checkpoint": "weights/ppo_003.pt",
+  "evidence": {
+    "dev_002": {
+      "scheduled": 20,
+      "started": 20,
+      "success": 0,
+      "wrong": 0
+    },
+    "dev_003": {
+      "scheduled": 20,
+      "started": 20,
+      "success": 20,
+      "wrong": 0
+    },
+    "coverage_003": {
+      "scheduled": 62,
+      "started": 62,
+      "success": 62,
+      "wrong": 0
+    }
+  },
+  "selection": "Round 3 reached every instructed tube on the standard open panel and on the independent full-rack development sweep. Select the earliest checkpoint with this evidence and freeze before drawing final seeds. Round 4 is an exploratory continuation."
+}

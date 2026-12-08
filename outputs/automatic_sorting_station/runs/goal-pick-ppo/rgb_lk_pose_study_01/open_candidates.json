@@ -1,0 +1,72 @@
+{
+  "rule": {
+    "selection": "Use deterministic full-rack development to select one common update. Compare the weaker arm first, pooled correct lifts second, then prefer the earlier update on a tie.",
+    "selection_metric": [
+      "min(upright_correct, free_correct)",
+      "upright_correct + free_correct",
+      "-update"
+    ],
+    "paired_final": "Freeze both before drawing the final seed. Evaluate once on 124 matched native cases per arm."
+  },
+  "panels": [
+    {
+      "update": 5,
+      "open_group": "coverage_005",
+      "per_arm": 62,
+      "correct": {
+        "upright": 60,
+        "free": 0
+      },
+      "ranking": [
+        0,
+        60,
+        -5
+      ],
+      "observer": {
+        "vial_learning/rgb_circle.py": "f613d4658944afaa9d8842d89b0ff6ead3574bf477b6fed4de2cdbde825f858a",
+        "vial_learning/lk_circle.py": "65413b998773966754c8e901334c1ed1465dd4b4a1b162506c69a9f4281c8299",
+        "simulation/cameras.py": "a6a41914b4e7bc1c8e86a7dd6a49cae632ff642013c0ccb5e44d76edae94e65d"
+      }
+    },
+    {
+      "update": 6,
+      "open_group": "coverage_006",
+      "per_arm": 62,
+      "correct": {
+        "upright": 60,
+        "free": 0
+      },
+      "ranking": [
+        0,
+        60,
+        -6
+      ],
+      "observer": {
+        "vial_learning/rgb_circle.py": "f613d4658944afaa9d8842d89b0ff6ead3574bf477b6fed4de2cdbde825f858a",
+        "vial_learning/lk_circle.py": "65413b998773966754c8e901334c1ed1465dd4b4a1b162506c69a9f4281c8299",
+        "simulation/cameras.py": "a6a41914b4e7bc1c8e86a7dd6a49cae632ff642013c0ccb5e44d76edae94e65d"
+      }
+    },
+    {
+      "update": 8,
+      "open_group": "coverage_008",
+      "per_arm": 62,
+      "correct": {
+        "upright": 60,
+        "free": 54
+      },
+      "ranking": [
+        54,
+        114,
+        -8
+      ],
+      "observer": {
+        "vial_learning/rgb_circle.py": "e5deb09d11f2f9907a471a4ff32320a1f46d4f5560aa87aa124b5187560cb614",
+        "vial_learning/lk_circle.py": "85071ccb4604970baf438a17e2d8380f84196c78e903c2720439b8760410a629",
+        "simulation/cameras.py": "a6a41914b4e7bc1c8e86a7dd6a49cae632ff642013c0ccb5e44d76edae94e65d"
+      }
+    }
+  ],
+  "selected_update": 8,
+  "source_note": "Development records preserve their sensor revisions. Both arms in each open panel used the identical revision. The selected deployment observer matched the selected open panel."
+}

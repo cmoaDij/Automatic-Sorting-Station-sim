@@ -1,0 +1,19 @@
+{
+  "run": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/phyagentos/validation/all-modules-za0qz6ei/combined-final/phyagentos",
+  "task_id": "task_ac5488a403aa4d7a",
+  "episode_id": "episode_963b1fcc8073e4d83b22",
+  "motion_dispatched": false,
+  "original_verdict": "failed",
+  "before": {
+    "status": "pending",
+    "attempts": 0,
+    "last_error": null
+  },
+  "reflection": "completed",
+  "after": {
+    "status": "completed",
+    "attempts": 1,
+    "last_error": null
+  },
+  "episode_processing": "processed"
+}

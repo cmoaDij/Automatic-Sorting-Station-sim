@@ -1,0 +1,14 @@
+{
+  "ppo_001.pt": {
+    "compared_tensors": 21,
+    "max_absolute_weight_difference": 5.21540641784668e-08
+  },
+  "ppo_002.pt": {
+    "compared_tensors": 22,
+    "max_absolute_weight_difference": 2.9802322387695312e-08
+  },
+  "ppo_003.pt": {
+    "compared_tensors": 22,
+    "max_absolute_weight_difference": 7.450580596923828e-08
+  }
+}

@@ -1,0 +1,9 @@
+﻿start,run,corner_index,before_press_mm,after_press_mm
+near,observe_bottom_ppo_near_01,1,0.04263553,0.01602192
+near,observe_bottom_ppo_near_01,2,0.06564334,0.04495319
+near,observe_bottom_ppo_near_01,3,0.08021444,0.05930847
+near,observe_bottom_ppo_near_01,4,0.10322226,0.08823974
+far,observe_bottom_ppo_far_01,1,0.04577747,0.02415290
+far,observe_bottom_ppo_far_01,2,0.06883945,0.05315314
+far,observe_bottom_ppo_far_01,3,0.08991388,0.07955822
+far,observe_bottom_ppo_far_01,4,0.11297586,0.10855847

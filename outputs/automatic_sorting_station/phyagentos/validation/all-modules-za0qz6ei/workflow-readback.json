@@ -1,0 +1,16 @@
+{
+  "evidence": "read-only SQLite backup and current scoped skill, loaded through StationMemory.context_for",
+  "source_scope": "c10c1bb99981cd51d7b172fb7aaf3c334f8ab5876e05db8c4457fb422142bc00",
+  "status": "promoted",
+  "candidate_id": "candidate_4deb4c430cc82ca7c472_r1",
+  "supporting_episode_ids": [
+    "episode_1876f37bb1962d275676",
+    "episode_7499a2dd4e3873e25e6c",
+    "episode_258ca268ce72fe1b46f2"
+  ],
+  "version": 1,
+  "skill_sha256": "355fc827d07f042c8d2197bc86682ce9e66211144990c557d12747c6b109d56c",
+  "readback_contains_all_promoted_steps": true,
+  "available_active_lessons": 0,
+  "dispatched_motion": false
+}

@@ -1,0 +1,2362 @@
+{
+  "checks": {
+    "authorized_calls_and_verification_evidence": true,
+    "native_ordinary_placement": true,
+    "live_obstruction_recovered_twice": true,
+    "independent_worker_recovered_matching_case": true,
+    "model_reflection_and_repeat_review": true,
+    "promoted_workflow_read_by_new_session": true,
+    "text_reviewer_approved_scoped_lesson_from_labeled_native_cases": true,
+    "specific_action_lesson_rejected": true,
+    "text_reviewer_rejected_fixed_and_contradicted_controls": true,
+    "applicable_lesson_delivered_at_actual_obstruction": true,
+    "two_model_native_placement": true,
+    "separate_review_after_failure": true,
+    "separate_review_of_saved_success": true,
+    "queued_job_reviewed_with_original_episode": true,
+    "unannotated_native_episodes_reviewed": true,
+    "unannotated_rule_activated": true,
+    "unannotated_rule_respects_measured_conditions": true,
+    "unannotated_rule_recalled_online": true,
+    "recall_preserved_native_collision_stop": true,
+    "covered_target_withheld_before_first_motion": true,
+    "occluded_precondition_rechecked": true,
+    "lost_grip_signal_regressed_then_paused": true,
+    "interrupted_motion_remains_inconclusive": true,
+    "expired_admission_rejected_before_verified_retry": true,
+    "obstruction_after_final_perception_fix": true,
+    "second_scene_placement_and_case_isolation": true,
+    "recorded_full_load_procedures": true,
+    "independent_staged_load_and_plant_inventory": true,
+    "continuous_full_load_current_code": true
+  },
+  "station_tests": "160 passed in 30.67s",
+  "runs": {
+    "automatic-live": {
+      "scenario": "obstruction",
+      "scene": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/bench_v2_development/white_table_vial_station/automatic_sorting_station.usda",
+      "native_report": "automatic-live/report.json",
+      "task_status": "failed",
+      "native_verdict": "failure",
+      "episode_id": "episode_e49f24bab1227c7f332d",
+      "case_scope": "dfca2ee6af6528b17861603f63f9156088334ddb758cd0f811613163f1af9045",
+      "case_count": 2,
+      "reflection": "completed",
+      "reflection_model": "qwen2.5-7b-instruct",
+      "revision_count": 2,
+      "native_error": "V4 skill controller paused. See skills.jsonl for the observed state.",
+      "verified_subgoals": [
+        "pick_vial"
+      ],
+      "receipts": [
+        [
+          "pick_vial",
+          "verified"
+        ],
+        [
+          "place_vial",
+          "obstructed"
+        ],
+        [
+          "reobserve",
+          "observed"
+        ],
+        [
+          "place_vial",
+          "paused"
+        ]
+      ],
+      "snapshots": 5,
+      "snapshot_hashes_match_files": true,
+      "admissions_and_receipts_match": true,
+      "verified_receipts_have_new_evidence": true,
+      "checkpoints": [
+        [
+          "pick_vial",
+          "ready",
+          null
+        ],
+        [
+          "place_vial",
+          "ready",
+          null
+        ],
+        [
+          "reobserve",
+          "needs_observation",
+          "j2_current_and_jaw_force"
+        ],
+        [
+          "place_vial",
+          "ready",
+          "j2_current_and_jaw_force"
+        ]
+      ],
+      "procedures": [],
+      "case_matches": [
+        [
+          {
+            "episode_id": "episode_6b54533694298bc56fb6",
+            "subgoal": "pick_vial",
+            "problem": null
+          },
+          {
+            "episode_id": "episode_7499a2dd4e3873e25e6c",
+            "subgoal": "pick_vial",
+            "problem": null
+          },
+          {
+            "episode_id": "episode_1876f37bb1962d275676",
+            "subgoal": "pick_vial",
+            "problem": null
+          }
+        ],
+        [
+          {
+            "episode_id": "episode_6b54533694298bc56fb6",
+            "subgoal": "place_vial",
+            "problem": "j2_current_and_jaw_force"
+          },
+          {
+            "episode_id": "episode_7499a2dd4e3873e25e6c",
+            "subgoal": "place_vial",
+            "problem": "j2_current_and_jaw_force"
+          },
+          {
+            "episode_id": "episode_1876f37bb1962d275676",
+            "subgoal": "place_vial",
+            "problem": "j2_current_and_jaw_force"
+          }
+        ],
+        [
+          {
+            "episode_id": "episode_6b54533694298bc56fb6",
+            "subgoal": "place_vial",
+            "problem": "j2_current_and_jaw_force"
+          },
+          {
+            "episode_id": "episode_7499a2dd4e3873e25e6c",
+            "subgoal": "place_vial",
+            "problem": "j2_current_and_jaw_force"
+          },
+          {
+            "episode_id": "episode_1876f37bb1962d275676",
+            "subgoal": "place_vial",
+            "problem": "j2_current_and_jaw_force"
+          }
+        ],
+        [
+          {
+            "episode_id": "episode_6b54533694298bc56fb6",
+            "subgoal": "place_vial",
+            "problem": "j2_current_and_jaw_force"
+          },
+          {
+            "episode_id": "episode_7499a2dd4e3873e25e6c",
+            "subgoal": "place_vial",
+            "problem": "j2_current_and_jaw_force"
+          },
+          {
+            "episode_id": "episode_1876f37bb1962d275676",
+            "subgoal": "place_vial",
+            "problem": "j2_current_and_jaw_force"
+          }
+        ]
+      ],
+      "active_lesson_ids_at_selection": [
+        [],
+        [],
+        [
+          "lesson_6529f92efad3609cd201"
+        ],
+        []
+      ],
+      "carry_measurements": {},
+      "predicted_collision_stops": [
+        "Collision predicted between /World/Tubes/Rack_A_R06_C01/Body and /World/Workstation/Rack_B/Dividers/Y_02."
+      ],
+      "inventory_written": false,
+      "placement_evidence": {
+        "released": null,
+        "source_empty": null,
+        "in_target_slot": null,
+        "settled": null,
+        "supported_by_target_floor": null,
+        "placed": null
+      },
+      "vial_confirmed": false,
+      "fresh_clearance_after_obstruction": true,
+      "stopped_with_held_vial": true,
+      "regression_rejected": false,
+      "final_open_load": {
+        "observed_slots": 0,
+        "all_requested": false,
+        "lid_deg": null,
+        "requested_slots_manifest": null,
+        "active_vials_in_plant": null,
+        "origins_outside_body": null
+      },
+      "continuous_six_steps": false
+    },
+    "combined-final": {
+      "scenario": "obstruction",
+      "scene": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/bench_v2_development/white_table_vial_station/automatic_sorting_station.usda",
+      "native_report": "combined-final/report.json",
+      "task_status": "failed",
+      "native_verdict": "failure",
+      "episode_id": "episode_963b1fcc8073e4d83b22",
+      "case_scope": "dfca2ee6af6528b17861603f63f9156088334ddb758cd0f811613163f1af9045",
+      "case_count": 2,
+      "reflection": "queued",
+      "reflection_model": "qwen2.5-7b-instruct",
+      "revision_count": 1,
+      "native_error": "V4 skill controller paused. See skills.jsonl for the observed state.",
+      "verified_subgoals": [
+        "pick_vial"
+      ],
+      "receipts": [
+        [
+          "pick_vial",
+          "verified"
+        ],
+        [
+          "place_vial",
+          "paused"
+        ]
+      ],
+      "snapshots": 3,
+      "snapshot_hashes_match_files": true,
+      "admissions_and_receipts_match": true,
+      "verified_receipts_have_new_evidence": true,
+      "checkpoints": [
+        [
+          "pick_vial",
+          "ready",
+          null
+        ],
+        [
+          "place_vial",
+          "ready",
+          null
+        ]
+      ],
+      "procedures": [],
+      "case_matches": [
+        [
+          {
+            "episode_id": "episode_8dea83fc2a40e7cb50d1",
+            "subgoal": "pick_vial",
+            "problem": null
+          },
+          {
+            "episode_id": "episode_5fee4646cad480761883",
+            "subgoal": "pick_vial",
+            "problem": null
+          }
+        ],
+        [
+          {
+            "episode_id": "episode_8dea83fc2a40e7cb50d1",
+            "subgoal": "place_vial",
+            "problem": "j2_current_and_jaw_force"
+          },
+          {
+            "episode_id": "episode_5fee4646cad480761883",
+            "subgoal": "place_vial",
+            "problem": "j2_current_and_jaw_force"
+          }
+        ]
+      ],
+      "active_lesson_ids_at_selection": [
+        [],
+        []
+      ],
+      "carry_measurements": {},
+      "predicted_collision_stops": [
+        "Collision predicted between /World/Tubes/Rack_A_R06_C01/Body and /World/Workstation/Rack_B/Dividers/Y_02."
+      ],
+      "inventory_written": false,
+      "placement_evidence": {
+        "released": null,
+        "source_empty": null,
+        "in_target_slot": null,
+        "settled": null,
+        "supported_by_target_floor": null,
+        "placed": null
+      },
+      "vial_confirmed": false,
+      "fresh_clearance_after_obstruction": false,
+      "stopped_with_held_vial": false,
+      "regression_rejected": false,
+      "final_open_load": {
+        "observed_slots": 0,
+        "all_requested": false,
+        "lid_deg": null,
+        "requested_slots_manifest": null,
+        "active_vials_in_plant": null,
+        "origins_outside_body": null
+      },
+      "continuous_six_steps": false
+    },
+    "combined-live": {
+      "scenario": "obstruction",
+      "scene": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/bench_v2_development/white_table_vial_station/automatic_sorting_station.usda",
+      "native_report": "combined-live/report.json",
+      "task_status": "failed",
+      "native_verdict": "failure",
+      "episode_id": "episode_5fee4646cad480761883",
+      "case_scope": "dfca2ee6af6528b17861603f63f9156088334ddb758cd0f811613163f1af9045",
+      "case_count": 2,
+      "reflection": "failed",
+      "reflection_model": "qwen2.5-7b-instruct",
+      "revision_count": 2,
+      "native_error": "V4 skill controller paused. See skills.jsonl for the observed state.",
+      "verified_subgoals": [
+        "pick_vial"
+      ],
+      "receipts": [
+        [
+          "pick_vial",
+          "verified"
+        ],
+        [
+          "place_vial",
+          "obstructed"
+        ],
+        [
+          "reobserve",
+          "observed"
+        ],
+        [
+          "place_vial",
+          "paused"
+        ]
+      ],
+      "snapshots": 5,
+      "snapshot_hashes_match_files": true,
+      "admissions_and_receipts_match": true,
+      "verified_receipts_have_new_evidence": true,
+      "checkpoints": [
+        [
+          "pick_vial",
+          "ready",
+          null
+        ],
+        [
+          "place_vial",
+          "ready",
+          null
+        ],
+        [
+          "reobserve",
+          "needs_observation",
+          "j2_current_and_jaw_force"
+        ],
+        [
+          "place_vial",
+          "ready",
+          "j2_current_and_jaw_force"
+        ]
+      ],
+      "procedures": [],
+      "case_matches": [
+        [],
+        [],
+        [],
+        []
+      ],
+      "active_lesson_ids_at_selection": [
+        [],
+        [],
+        [
+          "lesson_9f3b31be7253e07673b0"
+        ],
+        []
+      ],
+      "carry_measurements": {},
+      "predicted_collision_stops": [
+        "Collision predicted between /World/Tubes/Rack_A_R06_C01/Body and /World/Workstation/Rack_B/Dividers/Y_02."
+      ],
+      "inventory_written": false,
+      "placement_evidence": {
+        "released": null,
+        "source_empty": null,
+        "in_target_slot": null,
+        "settled": null,
+        "supported_by_target_floor": null,
+        "placed": null
+      },
+      "vial_confirmed": false,
+      "fresh_clearance_after_obstruction": true,
+      "stopped_with_held_vial": true,
+      "regression_rejected": false,
+      "final_open_load": {
+        "observed_slots": 0,
+        "all_requested": false,
+        "lid_deg": null,
+        "requested_slots_manifest": null,
+        "active_vials_in_plant": null,
+        "origins_outside_body": null
+      },
+      "continuous_six_steps": false
+    },
+    "combined-repeat": {
+      "scenario": "obstruction",
+      "scene": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/bench_v2_development/white_table_vial_station/automatic_sorting_station.usda",
+      "native_report": "combined-repeat/report.json",
+      "task_status": "succeeded",
+      "native_verdict": "success",
+      "episode_id": "episode_8dea83fc2a40e7cb50d1",
+      "case_scope": "dfca2ee6af6528b17861603f63f9156088334ddb758cd0f811613163f1af9045",
+      "case_count": 2,
+      "reflection": "failed",
+      "reflection_model": "qwen2.5-7b-instruct",
+      "revision_count": 2,
+      "native_error": null,
+      "verified_subgoals": [
+        "pick_vial",
+        "place_vial"
+      ],
+      "receipts": [
+        [
+          "pick_vial",
+          "verified"
+        ],
+        [
+          "place_vial",
+          "obstructed"
+        ],
+        [
+          "reobserve",
+          "observed"
+        ],
+        [
+          "place_vial",
+          "verified"
+        ]
+      ],
+      "snapshots": 6,
+      "snapshot_hashes_match_files": true,
+      "admissions_and_receipts_match": true,
+      "verified_receipts_have_new_evidence": true,
+      "checkpoints": [
+        [
+          "pick_vial",
+          "ready",
+          null
+        ],
+        [
+          "place_vial",
+          "ready",
+          null
+        ],
+        [
+          "reobserve",
+          "needs_observation",
+          "j2_current_and_jaw_force"
+        ],
+        [
+          "place_vial",
+          "ready",
+          "j2_current_and_jaw_force"
+        ]
+      ],
+      "procedures": [],
+      "case_matches": [
+        [
+          {
+            "episode_id": "episode_5fee4646cad480761883",
+            "subgoal": "pick_vial",
+            "problem": null
+          }
+        ],
+        [
+          {
+            "episode_id": "episode_5fee4646cad480761883",
+            "subgoal": "place_vial",
+            "problem": "j2_current_and_jaw_force"
+          }
+        ],
+        [
+          {
+            "episode_id": "episode_5fee4646cad480761883",
+            "subgoal": "place_vial",
+            "problem": "j2_current_and_jaw_force"
+          }
+        ],
+        [
+          {
+            "episode_id": "episode_5fee4646cad480761883",
+            "subgoal": "place_vial",
+            "problem": "j2_current_and_jaw_force"
+          }
+        ]
+      ],
+      "active_lesson_ids_at_selection": [
+        [],
+        [],
+        [
+          "lesson_9f3b31be7253e07673b0"
+        ],
+        []
+      ],
+      "carry_measurements": {},
+      "predicted_collision_stops": [],
+      "inventory_written": true,
+      "placement_evidence": {
+        "released": true,
+        "source_empty": true,
+        "in_target_slot": true,
+        "settled": true,
+        "supported_by_target_floor": true,
+        "placed": true
+      },
+      "vial_confirmed": true,
+      "fresh_clearance_after_obstruction": true,
+      "stopped_with_held_vial": true,
+      "regression_rejected": false,
+      "final_open_load": {
+        "observed_slots": 0,
+        "all_requested": false,
+        "lid_deg": null,
+        "requested_slots_manifest": null,
+        "active_vials_in_plant": null,
+        "origins_outside_body": null
+      },
+      "continuous_six_steps": false
+    },
+    "covered-destination-02": {
+      "scenario": "loaded",
+      "scene": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/markerless_box_01/open_calibrated/automatic_sorting_station.usda",
+      "native_report": "covered-destination-02/report.json",
+      "task_status": "failed",
+      "native_verdict": "failure",
+      "episode_id": "episode_a6d3890c9e895ad985ef",
+      "case_scope": "e82bc662c89650b24b27e64de3aa8a3c5fc96c15763eb969e07f9858ca80cec0",
+      "case_count": 1,
+      "reflection": "completed",
+      "reflection_model": "qwen3-vl-2b",
+      "revision_count": 2,
+      "native_error": "V4 skill controller paused. See skills.jsonl for the observed state.",
+      "verified_subgoals": [],
+      "receipts": [
+        [
+          "reobserve",
+          "observed"
+        ],
+        [
+          "pause",
+          "paused"
+        ]
+      ],
+      "snapshots": 2,
+      "snapshot_hashes_match_files": true,
+      "admissions_and_receipts_match": true,
+      "verified_receipts_have_new_evidence": true,
+      "checkpoints": [
+        [
+          "reobserve",
+          "needs_observation",
+          "precondition_unconfirmed"
+        ],
+        [
+          "pause",
+          "stalled",
+          "precondition_unconfirmed"
+        ]
+      ],
+      "procedures": [
+        "station_grip_force_residual_rl",
+        "station_loaded_box_contact_and_rgbd",
+        "station_vision_torque_residual_full_load"
+      ],
+      "case_matches": [
+        [
+          {
+            "episode_id": "episode_40dde9400a81ba06a329",
+            "subgoal": "pick_vial",
+            "problem": null
+          }
+        ],
+        [
+          {
+            "episode_id": "episode_40dde9400a81ba06a329",
+            "subgoal": "pick_vial",
+            "problem": null
+          }
+        ]
+      ],
+      "active_lesson_ids_at_selection": [
+        [],
+        []
+      ],
+      "carry_measurements": {},
+      "predicted_collision_stops": [],
+      "inventory_written": false,
+      "placement_evidence": {
+        "released": null,
+        "source_empty": null,
+        "in_target_slot": null,
+        "settled": null,
+        "supported_by_target_floor": null,
+        "placed": null
+      },
+      "vial_confirmed": false,
+      "fresh_clearance_after_obstruction": false,
+      "stopped_with_held_vial": false,
+      "regression_rejected": false,
+      "final_open_load": {
+        "observed_slots": 0,
+        "all_requested": false,
+        "lid_deg": null,
+        "requested_slots_manifest": null,
+        "active_vials_in_plant": null,
+        "origins_outside_body": null
+      },
+      "continuous_six_steps": false
+    },
+    "green-independent": {
+      "scenario": "green",
+      "scene": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/markerless_box_01/staged_calibrated/automatic_sorting_station.usda",
+      "native_report": "green-independent/report.json",
+      "task_status": "succeeded",
+      "native_verdict": "success",
+      "episode_id": "episode_0e200b1e3c44283c127a",
+      "case_scope": "0686791a4d09d1626b820e9733c845fae6738313950db30ffc2356ecca72c7bd",
+      "case_count": 2,
+      "reflection": "completed",
+      "reflection_model": "qwen3-vl-2b",
+      "revision_count": 1,
+      "native_error": null,
+      "verified_subgoals": [
+        "install_new_box",
+        "open_lid"
+      ],
+      "receipts": [
+        [
+          "move_box_bimanual",
+          "verified"
+        ],
+        [
+          "open_lid",
+          "verified"
+        ]
+      ],
+      "snapshots": 4,
+      "snapshot_hashes_match_files": true,
+      "admissions_and_receipts_match": true,
+      "verified_receipts_have_new_evidence": true,
+      "checkpoints": [
+        [
+          "move_box_bimanual",
+          "ready",
+          null
+        ],
+        [
+          "open_lid",
+          "ready",
+          null
+        ]
+      ],
+      "procedures": [
+        "station_grip_force_residual_rl",
+        "station_loaded_box_contact_and_rgbd",
+        "station_vision_torque_residual_full_load"
+      ],
+      "case_matches": [
+        [],
+        []
+      ],
+      "active_lesson_ids_at_selection": [
+        [],
+        []
+      ],
+      "carry_measurements": {
+        "install_new_box": {
+          "grip_stable": false,
+          "slip_m": 0.013667581697241521,
+          "stable_at_goal_before_release": true,
+          "historical_grasp_checks_passed": false
+        }
+      },
+      "predicted_collision_stops": [],
+      "inventory_written": false,
+      "placement_evidence": {
+        "released": null,
+        "source_empty": null,
+        "in_target_slot": null,
+        "settled": null,
+        "supported_by_target_floor": null,
+        "placed": null
+      },
+      "vial_confirmed": false,
+      "fresh_clearance_after_obstruction": false,
+      "stopped_with_held_vial": false,
+      "regression_rejected": false,
+      "final_open_load": {
+        "observed_slots": 100,
+        "all_requested": true,
+        "lid_deg": 125.03193314528106,
+        "requested_slots_manifest": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/markerless_box_01/staged_calibrated/model_parameters.json",
+        "active_vials_in_plant": 100,
+        "origins_outside_body": []
+      },
+      "continuous_six_steps": false
+    },
+    "grip-feedback-01": {
+      "scenario": "jaw-feedback",
+      "scene": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/bench_v2_development/white_table_vial_station/automatic_sorting_station.usda",
+      "native_report": "grip-feedback-01/report.json",
+      "task_status": "failed",
+      "native_verdict": "failure",
+      "episode_id": "episode_c7a4ec1bc43aa00dff7d",
+      "case_scope": "c10c1bb99981cd51d7b172fb7aaf3c334f8ab5876e05db8c4457fb422142bc00",
+      "case_count": 2,
+      "reflection": "completed",
+      "reflection_model": "qwen3-vl-2b",
+      "revision_count": 4,
+      "native_error": "V4 skill controller paused. See skills.jsonl for the observed state.",
+      "verified_subgoals": [
+        "pick_vial"
+      ],
+      "receipts": [
+        [
+          "reobserve",
+          "observed"
+        ],
+        [
+          "pick_vial",
+          "verified"
+        ],
+        [
+          "place_vial",
+          "precondition_changed"
+        ],
+        [
+          "reobserve",
+          "observed"
+        ],
+        [
+          "pause",
+          "paused"
+        ]
+      ],
+      "snapshots": 6,
+      "snapshot_hashes_match_files": true,
+      "admissions_and_receipts_match": true,
+      "verified_receipts_have_new_evidence": true,
+      "checkpoints": [
+        [
+          "reobserve",
+          "ready",
+          null
+        ],
+        [
+          "pick_vial",
+          "ready",
+          "visual_review_requested"
+        ],
+        [
+          "place_vial",
+          "ready",
+          null
+        ],
+        [
+          "reobserve",
+          "regressed",
+          "vial_no_longer_held"
+        ],
+        [
+          "pause",
+          "stalled",
+          "vial_no_longer_held"
+        ]
+      ],
+      "procedures": [],
+      "case_matches": [
+        [
+          {
+            "episode_id": "episode_ba093f30f09d3cc9ee4c",
+            "subgoal": "pick_vial",
+            "problem": null
+          }
+        ],
+        [
+          {
+            "episode_id": "episode_ba093f30f09d3cc9ee4c",
+            "subgoal": "pick_vial",
+            "problem": null
+          }
+        ],
+        [
+          {
+            "episode_id": "episode_ba093f30f09d3cc9ee4c",
+            "subgoal": "place_vial",
+            "problem": "precondition_changed"
+          }
+        ],
+        [
+          {
+            "episode_id": "episode_ba093f30f09d3cc9ee4c",
+            "subgoal": "place_vial",
+            "problem": "precondition_changed"
+          }
+        ],
+        [
+          {
+            "episode_id": "episode_ba093f30f09d3cc9ee4c",
+            "subgoal": "place_vial",
+            "problem": "precondition_changed"
+          }
+        ]
+      ],
+      "active_lesson_ids_at_selection": [
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "carry_measurements": {},
+      "predicted_collision_stops": [],
+      "inventory_written": false,
+      "placement_evidence": {
+        "released": null,
+        "source_empty": null,
+        "in_target_slot": null,
+        "settled": null,
+        "supported_by_target_floor": null,
+        "placed": null
+      },
+      "vial_confirmed": false,
+      "fresh_clearance_after_obstruction": false,
+      "stopped_with_held_vial": false,
+      "regression_rejected": true,
+      "final_open_load": {
+        "observed_slots": 0,
+        "all_requested": false,
+        "lid_deg": null,
+        "requested_slots_manifest": null,
+        "active_vials_in_plant": null,
+        "origins_outside_body": null
+      },
+      "continuous_six_steps": false
+    },
+    "loaded-01": {
+      "scenario": "loaded",
+      "scene": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/markerless_box_01/open_calibrated/automatic_sorting_station.usda",
+      "native_report": "loaded-01/report.json",
+      "task_status": "failed",
+      "native_verdict": "failure",
+      "episode_id": "episode_40dde9400a81ba06a329",
+      "case_scope": "e82bc662c89650b24b27e64de3aa8a3c5fc96c15763eb969e07f9858ca80cec0",
+      "case_count": 2,
+      "reflection": "completed",
+      "reflection_model": "qwen3-vl-2b",
+      "revision_count": 1,
+      "native_error": "V4 skill controller paused. See skills.jsonl for the observed state.",
+      "verified_subgoals": [
+        "pick_vial"
+      ],
+      "receipts": [
+        [
+          "pick_vial",
+          "verified"
+        ],
+        [
+          "place_vial",
+          "paused"
+        ]
+      ],
+      "snapshots": 3,
+      "snapshot_hashes_match_files": true,
+      "admissions_and_receipts_match": true,
+      "verified_receipts_have_new_evidence": true,
+      "checkpoints": [
+        [
+          "pick_vial",
+          "ready",
+          null
+        ],
+        [
+          "place_vial",
+          "ready",
+          null
+        ]
+      ],
+      "procedures": [
+        "station_grip_force_residual_rl",
+        "station_loaded_box_contact_and_rgbd",
+        "station_vision_torque_residual_full_load"
+      ],
+      "case_matches": [
+        [],
+        []
+      ],
+      "active_lesson_ids_at_selection": [
+        [],
+        []
+      ],
+      "carry_measurements": {},
+      "predicted_collision_stops": [],
+      "inventory_written": false,
+      "placement_evidence": {
+        "released": null,
+        "source_empty": null,
+        "in_target_slot": null,
+        "settled": null,
+        "supported_by_target_floor": null,
+        "placed": null
+      },
+      "vial_confirmed": false,
+      "fresh_clearance_after_obstruction": false,
+      "stopped_with_held_vial": false,
+      "regression_rejected": false,
+      "final_open_load": {
+        "observed_slots": 0,
+        "all_requested": false,
+        "lid_deg": null,
+        "requested_slots_manifest": null,
+        "active_vials_in_plant": null,
+        "origins_outside_body": null
+      },
+      "continuous_six_steps": false
+    },
+    "loaded-02": {
+      "scenario": "loaded",
+      "scene": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/markerless_box_01/station_markerless/automatic_sorting_station.usda",
+      "native_report": "loaded-02/report.json",
+      "task_status": "failed",
+      "native_verdict": "inconclusive",
+      "episode_id": null,
+      "case_scope": "41a1cba378878fcf00c6d336f6af05f93953154bbd74d4f6bf62f4329a716085",
+      "case_count": 0,
+      "reflection": "no_episode",
+      "reflection_model": "qwen3-vl-2b",
+      "revision_count": 4,
+      "native_error": "Responses API request failed (APITimeoutError, HTTP None).",
+      "verified_subgoals": [
+        "pick_vial",
+        "place_vial",
+        "close_lid"
+      ],
+      "receipts": [
+        [
+          "pick_vial",
+          "verified"
+        ],
+        [
+          "place_vial",
+          "verified"
+        ],
+        [
+          "reobserve",
+          "observed"
+        ],
+        [
+          "close_lid",
+          "stale_observation"
+        ],
+        [
+          "reobserve",
+          "observed"
+        ],
+        [
+          "close_lid",
+          "verified"
+        ]
+      ],
+      "snapshots": 10,
+      "snapshot_hashes_match_files": true,
+      "admissions_and_receipts_match": true,
+      "verified_receipts_have_new_evidence": true,
+      "checkpoints": [
+        [
+          "pick_vial",
+          "ready",
+          null
+        ],
+        [
+          "place_vial",
+          "ready",
+          null
+        ],
+        [
+          "reobserve",
+          "ready",
+          null
+        ],
+        [
+          "close_lid",
+          "ready",
+          "visual_review_requested"
+        ],
+        [
+          "reobserve",
+          "ready",
+          "visual_review_requested"
+        ],
+        [
+          "close_lid",
+          "ready",
+          "visual_review_requested"
+        ]
+      ],
+      "procedures": [
+        "station_grip_force_residual_rl",
+        "station_loaded_box_contact_and_rgbd",
+        "station_vision_torque_residual_full_load"
+      ],
+      "case_matches": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "active_lesson_ids_at_selection": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "carry_measurements": {},
+      "predicted_collision_stops": [],
+      "inventory_written": true,
+      "placement_evidence": {
+        "released": true,
+        "source_empty": true,
+        "in_target_slot": true,
+        "settled": true,
+        "supported_by_target_floor": true,
+        "placed": true
+      },
+      "vial_confirmed": true,
+      "fresh_clearance_after_obstruction": false,
+      "stopped_with_held_vial": false,
+      "regression_rejected": false,
+      "final_open_load": {
+        "observed_slots": 0,
+        "all_requested": false,
+        "lid_deg": null,
+        "requested_slots_manifest": null,
+        "active_vials_in_plant": null,
+        "origins_outside_body": null
+      },
+      "continuous_six_steps": false
+    },
+    "loaded-final": {
+      "scenario": "loaded",
+      "scene": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/markerless_box_01/station_markerless/automatic_sorting_station.usda",
+      "native_report": "loaded-final/report.json",
+      "task_status": "succeeded",
+      "native_verdict": "success",
+      "episode_id": "episode_01dfdbe1222b81f97cd7",
+      "case_scope": "41a1cba378878fcf00c6d336f6af05f93953154bbd74d4f6bf62f4329a716085",
+      "case_count": 6,
+      "reflection": "completed",
+      "reflection_model": "qwen3-vl-2b",
+      "revision_count": 3,
+      "native_error": null,
+      "verified_subgoals": [
+        "pick_vial",
+        "place_vial",
+        "close_lid",
+        "remove_old_box",
+        "install_new_box",
+        "open_lid"
+      ],
+      "receipts": [
+        [
+          "pick_vial",
+          "verified"
+        ],
+        [
+          "place_vial",
+          "verified"
+        ],
+        [
+          "reobserve",
+          "observed"
+        ],
+        [
+          "close_lid",
+          "verified"
+        ],
+        [
+          "move_box_bimanual",
+          "verified"
+        ],
+        [
+          "move_box_bimanual",
+          "verified"
+        ],
+        [
+          "reobserve",
+          "observed"
+        ],
+        [
+          "open_lid",
+          "verified"
+        ]
+      ],
+      "snapshots": 14,
+      "snapshot_hashes_match_files": true,
+      "admissions_and_receipts_match": true,
+      "verified_receipts_have_new_evidence": true,
+      "checkpoints": [
+        [
+          "pick_vial",
+          "ready",
+          null
+        ],
+        [
+          "place_vial",
+          "ready",
+          null
+        ],
+        [
+          "reobserve",
+          "ready",
+          null
+        ],
+        [
+          "close_lid",
+          "ready",
+          "visual_review_requested"
+        ],
+        [
+          "move_box_bimanual",
+          "ready",
+          null
+        ],
+        [
+          "move_box_bimanual",
+          "ready",
+          null
+        ],
+        [
+          "reobserve",
+          "ready",
+          null
+        ],
+        [
+          "open_lid",
+          "ready",
+          "visual_review_requested"
+        ]
+      ],
+      "procedures": [
+        "station_grip_force_residual_rl",
+        "station_loaded_box_contact_and_rgbd",
+        "station_vision_torque_residual_full_load"
+      ],
+      "case_matches": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "active_lesson_ids_at_selection": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "carry_measurements": {
+        "remove_old_box": {
+          "grip_stable": true,
+          "slip_m": 0.0009428483348908357,
+          "stable_at_goal_before_release": true,
+          "historical_grasp_checks_passed": null
+        },
+        "install_new_box": {
+          "grip_stable": false,
+          "slip_m": 0.014632537476639012,
+          "stable_at_goal_before_release": true,
+          "historical_grasp_checks_passed": false
+        }
+      },
+      "predicted_collision_stops": [],
+      "inventory_written": true,
+      "placement_evidence": {
+        "released": true,
+        "source_empty": true,
+        "in_target_slot": true,
+        "settled": true,
+        "supported_by_target_floor": true,
+        "placed": true
+      },
+      "vial_confirmed": true,
+      "fresh_clearance_after_obstruction": false,
+      "stopped_with_held_vial": false,
+      "regression_rejected": false,
+      "final_open_load": {
+        "observed_slots": 100,
+        "all_requested": true,
+        "lid_deg": 125.03208011985525,
+        "requested_slots_manifest": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/markerless_box_01/station_markerless/model_parameters.json",
+        "active_vials_in_plant": null,
+        "origins_outside_body": null
+      },
+      "continuous_six_steps": true
+    },
+    "lost-grip-01": {
+      "scenario": "drop",
+      "scene": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/bench_v2_development/white_table_vial_station/automatic_sorting_station.usda",
+      "native_report": "lost-grip-01/report.json",
+      "task_status": "failed",
+      "native_verdict": "inconclusive",
+      "episode_id": null,
+      "case_scope": "c10c1bb99981cd51d7b172fb7aaf3c334f8ab5876e05db8c4457fb422142bc00",
+      "case_count": 0,
+      "reflection": "no_episode",
+      "reflection_model": "qwen3-vl-2b",
+      "revision_count": 1,
+      "native_error": "Unexpected PhysX contact: {'actors': ['/World/Tubes/Rack_A_R06_C01', '/World/Workstation/Rack_A/Dock/Surface'], 'normal_force_N': 1.964397912395778}.",
+      "verified_subgoals": [
+        "pick_vial"
+      ],
+      "receipts": [
+        [
+          "pick_vial",
+          "verified"
+        ],
+        [
+          "place_vial",
+          "execution_unknown"
+        ]
+      ],
+      "snapshots": 3,
+      "snapshot_hashes_match_files": true,
+      "admissions_and_receipts_match": true,
+      "verified_receipts_have_new_evidence": true,
+      "checkpoints": [
+        [
+          "pick_vial",
+          "ready",
+          null
+        ],
+        [
+          "place_vial",
+          "ready",
+          null
+        ]
+      ],
+      "procedures": [],
+      "case_matches": [
+        [],
+        []
+      ],
+      "active_lesson_ids_at_selection": [
+        [],
+        []
+      ],
+      "carry_measurements": {},
+      "predicted_collision_stops": [],
+      "inventory_written": false,
+      "placement_evidence": {
+        "released": null,
+        "source_empty": null,
+        "in_target_slot": null,
+        "settled": null,
+        "supported_by_target_floor": null,
+        "placed": null
+      },
+      "vial_confirmed": false,
+      "fresh_clearance_after_obstruction": false,
+      "stopped_with_held_vial": false,
+      "regression_rejected": false,
+      "final_open_load": {
+        "observed_slots": 0,
+        "all_requested": false,
+        "lid_deg": null,
+        "requested_slots_manifest": null,
+        "active_vials_in_plant": null,
+        "origins_outside_body": null
+      },
+      "continuous_six_steps": false
+    },
+    "nominal-white-final": {
+      "scenario": "white",
+      "scene": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/bench_v2_development/white_table_vial_station/automatic_sorting_station.usda",
+      "native_report": "nominal-white-final/report.json",
+      "task_status": "succeeded",
+      "native_verdict": "success",
+      "episode_id": "episode_258ca268ce72fe1b46f2",
+      "case_scope": "c10c1bb99981cd51d7b172fb7aaf3c334f8ab5876e05db8c4457fb422142bc00",
+      "case_count": 2,
+      "reflection": "completed",
+      "reflection_model": "qwen3-vl-2b",
+      "revision_count": 1,
+      "native_error": null,
+      "verified_subgoals": [
+        "pick_vial",
+        "place_vial"
+      ],
+      "receipts": [
+        [
+          "pick_vial",
+          "verified"
+        ],
+        [
+          "place_vial",
+          "verified"
+        ]
+      ],
+      "snapshots": 4,
+      "snapshot_hashes_match_files": true,
+      "admissions_and_receipts_match": true,
+      "verified_receipts_have_new_evidence": true,
+      "checkpoints": [
+        [
+          "pick_vial",
+          "ready",
+          null
+        ],
+        [
+          "place_vial",
+          "ready",
+          null
+        ]
+      ],
+      "procedures": [],
+      "case_matches": [
+        [
+          {
+            "episode_id": "episode_7499a2dd4e3873e25e6c",
+            "subgoal": "pick_vial",
+            "problem": null
+          },
+          {
+            "episode_id": "episode_1876f37bb1962d275676",
+            "subgoal": "pick_vial",
+            "problem": null
+          }
+        ],
+        [
+          {
+            "episode_id": "episode_7499a2dd4e3873e25e6c",
+            "subgoal": "place_vial",
+            "problem": "j2_current_and_jaw_force"
+          },
+          {
+            "episode_id": "episode_1876f37bb1962d275676",
+            "subgoal": "place_vial",
+            "problem": "j2_current_and_jaw_force"
+          }
+        ]
+      ],
+      "active_lesson_ids_at_selection": [
+        [],
+        []
+      ],
+      "carry_measurements": {},
+      "predicted_collision_stops": [],
+      "inventory_written": true,
+      "placement_evidence": {
+        "released": true,
+        "source_empty": true,
+        "in_target_slot": true,
+        "settled": true,
+        "supported_by_target_floor": true,
+        "placed": true
+      },
+      "vial_confirmed": true,
+      "fresh_clearance_after_obstruction": false,
+      "stopped_with_held_vial": false,
+      "regression_rejected": false,
+      "final_open_load": {
+        "observed_slots": 0,
+        "all_requested": false,
+        "lid_deg": null,
+        "requested_slots_manifest": null,
+        "active_vials_in_plant": null,
+        "origins_outside_body": null
+      },
+      "continuous_six_steps": false
+    },
+    "obstruction-01": {
+      "scenario": "obstruction",
+      "scene": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/bench_v2_development/white_table_vial_station/automatic_sorting_station.usda",
+      "native_report": "obstruction-01/report.json",
+      "task_status": "succeeded",
+      "native_verdict": "success",
+      "episode_id": "episode_1876f37bb1962d275676",
+      "case_scope": "c10c1bb99981cd51d7b172fb7aaf3c334f8ab5876e05db8c4457fb422142bc00",
+      "case_count": 2,
+      "reflection": "completed",
+      "reflection_model": "qwen3-vl-2b",
+      "revision_count": 2,
+      "native_error": null,
+      "verified_subgoals": [
+        "pick_vial",
+        "place_vial"
+      ],
+      "receipts": [
+        [
+          "pick_vial",
+          "verified"
+        ],
+        [
+          "place_vial",
+          "obstructed"
+        ],
+        [
+          "reobserve",
+          "observed"
+        ],
+        [
+          "place_vial",
+          "verified"
+        ]
+      ],
+      "snapshots": 6,
+      "snapshot_hashes_match_files": true,
+      "admissions_and_receipts_match": true,
+      "verified_receipts_have_new_evidence": true,
+      "checkpoints": [
+        [
+          "pick_vial",
+          "ready",
+          null
+        ],
+        [
+          "place_vial",
+          "ready",
+          null
+        ],
+        [
+          "reobserve",
+          "needs_observation",
+          "j2_current_and_jaw_force"
+        ],
+        [
+          "place_vial",
+          "ready",
+          "j2_current_and_jaw_force"
+        ]
+      ],
+      "procedures": [],
+      "case_matches": [
+        [],
+        [],
+        [],
+        []
+      ],
+      "active_lesson_ids_at_selection": [
+        [],
+        [],
+        [],
+        []
+      ],
+      "carry_measurements": {},
+      "predicted_collision_stops": [],
+      "inventory_written": true,
+      "placement_evidence": {
+        "released": true,
+        "source_empty": true,
+        "in_target_slot": true,
+        "settled": true,
+        "supported_by_target_floor": true,
+        "placed": true
+      },
+      "vial_confirmed": true,
+      "fresh_clearance_after_obstruction": true,
+      "stopped_with_held_vial": true,
+      "regression_rejected": false,
+      "final_open_load": {
+        "observed_slots": 0,
+        "all_requested": false,
+        "lid_deg": null,
+        "requested_slots_manifest": null,
+        "active_vials_in_plant": null,
+        "origins_outside_body": null
+      },
+      "continuous_six_steps": false
+    },
+    "obstruction-confirmed": {
+      "scenario": "obstruction",
+      "scene": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/bench_v2_development/white_table_vial_station/automatic_sorting_station.usda",
+      "native_report": "obstruction-confirmed/report.json",
+      "task_status": "succeeded",
+      "native_verdict": "success",
+      "episode_id": "episode_6b54533694298bc56fb6",
+      "case_scope": "c10c1bb99981cd51d7b172fb7aaf3c334f8ab5876e05db8c4457fb422142bc00",
+      "case_count": 2,
+      "reflection": "completed",
+      "reflection_model": "qwen3-vl-2b",
+      "revision_count": 2,
+      "native_error": null,
+      "verified_subgoals": [
+        "pick_vial",
+        "place_vial"
+      ],
+      "receipts": [
+        [
+          "pick_vial",
+          "verified"
+        ],
+        [
+          "place_vial",
+          "obstructed"
+        ],
+        [
+          "reobserve",
+          "observed"
+        ],
+        [
+          "place_vial",
+          "verified"
+        ]
+      ],
+      "snapshots": 6,
+      "snapshot_hashes_match_files": true,
+      "admissions_and_receipts_match": true,
+      "verified_receipts_have_new_evidence": true,
+      "checkpoints": [
+        [
+          "pick_vial",
+          "ready",
+          null
+        ],
+        [
+          "place_vial",
+          "ready",
+          null
+        ],
+        [
+          "reobserve",
+          "needs_observation",
+          "j2_current_and_jaw_force"
+        ],
+        [
+          "place_vial",
+          "ready",
+          "j2_current_and_jaw_force"
+        ]
+      ],
+      "procedures": [],
+      "case_matches": [
+        [
+          {
+            "episode_id": "episode_258ca268ce72fe1b46f2",
+            "subgoal": "pick_vial",
+            "problem": null
+          },
+          {
+            "episode_id": "episode_7499a2dd4e3873e25e6c",
+            "subgoal": "pick_vial",
+            "problem": null
+          },
+          {
+            "episode_id": "episode_1876f37bb1962d275676",
+            "subgoal": "pick_vial",
+            "problem": null
+          }
+        ],
+        [
+          {
+            "episode_id": "episode_258ca268ce72fe1b46f2",
+            "subgoal": "place_vial",
+            "problem": null
+          },
+          {
+            "episode_id": "episode_7499a2dd4e3873e25e6c",
+            "subgoal": "place_vial",
+            "problem": "j2_current_and_jaw_force"
+          },
+          {
+            "episode_id": "episode_1876f37bb1962d275676",
+            "subgoal": "place_vial",
+            "problem": "j2_current_and_jaw_force"
+          }
+        ],
+        [
+          {
+            "episode_id": "episode_7499a2dd4e3873e25e6c",
+            "subgoal": "place_vial",
+            "problem": "j2_current_and_jaw_force"
+          },
+          {
+            "episode_id": "episode_1876f37bb1962d275676",
+            "subgoal": "place_vial",
+            "problem": "j2_current_and_jaw_force"
+          },
+          {
+            "episode_id": "episode_258ca268ce72fe1b46f2",
+            "subgoal": "place_vial",
+            "problem": null
+          }
+        ],
+        [
+          {
+            "episode_id": "episode_7499a2dd4e3873e25e6c",
+            "subgoal": "place_vial",
+            "problem": "j2_current_and_jaw_force"
+          },
+          {
+            "episode_id": "episode_1876f37bb1962d275676",
+            "subgoal": "place_vial",
+            "problem": "j2_current_and_jaw_force"
+          },
+          {
+            "episode_id": "episode_258ca268ce72fe1b46f2",
+            "subgoal": "place_vial",
+            "problem": null
+          }
+        ]
+      ],
+      "active_lesson_ids_at_selection": [
+        [],
+        [],
+        [],
+        []
+      ],
+      "carry_measurements": {},
+      "predicted_collision_stops": [],
+      "inventory_written": true,
+      "placement_evidence": {
+        "released": true,
+        "source_empty": true,
+        "in_target_slot": true,
+        "settled": true,
+        "supported_by_target_floor": true,
+        "placed": true
+      },
+      "vial_confirmed": true,
+      "fresh_clearance_after_obstruction": true,
+      "stopped_with_held_vial": true,
+      "regression_rejected": false,
+      "final_open_load": {
+        "observed_slots": 0,
+        "all_requested": false,
+        "lid_deg": null,
+        "requested_slots_manifest": null,
+        "active_vials_in_plant": null,
+        "origins_outside_body": null
+      },
+      "continuous_six_steps": false
+    },
+    "obstruction-final": {
+      "scenario": "obstruction",
+      "scene": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/bench_v2_development/white_table_vial_station/automatic_sorting_station.usda",
+      "native_report": "obstruction-final/report.json",
+      "task_status": "failed",
+      "native_verdict": "inconclusive",
+      "episode_id": null,
+      "case_scope": "c10c1bb99981cd51d7b172fb7aaf3c334f8ab5876e05db8c4457fb422142bc00",
+      "case_count": 0,
+      "reflection": "no_episode",
+      "reflection_model": "qwen3-vl-2b",
+      "revision_count": 2,
+      "native_error": "V4 skill controller paused. See skills.jsonl for the observed state.",
+      "verified_subgoals": [
+        "pick_vial"
+      ],
+      "receipts": [
+        [
+          "pick_vial",
+          "verified"
+        ],
+        [
+          "place_vial",
+          "obstructed"
+        ],
+        [
+          "reobserve",
+          "observed"
+        ],
+        [
+          "place_vial",
+          "verification_inconclusive"
+        ]
+      ],
+      "snapshots": 6,
+      "snapshot_hashes_match_files": true,
+      "admissions_and_receipts_match": true,
+      "verified_receipts_have_new_evidence": true,
+      "checkpoints": [
+        [
+          "pick_vial",
+          "ready",
+          null
+        ],
+        [
+          "place_vial",
+          "ready",
+          null
+        ],
+        [
+          "reobserve",
+          "needs_observation",
+          "j2_current_and_jaw_force"
+        ],
+        [
+          "place_vial",
+          "ready",
+          "j2_current_and_jaw_force"
+        ]
+      ],
+      "procedures": [],
+      "case_matches": [
+        [
+          {
+            "episode_id": "episode_258ca268ce72fe1b46f2",
+            "subgoal": "pick_vial",
+            "problem": null
+          },
+          {
+            "episode_id": "episode_7499a2dd4e3873e25e6c",
+            "subgoal": "pick_vial",
+            "problem": null
+          },
+          {
+            "episode_id": "episode_1876f37bb1962d275676",
+            "subgoal": "pick_vial",
+            "problem": null
+          }
+        ],
+        [
+          {
+            "episode_id": "episode_258ca268ce72fe1b46f2",
+            "subgoal": "place_vial",
+            "problem": null
+          },
+          {
+            "episode_id": "episode_7499a2dd4e3873e25e6c",
+            "subgoal": "place_vial",
+            "problem": "j2_current_and_jaw_force"
+          },
+          {
+            "episode_id": "episode_1876f37bb1962d275676",
+            "subgoal": "place_vial",
+            "problem": "j2_current_and_jaw_force"
+          }
+        ],
+        [
+          {
+            "episode_id": "episode_7499a2dd4e3873e25e6c",
+            "subgoal": "place_vial",
+            "problem": "j2_current_and_jaw_force"
+          },
+          {
+            "episode_id": "episode_1876f37bb1962d275676",
+            "subgoal": "place_vial",
+            "problem": "j2_current_and_jaw_force"
+          },
+          {
+            "episode_id": "episode_258ca268ce72fe1b46f2",
+            "subgoal": "place_vial",
+            "problem": null
+          }
+        ],
+        [
+          {
+            "episode_id": "episode_7499a2dd4e3873e25e6c",
+            "subgoal": "place_vial",
+            "problem": "j2_current_and_jaw_force"
+          },
+          {
+            "episode_id": "episode_1876f37bb1962d275676",
+            "subgoal": "place_vial",
+            "problem": "j2_current_and_jaw_force"
+          },
+          {
+            "episode_id": "episode_258ca268ce72fe1b46f2",
+            "subgoal": "place_vial",
+            "problem": null
+          }
+        ]
+      ],
+      "active_lesson_ids_at_selection": [
+        [],
+        [],
+        [],
+        []
+      ],
+      "carry_measurements": {},
+      "predicted_collision_stops": [],
+      "inventory_written": false,
+      "placement_evidence": {
+        "released": true,
+        "source_empty": true,
+        "in_target_slot": true,
+        "settled": true,
+        "supported_by_target_floor": true,
+        "placed": true
+      },
+      "vial_confirmed": false,
+      "fresh_clearance_after_obstruction": true,
+      "stopped_with_held_vial": true,
+      "regression_rejected": false,
+      "final_open_load": {
+        "observed_slots": 0,
+        "all_requested": false,
+        "lid_deg": null,
+        "requested_slots_manifest": null,
+        "active_vials_in_plant": null,
+        "origins_outside_body": null
+      },
+      "continuous_six_steps": false
+    },
+    "occlusion-01": {
+      "scenario": "occluded",
+      "scene": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/bench_v2_development/white_table_vial_station/automatic_sorting_station.usda",
+      "native_report": "occlusion-01/report.json",
+      "task_status": "failed",
+      "native_verdict": "failure",
+      "episode_id": "episode_ba093f30f09d3cc9ee4c",
+      "case_scope": "c10c1bb99981cd51d7b172fb7aaf3c334f8ab5876e05db8c4457fb422142bc00",
+      "case_count": 2,
+      "reflection": "completed",
+      "reflection_model": "qwen3-vl-2b",
+      "revision_count": 3,
+      "native_error": "V4 skill controller paused. See skills.jsonl for the observed state.",
+      "verified_subgoals": [
+        "pick_vial"
+      ],
+      "receipts": [
+        [
+          "pick_vial",
+          "verified"
+        ],
+        [
+          "place_vial",
+          "precondition_changed"
+        ],
+        [
+          "reobserve",
+          "observed"
+        ],
+        [
+          "pause",
+          "paused"
+        ]
+      ],
+      "snapshots": 5,
+      "snapshot_hashes_match_files": true,
+      "admissions_and_receipts_match": true,
+      "verified_receipts_have_new_evidence": true,
+      "checkpoints": [
+        [
+          "pick_vial",
+          "ready",
+          null
+        ],
+        [
+          "place_vial",
+          "ready",
+          null
+        ],
+        [
+          "reobserve",
+          "needs_observation",
+          "precondition_changed"
+        ],
+        [
+          "pause",
+          "stalled",
+          "precondition_changed"
+        ]
+      ],
+      "procedures": [],
+      "case_matches": [
+        [],
+        [],
+        [],
+        []
+      ],
+      "active_lesson_ids_at_selection": [
+        [],
+        [],
+        [],
+        []
+      ],
+      "carry_measurements": {},
+      "predicted_collision_stops": [],
+      "inventory_written": false,
+      "placement_evidence": {
+        "released": null,
+        "source_empty": null,
+        "in_target_slot": null,
+        "settled": null,
+        "supported_by_target_floor": null,
+        "placed": null
+      },
+      "vial_confirmed": false,
+      "fresh_clearance_after_obstruction": false,
+      "stopped_with_held_vial": false,
+      "regression_rejected": false,
+      "final_open_load": {
+        "observed_slots": 0,
+        "all_requested": false,
+        "lid_deg": null,
+        "requested_slots_manifest": null,
+        "active_vials_in_plant": null,
+        "origins_outside_body": null
+      },
+      "continuous_six_steps": false
+    },
+    "recall-obstruction-02": {
+      "scenario": "obstruction",
+      "scene": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/bench_v2_development/white_table_vial_station/automatic_sorting_station.usda",
+      "native_report": "recall-obstruction-02/report.json",
+      "task_status": "succeeded",
+      "native_verdict": "success",
+      "episode_id": "episode_7499a2dd4e3873e25e6c",
+      "case_scope": "c10c1bb99981cd51d7b172fb7aaf3c334f8ab5876e05db8c4457fb422142bc00",
+      "case_count": 2,
+      "reflection": "completed",
+      "reflection_model": "qwen3-vl-2b",
+      "revision_count": 2,
+      "native_error": null,
+      "verified_subgoals": [
+        "pick_vial",
+        "place_vial"
+      ],
+      "receipts": [
+        [
+          "pick_vial",
+          "verified"
+        ],
+        [
+          "place_vial",
+          "obstructed"
+        ],
+        [
+          "reobserve",
+          "observed"
+        ],
+        [
+          "place_vial",
+          "verified"
+        ]
+      ],
+      "snapshots": 6,
+      "snapshot_hashes_match_files": true,
+      "admissions_and_receipts_match": true,
+      "verified_receipts_have_new_evidence": true,
+      "checkpoints": [
+        [
+          "pick_vial",
+          "ready",
+          null
+        ],
+        [
+          "place_vial",
+          "ready",
+          null
+        ],
+        [
+          "reobserve",
+          "needs_observation",
+          "j2_current_and_jaw_force"
+        ],
+        [
+          "place_vial",
+          "ready",
+          "j2_current_and_jaw_force"
+        ]
+      ],
+      "procedures": [],
+      "case_matches": [
+        [
+          {
+            "episode_id": "episode_1876f37bb1962d275676",
+            "subgoal": "pick_vial",
+            "problem": null
+          }
+        ],
+        [
+          {
+            "episode_id": "episode_1876f37bb1962d275676",
+            "subgoal": "place_vial",
+            "problem": "j2_current_and_jaw_force"
+          }
+        ],
+        [
+          {
+            "episode_id": "episode_1876f37bb1962d275676",
+            "subgoal": "place_vial",
+            "problem": "j2_current_and_jaw_force"
+          }
+        ],
+        [
+          {
+            "episode_id": "episode_1876f37bb1962d275676",
+            "subgoal": "place_vial",
+            "problem": "j2_current_and_jaw_force"
+          }
+        ]
+      ],
+      "active_lesson_ids_at_selection": [
+        [],
+        [],
+        [],
+        []
+      ],
+      "carry_measurements": {},
+      "predicted_collision_stops": [],
+      "inventory_written": true,
+      "placement_evidence": {
+        "released": true,
+        "source_empty": true,
+        "in_target_slot": true,
+        "settled": true,
+        "supported_by_target_floor": true,
+        "placed": true
+      },
+      "vial_confirmed": true,
+      "fresh_clearance_after_obstruction": true,
+      "stopped_with_held_vial": true,
+      "regression_rejected": false,
+      "final_open_load": {
+        "observed_slots": 0,
+        "all_requested": false,
+        "lid_deg": null,
+        "requested_slots_manifest": null,
+        "active_vials_in_plant": null,
+        "origins_outside_body": null
+      },
+      "continuous_six_steps": false
+    },
+    "scanner-final": {
+      "scenario": "scanner",
+      "scene": "real2sim/sessions/automatic_sorting_station/dual_piper_revision_01/automatic_sorting_station.usda",
+      "native_report": "scanner-final/report.json",
+      "task_status": "cancelled",
+      "native_verdict": null,
+      "episode_id": null,
+      "case_scope": "ee19ee24763cc2aa0a66fdfba6e26fef6e976cfc346abe70e495ae0364fabedb",
+      "case_count": 0,
+      "reflection": "no_episode",
+      "reflection_model": "qwen3-vl-2b",
+      "revision_count": 1,
+      "native_error": "Responses API request failed (APITimeoutError, HTTP None).",
+      "verified_subgoals": [],
+      "receipts": [],
+      "snapshots": 1,
+      "snapshot_hashes_match_files": true,
+      "admissions_and_receipts_match": true,
+      "verified_receipts_have_new_evidence": true,
+      "checkpoints": [],
+      "procedures": [],
+      "case_matches": [],
+      "active_lesson_ids_at_selection": [],
+      "carry_measurements": {},
+      "predicted_collision_stops": [],
+      "inventory_written": false,
+      "placement_evidence": {
+        "released": null,
+        "source_empty": null,
+        "in_target_slot": null,
+        "settled": null,
+        "supported_by_target_floor": null,
+        "placed": null
+      },
+      "vial_confirmed": false,
+      "fresh_clearance_after_obstruction": false,
+      "stopped_with_held_vial": false,
+      "regression_rejected": false,
+      "final_open_load": {
+        "observed_slots": 0,
+        "all_requested": false,
+        "lid_deg": null,
+        "requested_slots_manifest": null,
+        "active_vials_in_plant": null,
+        "origins_outside_body": null
+      },
+      "continuous_six_steps": false
+    },
+    "scanner-retry": {
+      "scenario": "scanner",
+      "scene": "real2sim/sessions/automatic_sorting_station/dual_piper_revision_01/automatic_sorting_station.usda",
+      "native_report": "scanner-retry/report.json",
+      "task_status": "succeeded",
+      "native_verdict": "success",
+      "episode_id": "episode_0e2db49344c746d553f6",
+      "case_scope": "ee19ee24763cc2aa0a66fdfba6e26fef6e976cfc346abe70e495ae0364fabedb",
+      "case_count": 2,
+      "reflection": "completed",
+      "reflection_model": "qwen3-vl-2b",
+      "revision_count": 1,
+      "native_error": null,
+      "verified_subgoals": [
+        "pick_vial",
+        "place_vial"
+      ],
+      "receipts": [
+        [
+          "pick_vial",
+          "verified"
+        ],
+        [
+          "place_vial",
+          "verified"
+        ]
+      ],
+      "snapshots": 4,
+      "snapshot_hashes_match_files": true,
+      "admissions_and_receipts_match": true,
+      "verified_receipts_have_new_evidence": true,
+      "checkpoints": [
+        [
+          "pick_vial",
+          "ready",
+          null
+        ],
+        [
+          "place_vial",
+          "ready",
+          null
+        ]
+      ],
+      "procedures": [],
+      "case_matches": [
+        [],
+        []
+      ],
+      "active_lesson_ids_at_selection": [
+        [],
+        []
+      ],
+      "carry_measurements": {},
+      "predicted_collision_stops": [],
+      "inventory_written": true,
+      "placement_evidence": {
+        "released": true,
+        "source_empty": true,
+        "in_target_slot": true,
+        "settled": true,
+        "supported_by_target_floor": true,
+        "placed": true
+      },
+      "vial_confirmed": true,
+      "fresh_clearance_after_obstruction": false,
+      "stopped_with_held_vial": false,
+      "regression_rejected": false,
+      "final_open_load": {
+        "observed_slots": 0,
+        "all_requested": false,
+        "lid_deg": null,
+        "requested_slots_manifest": null,
+        "active_vials_in_plant": null,
+        "origins_outside_body": null
+      },
+      "continuous_six_steps": false
+    },
+    "stale-final": {
+      "scenario": "stale",
+      "scene": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/bench_v2_development/white_table_vial_station/automatic_sorting_station.usda",
+      "native_report": "stale-final/report.json",
+      "task_status": "succeeded",
+      "native_verdict": "success",
+      "episode_id": "episode_3be7bc7fcf5151b90d07",
+      "case_scope": "c10c1bb99981cd51d7b172fb7aaf3c334f8ab5876e05db8c4457fb422142bc00",
+      "case_count": 2,
+      "reflection": "completed",
+      "reflection_model": "qwen3-vl-2b",
+      "revision_count": 2,
+      "native_error": null,
+      "verified_subgoals": [
+        "pick_vial",
+        "place_vial"
+      ],
+      "receipts": [
+        [
+          "pick_vial",
+          "verified"
+        ],
+        [
+          "place_vial",
+          "stale_observation"
+        ],
+        [
+          "place_vial",
+          "verified"
+        ]
+      ],
+      "snapshots": 5,
+      "snapshot_hashes_match_files": true,
+      "admissions_and_receipts_match": true,
+      "verified_receipts_have_new_evidence": true,
+      "checkpoints": [
+        [
+          "pick_vial",
+          "ready",
+          null
+        ],
+        [
+          "place_vial",
+          "ready",
+          null
+        ],
+        [
+          "place_vial",
+          "ready",
+          "stale_observation"
+        ]
+      ],
+      "procedures": [],
+      "case_matches": [
+        [
+          {
+            "episode_id": "episode_ba093f30f09d3cc9ee4c",
+            "subgoal": "pick_vial",
+            "problem": null
+          },
+          {
+            "episode_id": "episode_c7a4ec1bc43aa00dff7d",
+            "subgoal": "pick_vial",
+            "problem": "visual_review_requested"
+          }
+        ],
+        [
+          {
+            "episode_id": "episode_c7a4ec1bc43aa00dff7d",
+            "subgoal": "place_vial",
+            "problem": "vial_no_longer_held"
+          },
+          {
+            "episode_id": "episode_ba093f30f09d3cc9ee4c",
+            "subgoal": "place_vial",
+            "problem": "precondition_changed"
+          }
+        ],
+        [
+          {
+            "episode_id": "episode_c7a4ec1bc43aa00dff7d",
+            "subgoal": "place_vial",
+            "problem": "vial_no_longer_held"
+          },
+          {
+            "episode_id": "episode_ba093f30f09d3cc9ee4c",
+            "subgoal": "place_vial",
+            "problem": "precondition_changed"
+          }
+        ]
+      ],
+      "active_lesson_ids_at_selection": [
+        [],
+        [],
+        []
+      ],
+      "carry_measurements": {},
+      "predicted_collision_stops": [],
+      "inventory_written": true,
+      "placement_evidence": {
+        "released": true,
+        "source_empty": true,
+        "in_target_slot": true,
+        "settled": true,
+        "supported_by_target_floor": true,
+        "placed": true
+      },
+      "vial_confirmed": true,
+      "fresh_clearance_after_obstruction": false,
+      "stopped_with_held_vial": false,
+      "regression_rejected": false,
+      "final_open_load": {
+        "observed_slots": 0,
+        "all_requested": false,
+        "lid_deg": null,
+        "requested_slots_manifest": null,
+        "active_vials_in_plant": null,
+        "origins_outside_body": null
+      },
+      "continuous_six_steps": false
+    }
+  },
+  "stores": {
+    "combined-memory/model/dfca2ee6af6528b17861603f63f9156088334ddb758cd0f811613163f1af9045/.paos/evolution/experience.sqlite3": {
+      "episodes": 6,
+      "evolution_jobs": 3,
+      "station_subgoal_cases": 6,
+      "failure_observations": 6,
+      "skill_candidates": 1,
+      "scoped_lessons": 1
+    },
+    "memory/model/0686791a4d09d1626b820e9733c845fae6738313950db30ffc2356ecca72c7bd/.paos/evolution/experience.sqlite3": {
+      "episodes": 1,
+      "evolution_jobs": 1,
+      "station_subgoal_cases": 2,
+      "failure_observations": 0,
+      "skill_candidates": 1,
+      "scoped_lessons": 0
+    },
+    "memory/model/41a1cba378878fcf00c6d336f6af05f93953154bbd74d4f6bf62f4329a716085/.paos/evolution/experience.sqlite3": {
+      "episodes": 1,
+      "evolution_jobs": 1,
+      "station_subgoal_cases": 6,
+      "failure_observations": 0,
+      "skill_candidates": 1,
+      "scoped_lessons": 0
+    },
+    "memory/model/ee19ee24763cc2aa0a66fdfba6e26fef6e976cfc346abe70e495ae0364fabedb/.paos/evolution/experience.sqlite3": {
+      "episodes": 1,
+      "evolution_jobs": 1,
+      "station_subgoal_cases": 2,
+      "failure_observations": 0,
+      "skill_candidates": 1,
+      "scoped_lessons": 0
+    },
+    "memory/model/c10c1bb99981cd51d7b172fb7aaf3c334f8ab5876e05db8c4457fb422142bc00/.paos/evolution/experience.sqlite3": {
+      "episodes": 4,
+      "evolution_jobs": 4,
+      "station_subgoal_cases": 8,
+      "failure_observations": 1,
+      "skill_candidates": 1,
+      "scoped_lessons": 0
+    },
+    "memory/model/e82bc662c89650b24b27e64de3aa8a3c5fc96c15763eb969e07f9858ca80cec0/.paos/evolution/experience.sqlite3": {
+      "episodes": 2,
+      "evolution_jobs": 2,
+      "station_subgoal_cases": 3,
+      "failure_observations": 0,
+      "skill_candidates": 0,
+      "scoped_lessons": 0
+    },
+    "negative-memory/model/c10c1bb99981cd51d7b172fb7aaf3c334f8ab5876e05db8c4457fb422142bc00/.paos/evolution/experience.sqlite3": {
+      "episodes": 3,
+      "evolution_jobs": 3,
+      "station_subgoal_cases": 6,
+      "failure_observations": 0,
+      "skill_candidates": 0,
+      "scoped_lessons": 0
+    },
+    "automatic-live-memory/model/dfca2ee6af6528b17861603f63f9156088334ddb758cd0f811613163f1af9045/.paos/evolution/experience.sqlite3": {
+      "episodes": 4,
+      "evolution_jobs": 4,
+      "station_subgoal_cases": 8,
+      "failure_observations": 4,
+      "skill_candidates": 1,
+      "scoped_lessons": 1
+    }
+  },
+  "unannotated_lesson_ids_at_obstruction": [
+    "lesson_6529f92efad3609cd201"
+  ],
+  "separate_review_receipts": [
+    "review-combined-valid/reflection.json",
+    "review-repeat-valid/reflection.json",
+    "review-final-queue/reflection.json"
+  ],
+  "original_2b_reviewer": {
+    "labeled_episode_lesson_status": "blocked",
+    "reference_lesson_activated": false
+  },
+  "environment": "Isaac Sim 5.1, GPU RTX rendering, CPU PhysX, local Qwen3-VL-2B and optional Qwen2.5-7B-Instruct reviewer",
+  "real_robot": "pending"
+}

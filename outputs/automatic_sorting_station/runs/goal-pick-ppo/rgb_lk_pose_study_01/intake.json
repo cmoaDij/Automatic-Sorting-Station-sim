@@ -1,0 +1,10 @@
+{
+  "actor": "Single image tensor, previous and current marked RGB. No actual gripper measurement or state tensor enters actor inference. Optical target-relative XY coordinates and guarded robot motion are decoded outside the network.",
+  "observer": "RGB only for nomination, optical flow, local ring fitting and visible held-shaft confirmation. Jaw force can stop a released grasp. The camera depth annotator is detached.",
+  "initial_seed": 704217,
+  "rollouts_per_round": 62,
+  "scene": "Seated V4 source rack, all 62 occupied addresses, \u00b11.25 mm XY start jitter and lighting variation.",
+  "controls": "Same scene seeds and source pool in both arms. The free actor also samples all three local rotation increments. No old actor, critic, demonstrations, or teacher actions.",
+  "selection": "Select one common update on paired, deterministic open, full-rack results. Freeze both before drawing one matched 124-case final test; report all outcomes.",
+  "real": "No physical robot motion."
+}

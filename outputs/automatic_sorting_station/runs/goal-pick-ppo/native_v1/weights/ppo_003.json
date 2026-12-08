@@ -1,0 +1,11 @@
+{
+  "parent": "b3cd6a1b7e1ff911fafc864da9b547689415415772ce91820e3b462d8076ac1e",
+  "checkpoint": "5f510adb05f16989e01055c59f8ef644e2267744c174d2f691ce4c0b29c802be",
+  "buffer": "train_003",
+  "episodes": 30,
+  "decisions": 177,
+  "epochs": 3,
+  "approximate_kl": 0.05241221562027931,
+  "mean_return": 0.8611963363560269,
+  "device": "cuda:0"
+}

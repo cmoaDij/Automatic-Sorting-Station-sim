@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/phyagentos/validation/memory-progress-POZbAN/replay.py", line 90, in <module>
+    replay(args.run.resolve(), args.output)
+  File "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/phyagentos/validation/memory-progress-POZbAN/replay.py", line 68, in replay
+    chosen = selector.select(config["instruction"], current, tools, guidance=guidance)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/HHQ/LJH/Automatic-Sorting-Station-sim/tasks/automatic_sorting_station/responses_selector.py", line 157, in select
+    raise StationError(f"Responses API request failed ({type(error).__name__}, HTTP {status}).") from None
+station_skills.StationError: Responses API request failed (APITimeoutError, HTTP None).

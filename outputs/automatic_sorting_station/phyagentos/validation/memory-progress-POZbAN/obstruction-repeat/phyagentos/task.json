@@ -1,0 +1,159 @@
+{
+  "version": "agent_task_record_v2",
+  "task_id": "task_ed0818d4d01e49a9",
+  "task_description": "Transfer the requested vial into the empty destination slot.",
+  "verification": {
+    "version": "task_verification_contract_v1",
+    "mode": "recovery",
+    "goal": "Transfer the requested vial into the empty destination slot.",
+    "success_criteria": [
+      "Reach station phase done with a verified native skill receipt."
+    ],
+    "constraints": [
+      "Use only the skills offered for the current observation. Recheck locally before motion."
+    ],
+    "evidence_policy": {
+      "profile": "semantic_default",
+      "required_kinds": [
+        "rgb_image"
+      ],
+      "required_sources": [],
+      "minimum_association": "best_effort"
+    }
+  },
+  "status": "failed",
+  "revisions": [
+    {
+      "version": "plan_revision_v2",
+      "revision_id": "revision_9ca07c49db5649ec",
+      "number": 1,
+      "reason": "initial plan",
+      "skill_binding_id": null,
+      "execution_records": [
+        {
+          "version": "tool_execution_record_v2",
+          "record_id": "tool_661c81be26e7423e",
+          "revision_id": "revision_9ca07c49db5649ec",
+          "tool_id": "pick_vial",
+          "semantics": "action",
+          "skill_binding_id": null,
+          "tool_spec_sha256": "6bd13facdb0ed981ba52e7ea0ff15818a3c5125d0bb7685a4babd3ca7a837508",
+          "caller_id": "paos:task_ed0818d4d01e49a9:revision_9ca07c49db5649ec:tool_661c81be26e7423e",
+          "ownership": "task",
+          "arguments": {
+            "source_slot": "Rack_A/F1",
+            "observation_id": "obs_001"
+          },
+          "status": "succeeded",
+          "invocation_id": "sim_de1630a2bff94081b5805923b5173c15",
+          "attempt_id": "attempt_ece8d81b7f08471fa39fd222536694b8",
+          "response": {
+            "data": {
+              "phase": "succeeded",
+              "result": {
+                "status": "verified",
+                "skill": "pick_vial",
+                "details": {
+                  "observation_id": "obs_003",
+                  "lifted_m": 0.05000075404851883,
+                  "grip_stable": true
+                },
+                "phase": "place_vial",
+                "after_observation": 2
+              }
+            }
+          },
+          "error": null,
+          "rejected_before_dispatch": false,
+          "evidence_refs": [
+            "invocation:sim_de1630a2bff94081b5805923b5173c15"
+          ],
+          "created_at": "2026-12-02T04:15:24.374845Z",
+          "updated_at": "2026-12-02T04:17:16.339461Z"
+        }
+      ],
+      "verdict": {
+        "version": "verification_verdict_v1",
+        "verdict": "inconclusive",
+        "criteria": [
+          {
+            "criterion": "Reach station phase done with a verified native skill receipt.",
+            "status": "unknown",
+            "evidence_refs": [
+              "artifacts/station/revision_9ca07c49db5649ec/task_ed0818d4d01e49a9/evidence_bundle.json",
+              "tool_661c81be26e7423e"
+            ]
+          }
+        ],
+        "evidence_refs": [
+          "artifacts/station/revision_9ca07c49db5649ec/task_ed0818d4d01e49a9/evidence_bundle.json",
+          "tool_661c81be26e7423e"
+        ],
+        "reason": "pick_vial: The held vial slipped by 1.77 mm.",
+        "lesson": "Use only the skills offered for the current observation. Recheck locally before motion.",
+        "recovery_context": null,
+        "verifier_status": "completed"
+      },
+      "verification_attempts": [
+        {
+          "attempt_id": "verify_65ced95259e54e18a10953d390a28d65",
+          "created_at": "2026-12-02T04:17:18.249308Z",
+          "source": "auto",
+          "mode": "apply",
+          "verdict": "inconclusive",
+          "error": null,
+          "abandoned": false
+        }
+      ],
+      "created_at": "2026-12-02T04:15:22.945952Z",
+      "closed_at": null
+    }
+  ],
+  "active_revision_id": "revision_9ca07c49db5649ec",
+  "primary_skill_binding": null,
+  "supporting_skill_bindings": [],
+  "runtime_snapshot_ref": null,
+  "verdict": {
+    "version": "verification_verdict_v1",
+    "verdict": "inconclusive",
+    "criteria": [
+      {
+        "criterion": "Reach station phase done with a verified native skill receipt.",
+        "status": "unknown",
+        "evidence_refs": [
+          "artifacts/station/revision_9ca07c49db5649ec/task_ed0818d4d01e49a9/evidence_bundle.json",
+          "tool_661c81be26e7423e"
+        ]
+      }
+    ],
+    "evidence_refs": [
+      "artifacts/station/revision_9ca07c49db5649ec/task_ed0818d4d01e49a9/evidence_bundle.json",
+      "tool_661c81be26e7423e"
+    ],
+    "reason": "pick_vial: The held vial slipped by 1.77 mm.",
+    "lesson": "Use only the skills offered for the current observation. Recheck locally before motion.",
+    "recovery_context": null,
+    "verifier_status": "completed"
+  },
+  "verification_attempts": [
+    {
+      "attempt_id": "verify_65ced95259e54e18a10953d390a28d65",
+      "created_at": "2026-12-02T04:17:18.249308Z",
+      "source": "auto",
+      "mode": "apply",
+      "verdict": "inconclusive",
+      "error": null,
+      "abandoned": false
+    }
+  ],
+  "before_snapshot_ref": "artifacts/station/revision_9ca07c49db5649ec/task_ed0818d4d01e49a9/before_snapshot.json",
+  "after_snapshot_ref": "artifacts/station/revision_9ca07c49db5649ec/task_ed0818d4d01e49a9/after_snapshot.json",
+  "evidence_bundle_ref": "artifacts/station/revision_9ca07c49db5649ec/task_ed0818d4d01e49a9/evidence_bundle.json",
+  "evidence_errors": [],
+  "cancellation_requested": false,
+  "replan_deadline": null,
+  "origin_session_key": "97f0be4fd5d94d40af6c3c6b5a6c5508",
+  "created_at": "2026-12-02T04:15:22.945967Z",
+  "updated_at": "2026-12-02T04:17:18.253290Z",
+  "terminal_at": "2026-12-02T04:17:18.253290Z"
+}

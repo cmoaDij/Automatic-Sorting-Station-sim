@@ -1,0 +1,50 @@
+{
+  "type": "recorded_observations_model_replay",
+  "model": "qwen3-vl-2b",
+  "source": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/phyagentos/runs/obstruction-D0C7Pf/run/phyagentos",
+  "backend": "llama.cpp b12898, CPU",
+  "weights_revision": "52d6c8ffea26cc873ac5ad116f8631268d7eb503",
+  "real_validation": "pending",
+  "motion_dispatched": false,
+  "decisions": [
+    {
+      "observation": "obs_006",
+      "frame_sha256": {
+        "camera-frame-0": "903c878682d97d20371f878fc8ef96c6e97d3ccd13da362a66505fdc76f37e87",
+        "camera-frame-1": "3a6d69d5b68df5e2ce679846b743b52bcf2b8dd9426ae22323ead3ebec857781"
+      },
+      "offered": [
+        "reobserve",
+        "pause"
+      ],
+      "model_call": {
+        "name": "reobserve",
+        "arguments": {
+          "observation_id": "obs_006"
+        }
+      },
+      "assessment": "The vial is currently being held in the tool, and the rack poses are stable. The previous receipt was obstructed due to a force from the j2 and jaw, which is now observed. The vial is not yet in the destination slot, but the tool is in a position to place it. The scene appears to be clear for the next step.",
+      "previous_receipt": "obstructed"
+    },
+    {
+      "observation": "obs_007",
+      "frame_sha256": {
+        "camera-frame-0": "120ab8d03360af81b64afaf1778fdf82cd1a4c6bd22df6c34549f123c385b311",
+        "camera-frame-1": "66dc803f96224157f42d1ca3ed4c6e91300edd1430dd2103d598246e3cdf1e5e",
+        "camera-frame-2": "432193a193a84394b00c4aa42418a690c41dfbe9d6a4dda8fd292ecdd1afd0be"
+      },
+      "offered": [
+        "place_vial"
+      ],
+      "model_call": {
+        "name": "place_vial",
+        "arguments": {
+          "target_slot": "Rack_B/H2",
+          "observation_id": "obs_007"
+        }
+      },
+      "assessment": "The vial is being placed into the empty slot on Rack_B/H2. The tool is aligned with the slot, and the vial is in the correct position for placement. The controller has authorized the execution of the placement, and the motion is verified as successful. The scene is clear for the next step.",
+      "previous_receipt": "observed"
+    }
+  ]
+}

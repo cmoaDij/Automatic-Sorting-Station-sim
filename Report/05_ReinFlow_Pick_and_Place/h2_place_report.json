@@ -1,0 +1,703 @@
+{
+  "backend": "Isaac Sim 5.1 CPU PhysX and RTX",
+  "mode": "eval",
+  "seed": 30001,
+  "skill": "place",
+  "source": "F1",
+  "destination": "H2",
+  "scene": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/bench_v2_development/white_table_vial_station/automatic_sorting_station.usda",
+  "scene_sha256": "d483aebb1847d955bce1e780973e70dc137b469519bb436fbb0d92d388977df6",
+  "gpu": 1,
+  "place_start": "expert-grasp",
+  "atomic_servo": true,
+  "completed": true,
+  "ok": true,
+  "code_sha256": {
+    "atomic_cases.py": "aaf04061ba874cd4e5b6afe3d77bca170c95032dd422dd4c63b1ad6c5d3a5569",
+    "__init__.py": "c1f6789f66a4bd177d4e0de806e283c0e71d0e5a0c73d38b5e20d9befc30e2df",
+    "appearance.py": "6f4715d6e0895390cf2b04413b0ca761c692a83a85be612ed473223b87353105",
+    "insertion_comparison.py": "46283310541f8815fe1b161bc6a6d73f8731a25a148dceb2e3e6821c1a19faf8",
+    "insertion_replay.py": "990148a833e64b7f3e53e21435cd5067cc0f8d669f15994ff4a897e7ab0cbf56",
+    "train_reinflow.py": "cdb19736dbd0218ababf03c0f675cac0abfa35ef63b7491f5909487885bb64bb",
+    "goal_image.py": "8e1a7c064787179bbd22121cdad9f85d7e34fd47a7660f51ea128f00a99299e0",
+    "native_skill.py": "389428b7327dd5c32113c13eb9434664afd99b508ffffc3960296e0d3906c60f",
+    "atomic_servo.py": "2ac757fa861a2822562e49b9e1039e64b2c82a1913165170df8097ccea2073b4",
+    "reinflow.py": "68414bc69c7f1468ee0d4de60c5c7966b0d1a19a0ed021277fefc6ca0f044a65",
+    "insertion_pairs.py": "f01505b87fabe95c94b4d48a564da3b1ab9992fd007b619ac7b0ec324b707e27",
+    "campaign.py": "146f97a4ba787e570bdccbbb03c1601ad7e84d851dc0d745a1fb860f055dd71e",
+    "native_run.py": "cf6cc103f7c8389a00befeab6398d0ad92a153df3f4d09c4c6b58c352c3b8b12",
+    "summarize.py": "de04dc708dff01cc11ab9060daad22c64fc3d8bc407489c7627852bbd8d4a5b2",
+    "test_reinflow.py": "fc1a4adfad9f1aa51031dd45990c905228a7092313c941a7cf896a52fd93112d",
+    "grasp_clearance.py": "7f8e8394cd7777856cee953fbbbfc77b2c25c8fb0690c860ef3d525541acc367",
+    "real_visual.py": "2501ce80d62751aaca8a8ac38a716ba57504d8b0a1c17760db85dcc1df200f97",
+    "v4_sequence.py": "3c051c0ac6912b9cba8102ff898e5e5e9970a5491f1e88f22c74905ed5f997b8",
+    "place_vial.py": "4f6ede5da098307f5eb3ca839800c074d16d5a5329307f37528f16ffd8250204"
+  },
+  "prepared_fixture": {
+    "vacant_slot": "Rack_B/H2",
+    "removed_tube": "/World/Tubes/Rack_B_R08_C02"
+  },
+  "rack_lid_opening_deg": {
+    "Rack_A": 125.0,
+    "Rack_B": 125.0
+  },
+  "wrist_camera": {
+    "mount_axial_offset_mm": 6.0,
+    "optical_offset_from_calibration_mm": 0.0,
+    "front_direction_world": [
+      -0.0,
+      1.0,
+      -0.0
+    ],
+    "sdk_flange_from_color_optical": [
+      [
+        0.9995272057492854,
+        -0.024288463248171632,
+        0.018852997641447336,
+        -0.010667902000000035
+      ],
+      [
+        0.01091265159364648,
+        0.8534872477247117,
+        0.5209994549003791,
+        -0.078679104
+      ],
+      [
+        -0.028745069181024412,
+        -0.5205473931587201,
+        0.8533487753981014,
+        0.03832772999999978
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "samples": {}
+  },
+  "initial_vial_yaw_deg": 0.0,
+  "qr_label_yaw_deg": 0.0,
+  "inspection": {},
+  "appearance": {
+    "seed": 30001,
+    "attributes": {
+      "/World/Lighting/Ambient.inputs:intensity": 486.13068358474084,
+      "/World/Lighting/Key.inputs:intensity": 631.9698886601631,
+      "/World/Lighting/WorkbenchFill.inputs:intensity": 1215.326708961852,
+      "/World/Lighting/WorkbenchFill.inputs:width": 0.78,
+      "/World/Lighting/WorkbenchFill.inputs:height": 0.6,
+      "/World/Lighting/WorkbenchFill.xformOp:translate": [
+        0.07,
+        -0.13,
+        1.53
+      ],
+      "/World/Lighting/WorkbenchFill.inputs:color": [
+        1.0,
+        0.9829086661338806,
+        0.9100000262260437
+      ],
+      "/World/Materials/Divider/Preview.inputs:diffuseColor": [
+        0.8899999856948853,
+        0.8700000047683716,
+        0.7799999713897705
+      ],
+      "/World/Materials/Divider/Preview.inputs:roughness": 0.58,
+      "/World/Materials/Divider/Preview.inputs:emissiveColor": [
+        0.06499999761581421,
+        0.05900000035762787,
+        0.041999999433755875
+      ]
+    }
+  },
+  "real_tcp_alignment": {
+    "original_tip_depth_m": 0.12517899635631596,
+    "target_tip_depth_m": 0.113,
+    "basis": "V4 physical TCP from the workstation geometry record"
+  },
+  "ik": {
+    "algorithm": "EAIK",
+    "decomposition": "6R-THREE_INNER_PARALLEL"
+  },
+  "opposite_arm": {
+    "path": "/World/Workstation/RobotOpposite",
+    "role": "standby",
+    "support": "/World/Workstation/OppositeRobotMount",
+    "gripper": "AgileX Piper-X stock",
+    "planning_collision_shapes": 13,
+    "dof_count": 9,
+    "base_world_m": [
+      0.25693342089653015,
+      0.514595091342926,
+      0.7820000052452087
+    ],
+    "axis_to_rack_edge_m": 0.40000001653030254,
+    "standby_gripper_drive_m": 0.03999999910593033,
+    "max_angular_joint_drift_rad": 0.0
+  },
+  "collision_model": {
+    "robot_shapes": 13,
+    "fixture_shapes": 103,
+    "vial_shapes": 228,
+    "margin_mm": 0.12,
+    "sample_checks": 1745
+  },
+  "gripper": {
+    "calibrated_clamp_center_in_flange_m": [
+      -0.0064868061583634225,
+      0.0012082805532120369,
+      0.11300000000000006
+    ],
+    "model_zero_gap_mm": -1.4247423206492638e-06,
+    "simulated_hold_effort_per_finger_N": 0.5,
+    "finger_coupling": {
+      "natural_frequency_per_s": 60.0,
+      "damping_ratio": 1.2
+    },
+    "peak_relative_displacement_mm": 0.09790005489810287,
+    "peak_displacement_in_flange_mm": [
+      -0.0948373227316181,
+      0.023082431264661286,
+      -0.007583371511262563
+    ]
+  },
+  "states": [],
+  "vision": {},
+  "motion_timing": {
+    "mode": "V4 phase percentages",
+    "full_scale_cartesian_m_s": 0.24,
+    "full_scale_joint_rad_s": 1.8,
+    "unloaded_ramp_time_s": 0.18,
+    "loaded_ramp_time_s": 0.34,
+    "velocity_feedforward": true
+  },
+  "initial_joints_rad": [
+    0.084352,
+    1.411099,
+    -1.955659,
+    1.534197,
+    0.055187,
+    0.053477
+  ],
+  "fk_start_error_mm": 0.0004218712795286014,
+  "feedback": {
+    "joint_effort": "six measured PhysX joint efforts in trajectory.csv",
+    "motor_current": "no motor electrical model in the USD articulation"
+  },
+  "v4_settings": {
+    "move_percent": {
+      "observation_transport": 30,
+      "tracking_and_xy": 20,
+      "vertical": 10,
+      "scan_move": 30,
+      "scan_joint_6": 30
+    },
+    "flange_heights_mm_base": {
+      "rough": 193,
+      "tracked_high": 223,
+      "grasp": 177,
+      "lift": 227,
+      "placement_high": 250,
+      "press": 190
+    },
+    "pd_Kp_m_per_px": 0.00015,
+    "pd_Kd_m_s_per_px": 6.25e-06,
+    "target_pixels": {
+      "destination": [
+        338.0,
+        317.0
+      ],
+      "source": [
+        339.63,
+        343.31
+      ]
+    },
+    "placement_parallax_px_raw_minus_teaching": [
+      0.0,
+      0.0
+    ]
+  },
+  "skills": {
+    "place": {
+      "phases": [
+        {
+          "name": "align",
+          "binding": "lk",
+          "target_px": [
+            326.8859440191167,
+            179.37833066102726
+          ],
+          "projected_px": [
+            326.3019936473148,
+            182.51703143066942
+          ],
+          "lk_vectors": 20,
+          "goal_origin_mm": [
+            1.1662707804350012,
+            0.5300243917367032
+          ],
+          "observed_s": 23.34583333333333,
+          "requested_mm": [
+            2.451047420501709,
+            1.3030297756195068,
+            248.1031494140625,
+            5.8975911140441895
+          ],
+          "reached_base_xyz_mm": [
+            344.8693406231117,
+            -32.89175797655241,
+            248.09424118411528
+          ],
+          "measured_tilt_from_base_down_deg": 0.0,
+          "measured_tilt_from_gravity_deg": 1.132871647193189,
+          "feedback": {
+            "time_s": 23.991666666666667,
+            "j2_current_a": -0.0013838513987138867,
+            "jaw_force_n": 0.5063529187140877,
+            "jaw_gap_m": 0.005765506038623473
+          }
+        },
+        {
+          "name": "align",
+          "binding": "lk",
+          "target_px": [
+            332.7969700200933,
+            190.5019497406171
+          ],
+          "projected_px": [
+            331.9690788458493,
+            192.8664972851245
+          ],
+          "lk_vectors": 20,
+          "goal_origin_mm": [
+            -1.5252780332112221,
+            -0.8145284705706539
+          ],
+          "observed_s": 23.991666666666667,
+          "requested_mm": [
+            -0.5152066946029663,
+            -0.05874776840209961,
+            248.68780517578125,
+            5.89679479598999
+          ],
+          "reached_base_xyz_mm": [
+            344.3523083763544,
+            -32.95039014373541,
+            248.68942128613892
+          ],
+          "measured_tilt_from_base_down_deg": 0.0,
+          "measured_tilt_from_gravity_deg": 1.133418982436847,
+          "feedback": {
+            "time_s": 24.4125,
+            "j2_current_a": -0.010537402704358101,
+            "jaw_force_n": 0.5065221490067762,
+            "jaw_gap_m": 0.005765803596186062
+          }
+        },
+        {
+          "name": "insert",
+          "binding": "lk",
+          "target_px": [
+            332.3338199956792,
+            187.72269101258976
+          ],
+          "projected_px": [
+            331.5110925271086,
+            190.299402600086
+          ],
+          "lk_vectors": 20,
+          "observed_s": 24.4125,
+          "requested_mm": [
+            -0.5042150020599365,
+            -1.070925235748291,
+            187.97293090820312,
+            5.901031970977783
+          ],
+          "reached_base_xyz_mm": [
+            343.84702425142586,
+            -34.02125488326935,
+            187.99692457762796
+          ],
+          "measured_tilt_from_base_down_deg": 0.0,
+          "measured_tilt_from_gravity_deg": 1.1331643481470108,
+          "feedback": {
+            "time_s": 37.104166666666664,
+            "j2_current_a": -0.011516951024532318,
+            "jaw_force_n": 0.5064775575273427,
+            "jaw_gap_m": 0.005765924668120762
+          }
+        },
+        {
+          "name": "release",
+          "binding": "projection",
+          "target_px": [
+            337.36447002375115,
+            331.4148456192648
+          ],
+          "projected_px": [
+            337.36447002375115,
+            331.4148456192648
+          ],
+          "lk_vectors": 0,
+          "observed_s": 37.104166666666664,
+          "requested_mm": [
+            0.0014949493343010545,
+            -0.001961336936801672,
+            187.99864196777344,
+            30.00088882446289
+          ],
+          "reached_base_xyz_mm": [
+            343.84461983229636,
+            -34.02096076451405,
+            187.98678316793692
+          ],
+          "measured_tilt_from_base_down_deg": 0.0,
+          "measured_tilt_from_gravity_deg": 1.1325424497580465,
+          "feedback": {
+            "time_s": 38.62916666666666,
+            "j2_current_a": 2.109543129336089e-05,
+            "jaw_force_n": 0.0,
+            "jaw_gap_m": 0.030000891974377056
+          }
+        },
+        {
+          "name": "retreat",
+          "binding": "projection",
+          "target_px": [
+            337.36907214474064,
+            331.4196606813113
+          ],
+          "projected_px": [
+            337.36907214474064,
+            331.4196606813113
+          ],
+          "lk_vectors": 0,
+          "observed_s": 38.62916666666666,
+          "requested_mm": [
+            0.0006854817038401961,
+            -0.002627596026286483,
+            217.99871826171875,
+            30.000871658325195
+          ],
+          "reached_base_xyz_mm": [
+            343.8475166585452,
+            -34.023290369874395,
+            218.01207764656573
+          ],
+          "measured_tilt_from_base_down_deg": 0.0,
+          "measured_tilt_from_gravity_deg": 1.1344082353178628,
+          "feedback": {
+            "time_s": 40.270833333333336,
+            "j2_current_a": -0.0002936260716523975,
+            "jaw_force_n": 0.0,
+            "jaw_gap_m": 0.030001430278825184
+          }
+        }
+      ],
+      "success": true,
+      "slot": "H2",
+      "contact_interlock": {
+        "sample_window_s": 0.07,
+        "max_sample_gap_s": 0.015,
+        "j2_slope_a_s": 0.65,
+        "jaw_force_change_n": 0.04,
+        "descent_speed_m_s": 0.005,
+        "coincidence_window_s": 0.2,
+        "release_height_m": 0.188
+      },
+      "placement_yaw_change_deg": 0.0,
+      "start_xy_jitter_mm": [
+        -1.0094039182409558,
+        -0.20145745877559407
+      ],
+      "local_start_s": 23.34583333333333,
+      "descent": {
+        "feedback_samples": 3046,
+        "peak_j2_slope_a_s": 0.20091008954327053,
+        "peak_jaw_force_change_n": 0.006633471583748718
+      },
+      "outcome": {
+        "source_empty": true,
+        "released": true,
+        "in_target_slot": true,
+        "supported_by_target_floor": true,
+        "settled": true,
+        "placed_vial": "/World/Tubes/Rack_A_R06_C01",
+        "target_slot": "Rack_B/H2",
+        "destination_xy_error_mm": 0.2554753954154816,
+        "seating_height_error_mm": 0.0002455711364049429,
+        "placed_vial_tilt_deg": 0.001209556525278818,
+        "placed_vial_speed_mm_s": 0.6421356229111552,
+        "other_vials_max_displacement_mm": 0.0004043270215754251,
+        "placed": true
+      },
+      "local_end_s": 40.62083333333333
+    }
+  },
+  "survey": {
+    "Rack_A/F1": "occupied",
+    "Rack_B/H2": "empty"
+  },
+  "destination_registration": {
+    "rms_px": 0.737891167774911,
+    "unconstrained_rms_px": 0.6945907294360459,
+    "unconstrained_top_z_m": 0.8292553279672777,
+    "center_m": [
+      0.28070965412790094,
+      -0.08097951298843775,
+      0.8300000000000001
+    ],
+    "translation_noise_m": 0.0005517895282689662
+  },
+  "setup_pick": {
+    "phases": [
+      {
+        "name": "align",
+        "binding": "lk",
+        "target_px": [
+          344.07226924228496,
+          353.37722273134983
+        ],
+        "projected_px": [
+          343.4043911780366,
+          349.426987152532
+        ],
+        "lk_vectors": 24,
+        "observed_s": 10.6375,
+        "requested_mm": [
+          0.003508374213046929,
+          -0.9939832211464893,
+          193.00143132782776,
+          7.8
+        ],
+        "reached_base_xyz_mm": [
+          371.69762724636445,
+          168.1336292813726,
+          193.01733126274567
+        ],
+        "measured_tilt_from_base_down_deg": 0.0,
+        "measured_tilt_from_gravity_deg": 1.1352591510658783,
+        "feedback": {
+          "time_s": 11.6875,
+          "j2_current_a": -0.0005393576575443149,
+          "jaw_force_n": 0.0,
+          "jaw_gap_m": 0.007792283753114363
+        }
+      },
+      {
+        "name": "align",
+        "binding": "lk",
+        "target_px": [
+          338.96374873447246,
+          353.79632063174046
+        ],
+        "projected_px": [
+          338.13991151527836,
+          349.9019800306955
+        ],
+        "lk_vectors": 23,
+        "observed_s": 11.6875,
+        "requested_mm": [
+          0.08759728286657811,
+          -0.007891308802945708,
+          193.01733126274567,
+          7.8
+        ],
+        "reached_base_xyz_mm": [
+          371.78653860940744,
+          168.12577316912925,
+          193.0166787122942
+        ],
+        "measured_tilt_from_base_down_deg": 0.0,
+        "measured_tilt_from_gravity_deg": 1.1337100917945957,
+        "feedback": {
+          "time_s": 12.620833333333334,
+          "j2_current_a": -7.332256046765906e-08,
+          "jaw_force_n": 0.0,
+          "jaw_gap_m": 0.007800006745564362
+        }
+      },
+      {
+        "name": "descend",
+        "binding": "lk",
+        "target_px": [
+          338.97351435947246,
+          354.0853220965842
+        ],
+        "projected_px": [
+          338.1282285540461,
+          350.24677260250326
+        ],
+        "lk_vectors": 23,
+        "observed_s": 12.620833333333334,
+        "requested_mm": [
+          4.3656358186157176e-14,
+          2.7228999880320487e-14,
+          177.0,
+          7.8
+        ],
+        "reached_base_xyz_mm": [
+          371.78418002744087,
+          168.12470311241714,
+          176.98656542166836
+        ],
+        "measured_tilt_from_base_down_deg": 0.0,
+        "measured_tilt_from_gravity_deg": 1.1315575979799428,
+        "feedback": {
+          "time_s": 13.679166666666667,
+          "j2_current_a": 0.00034410518128424883,
+          "jaw_force_n": 0.0,
+          "jaw_gap_m": 0.007799369255262038
+        }
+      },
+      {
+        "name": "close",
+        "binding": "projection",
+        "target_px": [
+          342.5966082400291,
+          416.4059389977759
+        ],
+        "projected_px": [
+          342.5966082400291,
+          416.4059389977759
+        ],
+        "lk_vectors": 0,
+        "observed_s": 13.679166666666667,
+        "requested_mm": [
+          1.1414175800880034e-14,
+          4.176624014304922e-14,
+          177.0,
+          5.8999999999999995
+        ],
+        "reached_base_xyz_mm": [
+          371.78506672298255,
+          168.12506519063163,
+          176.99077814340635
+        ],
+        "measured_tilt_from_base_down_deg": 0.0,
+        "measured_tilt_from_gravity_deg": 1.1321046936974117,
+        "feedback": {
+          "time_s": 15.354166666666666,
+          "j2_current_a": -0.00925230048596859,
+          "jaw_force_n": 0.5149949592962083,
+          "jaw_gap_m": 0.005776687497454306
+        }
+      },
+      {
+        "name": "lift",
+        "binding": "projection",
+        "target_px": [
+          342.6015490132527,
+          416.3949998351816
+        ],
+        "projected_px": [
+          342.6015490132527,
+          416.3949998351816
+        ],
+        "lk_vectors": 0,
+        "observed_s": 15.354166666666666,
+        "requested_mm": [
+          0.4434801396047706,
+          0.9073924400830676,
+          227.99999999999997,
+          5.8999999999999995
+        ],
+        "reached_base_xyz_mm": [
+          372.2281217937521,
+          169.03123091971182,
+          228.00284975067086
+        ],
+        "measured_tilt_from_base_down_deg": 0.0,
+        "measured_tilt_from_gravity_deg": 1.1338808570950534,
+        "feedback": {
+          "time_s": 18.029166666666665,
+          "j2_current_a": -0.012228638865053654,
+          "jaw_force_n": 0.5064953479391878,
+          "jaw_gap_m": 0.0057651609836095775
+        }
+      }
+    ],
+    "success": true,
+    "slot": "F1",
+    "contact_interlock": {
+      "sample_window_s": 0.07,
+      "max_sample_gap_s": 0.015,
+      "j2_slope_a_s": 0.65,
+      "jaw_force_change_n": 0.04,
+      "descent_speed_m_s": 0.005,
+      "coincidence_window_s": 0.2,
+      "release_height_m": 0.188
+    },
+    "grasp_plan": {
+      "yaw_deg": 5.0,
+      "tip_in_flange_m": [
+        -0.0064868061583634225,
+        0.0012082805532120369,
+        0.11300000000000006
+      ],
+      "entry_gap_mm": 7.8,
+      "close_gap_mm": 5.8999999999999995,
+      "swept_start_envelope": true,
+      "neighbor_clearance_mm": 0.9663483218920286
+    },
+    "start_xy_jitter_mm": [
+      -0.3467329103814798,
+      0.8954336990527311
+    ],
+    "local_start_s": 10.6375,
+    "measured_rims": [
+      {
+        "sensor": "outer RGB-D rim",
+        "center_m": [
+          0.0784488270351327,
+          -0.055583876133114704,
+          0.8450000000000001
+        ]
+      },
+      {
+        "sensor": "outer RGB-D rim",
+        "center_m": [
+          0.07845673281304187,
+          -0.05549355368850133,
+          0.8450000000000001
+        ]
+      }
+    ],
+    "grasp_feedback": {
+      "time_s": 15.354166666666666,
+      "j2_current_a": -0.00925230048596859,
+      "jaw_force_n": 0.5149949592962083,
+      "jaw_gap_m": 0.005776687497454306
+    },
+    "physical_lift_m": 0.05109071731567383,
+    "confirmed_grip": true,
+    "other_vials_max_displacement_mm": 0.00042774379534743197,
+    "local_end_s": 18.029166666666665
+  },
+  "initialization": "Verified real-dynamics V4 expert grasp at the source cell",
+  "outcome": {
+    "source_empty": true,
+    "released": true,
+    "in_target_slot": true,
+    "supported_by_target_floor": true,
+    "settled": true,
+    "placed_vial": "/World/Tubes/Rack_A_R06_C01",
+    "target_slot": "Rack_B/H2",
+    "destination_xy_error_mm": 0.2554753954154816,
+    "seating_height_error_mm": 0.0002455711364049429,
+    "placed_vial_tilt_deg": 0.001209556525278818,
+    "placed_vial_speed_mm_s": 0.6421356229111552,
+    "other_vials_max_displacement_mm": 0.0004043270215754251,
+    "placed": true
+  },
+  "task_success": true,
+  "contact_peaks_N": {
+    "pad": 0.5856496881820747
+  },
+  "last_state": "retreat",
+  "max_vertical_error_deg": 0.0,
+  "max_joint_tracking_error_rad": 0.0001999253365148057,
+  "max_pick_yaw_error_deg": 0.0,
+  "max_place_yaw_error_deg": 0.0
+}

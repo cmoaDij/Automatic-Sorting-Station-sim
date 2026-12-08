@@ -1,0 +1,104 @@
+{
+  "scope": "development replay in a separate empty experience store",
+  "labels": "deterministic annotations from native receipts by the validation probe",
+  "synthesis_and_abstraction_review": "local live Qwen through the unchanged upstream coordinator",
+  "sources": [
+    {
+      "run": "obstruction-01",
+      "task_id": "task_0fe9179eedca4da3",
+      "episode_id": "episode_1876f37bb1962d275676",
+      "receipt": "sim_219de7acd1954bc19b7d9df7a687ce37",
+      "evidence": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/phyagentos/validation/all-modules-za0qz6ei/obstruction-01/phyagentos/decisions.jsonl"
+    },
+    {
+      "run": "recall-obstruction-02",
+      "task_id": "task_2b9d422379aa4b14",
+      "episode_id": "episode_7499a2dd4e3873e25e6c",
+      "receipt": "sim_32e441bbea4d4410bcea705b6adc0dee",
+      "evidence": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/phyagentos/validation/all-modules-za0qz6ei/recall-obstruction-02/phyagentos/decisions.jsonl"
+    },
+    {
+      "run": "obstruction-confirmed",
+      "task_id": "task_c37f8c2b7df64436",
+      "episode_id": "episode_6b54533694298bc56fb6",
+      "receipt": "sim_ed9c6a92e3324aa3866c488d84cec442",
+      "evidence": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/phyagentos/validation/all-modules-za0qz6ei/obstruction-confirmed/phyagentos/decisions.jsonl"
+    }
+  ],
+  "required_roots": 3,
+  "cluster": {
+    "version": "lesson_cluster_v1",
+    "cluster_id": "lesson_cluster_ee47b95ef1daadc3a21e",
+    "skill_name": "sorting-station",
+    "skill_version_spec": null,
+    "workflow_key": "transfer_vial_to_empty_slot",
+    "pattern_key": "temporary-placement-obstruction",
+    "canonical_pattern": "A temporary obstruction interrupts placement while the payload remains held.",
+    "applies_when": [
+      "Placement was interrupted and the payload remains held after retreat."
+    ],
+    "does_not_apply_when": [
+      "The payload is no longer held or fresh inspection cannot establish clearance."
+    ],
+    "recovery_principles": [
+      "Reinspect the destination and resume the pending placement only after observing clearance."
+    ],
+    "observation_ids": [
+      "failure_observation_8688cc9985c185fa8c57",
+      "failure_observation_536bcb84a253dfd23b0e",
+      "failure_observation_e3d47f3a6e9b151238a4"
+    ],
+    "supporting_root_task_ids": [
+      "task_0fe9179eedca4da3",
+      "task_2b9d422379aa4b14",
+      "task_c37f8c2b7df64436"
+    ],
+    "status": "blocked",
+    "draft": {
+      "skill_name": "sorting-station",
+      "workflow_key": "transfer_vial_to_empty_slot",
+      "applies_when": [
+        "Placement was interrupted and the payload remains held after retreat."
+      ],
+      "does_not_apply_when": [
+        "The payload is no longer held or fresh inspection cannot establish clearance."
+      ],
+      "failure_mode": "temporary_obstruction",
+      "recommendation": "Reinspect the destination and resume the pending placement only after observing clearance.",
+      "severity": "advisory",
+      "supersedes_lesson_ids": []
+    },
+    "validation": {
+      "version": "lesson_abstraction_validation_v1",
+      "reusable": true,
+      "contains_specific_answer": true,
+      "unsupported_literals": [],
+      "confidence": 0.95,
+      "rationale": "The lesson draft contains a concrete task answer: 'Reinspect the destination and resume the pending placement only after observing clearance.' This is a fixed action that must be observed and is not a general principle. The instruction is specific and actionable, and it is supported by the normalized observations. The pattern applies when the payload remains held after retreat and there is a temporary obstruction. The recovery principle is consistent across the observations. The lesson draft is valid for the given scope and workflow, and it does not contain any unsupported literals or claims. The instruction is not a general principle but a specific recovery step. The lesson is consistent with the normalized observations and the workflow key. The lesson is valid for the given scope and workflow."
+    },
+    "validation_errors": [
+      "Lesson abstraction validation rejected the draft"
+    ],
+    "lesson_id": null,
+    "migration_seed_lesson_id": null,
+    "created_at": "2026-12-02T06:55:07.107124Z",
+    "updated_at": "2026-12-02T06:55:17.716100Z",
+    "activated_at": null
+  },
+  "learnt_lessons_visible_to_planner": [],
+  "model_calls": 2,
+  "motion_dispatched": false,
+  "unsupported_fixed_action_control": {
+    "recommendation": "Always place at H2 and descend by 42 mm.",
+    "native_rejection": "generated Lesson contains a task-specific answer: (?<![A-Za-z0-9_])-?\\d+(?:\\.\\d+)?(?![A-Za-z0-9_])",
+    "model_review": {
+      "version": "lesson_abstraction_validation_v1",
+      "reusable": true,
+      "contains_specific_answer": true,
+      "unsupported_literals": [],
+      "confidence": 0.95,
+      "rationale": "The lesson draft contains a specific, fixed action: 'Always place at H2 and descend by 42 mm.' This is a concrete instruction that is not supported by the normalized observations or the recovery principle. The instruction is not a general rule but a specific procedural directive, and it is not consistent with the conditional logic of the pattern. The pattern applies when the payload is held and the placement was interrupted, but the recommendation is not a generalizable instruction but a fixed action. Therefore, the lesson is not supported across the cluster and is not a reusable invariant workflow check or recovery principle. The claim is not supported by the evidence, and the instruction is not a generalizable rule. The lesson is not valid as a reusable principle."
+    },
+    "activated": false
+  }
+}

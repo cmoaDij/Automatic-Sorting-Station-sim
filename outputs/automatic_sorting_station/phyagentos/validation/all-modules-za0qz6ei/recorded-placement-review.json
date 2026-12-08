@@ -1,0 +1,230 @@
+{
+  "obstruction-final": {
+    "original_target": {
+      "state": "occupied",
+      "center_m": [
+        0.28070853992900807,
+        -0.08079233918859113,
+        0.8300000000000001
+      ],
+      "top_error_m": null,
+      "xy_error_m": null,
+      "top_stable": false,
+      "vial_in_opening": null
+    },
+    "replayed_target": {
+      "state": "occupied",
+      "center_m": [
+        0.2806187034103864,
+        -0.08099949291901799,
+        0.8300000000000001
+      ],
+      "top_error_m": 3.81766333946848e-05,
+      "xy_error_m": 0.00019720697797731397,
+      "top_stable": true,
+      "vial_in_opening": true
+    },
+    "replayed_seated": true,
+    "original_pixels": "obstruction-final/keyframes/obs_009_rgbd.npz",
+    "color_depth_disagreement_mm": [
+      {
+        "middle": 2.9995443223196987,
+        "ends": 0.20427400790793906
+      },
+      {
+        "middle": 0.09078406426481996,
+        "ends": 0.07866133942133964
+      }
+    ]
+  },
+  "obstruction-01": {
+    "original_target": {
+      "state": "occupied",
+      "center_m": [
+        0.2806186875864907,
+        -0.08100035405231532,
+        0.8300000000000001
+      ],
+      "top_error_m": 3.757689288443056e-05,
+      "xy_error_m": 0.0005206538766452534,
+      "top_stable": true,
+      "vial_in_opening": true
+    },
+    "replayed_target": {
+      "state": "occupied",
+      "center_m": [
+        0.2806186875864841,
+        -0.08100035405227476,
+        0.8300000000000001
+      ],
+      "top_error_m": 3.7576892884319535e-05,
+      "xy_error_m": 0.0005206538766452778,
+      "top_stable": true,
+      "vial_in_opening": true
+    },
+    "replayed_seated": true,
+    "original_pixels": "obstruction-01/keyframes/obs_009_rgbd.npz",
+    "color_depth_disagreement_mm": [
+      {
+        "middle": 0.780955396326503,
+        "ends": null
+      },
+      {
+        "middle": 0.032608576464373804,
+        "ends": 0.043321338105545414
+      }
+    ]
+  },
+  "recall-obstruction-02": {
+    "original_target": {
+      "state": "occupied",
+      "center_m": [
+        0.2806186911717862,
+        -0.08099945945698159,
+        0.8300000000000001
+      ],
+      "top_error_m": 3.8495555064646525e-05,
+      "xy_error_m": 0.00039713120823815475,
+      "top_stable": true,
+      "vial_in_opening": true
+    },
+    "replayed_target": {
+      "state": "occupied",
+      "center_m": [
+        0.28061869117178734,
+        -0.08099945945698488,
+        0.8300000000000001
+      ],
+      "top_error_m": 3.84955550645355e-05,
+      "xy_error_m": 0.0003971312082381531,
+      "top_stable": true,
+      "vial_in_opening": true
+    },
+    "replayed_seated": true,
+    "original_pixels": "recall-obstruction-02/keyframes/obs_009_rgbd.npz",
+    "color_depth_disagreement_mm": [
+      {
+        "middle": 0.6563120460123953,
+        "ends": 1.5975673565487147
+      },
+      {
+        "middle": 0.07076196376303671,
+        "ends": 0.035007374634613626
+      }
+    ]
+  },
+  "nominal-white-final": {
+    "original_target": {
+      "state": "occupied",
+      "center_m": [
+        0.2806075070926278,
+        -0.08099936373800991,
+        0.8300000000000001
+      ],
+      "top_error_m": 3.7873866442508786e-05,
+      "xy_error_m": 0.00021892309141548956,
+      "top_stable": true,
+      "vial_in_opening": true
+    },
+    "replayed_target": {
+      "state": "occupied",
+      "center_m": [
+        0.28060750709272175,
+        -0.08099936373800125,
+        0.8300000000000001
+      ],
+      "top_error_m": 3.7873866442508786e-05,
+      "xy_error_m": 0.0002189230914155221,
+      "top_stable": true,
+      "vial_in_opening": true
+    },
+    "replayed_seated": true,
+    "original_pixels": "nominal-white-final/keyframes/obs_006_rgbd.npz",
+    "color_depth_disagreement_mm": [
+      {
+        "middle": 0.08293851043557886,
+        "ends": 0.07535958758796296
+      },
+      {
+        "middle": 0.046234133019357054,
+        "ends": 0.03264045692373113
+      }
+    ]
+  },
+  "scanner-retry": {
+    "original_target": {
+      "state": "occupied",
+      "center_m": [
+        0.2806186886721858,
+        -0.08099942049711689,
+        0.8300000000000001
+      ],
+      "top_error_m": 3.7979259851175784e-05,
+      "xy_error_m": 0.00028662871879687703,
+      "top_stable": true,
+      "vial_in_opening": true
+    },
+    "replayed_target": {
+      "state": "occupied",
+      "center_m": [
+        0.2806186886721852,
+        -0.0809994204971143,
+        0.8300000000000001
+      ],
+      "top_error_m": 3.797925985106476e-05,
+      "xy_error_m": 0.0002866287187968715,
+      "top_stable": true,
+      "vial_in_opening": true
+    },
+    "replayed_seated": true,
+    "original_pixels": "scanner-retry/keyframes/obs_006_rgbd.npz",
+    "color_depth_disagreement_mm": [
+      {
+        "middle": 0.07601527707547115,
+        "ends": 0.04890649831376203
+      },
+      {
+        "middle": 0.02129893705089986,
+        "ends": 0.007522639446350367
+      }
+    ]
+  },
+  "loaded-final": {
+    "original_target": {
+      "state": "occupied",
+      "center_m": [
+        0.28060484185570617,
+        -0.08099892047790327,
+        0.8300000000000001
+      ],
+      "top_error_m": 3.747618958639676e-05,
+      "xy_error_m": 0.00027507884383236075,
+      "top_stable": true,
+      "vial_in_opening": true
+    },
+    "replayed_target": {
+      "state": "occupied",
+      "center_m": [
+        0.2806048418554888,
+        -0.08099892047784299,
+        0.8300000000000001
+      ],
+      "top_error_m": 3.747618958617471e-05,
+      "xy_error_m": 0.0002750788438323811,
+      "top_stable": true,
+      "vial_in_opening": true
+    },
+    "replayed_seated": true,
+    "original_pixels": "loaded-final/keyframes/obs_006_rgbd.npz",
+    "color_depth_disagreement_mm": [
+      {
+        "middle": 0.1193465018561472,
+        "ends": 0.058518472590969754
+      },
+      {
+        "middle": 0.0342707553745387,
+        "ends": 0.03673519248492651
+      }
+    ]
+  }
+}

@@ -1,0 +1,635 @@
+{
+  "scene": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/real2sim/sessions/automatic_sorting_station/dual_piper_revision_02/automatic_sorting_station.usda",
+  "source_sha256": "6523d1528ad07f963a6a73cce4dbbcd2ddbc56c1eb09ae2ea5cd9401c5e916fa",
+  "backend": "Isaac Sim 5.1, PhysX CPU and RTX",
+  "source_slot": "Rack_A/J6",
+  "destination_slot": "Rack_B/F6",
+  "ok": true,
+  "base_scene": {
+    "path": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/real2sim/sessions/automatic_sorting_station/cad_revision_06/automatic_sorting_station.usdz",
+    "sha256": "ec76b99a5d1da7228d343c16eb6fed4fa8d4cf901f088d6492c386895fad9b19"
+  },
+  "rack_lid_opening_deg": {
+    "Rack_A": 125.0,
+    "Rack_B": 125.0
+  },
+  "wrist_camera": {
+    "mount_axial_offset_mm": 6.0,
+    "front_direction_world": [
+      -0.0,
+      1.0,
+      -0.0
+    ],
+    "sdk_flange_from_color_optical": [
+      [
+        0.9995272057492854,
+        -0.024288463248171632,
+        0.018852997641447336,
+        -0.010667902000000007
+      ],
+      [
+        0.01091265159364648,
+        0.8534872477247117,
+        0.5209994549003791,
+        -0.07867910399999989
+      ],
+      [
+        -0.028745069181024412,
+        -0.5205473931587201,
+        0.8533487753981014,
+        0.04432773000000001
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "samples": {
+      "clamp": {
+        "forward_of_grip_mm": 79.88710506688365,
+        "optical_angle_from_down_deg": 31.422014881206234,
+        "angle_error_deg": 0.0002031417605757053
+      },
+      "insert": {
+        "forward_of_grip_mm": 79.89052701571686,
+        "optical_angle_from_down_deg": 31.424422430382197,
+        "angle_error_deg": 0.0022625870384601525
+      },
+      "release": {
+        "forward_of_grip_mm": 79.88900169445986,
+        "optical_angle_from_down_deg": 31.423347759877256,
+        "angle_error_deg": 0.0011720685213544584
+      }
+    }
+  },
+  "initial_vial_yaw_deg": 145.0,
+  "scan": {
+    "model": "EW-3200",
+    "expected_qr": "A0906",
+    "read_camera": "/World/Workstation/BarcodeScanner/ReadingView",
+    "method": "RGB feedback at checked rotary poses",
+    "search_step_deg": 12.0,
+    "scan_band_height_m": 0.0172,
+    "planned_distance_mm": 80.0,
+    "entry_wrist_yaw_deg": 0.0,
+    "rejected_poses": [],
+    "mode": "stop-and-read axial rotation",
+    "observations": [
+      {
+        "target_yaw_deg": 0.0,
+        "measured_yaw_deg": -0.0006550488613105077,
+        "decoded_qr": null,
+        "status": "no read",
+        "image": "scanner_trial_01.png",
+        "simulation_s": 14.2125,
+        "measured_tube_turn_deg": 0.0,
+        "axis_center_in_scanner_mm": [
+          -0.016474424100526935,
+          -0.008578172340460016,
+          -79.69481091977008
+        ]
+      },
+      {
+        "target_yaw_deg": -12.0,
+        "measured_yaw_deg": -12.000376917022308,
+        "decoded_qr": null,
+        "status": "no read",
+        "image": "scanner_trial_02.png",
+        "simulation_s": 15.016666666666666,
+        "measured_tube_turn_deg": -11.901835886624216,
+        "axis_center_in_scanner_mm": [
+          -0.03301370176718498,
+          -0.0015326689517120018,
+          -79.87135672860006
+        ]
+      },
+      {
+        "target_yaw_deg": -24.0,
+        "measured_yaw_deg": -24.000272863792564,
+        "decoded_qr": null,
+        "status": "no read",
+        "image": "scanner_trial_03.png",
+        "simulation_s": 15.820833333333333,
+        "measured_tube_turn_deg": -24.000370197349923,
+        "axis_center_in_scanner_mm": [
+          -0.058298948768050314,
+          -0.004705537273507615,
+          -79.92283323492471
+        ]
+      },
+      {
+        "target_yaw_deg": -36.0,
+        "measured_yaw_deg": -36.000175640031635,
+        "decoded_qr": null,
+        "status": "no read",
+        "image": "scanner_trial_04.png",
+        "simulation_s": 16.629166666666666,
+        "measured_tube_turn_deg": -36.000858532944015,
+        "axis_center_in_scanner_mm": [
+          -0.059485699797948356,
+          -0.0038718145837987605,
+          -79.9574144684686
+        ]
+      },
+      {
+        "target_yaw_deg": -48.0,
+        "measured_yaw_deg": -48.00063560921819,
+        "decoded_qr": null,
+        "status": "no read",
+        "image": "scanner_trial_05.png",
+        "simulation_s": 17.4375,
+        "measured_tube_turn_deg": -48.006626350764826,
+        "axis_center_in_scanner_mm": [
+          -0.06313445000121538,
+          -0.003985071467905998,
+          -79.97101960748533
+        ]
+      },
+      {
+        "target_yaw_deg": -60.0,
+        "measured_yaw_deg": -60.00019003789274,
+        "decoded_qr": null,
+        "status": "no read",
+        "image": "scanner_trial_06.png",
+        "simulation_s": 18.245833333333334,
+        "measured_tube_turn_deg": -60.00621521830826,
+        "axis_center_in_scanner_mm": [
+          -0.06612029772477439,
+          -0.004640508758018552,
+          -79.98647303300329
+        ]
+      },
+      {
+        "target_yaw_deg": -72.0,
+        "measured_yaw_deg": -72.00004954465213,
+        "decoded_qr": null,
+        "status": "no read",
+        "image": "scanner_trial_07.png",
+        "simulation_s": 19.054166666666667,
+        "measured_tube_turn_deg": -72.00030277736784,
+        "axis_center_in_scanner_mm": [
+          -0.07201625383521096,
+          -0.0030373395318375462,
+          -79.99940221863056
+        ]
+      },
+      {
+        "target_yaw_deg": -84.0,
+        "measured_yaw_deg": -84.00009197039282,
+        "decoded_qr": null,
+        "status": "no read",
+        "image": "scanner_trial_08.png",
+        "simulation_s": 19.8625,
+        "measured_tube_turn_deg": -84.00692838733202,
+        "axis_center_in_scanner_mm": [
+          -0.07555627278775831,
+          -0.002678311617449608,
+          -80.01376930028952
+        ]
+      },
+      {
+        "target_yaw_deg": -96.0,
+        "measured_yaw_deg": -95.99994419632421,
+        "decoded_qr": null,
+        "status": "no read",
+        "image": "scanner_trial_09.png",
+        "simulation_s": 20.675,
+        "measured_tube_turn_deg": -95.90127611615246,
+        "axis_center_in_scanner_mm": [
+          -0.06816851688103742,
+          -0.0026660071878563396,
+          -80.01220182393693
+        ]
+      },
+      {
+        "target_yaw_deg": -108.0,
+        "measured_yaw_deg": -107.9998918295887,
+        "decoded_qr": "A0906",
+        "status": "matched",
+        "image": "scanner_trial_10.png",
+        "simulation_s": 21.4875,
+        "measured_tube_turn_deg": -108.00028485857199,
+        "axis_center_in_scanner_mm": [
+          -0.07494677109191585,
+          -0.003512498503558531,
+          -80.04514405352218
+        ]
+      }
+    ],
+    "blocked_rotation": [],
+    "decoded_qr": "A0906",
+    "attempts": 10,
+    "image": "scanner_read.png",
+    "measured_distance_mm": 80.04514405352218,
+    "matched_wrist_yaw_deg": -107.9998918295887,
+    "read_at_utc": "2026-11-28T13:08:36.845279+00:00",
+    "exit_wrist_yaw_deg": 0.0003528813406749031
+  },
+  "inspection": {
+    "destination": {
+      "slot": "Rack_B/F6",
+      "occupied": false,
+      "image": "observation_destination.png"
+    },
+    "source": {
+      "slot": "Rack_A/J6",
+      "occupied": true,
+      "image": "d435_pick_00.png"
+    }
+  },
+  "opposite_arm": {
+    "path": "/World/Workstation/RobotOpposite",
+    "role": "standby",
+    "support": "/World/Workstation/OppositeRobotMount",
+    "gripper": "AgileX Piper-X stock",
+    "planning_collision_shapes": 13,
+    "dof_count": 9,
+    "base_world_m": [
+      0.25693342089653015,
+      0.514595091342926,
+      0.7820000052452087
+    ],
+    "axis_to_rack_edge_m": 0.40000001653030254,
+    "max_angular_joint_drift_rad": 0.0
+  },
+  "collision_model": {
+    "robot_shapes": 13,
+    "fixture_shapes": 88,
+    "vial_shapes": 230,
+    "margin_mm": 0.12,
+    "sample_checks": 2213
+  },
+  "gripper": {
+    "calibrated_clamp_center_in_flange_m": [
+      -0.006486806158363436,
+      0.0012082805532119259,
+      0.12517899635631596
+    ],
+    "model_zero_gap_mm": -1.4247422928936881e-06,
+    "simulated_hold_effort_per_finger_N": 0.25,
+    "proof_lift_mm": 8.007526397705078,
+    "fingers_in_contact": [
+      "gripper_link1",
+      "gripper_link2"
+    ],
+    "held_vial_tilt_deg": 0.11977072086242938
+  },
+  "states": [
+    {
+      "state": "move_to_observation",
+      "status": "start",
+      "simulation_s": 0.0
+    },
+    {
+      "state": "move_to_observation",
+      "status": "complete",
+      "simulation_s": 2.0541666666666667
+    },
+    {
+      "state": "survey",
+      "status": "start",
+      "simulation_s": 2.0541666666666667
+    },
+    {
+      "state": "survey",
+      "status": "complete",
+      "simulation_s": 2.8541666666666665
+    },
+    {
+      "state": "approach_pick",
+      "status": "start",
+      "simulation_s": 2.8541666666666665
+    },
+    {
+      "state": "approach_pick",
+      "status": "complete",
+      "simulation_s": 6.120833333333334
+    },
+    {
+      "state": "align_pick",
+      "status": "start",
+      "simulation_s": 6.120833333333334
+    },
+    {
+      "state": "align_pick",
+      "status": "complete",
+      "simulation_s": 6.120833333333334,
+      "measured_tool_down_error_deg": 0.0022140816895152185
+    },
+    {
+      "state": "descend_pick",
+      "status": "start",
+      "simulation_s": 6.120833333333334
+    },
+    {
+      "state": "descend_pick",
+      "status": "complete",
+      "simulation_s": 8.216666666666667,
+      "measured_tool_down_error_deg": 0.0024543204429828447
+    },
+    {
+      "state": "clamp",
+      "status": "start",
+      "simulation_s": 8.216666666666667
+    },
+    {
+      "state": "clamp",
+      "status": "complete",
+      "simulation_s": 9.733333333333333,
+      "measured_tool_down_error_deg": 0.0001988209842025354
+    },
+    {
+      "state": "verify_grip",
+      "status": "start",
+      "simulation_s": 9.733333333333333
+    },
+    {
+      "state": "verify_grip",
+      "status": "complete",
+      "simulation_s": 10.458333333333334,
+      "measured_tool_down_error_deg": 0.0015228901905305727
+    },
+    {
+      "state": "lift_clear",
+      "status": "start",
+      "simulation_s": 10.458333333333334
+    },
+    {
+      "state": "lift_clear",
+      "status": "complete",
+      "simulation_s": 11.558333333333334,
+      "measured_tool_down_error_deg": 0.0013582220690456874
+    },
+    {
+      "state": "approach_scanner",
+      "status": "start",
+      "simulation_s": 11.558333333333334
+    },
+    {
+      "state": "approach_scanner",
+      "status": "complete",
+      "simulation_s": 14.2125,
+      "measured_tool_down_error_deg": 0.0005479854450498228
+    },
+    {
+      "state": "scan",
+      "status": "start",
+      "simulation_s": 14.2125
+    },
+    {
+      "state": "scan",
+      "status": "complete",
+      "simulation_s": 22.5875,
+      "measured_tool_down_error_deg": 0.0010501663744392857
+    },
+    {
+      "state": "align_after_scan",
+      "status": "start",
+      "simulation_s": 22.5875
+    },
+    {
+      "state": "align_after_scan",
+      "status": "complete",
+      "simulation_s": 25.125,
+      "measured_tool_down_error_deg": 0.00021682930060828236
+    },
+    {
+      "state": "transfer",
+      "status": "start",
+      "simulation_s": 25.125
+    },
+    {
+      "state": "transfer",
+      "status": "complete",
+      "simulation_s": 26.554166666666667,
+      "measured_tool_down_error_deg": 0.0005685400228749813
+    },
+    {
+      "state": "align_place",
+      "status": "start",
+      "simulation_s": 26.554166666666667
+    },
+    {
+      "state": "align_place",
+      "status": "complete",
+      "simulation_s": 26.858333333333334,
+      "measured_tool_down_error_deg": 0.00030285671150971063
+    },
+    {
+      "state": "insert",
+      "status": "start",
+      "simulation_s": 26.858333333333334
+    },
+    {
+      "state": "insert",
+      "status": "complete",
+      "simulation_s": 29.9375,
+      "measured_tool_down_error_deg": 0.0022623804341804065
+    },
+    {
+      "state": "release",
+      "status": "start",
+      "simulation_s": 29.9375
+    },
+    {
+      "state": "release",
+      "status": "complete",
+      "simulation_s": 31.454166666666666,
+      "measured_tool_down_error_deg": 0.00117165559162856
+    },
+    {
+      "state": "retreat",
+      "status": "start",
+      "simulation_s": 31.454166666666666
+    },
+    {
+      "state": "retreat",
+      "status": "complete",
+      "simulation_s": 33.204166666666666,
+      "measured_tool_down_error_deg": 0.0024825866657502216
+    },
+    {
+      "state": "verify",
+      "status": "start",
+      "simulation_s": 33.204166666666666
+    },
+    {
+      "state": "verify",
+      "status": "complete",
+      "simulation_s": 33.204166666666666,
+      "measured_tool_down_error_deg": 0.0024825866657502216
+    },
+    {
+      "state": "update_record",
+      "status": "start",
+      "simulation_s": 33.204166666666666
+    },
+    {
+      "state": "update_record",
+      "status": "complete",
+      "simulation_s": 34.704166666666666,
+      "measured_tool_down_error_deg": 0.0024825866657502216
+    }
+  ],
+  "vision": {
+    "coarse_pose": "calibrated scene rack frame",
+    "survey_observation": "Both rack ArUco markers must be visible at the survey pose.",
+    "initial_xy_error_world_mm": [
+      0.0,
+      0.0
+    ],
+    "pick": [
+      {
+        "iteration": 0,
+        "residual_mm": 0.25815605713173706,
+        "xy_mm": [
+          -0.07863905530161586,
+          0.24588706516422143
+        ]
+      }
+    ],
+    "place": [
+      {
+        "iteration": 0,
+        "residual_mm": 0.32445498717538296,
+        "xy_mm": [
+          -0.2245576960618889,
+          0.2341898371884532
+        ]
+      },
+      {
+        "iteration": 1,
+        "residual_mm": 0.06297935686680857,
+        "xy_mm": [
+          -0.041827621853618435,
+          0.04708343064632747
+        ]
+      }
+    ]
+  },
+  "motion_timing": {
+    "arm_speed_scale_vs_previous": 2.0,
+    "travel_speed_scale": 1.2,
+    "joint_speed_limit_rad_s": 0.88,
+    "ramp_time_s": 0.18,
+    "velocity_feedforward": true
+  },
+  "initial_joints_rad": [
+    0.07249472727147642,
+    1.7944825843922614,
+    -1.5547708187531903,
+    1.4281360837412496,
+    0.01710970148783066,
+    0.08622042548431659
+  ],
+  "recording_camera": {
+    "path": "/World/Cameras/DualArmOverview",
+    "eye_world_m": [
+      -1.4900000000000002,
+      -0.12100000000000002,
+      1.89
+    ],
+    "target_world_m": [
+      0.24,
+      0.08,
+      1.01
+    ]
+  },
+  "fk_start_error_mm": 0.0002598794562760751,
+  "observation_move": {
+    "viewed_rack": "Rack_B",
+    "joints_before_rad": [
+      0.07249473035335541,
+      1.7944825887680054,
+      -1.5547481775283813,
+      1.4281361103057861,
+      0.01710970140993595,
+      0.08622042834758759
+    ],
+    "joints_after_rad": [
+      -0.21432529389858246,
+      1.8154635429382324,
+      -1.59073007106781,
+      1.4378401041030884,
+      0.019234374165534973,
+      -0.20063485205173492
+    ],
+    "flange_world_m": [
+      0.33776194458777375,
+      -0.055057409997265716,
+      1.035178640155046
+    ],
+    "collision_samples": 73,
+    "setback_m": 0.0
+  },
+  "pick_motion": {
+    "method": "rack-axis straight approach with locked wrist yaw",
+    "closing_axis_world": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "waypoints_world_m": [
+      [
+        0.33776173342474924,
+        -0.09269921944678808,
+        1.035178640154374
+      ],
+      [
+        0.14775930615836344,
+        -0.09269921944678808,
+        1.035178640154374
+      ],
+      [
+        0.14775930615836344,
+        -0.09269921944678808,
+        1.0241789963563162
+      ]
+    ],
+    "command_gap_mm": 11.0,
+    "measured_gap_mm": 10.996350087225437,
+    "rejected_approach_gaps": []
+  },
+  "transfer": {
+    "yaw_change_deg": 0.0,
+    "method": "straight with the camera facing the racks"
+  },
+  "outcome": {
+    "source_empty": true,
+    "placed_vial": "/World/Tubes/Rack_A_R09_C06",
+    "destination_xy_error_mm": 0.22810359534184999,
+    "seating_height_error_mm": 0.0009012222289550564,
+    "placed_vial_tilt_deg": 0.01233656414787266,
+    "placed_vial_speed_mm_s": 3.304728539660573,
+    "other_vials_max_displacement_mm": 0.0017094466448577602
+  },
+  "inventory_update": {
+    "file": "inventory.json",
+    "qr_code": "A0906",
+    "previous_location": "Rack_A/J6",
+    "location": "Rack_B/F6",
+    "scan_at_utc": "2026-11-28T13:08:36.845279+00:00",
+    "updated_at_utc": "2026-11-28T13:09:22.865266+00:00",
+    "state": "placed_verified"
+  },
+  "contact_peaks_N": {
+    "pad": 0.30406103366864184
+  },
+  "last_state": "update_record",
+  "max_vertical_error_deg": 0.027994226181930593,
+  "max_joint_tracking_error_rad": 0.0013170588603192285,
+  "max_pick_yaw_error_deg": 0.018787803233395156,
+  "max_place_yaw_error_deg": 0.006632734332429798,
+  "video": {
+    "file": "sorting_cycle.mp4",
+    "frames": 347,
+    "fps": 10,
+    "size_px": [
+      1440,
+      810
+    ],
+    "duration_s": 34.7
+  }
+}

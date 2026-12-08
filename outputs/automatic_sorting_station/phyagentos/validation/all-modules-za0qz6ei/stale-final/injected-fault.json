@@ -1,0 +1,20 @@
+{
+  "fault": "stale",
+  "after_model_admission": "place_vial",
+  "selected_view": "obs_004",
+  "before": {
+    "time_s": 25.191666666666666,
+    "j2_current_a": 0.0012914773542433977,
+    "jaw_force_n": 0.5687932575762832,
+    "jaw_gap_m": 0.0057789035795206035
+  },
+  "waited_seconds": 37.44549102894962,
+  "view_age_seconds": 60.000218064989895,
+  "configured_view_lifetime_seconds": 60.0,
+  "after": {
+    "time_s": 25.191666666666666,
+    "j2_current_a": 0.0012914773542433977,
+    "jaw_force_n": 0.5687932575762832,
+    "jaw_gap_m": 0.0057789035795206035
+  }
+}

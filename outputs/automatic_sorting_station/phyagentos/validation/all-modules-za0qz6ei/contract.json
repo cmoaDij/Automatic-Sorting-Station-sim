@@ -1,0 +1,38 @@
+{
+  "request": "Validate the integrated station agent modules in native simulation and fix reproducible defects within the current task contract.",
+  "scope": [
+    "task lifecycle, camera and state input, skill admission, evidence and terminal verification",
+    "subgoal progress, live VLM recovery, stops and bounded reinspections",
+    "short-term and case memory, compatible independent recall, scope isolation, reflection and review",
+    "original-start vial transfer and closed loaded-box replacement, including observing all 100 vials after opening",
+    "operation in more than one existing development scene"
+  ],
+  "robot": "Existing dual Piper-X station in Isaac Sim 5.1 with RTX cameras and CPU PhysX. No hardware.",
+  "model": "Local existing Qwen3-VL-2B Q4_K_M, llama.cpp b12898, deterministic settings, independent station process per run.",
+  "fixtures": {
+    "vial": {
+      "path": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/bench_v2_development/white_table_vial_station/automatic_sorting_station.usda",
+      "sha256": "d483aebb1847d955bce1e780973e70dc137b469519bb436fbb0d92d388977df6"
+    },
+    "loaded_original_start": {
+      "path": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/markerless_box_01/open_calibrated/automatic_sorting_station.usda",
+      "sha256": "95857fd77f42f4399de663524ea6903574d663cbded0621ec206d7f774faf9b0"
+    },
+    "existing_green_controller": {
+      "path": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/green_box_carry_training_03/all_action_ppo/round_00/update/policy.json",
+      "sha256": "6edf3c4c8d76b5324f3ff10277a89ce5a64eba67d2d30973b803df7e15d3eb26"
+    }
+  },
+  "basis": [
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/phyagentos/validation/memory-progress-POZbAN",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/full_load_replacement_validation_01/validation.json",
+    "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/green_box_carry_training_03/observe_bottom_ppo_near_01/report.json"
+  ],
+  "hypotheses": [
+    "A simulated temporary insertion stop and its clearance mechanism are independent of the selector. The live model can revise only from fresh observed evidence, independent of a historical case.",
+    "The original-start markerless development station can use the commissioned staged rail route and frozen residual from the separately verified green leg without bypassing any of the six native verifications. Prior direct-grip original-start runs stopped before green pickup.",
+    "A new run under a matching scope retrieves the earlier problem when it occurs. A different scene stays in its own case store. General improvement rates and independent physical source transfer are outside this functional module check."
+  ],
+  "acceptance": "Existing physical and evidence contracts only. For vials require release, empty source, stable vial inside intended slot and target floor support. For full replacement require all six ordered fresh receipts and final docked open box with 100 measured slots. For unsuccessful runs retain last confirmed stage, cause and evidence. No weakening physics, conditions or sealed evaluations.",
+  "authority": "Development simulation, loopback inference, diagnostic changes and existing assets. New outputs and isolated memory."
+}

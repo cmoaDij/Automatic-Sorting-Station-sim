@@ -1,0 +1,893 @@
+{
+  "scene": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/markerless_box_01/staged_calibrated/automatic_sorting_station.usda",
+  "source_sha256": "e5af8200eb458742d3b7125136651bd0b6eb6b8806c6eef3573f16fff3e9a86f",
+  "backend": "Isaac Sim 5.1, PhysX CPU and RTX",
+  "source_slot": "Rack_A/F1",
+  "destination_slot": "Rack_B/H2",
+  "ok": true,
+  "prepared_fixture": {
+    "vacant_slot": "Rack_B/H2",
+    "removed_tube": "/World/Tubes/Rack_B_R08_C02"
+  },
+  "rack_lid_opening_deg": {
+    "Rack_A": 125.0,
+    "Rack_B": 125.0
+  },
+  "wrist_camera": {
+    "mount_axial_offset_mm": 6.0,
+    "optical_offset_from_calibration_mm": 0.0,
+    "front_direction_world": [
+      -0.0,
+      1.0,
+      -0.0
+    ],
+    "sdk_flange_from_color_optical": [
+      [
+        0.9995272057492854,
+        -0.024288463248171632,
+        0.018852997641447336,
+        -0.010667902000000035
+      ],
+      [
+        0.01091265159364648,
+        0.8534872477247117,
+        0.5209994549003791,
+        -0.078679104
+      ],
+      [
+        -0.028745069181024412,
+        -0.5205473931587201,
+        0.8533487753981014,
+        0.03832772999999978
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "samples": {}
+  },
+  "initial_vial_yaw_deg": 0.0,
+  "qr_label_yaw_deg": 0.0,
+  "inspection": {},
+  "real_tcp_alignment": {
+    "original_tip_depth_m": 0.12517899635631596,
+    "target_tip_depth_m": 0.113,
+    "basis": "V4 physical TCP from the workstation geometry record"
+  },
+  "ik": {
+    "algorithm": "EAIK",
+    "decomposition": "6R-THREE_INNER_PARALLEL"
+  },
+  "opposite_arm": {
+    "path": "/World/Workstation/RobotOpposite",
+    "role": "box_partner",
+    "support": "/World/Workstation/OppositeRobotMount",
+    "gripper": "AgileX Piper-X stock",
+    "planning_collision_shapes": 13,
+    "dof_count": 9,
+    "base_world_m": [
+      0.25693342089653015,
+      0.514595091342926,
+      0.7820000052452087
+    ],
+    "axis_to_rack_edge_m": 0.40000001653030254,
+    "standby_gripper_drive_m": 0.03999999910593033,
+    "max_angular_joint_drift_rad": 1.357654333114624
+  },
+  "transfer_monitor": {
+    "mode": "record_and_continue",
+    "file": "transfer_events.jsonl",
+    "event_counts": {
+      "preload": 1,
+      "grasp_slip": 350,
+      "planned_contact": 59,
+      "visual_reacquisition": 37,
+      "guide_error": 21
+    }
+  },
+  "collision_model": {
+    "robot_shapes": 13,
+    "fixture_shapes": 130,
+    "vial_shapes": 428,
+    "margin_mm": 0.12,
+    "sample_checks": 1
+  },
+  "gripper": {
+    "calibrated_clamp_center_in_flange_m": [
+      -0.0064868061583634225,
+      0.0012082805532120369,
+      0.11300000000000006
+    ],
+    "model_zero_gap_mm": -1.4247423206492638e-06,
+    "simulated_hold_effort_per_finger_N": 0.5,
+    "finger_coupling": {
+      "natural_frequency_per_s": 60.0,
+      "damping_ratio": 1.2
+    }
+  },
+  "states": [],
+  "vision": {},
+  "motion_timing": {
+    "mode": "V4 phase percentages",
+    "full_scale_cartesian_m_s": 0.24,
+    "full_scale_joint_rad_s": 1.8,
+    "unloaded_ramp_time_s": 0.18,
+    "loaded_ramp_time_s": 0.34,
+    "velocity_feedforward": true
+  },
+  "initial_joints_rad": [
+    0.084352,
+    1.411099,
+    -1.955659,
+    1.534197,
+    0.055187,
+    0.053477
+  ],
+  "side_d455": {
+    "model": "RealSense D455",
+    "prim": "/World/Cameras/StationSideD455",
+    "calibration": "modeled pinhole with aligned metric depth",
+    "image_wh": [
+      1280,
+      720
+    ],
+    "eye_world_m": [
+      1.26,
+      -0.47,
+      1.53
+    ],
+    "target_world_m": [
+      0.48,
+      0.055,
+      0.9
+    ],
+    "horizontal_fov_deg": 86.0,
+    "depth_range_m": [
+      0.4,
+      6.0
+    ],
+    "intrinsics_px": [
+      [
+        686.3159744157969,
+        0.0,
+        639.5
+      ],
+      [
+        0.0,
+        686.3159744157969,
+        359.5
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "pixel_center_intrinsics": true,
+    "world_from_color_optical": [
+      [
+        0.558376368589991,
+        0.4617862822831676,
+        -0.6891801364631348,
+        1.2599999999999996
+      ],
+      [
+        0.8295877476194151,
+        -0.3108176899982859,
+        0.4638712456963408,
+        -0.46999999999999986
+      ],
+      [
+        -2.7755575615628914e-17,
+        -0.8307501387777314,
+        -0.556645494835609,
+        1.53
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "image": "side_d455.png",
+    "valid_depth_pixels": 844386
+  },
+  "fk_start_error_mm": 0.0004218712795286014,
+  "feedback": {
+    "joint_effort": "six measured PhysX joint efforts in trajectory.csv",
+    "motor_current": "projected PhysX J2 effort / effective geared torque constant (2 N m/A)",
+    "gripper_force": "minimum bilateral mean contact force over sixteen physics ticks",
+    "box_grippers": {
+      "YellowBox": "PhysX pad contact impulses and articulation encoders",
+      "GreenBox": "encoders, RGB-D and rotary-joint effort"
+    }
+  },
+  "v4_settings": {
+    "move_percent": {
+      "observation_transport": 30,
+      "tracking_and_xy": 20,
+      "vertical": 10,
+      "scan_move": 30,
+      "scan_joint_6": 30
+    },
+    "flange_heights_mm_base": {
+      "rough": 193,
+      "tracked_high": 223,
+      "grasp": 177,
+      "lift": 227,
+      "placement_high": 250,
+      "press": 190
+    },
+    "pd_Kp_m_per_px": 0.00015,
+    "pd_Kd_m_s_per_px": 6.25e-06,
+    "target_pixels": {
+      "destination": [
+        338.0,
+        317.0
+      ],
+      "source": [
+        339.63,
+        343.31
+      ]
+    },
+    "placement_parallax_px_raw_minus_teaching": [
+      0.0,
+      0.0
+    ]
+  },
+  "box_plan": {
+    "path": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/tasks/automatic_sorting_station/plans/box_replacement_plan.json",
+    "sha256": "775edf5b697a895d8ddef78520c386396ee5bb2a2905a9fea4046f613058179b"
+  },
+  "box_moves": {
+    "GreenBox": {
+      "source_pose_d435": [
+        [
+          -0.9999999591043173,
+          -0.0001688318602804728,
+          0.0002308401307376505,
+          0.6366346529996864
+        ],
+        [
+          0.00016885034480898248,
+          -0.9999999825401485,
+          8.00578774177959e-05,
+          0.2383524194433142
+        ],
+        [
+          0.00023082661038672305,
+          8.009685157961416e-05,
+          0.9999999701517844,
+          0.9000128039489345
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "support_normal_contact_pose": [
+        [
+          -0.9999999857447798,
+          -0.00016885034930723395,
+          0.0,
+          0.6366346558202794
+        ],
+        [
+          0.00016885034930723395,
+          -0.9999999857447798,
+          0.0,
+          0.23835241964332252
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.9000322366653074
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "feedback": "encoder pose and biased rotary-joint effort projected at the pad",
+      "unloaded_joint_effort_nm": [
+        [
+          -1.296796003913414e-10,
+          -4.747362503110253e-09,
+          -1.8130831280771531e-09,
+          -2.037127411202988e-10,
+          5.5036870894031864e-11,
+          -1.7435582491676094e-11
+        ],
+        [
+          -1.3603363186120987e-05,
+          8.74637407832779e-06,
+          -1.4991104535511113e-06,
+          1.548951900076645e-07,
+          1.3478394578214647e-07,
+          6.063903157382811e-09
+        ]
+      ],
+      "physx_contact_audit": {
+        "static_reference_per_hand_N": 7.536507910308729,
+        "below_reference_samples": 0,
+        "last_sample_s": 207.75,
+        "last_sample_phase": "seat_box",
+        "last_normal_N": [
+          0.0,
+          0.0
+        ],
+        "last_vertical_N": [
+          0.0,
+          0.0
+        ],
+        "min_normal_during_lift_or_carry_N": [
+          8.250864446163177,
+          7.552408363918711
+        ]
+      },
+      "last_estimated_squeeze_N": [
+        7.851331274615808,
+        7.221833633367172
+      ],
+      "last_estimated_vertical_load_N": [
+        -0.47383684933436054,
+        -0.07281781352040018
+      ],
+      "last_gripper_gap_m": [
+        0.041745975613594055,
+        0.041748929768800735
+      ],
+      "last_estimated_yaw_moment_Nm": [
+        -0.09924528975232644,
+        -0.030079833270267142
+      ],
+      "grasp_estimated_squeeze_N": [
+        10.031791445750102,
+        10.461974129790852
+      ],
+      "edge_supported_grasp": {
+        "optical_pose": [
+          [
+            -0.9999385953131321,
+            -0.01013648233379975,
+            0.004478540956263484,
+            0.6376081296902857
+          ],
+          [
+            0.010136531941406643,
+            -0.9999486239728134,
+            -1.1622260827695112e-05,
+            0.2377984154254623
+          ],
+          [
+            0.004478428675463482,
+            3.3775326288347965e-05,
+            0.9999899712176245,
+            0.9000122862739003
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "estimated_load_N": [
+          [
+            9.988905329439046,
+            -0.030449612688210947,
+            0.32588434507694464
+          ],
+          [
+            10.458661159952406,
+            0.08683415948264428,
+            -0.2879776362317159
+          ]
+        ],
+        "settled_jaw_gap_m": [
+          0.06809471175074577,
+          0.0686134546995163
+        ]
+      },
+      "trial_pose_d435": [
+        [
+          -0.9998933469793784,
+          -0.010746306569270666,
+          0.009889972775277383,
+          0.6378075646117535
+        ],
+        [
+          0.010762316617504604,
+          -0.999940856745541,
+          0.0015670201075189435,
+          0.23875256522513952
+        ],
+        [
+          0.009872548171625395,
+          0.0016732919984376964,
+          0.9999498651864936,
+          0.9294324521896025
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "trial_gripper_vertical_load_N": 4.681523114519582,
+      "staged_placement": {
+        "phases": [
+          "rise",
+          "approach_from_table_side",
+          "approach_rail",
+          "transfer_load_to_rail",
+          "supported_regrasp",
+          "align_and_guide_into_slot",
+          "unload_in_slot"
+        ],
+        "pre_contact_vertical_load_N": 3.748842454776816,
+        "first_supported_vertical_load_N": 1.6478257086944688,
+        "supported_regrasp_pose": [
+          [
+            -0.9999999797288315,
+            -6.687106773599066e-05,
+            0.00018992260604443106,
+            0.3871566551931311
+          ],
+          [
+            7.003489854854194e-05,
+            -0.999860414741611,
+            0.01670766673854432,
+            0.08271531807868203
+          ],
+          [
+            0.0001887788361342733,
+            0.01670767970107118,
+            0.9998603991565811,
+            0.8440594432935463
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "slot_alignment": {
+          "initial_xy_error_m": [
+            -2.5583325370559518e-05,
+            -2.8774561036899737e-05
+          ],
+          "strokes": 0,
+          "final_xy_error_m": [
+            -2.5583325370559518e-05,
+            -2.8774561036899737e-05
+          ]
+        }
+      },
+      "pre_release_pose_d435": [
+        [
+          -0.9999995217811851,
+          0.0009347788930423131,
+          0.0002874470751269617,
+          0.3872851606740385
+        ],
+        [
+          -0.0009348004372711863,
+          -0.9999995602745814,
+          -7.482502973506832e-05,
+          0.013051262862318195
+        ],
+        [
+          0.00028737700387078847,
+          -7.509369960363668e-05,
+          0.9999999558876957,
+          0.8300484772781792
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "pre_release_gripper_vertical_load_N": -0.525075372938933,
+      "pre_release_each_hand_vertical_force_N": [
+        -0.4658648550992736,
+        -0.05921051783965942
+      ],
+      "unloading_corrections": 6,
+      "released_estimated_squeeze_N": [
+        -0.00500032312446419,
+        -0.0027244833907084775
+      ],
+      "seating_press": {
+        "verified": true,
+        "before": {
+          "captured_at": 2399074.439486311,
+          "lid_deg": 0.016047460111898504,
+          "pose": [
+            [
+              -0.9999998700063024,
+              0.0004283239261563185,
+              0.0002766333186001362,
+              0.38733812862565425
+            ],
+            [
+              -0.0004282740957702516,
+              -0.9999998920608102,
+              0.00018016566689378857,
+              0.012590901134183815
+            ],
+            [
+              0.00027671045800657803,
+              0.00018004716858961868,
+              0.9999999455071682,
+              0.8300420215826655
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "floor_error_m": [
+            4.111079205382229e-05,
+            6.433687680196254e-05,
+            7.680644113672308e-05,
+            0.00010003252588475231
+          ]
+        },
+        "estimated_downward_N": [
+          0.0781921563551738,
+          0.07245262569121218
+        ],
+        "contact_height_m": -7.999999999998893e-06,
+        "after": {
+          "captured_at": 2399186.836947499,
+          "lid_deg": 0.009684893339802771,
+          "pose": [
+            [
+              -0.999999904296577,
+              0.0004284023858162752,
+              8.875941310487357e-05,
+              0.3873346579691604
+            ],
+            [
+              -0.0004283823842955944,
+              -0.9999998828772932,
+              0.00022524194558720158,
+              0.012591595804450961
+            ],
+            [
+              8.885589689585509e-05,
+              0.00022520390106253109,
+              0.9999999706939164,
+              0.8299943905460369
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "floor_error_m": [
+            -6.236108254897843e-06,
+            2.28151949821509e-05,
+            5.226302444594211e-06,
+            3.4277605681753975e-05
+          ]
+        }
+      }
+    }
+  },
+  "green_placement_plan": {
+    "path": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/tasks/automatic_sorting_station/green_centerline_placement_plan.json",
+    "sha256": "032b2fa2e315424d3208fea01f7e2b972fa0734d45c4e173af6e2732c196c6b0"
+  },
+  "skill_controller": {
+    "selector": "responses_api",
+    "authorization": "api_key",
+    "requested_model": "qwen3-vl-2b",
+    "requested_reasoning_effort": "medium",
+    "observation_clock": "monotonic",
+    "observation_max_age_s": 60.0,
+    "box_motion_sample_max_age_s": 2.0,
+    "insertion": {
+      "sample_window_s": 0.07,
+      "max_sample_gap_s": 0.015,
+      "j2_slope_a_s": 0.65,
+      "jaw_force_change_n": 0.04,
+      "descent_speed_m_s": 0.005,
+      "coincidence_window_s": 0.2,
+      "release_height_m": 0.188
+    },
+    "grip": {
+      "min_force_n": 0.12,
+      "min_held_gap_m": 0.004,
+      "max_held_gap_m": 0.009
+    },
+    "acceptance": {
+      "vial_lift_m": 0.047,
+      "box_lift_m": 0.027,
+      "box_slip_m": 0.002,
+      "lid_closed_deg": 2.0,
+      "lid_open_deg": 70.0
+    },
+    "placement_rule": "Released from the gripper, source empty, stable in the requested cell, with target floor support independently confirmed in simulation.",
+    "last_result": {
+      "status": "verified",
+      "skill": "open_lid",
+      "details": {
+        "observation_id": "box_obs_007",
+        "box_evidence": {
+          "location": "Dock_B",
+          "position_m": [
+            0.3873576892158293,
+            0.013551171284916407,
+            0.8300395103678446
+          ],
+          "lid_deg": 125.03193314528106,
+          "stable": true,
+          "lid_stable": true,
+          "occupied_slots": [
+            "A1",
+            "A2",
+            "A3",
+            "A4",
+            "A5",
+            "A6",
+            "A7",
+            "A8",
+            "A9",
+            "A10",
+            "B1",
+            "B2",
+            "B3",
+            "B4",
+            "B5",
+            "B6",
+            "B7",
+            "B8",
+            "B9",
+            "B10",
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C6",
+            "C7",
+            "C8",
+            "C9",
+            "C10",
+            "D1",
+            "D2",
+            "D3",
+            "D4",
+            "D5",
+            "D6",
+            "D7",
+            "D8",
+            "D9",
+            "D10",
+            "E1",
+            "E2",
+            "E3",
+            "E4",
+            "E5",
+            "E6",
+            "E7",
+            "E8",
+            "E9",
+            "E10",
+            "F1",
+            "F2",
+            "F3",
+            "F4",
+            "F5",
+            "F6",
+            "F7",
+            "F8",
+            "F9",
+            "F10",
+            "G1",
+            "G2",
+            "G3",
+            "G4",
+            "G5",
+            "G6",
+            "G7",
+            "G8",
+            "G9",
+            "G10",
+            "H1",
+            "H2",
+            "H3",
+            "H4",
+            "H5",
+            "H6",
+            "H7",
+            "H8",
+            "H9",
+            "H10",
+            "J1",
+            "J2",
+            "J3",
+            "J4",
+            "J5",
+            "J6",
+            "J7",
+            "J8",
+            "J9",
+            "J10",
+            "K1",
+            "K2",
+            "K3",
+            "K4",
+            "K5",
+            "K6",
+            "K7",
+            "K8",
+            "K9",
+            "K10"
+          ]
+        }
+      }
+    },
+    "phase": "done",
+    "insertion_feedback": null,
+    "commissioning_through_lid": false,
+    "full_box_replacement": true
+  },
+  "box_observation": "calibrated wrist and side RGB-D surface registration",
+  "vision_torque_residual": {
+    "policy": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/green_box_carry_training_03/all_action_ppo/round_00/update/policy.json",
+    "action": "additional opposed infeed per arm, in meters",
+    "joint_torque_source": "six measured rotational joint efforts per arm",
+    "visual_pose_source": "surface geometry",
+    "samples": 741,
+    "view_detections": [
+      0,
+      0,
+      541
+    ],
+    "update_count": 421,
+    "max_offset_mm": 0.06,
+    "dataset_schema": 2,
+    "executed_actions": 295,
+    "continue_on_slip": true,
+    "training_visual_pose_source": "surface geometry",
+    "visual_pose_source_matches_training": true,
+    "ppo": {
+      "policy_sha256": "6edf3c4c8d76b5324f3ff10277a89ce5a64eba67d2d30973b803df7e15d3eb26",
+      "sampling_seed": null
+    },
+    "outcome": {
+      "schema": 2,
+      "box": "GreenBox",
+      "status": "verified",
+      "phase": "observe_box",
+      "simulation_s": 2399441.550373412,
+      "reason": null,
+      "samples": 741,
+      "executed_actions": 295,
+      "visual_pose_source": "surface geometry",
+      "continue_on_slip": true,
+      "ppo": {
+        "policy_sha256": "6edf3c4c8d76b5324f3ff10277a89ce5a64eba67d2d30973b803df7e15d3eb26",
+        "sampling_seed": null
+      }
+    }
+  },
+  "green_box_transfer_scope": "Physically staged old box on the table and vacant dock",
+  "phyagentos": {
+    "directory": "phyagentos",
+    "task_id": "task_871b5404561d44cb",
+    "memory": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/phyagentos/validation/all-modules-za0qz6ei/memory/model/0686791a4d09d1626b820e9733c845fae6738313950db30ffc2356ecca72c7bd/.paos/evolution/experience.sqlite3",
+    "framework": "PhyAgentOS-ai 1.2.0",
+    "status": "succeeded",
+    "terminal_phase": "done",
+    "requested_phase": "done",
+    "revision_count": 1,
+    "episode_id": "episode_0e200b1e3c44283c127a",
+    "episode_processing": "processed",
+    "reflection": "completed",
+    "experience_store": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/phyagentos/validation/all-modules-za0qz6ei/memory/model/0686791a4d09d1626b820e9733c845fae6738313950db30ffc2356ecca72c7bd/.paos/evolution/experience.sqlite3",
+    "decision_mode": "model",
+    "verified_subgoals": [
+      "install_new_box",
+      "open_lid"
+    ],
+    "experience_cases": 2,
+    "real_validation": "pending",
+    "reflection_job": {
+      "status": "completed",
+      "attempts": 1,
+      "last_error": null
+    }
+  },
+  "supported_table_slide": {
+    "original_pose": [
+      [
+        -0.9999980121634504,
+        0.0006978624156831055,
+        -0.0018677947415600801,
+        0.644674544585543
+      ],
+      [
+        -0.0006979904925356504,
+        -0.9999997540980301,
+        6.79201865119498e-05,
+        0.23870266297995096
+      ],
+      [
+        -0.0018677468833203723,
+        6.922375446911236e-05,
+        0.9999982533633002,
+        0.9001803218966414
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "edge_pose": [
+      [
+        -0.9999999591043173,
+        -0.0001688318602804728,
+        0.0002308401307376505,
+        0.6366346529996864
+      ],
+      [
+        0.00016885034480898248,
+        -0.9999999825401485,
+        8.00578774177959e-05,
+        0.2383524194433142
+      ],
+      [
+        0.00023082661038672305,
+        8.009685157961416e-05,
+        0.9999999701517844,
+        0.9000128039489345
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "measured_translation_m": [
+      -0.00809418166190845,
+      -0.0002960802619351166,
+      -3.5677535780820335e-05
+    ]
+  },
+  "green_lid_drive": {
+    "peak_fingertip_force_N": 1.5772674870272259,
+    "withdrawal_reference_deg": 97.0
+  },
+  "contact_peaks_N": {
+    "lid": 1.5772674870272259
+  },
+  "last_state": "observe_box",
+  "max_vertical_error_deg": 0.0,
+  "max_joint_tracking_error_rad": 0.0,
+  "max_pick_yaw_error_deg": 0.0,
+  "max_place_yaw_error_deg": 0.0
+}
