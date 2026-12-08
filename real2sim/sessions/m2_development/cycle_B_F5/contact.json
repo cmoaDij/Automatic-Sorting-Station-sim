@@ -1,0 +1,33 @@
+[
+  {
+    "rack": "B",
+    "slot": "F5",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.146874297747917,
+    "continuous_eligible_s": 0.8497395833333333,
+    "dense_release_pass": true,
+    "jaw_cycle": {
+      "lift_mm": 5.9604644775390625e-05,
+      "at_close": {
+        "tube_z_m": 0.8500190377235413,
+        "bottom_over_mouth_m": -0.02498303537119233,
+        "contact_fingers": []
+      },
+      "at_apex": {
+        "tube_z_m": 0.850019097328186,
+        "bottom_over_mouth_m": -0.024982918788431063,
+        "contact_fingers": []
+      },
+      "at_withdrawal": {
+        "tube_z_m": 0.8500191569328308,
+        "bottom_over_mouth_m": -0.02498285920040765,
+        "contact_fingers": []
+      },
+      "cleared_mouth_while_gripped": false
+    },
+    "released": true,
+    "cycle_pass": false
+  }
+]

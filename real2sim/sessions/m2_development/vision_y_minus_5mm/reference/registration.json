@@ -1,0 +1,514 @@
+[
+  {
+    "lane": 0,
+    "rms_px": 0.7142532332259409,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": true,
+    "survey_j6_delta_rad": 0.0
+  },
+  {
+    "lane": 1,
+    "rms_px": 0.6781167239067918,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": true,
+    "survey_j6_delta_rad": 0.0
+  },
+  {
+    "lane": 2,
+    "rms_px": 0.7006580134819209,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": true,
+    "survey_j6_delta_rad": 0.0
+  },
+  {
+    "lane": 3,
+    "rms_px": 0.7064687702302697,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": true,
+    "survey_j6_delta_rad": 0.0
+  },
+  {
+    "lane": 4,
+    "rms_px": 0.6705667244672046,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": true,
+    "survey_j6_delta_rad": 0.0
+  },
+  {
+    "lane": 5,
+    "rms_px": 0.7002180644104157,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": true,
+    "survey_j6_delta_rad": 0.0
+  },
+  {
+    "lane": 6,
+    "rms_px": 0.6964630905549242,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": true,
+    "survey_j6_delta_rad": 0.0
+  },
+  {
+    "lane": 7,
+    "rms_px": 0.6842689088834724,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": true,
+    "survey_j6_delta_rad": 0.0
+  },
+  {
+    "lane": 8,
+    "rms_px": 0.743095842918942,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": true,
+    "survey_j6_delta_rad": 0.0
+  },
+  {
+    "lane": 9,
+    "rms_px": 0.7557301507966667,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": true,
+    "survey_j6_delta_rad": 0.0
+  },
+  {
+    "lane": 10,
+    "rms_px": 0.7674796089194043,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": true,
+    "survey_j6_delta_rad": 0.0
+  },
+  {
+    "lane": 11,
+    "rms_px": 0.7651446280183799,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": true,
+    "survey_j6_delta_rad": 0.0
+  },
+  {
+    "lane": 12,
+    "rms_px": 0.7565746193322135,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": true,
+    "survey_j6_delta_rad": 0.0
+  },
+  {
+    "lane": 13,
+    "rms_px": 0.7639100013840915,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": true,
+    "survey_j6_delta_rad": 0.0
+  },
+  {
+    "lane": 14,
+    "rms_px": 0.7499254114214441,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": true,
+    "survey_j6_delta_rad": 0.0
+  },
+  {
+    "lane": 15,
+    "rms_px": 0.7392568221400388,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": true,
+    "survey_j6_delta_rad": 0.0
+  },
+  {
+    "lane": 16,
+    "rms_px": 0.6843152895345296,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": true,
+    "survey_j6_delta_rad": 0.0
+  },
+  {
+    "lane": 17,
+    "rms_px": 0.67044541239529,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": true,
+    "survey_j6_delta_rad": 0.0
+  },
+  {
+    "lane": 18,
+    "rms_px": 0.7358503840368207,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": true,
+    "survey_j6_delta_rad": 0.0
+  },
+  {
+    "lane": 19,
+    "rms_px": 0.6676069660636785,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": true,
+    "survey_j6_delta_rad": 0.0
+  },
+  {
+    "lane": 20,
+    "rms_px": 0.6623635427699348,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": true,
+    "survey_j6_delta_rad": 0.0
+  },
+  {
+    "lane": 21,
+    "rms_px": 0.7082873256478889,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": true,
+    "survey_j6_delta_rad": 0.0
+  },
+  {
+    "lane": 22,
+    "rms_px": 0.7203304428883136,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": true,
+    "survey_j6_delta_rad": 0.0
+  },
+  {
+    "lane": 23,
+    "rms_px": 0.6999535542766203,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": true,
+    "survey_j6_delta_rad": 0.0
+  },
+  {
+    "lane": 24,
+    "rms_px": 0.7452902396046028,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": true,
+    "survey_j6_delta_rad": 0.0
+  },
+  {
+    "lane": 25,
+    "rms_px": 0.7742208742924623,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": true,
+    "survey_j6_delta_rad": 0.0
+  },
+  {
+    "lane": 26,
+    "rms_px": 0.7404546864211199,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": true,
+    "survey_j6_delta_rad": 0.0
+  },
+  {
+    "lane": 27,
+    "rms_px": 0.7394528523772943,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": true,
+    "survey_j6_delta_rad": 0.0
+  },
+  {
+    "lane": 28,
+    "rms_px": 0.7499811509706799,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": true,
+    "survey_j6_delta_rad": 0.0
+  },
+  {
+    "lane": 29,
+    "rms_px": 0.7060735516123869,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": true,
+    "survey_j6_delta_rad": 0.0
+  },
+  {
+    "lane": 30,
+    "rms_px": 0.7464637870739981,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": true,
+    "survey_j6_delta_rad": 0.0
+  },
+  {
+    "lane": 31,
+    "rms_px": 0.7209484339846732,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": true,
+    "survey_j6_delta_rad": 0.0
+  },
+  {
+    "lane": 32,
+    "rms_px": 0.7347318715109497,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": true,
+    "survey_j6_delta_rad": 0.0
+  },
+  {
+    "lane": 33,
+    "rms_px": 0.7169241972927864,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": true,
+    "survey_j6_delta_rad": 0.0
+  },
+  {
+    "lane": 34,
+    "rms_px": 0.7192395926103293,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": true,
+    "survey_j6_delta_rad": 0.0
+  },
+  {
+    "lane": 35,
+    "rms_px": 0.7205902984523525,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": true,
+    "survey_j6_delta_rad": 0.0
+  },
+  {
+    "lane": 36,
+    "rms_px": 0.7198821289164886,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": true,
+    "survey_j6_delta_rad": 0.0
+  },
+  {
+    "lane": 37,
+    "rms_px": 0.6870308475140342,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": true,
+    "survey_j6_delta_rad": 0.0
+  },
+  {
+    "lane": 38,
+    "rms_px": 0.7014075228523451,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": true,
+    "survey_j6_delta_rad": 0.0
+  },
+  {
+    "lane": 39,
+    "rms_px": 0.6537830651645001,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": true,
+    "survey_j6_delta_rad": 0.0
+  },
+  {
+    "lane": 40,
+    "rms_px": 0.7776665226519671,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": true,
+    "survey_j6_delta_rad": 0.0
+  },
+  {
+    "lane": 41,
+    "rms_px": 0.7543158450209932,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": true,
+    "survey_j6_delta_rad": 0.0
+  },
+  {
+    "lane": 42,
+    "rms_px": 0.7593368887745903,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": true,
+    "survey_j6_delta_rad": 0.0
+  },
+  {
+    "lane": 43,
+    "rms_px": 0.73270789875115,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": true,
+    "survey_j6_delta_rad": 0.0
+  },
+  {
+    "lane": 44,
+    "rms_px": 0.7351754761443263,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": true,
+    "survey_j6_delta_rad": 0.0
+  },
+  {
+    "lane": 45,
+    "rms_px": 0.7445024583668074,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": true,
+    "survey_j6_delta_rad": 0.0
+  },
+  {
+    "lane": 46,
+    "rms_px": 0.7361147974028798,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": true,
+    "survey_j6_delta_rad": 0.0
+  },
+  {
+    "lane": 47,
+    "rms_px": 0.7140107196772947,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": true,
+    "survey_j6_delta_rad": 0.0
+  },
+  {
+    "lane": 48,
+    "rms_px": 0.7265997106836161,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": true,
+    "survey_j6_delta_rad": 0.0
+  },
+  {
+    "lane": 49,
+    "rms_px": 0.7359488859549718,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": true,
+    "survey_j6_delta_rad": 0.0
+  },
+  {
+    "lane": 50,
+    "rms_px": 0.7044511075563225,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": true,
+    "survey_j6_delta_rad": 0.0
+  },
+  {
+    "lane": 51,
+    "rms_px": 0.6705309211741679,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": true,
+    "survey_j6_delta_rad": 0.0
+  },
+  {
+    "lane": 52,
+    "rms_px": 0.6895453007453046,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": true,
+    "survey_j6_delta_rad": 0.0
+  },
+  {
+    "lane": 53,
+    "rms_px": 0.6999034210530526,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": true,
+    "survey_j6_delta_rad": 0.0
+  },
+  {
+    "lane": 54,
+    "rms_px": 0.6747545034326881,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": true,
+    "survey_j6_delta_rad": 0.0
+  },
+  {
+    "lane": 55,
+    "rms_px": 0.6755762509794291,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": true,
+    "survey_j6_delta_rad": 0.0
+  },
+  {
+    "lane": 56,
+    "rms_px": 0.7163697677277595,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": true,
+    "survey_j6_delta_rad": 0.0
+  },
+  {
+    "lane": 57,
+    "rms_px": 0.7231438006741728,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": true,
+    "survey_j6_delta_rad": 0.0
+  },
+  {
+    "lane": 58,
+    "rms_px": 0.7333077185742117,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": true,
+    "survey_j6_delta_rad": 0.0
+  },
+  {
+    "lane": 59,
+    "rms_px": 0.7286688496545284,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": true,
+    "survey_j6_delta_rad": 0.0
+  },
+  {
+    "lane": 60,
+    "rms_px": 0.7193311787299486,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": true,
+    "survey_j6_delta_rad": 0.0
+  },
+  {
+    "lane": 61,
+    "rms_px": 0.7333114772041508,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": true,
+    "survey_j6_delta_rad": 0.0
+  },
+  {
+    "lane": 62,
+    "rms_px": 0.7462249942016402,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": true,
+    "survey_j6_delta_rad": 0.0
+  },
+  {
+    "lane": 63,
+    "rms_px": 0.6893236688026583,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": true,
+    "survey_j6_delta_rad": 0.0
+  }
+]

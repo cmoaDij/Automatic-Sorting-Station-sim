@@ -1,0 +1,514 @@
+[
+  {
+    "lane": 0,
+    "rms_px": 0.7414525391581303,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": true,
+    "survey_j6_delta_rad": 0.0
+  },
+  {
+    "lane": 1,
+    "rms_px": 0.7492931086531672,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": true,
+    "survey_j6_delta_rad": 0.0
+  },
+  {
+    "lane": 2,
+    "rms_px": 0.7198771177116724,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": true,
+    "survey_j6_delta_rad": 0.0
+  },
+  {
+    "lane": 3,
+    "rms_px": 0.6858186366116442,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": true,
+    "survey_j6_delta_rad": 0.0
+  },
+  {
+    "lane": 4,
+    "rms_px": 0.7210372194816922,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": true,
+    "survey_j6_delta_rad": 0.0
+  },
+  {
+    "lane": 5,
+    "rms_px": 0.7178439496790874,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": true,
+    "survey_j6_delta_rad": 0.0
+  },
+  {
+    "lane": 6,
+    "rms_px": 0.6616424549545791,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": true,
+    "survey_j6_delta_rad": 0.0
+  },
+  {
+    "lane": 7,
+    "rms_px": 0.7048153315087601,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": false,
+    "survey_j6_delta_rad": -0.075
+  },
+  {
+    "lane": 8,
+    "rms_px": 0.7438633253106118,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": true,
+    "survey_j6_delta_rad": 0.0
+  },
+  {
+    "lane": 9,
+    "rms_px": null,
+    "passed": false,
+    "reason": "The D435 needs marker IDs [3, 4] and detected [3].",
+    "first_view_pass": false,
+    "survey_j6_delta_rad": 0.075
+  },
+  {
+    "lane": 10,
+    "rms_px": null,
+    "passed": false,
+    "reason": "The D435 needs marker IDs [3, 4] and detected [3].",
+    "first_view_pass": false,
+    "survey_j6_delta_rad": 0.075
+  },
+  {
+    "lane": 11,
+    "rms_px": 0.701194188015733,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": true,
+    "survey_j6_delta_rad": 0.0
+  },
+  {
+    "lane": 12,
+    "rms_px": 0.6406620815083903,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": true,
+    "survey_j6_delta_rad": 0.0
+  },
+  {
+    "lane": 13,
+    "rms_px": null,
+    "passed": false,
+    "reason": "Invalid D435 survey pose, reprojection RMS 2.05 px.",
+    "first_view_pass": false,
+    "survey_j6_delta_rad": 0.075
+  },
+  {
+    "lane": 14,
+    "rms_px": null,
+    "passed": false,
+    "reason": "The D435 needs marker IDs [3, 4] and detected [3].",
+    "first_view_pass": false,
+    "survey_j6_delta_rad": 0.075
+  },
+  {
+    "lane": 15,
+    "rms_px": 0.7366769410433288,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": true,
+    "survey_j6_delta_rad": 0.0
+  },
+  {
+    "lane": 16,
+    "rms_px": 0.7141501067793063,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": true,
+    "survey_j6_delta_rad": 0.0
+  },
+  {
+    "lane": 17,
+    "rms_px": null,
+    "passed": false,
+    "reason": "The D435 needs marker IDs [3, 4] and detected [3].",
+    "first_view_pass": false,
+    "survey_j6_delta_rad": 0.075
+  },
+  {
+    "lane": 18,
+    "rms_px": null,
+    "passed": false,
+    "reason": "The D435 needs marker IDs [3, 4] and detected [3].",
+    "first_view_pass": false,
+    "survey_j6_delta_rad": 0.075
+  },
+  {
+    "lane": 19,
+    "rms_px": null,
+    "passed": false,
+    "reason": "The D435 needs marker IDs [3, 4] and detected [3].",
+    "first_view_pass": false,
+    "survey_j6_delta_rad": 0.075
+  },
+  {
+    "lane": 20,
+    "rms_px": null,
+    "passed": false,
+    "reason": "The D435 needs marker IDs [3, 4] and detected [3].",
+    "first_view_pass": false,
+    "survey_j6_delta_rad": 0.075
+  },
+  {
+    "lane": 21,
+    "rms_px": null,
+    "passed": false,
+    "reason": "The D435 needs marker IDs [3, 4] and detected [4].",
+    "first_view_pass": false,
+    "survey_j6_delta_rad": 0.075
+  },
+  {
+    "lane": 22,
+    "rms_px": null,
+    "passed": false,
+    "reason": "The D435 needs marker IDs [3, 4] and detected [].",
+    "first_view_pass": false,
+    "survey_j6_delta_rad": 0.075
+  },
+  {
+    "lane": 23,
+    "rms_px": 0.7006619935180127,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": true,
+    "survey_j6_delta_rad": 0.0
+  },
+  {
+    "lane": 24,
+    "rms_px": 0.7267524310517596,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": true,
+    "survey_j6_delta_rad": 0.0
+  },
+  {
+    "lane": 25,
+    "rms_px": null,
+    "passed": false,
+    "reason": "The D435 needs marker IDs [3, 4] and detected [3].",
+    "first_view_pass": false,
+    "survey_j6_delta_rad": 0.075
+  },
+  {
+    "lane": 26,
+    "rms_px": 0.9627372374002409,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": false,
+    "survey_j6_delta_rad": 0.075
+  },
+  {
+    "lane": 27,
+    "rms_px": null,
+    "passed": false,
+    "reason": "The D435 needs marker IDs [3, 4] and detected [3].",
+    "first_view_pass": false,
+    "survey_j6_delta_rad": 0.075
+  },
+  {
+    "lane": 28,
+    "rms_px": null,
+    "passed": false,
+    "reason": "The D435 needs marker IDs [3, 4] and detected [4].",
+    "first_view_pass": false,
+    "survey_j6_delta_rad": 0.075
+  },
+  {
+    "lane": 29,
+    "rms_px": 0.7243176412738571,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": true,
+    "survey_j6_delta_rad": 0.0
+  },
+  {
+    "lane": 30,
+    "rms_px": null,
+    "passed": false,
+    "reason": "The D435 needs marker IDs [3, 4] and detected [3].",
+    "first_view_pass": false,
+    "survey_j6_delta_rad": 0.075
+  },
+  {
+    "lane": 31,
+    "rms_px": 0.7146753125006783,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": true,
+    "survey_j6_delta_rad": 0.0
+  },
+  {
+    "lane": 32,
+    "rms_px": 0.6741458595092855,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": true,
+    "survey_j6_delta_rad": 0.0
+  },
+  {
+    "lane": 33,
+    "rms_px": null,
+    "passed": false,
+    "reason": "The D435 needs marker IDs [3, 4] and detected [3].",
+    "first_view_pass": false,
+    "survey_j6_delta_rad": 0.075
+  },
+  {
+    "lane": 34,
+    "rms_px": 0.6286564261552432,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": false,
+    "survey_j6_delta_rad": -0.035
+  },
+  {
+    "lane": 35,
+    "rms_px": null,
+    "passed": false,
+    "reason": "The D435 needs marker IDs [3, 4] and detected [3].",
+    "first_view_pass": false,
+    "survey_j6_delta_rad": 0.075
+  },
+  {
+    "lane": 36,
+    "rms_px": 0.6667053895437843,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": true,
+    "survey_j6_delta_rad": 0.0
+  },
+  {
+    "lane": 37,
+    "rms_px": 0.6630261623536288,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": true,
+    "survey_j6_delta_rad": 0.0
+  },
+  {
+    "lane": 38,
+    "rms_px": null,
+    "passed": false,
+    "reason": "The D435 needs marker IDs [3, 4] and detected [3].",
+    "first_view_pass": false,
+    "survey_j6_delta_rad": 0.075
+  },
+  {
+    "lane": 39,
+    "rms_px": 0.6925006784845794,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": true,
+    "survey_j6_delta_rad": 0.0
+  },
+  {
+    "lane": 40,
+    "rms_px": 0.7000138601336985,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": true,
+    "survey_j6_delta_rad": 0.0
+  },
+  {
+    "lane": 41,
+    "rms_px": null,
+    "passed": false,
+    "reason": "The D435 needs marker IDs [3, 4] and detected [3].",
+    "first_view_pass": false,
+    "survey_j6_delta_rad": 0.075
+  },
+  {
+    "lane": 42,
+    "rms_px": 0.6745220207190165,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": true,
+    "survey_j6_delta_rad": 0.0
+  },
+  {
+    "lane": 43,
+    "rms_px": 0.6858116549931131,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": true,
+    "survey_j6_delta_rad": 0.0
+  },
+  {
+    "lane": 44,
+    "rms_px": 0.6427749275087778,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": true,
+    "survey_j6_delta_rad": 0.0
+  },
+  {
+    "lane": 45,
+    "rms_px": 0.7570867797552814,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": true,
+    "survey_j6_delta_rad": 0.0
+  },
+  {
+    "lane": 46,
+    "rms_px": null,
+    "passed": false,
+    "reason": "The D435 needs marker IDs [3, 4] and detected [3].",
+    "first_view_pass": false,
+    "survey_j6_delta_rad": 0.075
+  },
+  {
+    "lane": 47,
+    "rms_px": 0.6811496041488754,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": true,
+    "survey_j6_delta_rad": 0.0
+  },
+  {
+    "lane": 48,
+    "rms_px": 0.6952052648648959,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": true,
+    "survey_j6_delta_rad": 0.0
+  },
+  {
+    "lane": 49,
+    "rms_px": null,
+    "passed": false,
+    "reason": "The D435 needs marker IDs [3, 4] and detected [3].",
+    "first_view_pass": false,
+    "survey_j6_delta_rad": 0.075
+  },
+  {
+    "lane": 50,
+    "rms_px": 0.6623985111349899,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": false,
+    "survey_j6_delta_rad": 0.035
+  },
+  {
+    "lane": 51,
+    "rms_px": 0.6675982833579894,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": true,
+    "survey_j6_delta_rad": 0.0
+  },
+  {
+    "lane": 52,
+    "rms_px": null,
+    "passed": false,
+    "reason": "The D435 needs marker IDs [3, 4] and detected [3].",
+    "first_view_pass": false,
+    "survey_j6_delta_rad": 0.075
+  },
+  {
+    "lane": 53,
+    "rms_px": null,
+    "passed": false,
+    "reason": "The D435 needs marker IDs [3, 4] and detected [3].",
+    "first_view_pass": false,
+    "survey_j6_delta_rad": 0.075
+  },
+  {
+    "lane": 54,
+    "rms_px": null,
+    "passed": false,
+    "reason": "The D435 needs marker IDs [3, 4] and detected [3].",
+    "first_view_pass": false,
+    "survey_j6_delta_rad": 0.075
+  },
+  {
+    "lane": 55,
+    "rms_px": 0.7853335202883824,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": true,
+    "survey_j6_delta_rad": 0.0
+  },
+  {
+    "lane": 56,
+    "rms_px": 0.722930621008743,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": true,
+    "survey_j6_delta_rad": 0.0
+  },
+  {
+    "lane": 57,
+    "rms_px": null,
+    "passed": false,
+    "reason": "The D435 needs marker IDs [3, 4] and detected [3].",
+    "first_view_pass": false,
+    "survey_j6_delta_rad": 0.075
+  },
+  {
+    "lane": 58,
+    "rms_px": 0.6655343528052949,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": true,
+    "survey_j6_delta_rad": 0.0
+  },
+  {
+    "lane": 59,
+    "rms_px": 0.8139190071285676,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": false,
+    "survey_j6_delta_rad": -0.075
+  },
+  {
+    "lane": 60,
+    "rms_px": 0.6799063381514644,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": true,
+    "survey_j6_delta_rad": 0.0
+  },
+  {
+    "lane": 61,
+    "rms_px": null,
+    "passed": false,
+    "reason": "The D435 needs marker IDs [3, 4] and detected [3].",
+    "first_view_pass": false,
+    "survey_j6_delta_rad": 0.075
+  },
+  {
+    "lane": 62,
+    "rms_px": null,
+    "passed": false,
+    "reason": "The D435 needs marker IDs [3, 4] and detected [3].",
+    "first_view_pass": false,
+    "survey_j6_delta_rad": 0.075
+  },
+  {
+    "lane": 63,
+    "rms_px": 0.7489989975422441,
+    "passed": true,
+    "reason": null,
+    "first_view_pass": true,
+    "survey_j6_delta_rad": 0.0
+  }
+]

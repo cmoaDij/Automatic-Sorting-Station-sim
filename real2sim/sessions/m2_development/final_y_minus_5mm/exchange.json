@@ -1,0 +1,16 @@
+{
+  "A": {
+    "opposite_final_approach": false,
+    "vertical_rim_approach": false,
+    "side_rim_approach": false,
+    "full_exchange_tested": false,
+    "last_failure": "No within-limit EAIK solution at [ 0.16873 -0.23683  0.99433] m."
+  },
+  "B": {
+    "opposite_final_approach": false,
+    "vertical_rim_approach": false,
+    "side_rim_approach": false,
+    "full_exchange_tested": false,
+    "last_failure": "No within-limit EAIK solution at [ 0.35873 -0.23683  0.99433] m."
+  }
+}

@@ -1,0 +1,2002 @@
+[
+  {
+    "rack": "A",
+    "slot": "A1",
+    "floor_contact": true,
+    "inside": false,
+    "minimum_separation_um": -208.6824970319867,
+    "floor_clearance_um": 22.670007775511813,
+    "continuous_eligible_s": 0.0,
+    "dense_release_pass": false
+  },
+  {
+    "rack": "A",
+    "slot": "A3",
+    "floor_contact": true,
+    "inside": false,
+    "minimum_separation_um": -6.373639280354837,
+    "floor_clearance_um": 17.71755500712402,
+    "continuous_eligible_s": 0.0,
+    "dense_release_pass": false
+  },
+  {
+    "rack": "A",
+    "slot": "A5",
+    "floor_contact": true,
+    "inside": false,
+    "minimum_separation_um": -23.542977942270227,
+    "floor_clearance_um": 18.070071092765595,
+    "continuous_eligible_s": 0.0,
+    "dense_release_pass": false
+  },
+  {
+    "rack": "A",
+    "slot": "A7",
+    "floor_contact": true,
+    "inside": false,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 24.74083937186941,
+    "continuous_eligible_s": 0.0,
+    "dense_release_pass": false
+  },
+  {
+    "rack": "A",
+    "slot": "A9",
+    "floor_contact": true,
+    "inside": false,
+    "minimum_separation_um": -2.5365959572809516,
+    "floor_clearance_um": 25.093355124506527,
+    "continuous_eligible_s": 0.0,
+    "dense_release_pass": false
+  },
+  {
+    "rack": "A",
+    "slot": "B2",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.47577719195259,
+    "continuous_eligible_s": 0.7541666666666667,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "A",
+    "slot": "B4",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": -2.2796566554461606,
+    "floor_clearance_um": 17.53026205857794,
+    "continuous_eligible_s": 0.0,
+    "dense_release_pass": false
+  },
+  {
+    "rack": "A",
+    "slot": "B6",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": -2.594215857243398,
+    "floor_clearance_um": 16.929093033031528,
+    "continuous_eligible_s": 0.0,
+    "dense_release_pass": false
+  },
+  {
+    "rack": "A",
+    "slot": "B8",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.16238851576582,
+    "continuous_eligible_s": 0.75390625,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "A",
+    "slot": "B10",
+    "floor_contact": true,
+    "inside": false,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 16.978319434344385,
+    "continuous_eligible_s": 0.0,
+    "dense_release_pass": false
+  },
+  {
+    "rack": "A",
+    "slot": "C1",
+    "floor_contact": true,
+    "inside": false,
+    "minimum_separation_um": -102.5849487632513,
+    "floor_clearance_um": 24.148454974150248,
+    "continuous_eligible_s": 0.0,
+    "dense_release_pass": false
+  },
+  {
+    "rack": "A",
+    "slot": "C3",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.407903710950357,
+    "continuous_eligible_s": 0.7546875,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "A",
+    "slot": "C5",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 18.177660101849348,
+    "continuous_eligible_s": 0.7546875,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "A",
+    "slot": "C7",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": -0.8225911756198911,
+    "floor_clearance_um": 17.099639777275883,
+    "continuous_eligible_s": 0.0,
+    "dense_release_pass": false
+  },
+  {
+    "rack": "A",
+    "slot": "C9",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.273334559343713,
+    "continuous_eligible_s": 0.7544270833333333,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "A",
+    "slot": "D2",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.404781799991444,
+    "continuous_eligible_s": 0.7546875,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "A",
+    "slot": "D4",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.757288523594095,
+    "continuous_eligible_s": 0.7549479166666667,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "A",
+    "slot": "D6",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.692557451938484,
+    "continuous_eligible_s": 0.7546875,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "A",
+    "slot": "D8",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.925849285935215,
+    "continuous_eligible_s": 0.7505208333333333,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "A",
+    "slot": "D10",
+    "floor_contact": true,
+    "inside": false,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.503387688053845,
+    "continuous_eligible_s": 0.0,
+    "dense_release_pass": false
+  },
+  {
+    "rack": "A",
+    "slot": "E1",
+    "floor_contact": true,
+    "inside": false,
+    "minimum_separation_um": -23.60751386731863,
+    "floor_clearance_um": 17.401712343406707,
+    "continuous_eligible_s": 0.0,
+    "dense_release_pass": false
+  },
+  {
+    "rack": "A",
+    "slot": "E3",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.39650936537912,
+    "continuous_eligible_s": 0.7546875,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "A",
+    "slot": "E5",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.510602042077743,
+    "continuous_eligible_s": 0.7546875,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "A",
+    "slot": "E7",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.207464679855345,
+    "continuous_eligible_s": 0.7549479166666667,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "A",
+    "slot": "E9",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.738778573288954,
+    "continuous_eligible_s": 0.7544270833333333,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "A",
+    "slot": "F2",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.15492391532458,
+    "continuous_eligible_s": 0.7541666666666667,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "A",
+    "slot": "F4",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 16.971012579920785,
+    "continuous_eligible_s": 0.7544270833333333,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "A",
+    "slot": "F6",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.740753313320173,
+    "continuous_eligible_s": 0.7546875,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "A",
+    "slot": "F8",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.437614683320223,
+    "continuous_eligible_s": 0.7541666666666667,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "A",
+    "slot": "F10",
+    "floor_contact": true,
+    "inside": false,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.790027617526487,
+    "continuous_eligible_s": 0.0,
+    "dense_release_pass": false
+  },
+  {
+    "rack": "A",
+    "slot": "G1",
+    "floor_contact": true,
+    "inside": false,
+    "minimum_separation_um": -1.6610748616585624,
+    "floor_clearance_um": 48.325142496953575,
+    "continuous_eligible_s": 0.0,
+    "dense_release_pass": false
+  },
+  {
+    "rack": "A",
+    "slot": "G3",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.623510224353684,
+    "continuous_eligible_s": 0.7544270833333333,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "A",
+    "slot": "G5",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.260761100538343,
+    "continuous_eligible_s": 0.7544270833333333,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "A",
+    "slot": "G7",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.43446690702713,
+    "continuous_eligible_s": 0.7546875,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "A",
+    "slot": "G9",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.548545948299633,
+    "continuous_eligible_s": 0.7541666666666667,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "A",
+    "slot": "H2",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.20315869173719,
+    "continuous_eligible_s": 0.7544270833333333,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "A",
+    "slot": "H4",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.436463710718275,
+    "continuous_eligible_s": 0.7546875,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "A",
+    "slot": "H6",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.431337709428174,
+    "continuous_eligible_s": 0.7544270833333333,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "A",
+    "slot": "H8",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.90305061953601,
+    "continuous_eligible_s": 0.7546875,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "A",
+    "slot": "H10",
+    "floor_contact": true,
+    "inside": false,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 36.434807162644134,
+    "continuous_eligible_s": 0.0,
+    "dense_release_pass": false
+  },
+  {
+    "rack": "A",
+    "slot": "J1",
+    "floor_contact": true,
+    "inside": false,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 69.83107867836527,
+    "continuous_eligible_s": 0.0,
+    "dense_release_pass": false
+  },
+  {
+    "rack": "A",
+    "slot": "J3",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.79095836637254,
+    "continuous_eligible_s": 0.7533854166666667,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "A",
+    "slot": "J5",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.607021926633465,
+    "continuous_eligible_s": 0.7541666666666667,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "A",
+    "slot": "J7",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.125032277007236,
+    "continuous_eligible_s": 0.7541666666666667,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "A",
+    "slot": "J9",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 18.192826788991646,
+    "continuous_eligible_s": 0.75390625,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "A",
+    "slot": "K2",
+    "floor_contact": true,
+    "inside": false,
+    "minimum_separation_um": -144.5859670639038,
+    "floor_clearance_um": 25.357329508476216,
+    "continuous_eligible_s": 0.0,
+    "dense_release_pass": false
+  },
+  {
+    "rack": "A",
+    "slot": "K4",
+    "floor_contact": true,
+    "inside": false,
+    "minimum_separation_um": -41.51463508605957,
+    "floor_clearance_um": 17.6036484179215,
+    "continuous_eligible_s": 0.0,
+    "dense_release_pass": false
+  },
+  {
+    "rack": "A",
+    "slot": "K6",
+    "floor_contact": true,
+    "inside": false,
+    "minimum_separation_um": -64.42343874368817,
+    "floor_clearance_um": 30.413478400270755,
+    "continuous_eligible_s": 0.0,
+    "dense_release_pass": false
+  },
+  {
+    "rack": "A",
+    "slot": "K8",
+    "floor_contact": true,
+    "inside": false,
+    "minimum_separation_um": -18.955543055199087,
+    "floor_clearance_um": 48.05127555147434,
+    "continuous_eligible_s": 0.0,
+    "dense_release_pass": false
+  },
+  {
+    "rack": "A",
+    "slot": "K10",
+    "floor_contact": true,
+    "inside": false,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 70.57641982714455,
+    "continuous_eligible_s": 0.0,
+    "dense_release_pass": false
+  },
+  {
+    "rack": "B",
+    "slot": "A1",
+    "floor_contact": true,
+    "inside": false,
+    "minimum_separation_um": -208.69576837867498,
+    "floor_clearance_um": 21.596979006308775,
+    "continuous_eligible_s": 0.0,
+    "dense_release_pass": false
+  },
+  {
+    "rack": "B",
+    "slot": "A3",
+    "floor_contact": true,
+    "inside": false,
+    "minimum_separation_um": -102.37797687295824,
+    "floor_clearance_um": 17.4784365767483,
+    "continuous_eligible_s": 0.0,
+    "dense_release_pass": false
+  },
+  {
+    "rack": "B",
+    "slot": "A5",
+    "floor_contact": true,
+    "inside": false,
+    "minimum_separation_um": -25.016788640641607,
+    "floor_clearance_um": 17.47268481638517,
+    "continuous_eligible_s": 0.0,
+    "dense_release_pass": false
+  },
+  {
+    "rack": "B",
+    "slot": "A7",
+    "floor_contact": true,
+    "inside": false,
+    "minimum_separation_um": -0.17739701263508323,
+    "floor_clearance_um": 24.08322830673229,
+    "continuous_eligible_s": 0.0,
+    "dense_release_pass": false
+  },
+  {
+    "rack": "B",
+    "slot": "A9",
+    "floor_contact": true,
+    "inside": false,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 25.09085000907546,
+    "continuous_eligible_s": 0.0,
+    "dense_release_pass": false
+  },
+  {
+    "rack": "B",
+    "slot": "B2",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.47543468710866,
+    "continuous_eligible_s": 0.7544270833333333,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "B",
+    "slot": "B4",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.17170216393102,
+    "continuous_eligible_s": 0.7549479166666667,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "B",
+    "slot": "B6",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 18.298481436602316,
+    "continuous_eligible_s": 0.75,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "B",
+    "slot": "B8",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.100652484017264,
+    "continuous_eligible_s": 0.7544270833333333,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "B",
+    "slot": "B10",
+    "floor_contact": true,
+    "inside": false,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.512025858305858,
+    "continuous_eligible_s": 0.0,
+    "dense_release_pass": false
+  },
+  {
+    "rack": "B",
+    "slot": "C1",
+    "floor_contact": true,
+    "inside": false,
+    "minimum_separation_um": -101.02731175720692,
+    "floor_clearance_um": 26.77112785515537,
+    "continuous_eligible_s": 0.0,
+    "dense_release_pass": false
+  },
+  {
+    "rack": "B",
+    "slot": "C3",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.168928483093925,
+    "continuous_eligible_s": 0.7546875,
+    "dense_release_pass": false
+  },
+  {
+    "rack": "B",
+    "slot": "C5",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": -12.036907719448209,
+    "floor_clearance_um": 17.40163158951702,
+    "continuous_eligible_s": 0.0,
+    "dense_release_pass": false
+  },
+  {
+    "rack": "B",
+    "slot": "C7",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.63431234273402,
+    "continuous_eligible_s": 0.7544270833333333,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "B",
+    "slot": "C9",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.270972304694876,
+    "continuous_eligible_s": 0.7544270833333333,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "B",
+    "slot": "D2",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 16.987342840363297,
+    "continuous_eligible_s": 0.7546875,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "B",
+    "slot": "D4",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.27965052399777,
+    "continuous_eligible_s": 0.7549479166666667,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "B",
+    "slot": "D6",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.21431739222859,
+    "continuous_eligible_s": 0.7544270833333333,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "B",
+    "slot": "D8",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.02978802605587,
+    "continuous_eligible_s": 0.7546875,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "B",
+    "slot": "D10",
+    "floor_contact": true,
+    "inside": false,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.56038969963,
+    "continuous_eligible_s": 0.0,
+    "dense_release_pass": false
+  },
+  {
+    "rack": "B",
+    "slot": "E1",
+    "floor_contact": true,
+    "inside": false,
+    "minimum_separation_um": -314.3825160805136,
+    "floor_clearance_um": 17.461535477721057,
+    "continuous_eligible_s": 0.0,
+    "dense_release_pass": false
+  },
+  {
+    "rack": "B",
+    "slot": "E3",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.634500181041428,
+    "continuous_eligible_s": 0.7544270833333333,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "B",
+    "slot": "E5",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.151952281017902,
+    "continuous_eligible_s": 0.7544270833333333,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "B",
+    "slot": "E7",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.384636849224893,
+    "continuous_eligible_s": 0.7505208333333333,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "B",
+    "slot": "E9",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.557748009267016,
+    "continuous_eligible_s": 0.7546875,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "B",
+    "slot": "F2",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 16.976096082782497,
+    "continuous_eligible_s": 0.7546875,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "B",
+    "slot": "F4",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": -0.3008826752193272,
+    "floor_clearance_um": 16.970375655771946,
+    "continuous_eligible_s": 0.0,
+    "dense_release_pass": false
+  },
+  {
+    "rack": "B",
+    "slot": "F6",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 18.097152328144794,
+    "continuous_eligible_s": 0.7541666666666667,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "B",
+    "slot": "F8",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.554962909213657,
+    "continuous_eligible_s": 0.7544270833333333,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "B",
+    "slot": "F10",
+    "floor_contact": true,
+    "inside": false,
+    "minimum_separation_um": -99.94442370953038,
+    "floor_clearance_um": 17.6087350025958,
+    "continuous_eligible_s": 0.0,
+    "dense_release_pass": false
+  },
+  {
+    "rack": "B",
+    "slot": "G1",
+    "floor_contact": true,
+    "inside": false,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 60.42523777913256,
+    "continuous_eligible_s": 0.0,
+    "dense_release_pass": false
+  },
+  {
+    "rack": "B",
+    "slot": "G3",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 16.967588506219126,
+    "continuous_eligible_s": 0.7541666666666667,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "B",
+    "slot": "G5",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": -1.3937245739725768,
+    "floor_clearance_um": 17.200288043594387,
+    "continuous_eligible_s": 0.0,
+    "dense_release_pass": false
+  },
+  {
+    "rack": "B",
+    "slot": "G7",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.552182695328156,
+    "continuous_eligible_s": 0.7544270833333333,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "B",
+    "slot": "G9",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.48689484152091,
+    "continuous_eligible_s": 0.7528645833333333,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "B",
+    "slot": "H2",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.38206480599025,
+    "continuous_eligible_s": 0.7541666666666667,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "B",
+    "slot": "H4",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 18.330021507435152,
+    "continuous_eligible_s": 0.75390625,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "B",
+    "slot": "H6",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.966675115738823,
+    "continuous_eligible_s": 0.75390625,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "B",
+    "slot": "H8",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.90135057648176,
+    "continuous_eligible_s": 0.7546875,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "B",
+    "slot": "H10",
+    "floor_contact": true,
+    "inside": false,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 42.03533432150727,
+    "continuous_eligible_s": 0.0,
+    "dense_release_pass": false
+  },
+  {
+    "rack": "B",
+    "slot": "J1",
+    "floor_contact": true,
+    "inside": false,
+    "minimum_separation_um": -301.97345768101513,
+    "floor_clearance_um": 17.31980481260026,
+    "continuous_eligible_s": 0.0,
+    "dense_release_pass": false
+  },
+  {
+    "rack": "B",
+    "slot": "J3",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.373567831682063,
+    "continuous_eligible_s": 0.7515625,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "B",
+    "slot": "J5",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.665895953998533,
+    "continuous_eligible_s": 0.7541666666666667,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "B",
+    "slot": "J7",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.421732955647666,
+    "continuous_eligible_s": 0.7544270833333333,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "B",
+    "slot": "J9",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.117979592033013,
+    "continuous_eligible_s": 0.7541666666666667,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "B",
+    "slot": "K2",
+    "floor_contact": true,
+    "inside": false,
+    "minimum_separation_um": -153.12433242797852,
+    "floor_clearance_um": 25.59597834605673,
+    "continuous_eligible_s": 0.0,
+    "dense_release_pass": false
+  },
+  {
+    "rack": "B",
+    "slot": "K4",
+    "floor_contact": true,
+    "inside": false,
+    "minimum_separation_um": -165.96377827227116,
+    "floor_clearance_um": 27.8552273326807,
+    "continuous_eligible_s": 0.0,
+    "dense_release_pass": false
+  },
+  {
+    "rack": "B",
+    "slot": "K6",
+    "floor_contact": true,
+    "inside": false,
+    "minimum_separation_um": -229.07924721948802,
+    "floor_clearance_um": 35.7768868002456,
+    "continuous_eligible_s": 0.0,
+    "dense_release_pass": false
+  },
+  {
+    "rack": "B",
+    "slot": "K8",
+    "floor_contact": true,
+    "inside": false,
+    "minimum_separation_um": -15.23311948403716,
+    "floor_clearance_um": 63.60646072099685,
+    "continuous_eligible_s": 0.0,
+    "dense_release_pass": false
+  },
+  {
+    "rack": "B",
+    "slot": "K10",
+    "floor_contact": true,
+    "inside": false,
+    "minimum_separation_um": -742.5961666740477,
+    "floor_clearance_um": 67.65359751183946,
+    "continuous_eligible_s": 0.0,
+    "dense_release_pass": false
+  },
+  {
+    "rack": "A",
+    "slot": "A2",
+    "floor_contact": true,
+    "inside": false,
+    "minimum_separation_um": -5.261383194010705,
+    "floor_clearance_um": 17.422234561928484,
+    "continuous_eligible_s": 0.0,
+    "dense_release_pass": false
+  },
+  {
+    "rack": "A",
+    "slot": "A4",
+    "floor_contact": true,
+    "inside": false,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 20.93412438994649,
+    "continuous_eligible_s": 0.0,
+    "dense_release_pass": false
+  },
+  {
+    "rack": "A",
+    "slot": "A6",
+    "floor_contact": true,
+    "inside": false,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 24.982724731538454,
+    "continuous_eligible_s": 0.0,
+    "dense_release_pass": false
+  },
+  {
+    "rack": "A",
+    "slot": "A8",
+    "floor_contact": true,
+    "inside": false,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 25.037627605091483,
+    "continuous_eligible_s": 0.0,
+    "dense_release_pass": false
+  },
+  {
+    "rack": "A",
+    "slot": "A10",
+    "floor_contact": true,
+    "inside": false,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 25.39042402266781,
+    "continuous_eligible_s": 0.0,
+    "dense_release_pass": false
+  },
+  {
+    "rack": "A",
+    "slot": "B1",
+    "floor_contact": true,
+    "inside": false,
+    "minimum_separation_um": -150.47634951770306,
+    "floor_clearance_um": 21.35224575545644,
+    "continuous_eligible_s": 0.0,
+    "dense_release_pass": false
+  },
+  {
+    "rack": "A",
+    "slot": "B3",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": -0.054247813352503726,
+    "floor_clearance_um": 17.413538895692803,
+    "continuous_eligible_s": 0.0,
+    "dense_release_pass": false
+  },
+  {
+    "rack": "A",
+    "slot": "B5",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.408786970464497,
+    "continuous_eligible_s": 0.7505208333333333,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "A",
+    "slot": "B7",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.284873459772616,
+    "continuous_eligible_s": 0.7546875,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "A",
+    "slot": "B9",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.339750027031698,
+    "continuous_eligible_s": 0.7544270833333333,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "A",
+    "slot": "C2",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.529046293304763,
+    "continuous_eligible_s": 0.7541666666666667,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "A",
+    "slot": "C4",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.226287009734083,
+    "continuous_eligible_s": 0.7544270833333333,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "A",
+    "slot": "C6",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": -0.29523008038268017,
+    "floor_clearance_um": 17.102330513444482,
+    "continuous_eligible_s": 0.0,
+    "dense_release_pass": false
+  },
+  {
+    "rack": "A",
+    "slot": "C8",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.514850530420123,
+    "continuous_eligible_s": 0.7544270833333333,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "A",
+    "slot": "C10",
+    "floor_contact": true,
+    "inside": false,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.510013572159117,
+    "continuous_eligible_s": 0.0,
+    "dense_release_pass": false
+  },
+  {
+    "rack": "A",
+    "slot": "D1",
+    "floor_contact": true,
+    "inside": false,
+    "minimum_separation_um": -36.61145456135273,
+    "floor_clearance_um": 16.92938993973561,
+    "continuous_eligible_s": 0.0,
+    "dense_release_pass": false
+  },
+  {
+    "rack": "A",
+    "slot": "D3",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.759044491780923,
+    "continuous_eligible_s": 0.7546875,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "A",
+    "slot": "D5",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 18.111935717553262,
+    "continuous_eligible_s": 0.7549479166666667,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "A",
+    "slot": "D7",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": -1.210719347000122,
+    "floor_clearance_um": 17.98799161772252,
+    "continuous_eligible_s": 0.0,
+    "dense_release_pass": false
+  },
+  {
+    "rack": "A",
+    "slot": "D9",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.32759926044089,
+    "continuous_eligible_s": 0.7546875,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "A",
+    "slot": "E2",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.755322526478988,
+    "continuous_eligible_s": 0.7544270833333333,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "A",
+    "slot": "E4",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.273749567368185,
+    "continuous_eligible_s": 0.7544270833333333,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "A",
+    "slot": "E6",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.38822806165996,
+    "continuous_eligible_s": 0.7546875,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "A",
+    "slot": "E8",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.02587021314844,
+    "continuous_eligible_s": 0.7541666666666667,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "A",
+    "slot": "E10",
+    "floor_contact": true,
+    "inside": false,
+    "minimum_separation_um": -0.3558600383257726,
+    "floor_clearance_um": 17.557499372933272,
+    "continuous_eligible_s": 0.0,
+    "dense_release_pass": false
+  },
+  {
+    "rack": "A",
+    "slot": "F1",
+    "floor_contact": true,
+    "inside": false,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.63245501235078,
+    "continuous_eligible_s": 0.0,
+    "dense_release_pass": false
+  },
+  {
+    "rack": "A",
+    "slot": "F3",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.389261069672422,
+    "continuous_eligible_s": 0.7544270833333333,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "A",
+    "slot": "F5",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.92098415957788,
+    "continuous_eligible_s": 0.7544270833333333,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "A",
+    "slot": "F7",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.499004904320685,
+    "continuous_eligible_s": 0.7546875,
+    "dense_release_pass": false
+  },
+  {
+    "rack": "A",
+    "slot": "F9",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.315455701261833,
+    "continuous_eligible_s": 0.7544270833333333,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "A",
+    "slot": "G2",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.206721067301867,
+    "continuous_eligible_s": 0.7541666666666667,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "A",
+    "slot": "G4",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.440422363672326,
+    "continuous_eligible_s": 0.7544270833333333,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "A",
+    "slot": "G6",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.256865609188708,
+    "continuous_eligible_s": 0.7541666666666667,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "A",
+    "slot": "G8",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.550171123030534,
+    "continuous_eligible_s": 0.7544270833333333,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "A",
+    "slot": "G10",
+    "floor_contact": true,
+    "inside": false,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 25.88995690772436,
+    "continuous_eligible_s": 0.0,
+    "dense_release_pass": false
+  },
+  {
+    "rack": "A",
+    "slot": "H1",
+    "floor_contact": true,
+    "inside": false,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 69.59563094457305,
+    "continuous_eligible_s": 0.0,
+    "dense_release_pass": false
+  },
+  {
+    "rack": "A",
+    "slot": "H3",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.73475251204415,
+    "continuous_eligible_s": 0.7546875,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "A",
+    "slot": "H5",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": -1.6060670304796076,
+    "floor_clearance_um": 17.372379567826695,
+    "continuous_eligible_s": 0.0,
+    "dense_release_pass": false
+  },
+  {
+    "rack": "A",
+    "slot": "H7",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.42725455519331,
+    "continuous_eligible_s": 0.75,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "A",
+    "slot": "H9",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.00529178381635,
+    "continuous_eligible_s": 0.7544270833333333,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "A",
+    "slot": "J2",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": -3.461960659478791,
+    "floor_clearance_um": 17.790650409726243,
+    "continuous_eligible_s": 0.0,
+    "dense_release_pass": false
+  },
+  {
+    "rack": "A",
+    "slot": "J4",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 18.14355427776429,
+    "continuous_eligible_s": 0.7544270833333333,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "A",
+    "slot": "J6",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.483141691178318,
+    "continuous_eligible_s": 0.7541666666666667,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "A",
+    "slot": "J8",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.478420601835936,
+    "continuous_eligible_s": 0.7544270833333333,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "A",
+    "slot": "J10",
+    "floor_contact": true,
+    "inside": false,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 24.924130686415637,
+    "continuous_eligible_s": 0.0,
+    "dense_release_pass": false
+  },
+  {
+    "rack": "A",
+    "slot": "K1",
+    "floor_contact": true,
+    "inside": false,
+    "minimum_separation_um": -106.45389556884766,
+    "floor_clearance_um": 65.41100337660588,
+    "continuous_eligible_s": 0.0,
+    "dense_release_pass": false
+  },
+  {
+    "rack": "A",
+    "slot": "K3",
+    "floor_contact": true,
+    "inside": false,
+    "minimum_separation_um": -100.68714618682861,
+    "floor_clearance_um": 25.530535338907924,
+    "continuous_eligible_s": 0.0,
+    "dense_release_pass": false
+  },
+  {
+    "rack": "A",
+    "slot": "K5",
+    "floor_contact": true,
+    "inside": false,
+    "minimum_separation_um": -28.202322937431745,
+    "floor_clearance_um": 17.360013006922912,
+    "continuous_eligible_s": 0.0,
+    "dense_release_pass": false
+  },
+  {
+    "rack": "A",
+    "slot": "K7",
+    "floor_contact": true,
+    "inside": false,
+    "minimum_separation_um": -27.416519515099935,
+    "floor_clearance_um": 43.879216602111384,
+    "continuous_eligible_s": 0.0,
+    "dense_release_pass": false
+  },
+  {
+    "rack": "A",
+    "slot": "K9",
+    "floor_contact": true,
+    "inside": false,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 69.32558856771742,
+    "continuous_eligible_s": 0.0,
+    "dense_release_pass": false
+  },
+  {
+    "rack": "B",
+    "slot": "A2",
+    "floor_contact": true,
+    "inside": false,
+    "minimum_separation_um": -2.2989613626123173,
+    "floor_clearance_um": 18.613153865768005,
+    "continuous_eligible_s": 0.0,
+    "dense_release_pass": false
+  },
+  {
+    "rack": "B",
+    "slot": "A4",
+    "floor_contact": true,
+    "inside": false,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 24.030528590866794,
+    "continuous_eligible_s": 0.0,
+    "dense_release_pass": false
+  },
+  {
+    "rack": "B",
+    "slot": "A6",
+    "floor_contact": true,
+    "inside": false,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 24.50066870670828,
+    "continuous_eligible_s": 0.0,
+    "dense_release_pass": false
+  },
+  {
+    "rack": "B",
+    "slot": "A8",
+    "floor_contact": true,
+    "inside": false,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 25.03037713070394,
+    "continuous_eligible_s": 0.0,
+    "dense_release_pass": false
+  },
+  {
+    "rack": "B",
+    "slot": "A10",
+    "floor_contact": true,
+    "inside": false,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 22.400755388531785,
+    "continuous_eligible_s": 0.0,
+    "dense_release_pass": false
+  },
+  {
+    "rack": "B",
+    "slot": "B1",
+    "floor_contact": true,
+    "inside": false,
+    "minimum_separation_um": -153.11071183532476,
+    "floor_clearance_um": 17.2401543999251,
+    "continuous_eligible_s": 0.0,
+    "dense_release_pass": false
+  },
+  {
+    "rack": "B",
+    "slot": "B3",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.88894073281866,
+    "continuous_eligible_s": 0.7546875,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "B",
+    "slot": "B5",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.94179887286071,
+    "continuous_eligible_s": 0.7546875,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "B",
+    "slot": "B7",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.45820223986172,
+    "continuous_eligible_s": 0.7546875,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "B",
+    "slot": "B9",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 18.226348103427686,
+    "continuous_eligible_s": 0.7541666666666667,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "B",
+    "slot": "C2",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 18.00612657317305,
+    "continuous_eligible_s": 0.74921875,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "B",
+    "slot": "C4",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.284097092395978,
+    "continuous_eligible_s": 0.753125,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "B",
+    "slot": "C6",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 18.111870155781972,
+    "continuous_eligible_s": 0.7533854166666667,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "B",
+    "slot": "C8",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.56867747517224,
+    "continuous_eligible_s": 0.7526041666666666,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "B",
+    "slot": "C10",
+    "floor_contact": true,
+    "inside": false,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.20412389938711,
+    "continuous_eligible_s": 0.0,
+    "dense_release_pass": false
+  },
+  {
+    "rack": "B",
+    "slot": "D1",
+    "floor_contact": true,
+    "inside": false,
+    "minimum_separation_um": -27.643924113363028,
+    "floor_clearance_um": 17.408214889491624,
+    "continuous_eligible_s": 0.0,
+    "dense_release_pass": false
+  },
+  {
+    "rack": "B",
+    "slot": "D3",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.69936616796003,
+    "continuous_eligible_s": 0.7546875,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "B",
+    "slot": "D5",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.45419278882665,
+    "continuous_eligible_s": 0.7549479166666667,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "B",
+    "slot": "D7",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.685881175583813,
+    "continuous_eligible_s": 0.7549479166666667,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "B",
+    "slot": "D9",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.619539172876454,
+    "continuous_eligible_s": 0.7546875,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "B",
+    "slot": "E2",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": -40.259226807393134,
+    "floor_clearance_um": 17.637761428834082,
+    "continuous_eligible_s": 0.0,
+    "dense_release_pass": false
+  },
+  {
+    "rack": "B",
+    "slot": "E4",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.273377482310977,
+    "continuous_eligible_s": 0.7544270833333333,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "B",
+    "slot": "E6",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.624273613278675,
+    "continuous_eligible_s": 0.7546875,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "B",
+    "slot": "E8",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": -0.2864981070160866,
+    "floor_clearance_um": 17.55792687011329,
+    "continuous_eligible_s": 0.0,
+    "dense_release_pass": false
+  },
+  {
+    "rack": "B",
+    "slot": "E10",
+    "floor_contact": true,
+    "inside": false,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.968290162480997,
+    "continuous_eligible_s": 0.0,
+    "dense_release_pass": false
+  },
+  {
+    "rack": "B",
+    "slot": "F1",
+    "floor_contact": true,
+    "inside": false,
+    "minimum_separation_um": -0.5957261919320445,
+    "floor_clearance_um": 17.63588276626482,
+    "continuous_eligible_s": 0.0,
+    "dense_release_pass": false
+  },
+  {
+    "rack": "B",
+    "slot": "F3",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.15213933585827,
+    "continuous_eligible_s": 0.7541666666666667,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "B",
+    "slot": "F5",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.741460496496774,
+    "continuous_eligible_s": 0.7544270833333333,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "B",
+    "slot": "F7",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.436719515911275,
+    "continuous_eligible_s": 0.7541666666666667,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "B",
+    "slot": "F9",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.19152946070765,
+    "continuous_eligible_s": 0.7541666666666667,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "B",
+    "slot": "G2",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.626993253482688,
+    "continuous_eligible_s": 0.7541666666666667,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "B",
+    "slot": "G4",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": -0.1355069372266371,
+    "floor_clearance_um": 17.501053424601174,
+    "continuous_eligible_s": 0.0,
+    "dense_release_pass": false
+  },
+  {
+    "rack": "B",
+    "slot": "G6",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.553932490439045,
+    "continuous_eligible_s": 0.7549479166666667,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "B",
+    "slot": "G8",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 18.083632797323556,
+    "continuous_eligible_s": 0.75390625,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "B",
+    "slot": "G10",
+    "floor_contact": true,
+    "inside": false,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 61.11117279304634,
+    "continuous_eligible_s": 0.0,
+    "dense_release_pass": false
+  },
+  {
+    "rack": "B",
+    "slot": "H1",
+    "floor_contact": true,
+    "inside": false,
+    "minimum_separation_um": -43.43385808169842,
+    "floor_clearance_um": 29.42686821027357,
+    "continuous_eligible_s": 0.0,
+    "dense_release_pass": false
+  },
+  {
+    "rack": "B",
+    "slot": "H3",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 18.035504526035112,
+    "continuous_eligible_s": 0.7541666666666667,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "B",
+    "slot": "H5",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 18.326796089412206,
+    "continuous_eligible_s": 0.75390625,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "B",
+    "slot": "H7",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.48555315174427,
+    "continuous_eligible_s": 0.7544270833333333,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "B",
+    "slot": "H9",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.359622563804106,
+    "continuous_eligible_s": 0.7544270833333333,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "B",
+    "slot": "J2",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.55663421648679,
+    "continuous_eligible_s": 0.75390625,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "B",
+    "slot": "J4",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.251893901958777,
+    "continuous_eligible_s": 0.7544270833333333,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "B",
+    "slot": "J6",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.483545119979098,
+    "continuous_eligible_s": 0.7541666666666667,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "B",
+    "slot": "J8",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.29799141951191,
+    "continuous_eligible_s": 0.7541666666666667,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "B",
+    "slot": "J10",
+    "floor_contact": true,
+    "inside": false,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 45.305197957413306,
+    "continuous_eligible_s": 0.0,
+    "dense_release_pass": false
+  },
+  {
+    "rack": "B",
+    "slot": "K1",
+    "floor_contact": true,
+    "inside": false,
+    "minimum_separation_um": -375.5107172764838,
+    "floor_clearance_um": 68.09948452268094,
+    "continuous_eligible_s": 0.0,
+    "dense_release_pass": false
+  },
+  {
+    "rack": "B",
+    "slot": "K3",
+    "floor_contact": true,
+    "inside": false,
+    "minimum_separation_um": -98.06454181671143,
+    "floor_clearance_um": 25.594267489860435,
+    "continuous_eligible_s": 0.0,
+    "dense_release_pass": false
+  },
+  {
+    "rack": "B",
+    "slot": "K5",
+    "floor_contact": true,
+    "inside": false,
+    "minimum_separation_um": -21.656598619301803,
+    "floor_clearance_um": 17.481370147669207,
+    "continuous_eligible_s": 0.0,
+    "dense_release_pass": false
+  },
+  {
+    "rack": "B",
+    "slot": "K7",
+    "floor_contact": true,
+    "inside": false,
+    "minimum_separation_um": -25.38982153055258,
+    "floor_clearance_um": 63.608461431500366,
+    "continuous_eligible_s": 0.0,
+    "dense_release_pass": false
+  },
+  {
+    "rack": "B",
+    "slot": "K9",
+    "floor_contact": true,
+    "inside": false,
+    "minimum_separation_um": -2.0564716578519437,
+    "floor_clearance_um": 70.99262948986885,
+    "continuous_eligible_s": 0.0,
+    "dense_release_pass": false
+  }
+]

@@ -1,0 +1,609 @@
+{
+  "trials": [
+    {
+      "name": "ce497187e230fc44536a_attempt_002",
+      "slot": "D4",
+      "hardware_or_control": "blocked",
+      "offset_m": [
+        -2.3483721481054383e-05,
+        -0.00014566125395344337,
+        -0.00030787061230670677
+      ],
+      "floor_contact": false,
+      "observed": "blocked",
+      "min_floor_clearance_um": 19411.61780370099,
+      "min_shaft_clearance_um": null,
+      "final_depth_mm": 5.586175896945377,
+      "contacts": {
+        "/World/Workstation/Box_B/Dividers/CADGrid/Wall_0_3": [
+          1506,
+          0.0,
+          0.7446383172161285
+        ],
+        "/World/Workstation/Box_B/Dividers/CADGrid/Wall_1_2": [
+          6427,
+          0.0,
+          0.0
+        ],
+        "/World/Workstation/Box_B/Dividers/CADGrid/Wall_1_3": [
+          6036,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "4d9cc4eb75841c6450ad_attempt_002",
+      "slot": "F6",
+      "hardware_or_control": "blocked",
+      "offset_m": [
+        -1.5926623044452974e-05,
+        -0.00010697184312523142,
+        0.00031544312872022973
+      ],
+      "floor_contact": false,
+      "observed": "blocked",
+      "min_floor_clearance_um": 19213.414467726474,
+      "min_shaft_clearance_um": null,
+      "final_depth_mm": 5.783882628108063,
+      "contacts": {
+        "/World/Workstation/Box_B/Dividers/CADGrid/Wall_0_5": [
+          1474,
+          0.0,
+          0.7189593182398556
+        ],
+        "/World/Workstation/Box_B/Dividers/CADGrid/Wall_1_4": [
+          5834,
+          0.0,
+          0.0
+        ],
+        "/World/Workstation/Box_B/Dividers/CADGrid/Wall_1_5": [
+          5818,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "c994fba60a8a1cc83f07_attempt_002",
+      "slot": "J2",
+      "hardware_or_control": "blocked",
+      "offset_m": [
+        1.0044362333632953e-06,
+        -0.0001498457979836532,
+        0.0006718476225562713
+      ],
+      "floor_contact": false,
+      "observed": "blocked",
+      "min_floor_clearance_um": 19424.225821198655,
+      "min_shaft_clearance_um": null,
+      "final_depth_mm": 5.5729152093963314,
+      "contacts": {
+        "/World/Workstation/Box_B/Dividers/CADGrid/Wall_0_8": [
+          1469,
+          0.0,
+          0.6926631425944174
+        ],
+        "/World/Workstation/Box_B/Dividers/CADGrid/Wall_1_0": [
+          5768,
+          0.0,
+          0.0
+        ],
+        "/World/Workstation/Box_B/Dividers/CADGrid/Wall_1_1": [
+          5764,
+          0.0,
+          0.0
+        ]
+      }
+    }
+  ],
+  "profile": {
+    "hz": 1920,
+    "position_iterations": 32,
+    "velocity_iterations": 8,
+    "contact_skin_m": 9.000000136438757e-05,
+    "divider_stiffness_N_m": 44309.4921875
+  },
+  "source_attempts": [
+    {
+      "group": "episode1",
+      "sample_id": "798d93e876efa56360f9_attempt_001",
+      "slot": "B8",
+      "attempt": 1,
+      "obstruction": "blocked",
+      "physical_success": null,
+      "flange_difference_m": [
+        -0.0029389999999999694,
+        -0.002584000000000003,
+        0.0007949999999999902
+      ],
+      "q_command": [
+        -0.24956808080693893,
+        2.0407790697076202,
+        -1.772779069586795,
+        1.3898882563485884,
+        1.5143796070816167e-16,
+        -0.24845107008566258
+      ],
+      "endpoint_elapsed_s": 1.4214028570004302,
+      "measured_base_error_m": [
+        6.799999999995698e-05,
+        -1.7000000000003124e-05,
+        -0.0008790000000000187
+      ],
+      "contact_feedback": {
+        "samples": 378,
+        "alert_elapsed_s": 5.814234297999064,
+        "current_change_a": [
+          -0.0475,
+          0.2084999999999999,
+          0.2845000000000001,
+          -0.08750000000000002,
+          -0.011999999999999997,
+          -0.049999999999999996
+        ]
+      }
+    },
+    {
+      "group": "episode1",
+      "sample_id": "798d93e876efa56360f9_attempt_002",
+      "slot": "B8",
+      "attempt": 2,
+      "obstruction": "clear",
+      "physical_success": null,
+      "flange_difference_m": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "group": "episode2",
+      "sample_id": "5aabacb8b3f71be37296_attempt_001",
+      "slot": "E9",
+      "attempt": 1,
+      "obstruction": "blocked",
+      "physical_success": null,
+      "flange_difference_m": [
+        -0.0021180000000000088,
+        0.0028779999999999917,
+        0.0010440000000000171
+      ],
+      "q_command": [
+        -0.29023931069047415,
+        1.9196037216120652,
+        -1.5855925551963885,
+        1.3238770900537369,
+        1.5490740766011528e-16,
+        -0.29041384361567363
+      ],
+      "endpoint_elapsed_s": 1.5714291399999638,
+      "measured_base_error_m": [
+        0.00010399999999999299,
+        -3.099999999998937e-05,
+        -0.0006280000000000174
+      ],
+      "contact_feedback": {
+        "samples": 442,
+        "alert_elapsed_s": 6.4539957399993,
+        "current_change_a": [
+          0.064,
+          0.45099999999999985,
+          0.5114999999999998,
+          -0.15,
+          -0.10250000000000001,
+          -0.10850000000000001
+        ]
+      }
+    },
+    {
+      "group": "episode2",
+      "sample_id": "5aabacb8b3f71be37296_attempt_002",
+      "slot": "E9",
+      "attempt": 2,
+      "obstruction": "blocked",
+      "physical_success": null,
+      "flange_difference_m": [
+        -0.00038199999999999346,
+        0.00011599999999999111,
+        -0.0002540000000000042
+      ],
+      "q_command": [
+        -0.2955496162544145,
+        1.9279651218771414,
+        -1.598099177274825,
+        1.328022311867097,
+        1.583768546120689e-16,
+        -0.2945896851658177
+      ],
+      "endpoint_elapsed_s": 1.670314671999222,
+      "measured_base_error_m": [
+        5.700000000002925e-05,
+        -1.7000000000003124e-05,
+        -0.0005560000000000009
+      ]
+    },
+    {
+      "group": "episode2",
+      "sample_id": "5aabacb8b3f71be37296_attempt_003",
+      "slot": "E9",
+      "attempt": 3,
+      "obstruction": "clear",
+      "physical_success": null,
+      "flange_difference_m": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "group": "episode3",
+      "sample_id": "b46207227817480fc15d_attempt_001",
+      "slot": "J5",
+      "attempt": 1,
+      "obstruction": "blocked",
+      "physical_success": null,
+      "flange_difference_m": [
+        0.0024339999999999917,
+        0.0026469999999999966,
+        0.0012390000000000179
+      ],
+      "q_command": [
+        -0.18936470360544222,
+        1.7214392408013388,
+        -1.3082444341292128,
+        1.2446934497972875,
+        1.4449906680425444e-16,
+        -0.19009774189128023
+      ],
+      "endpoint_elapsed_s": 1.6221173590001854,
+      "measured_base_error_m": [
+        3.2000000000032e-05,
+        -5.999999999992123e-06,
+        -0.0007150000000000212
+      ],
+      "contact_feedback": {
+        "samples": 460,
+        "alert_elapsed_s": 6.614177150000614,
+        "current_change_a": [
+          0.028499999999999998,
+          0.07499999999999996,
+          0.38050000000000006,
+          -0.013499999999999956,
+          -0.03799999999999999,
+          -0.013999999999999999
+        ]
+      }
+    },
+    {
+      "group": "episode3",
+      "sample_id": "b46207227817480fc15d_attempt_002",
+      "slot": "J5",
+      "attempt": 2,
+      "obstruction": "blocked",
+      "physical_success": null,
+      "flange_difference_m": [
+        -0.00014199999999997548,
+        2.899999999998737e-05,
+        -0.0010709999999999886
+      ],
+      "q_command": [
+        -0.1982465205687167,
+        1.7142433867609321,
+        -1.2988915803259395,
+        1.242536450034421,
+        1.4796851375620805e-16,
+        -0.19976495701795186
+      ],
+      "endpoint_elapsed_s": 1.6209075620008662,
+      "measured_base_error_m": [
+        4.999999999999449e-05,
+        -1.1000000000011001e-05,
+        -0.0007150000000000212
+      ]
+    },
+    {
+      "group": "episode3",
+      "sample_id": "b46207227817480fc15d_attempt_003",
+      "slot": "J5",
+      "attempt": 3,
+      "obstruction": "clear",
+      "physical_success": null,
+      "flange_difference_m": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "group": "episode4",
+      "sample_id": "ce497187e230fc44536a_attempt_001",
+      "slot": "D4",
+      "attempt": 1,
+      "obstruction": "blocked",
+      "physical_success": null,
+      "flange_difference_m": [
+        0.002841000000000038,
+        0.0009639999999999996,
+        0.001369000000000009
+      ],
+      "q_command": [
+        -0.13099217608097152,
+        1.9317840021573034,
+        -1.6038319904296885,
+        1.3299362447417986,
+        1.3756017290034718e-16,
+        -0.13008460486993453
+      ],
+      "endpoint_elapsed_s": 1.4702832870007114,
+      "measured_base_error_m": [
+        -8.299999999999974e-05,
+        1.1000000000004062e-05,
+        -0.0009280000000000121
+      ],
+      "contact_feedback": {
+        "samples": 394,
+        "alert_elapsed_s": 5.971716075000586,
+        "current_change_a": [
+          -0.0195,
+          0.3020000000000005,
+          0.0645,
+          -0.13749999999999998,
+          -0.0565,
+          -0.023500000000000004
+        ]
+      }
+    },
+    {
+      "group": "episode4",
+      "sample_id": "ce497187e230fc44536a_attempt_002",
+      "slot": "D4",
+      "attempt": 2,
+      "obstruction": "blocked",
+      "physical_success": null,
+      "flange_difference_m": [
+        -0.00014799999999998148,
+        2.0000000000006124e-05,
+        -0.0003070000000000017
+      ],
+      "q_command": [
+        -0.13428204389420353,
+        1.9213773165533135,
+        -1.5882402112435756,
+        1.3247511511596757,
+        1.3929489637632402e-16,
+        -0.13253671464220926
+      ],
+      "endpoint_elapsed_s": 1.5213158529986686,
+      "measured_base_error_m": [
+        7.899999999999574e-05,
+        -9.999999999996123e-06,
+        -0.0007720000000000227
+      ]
+    },
+    {
+      "group": "episode4",
+      "sample_id": "ce497187e230fc44536a_attempt_003",
+      "slot": "D4",
+      "attempt": 3,
+      "obstruction": "clear",
+      "physical_success": null,
+      "flange_difference_m": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "group": "episode5",
+      "sample_id": "5abc741761cf9eba23e1_attempt_001",
+      "slot": "C10",
+      "attempt": 1,
+      "obstruction": "blocked",
+      "physical_success": null,
+      "flange_difference_m": [
+        0.0015089999999999826,
+        0.0038820000000000243,
+        0.0017279999999999796
+      ],
+      "q_command": [
+        -0.2976298877228535,
+        2.0328366665151685,
+        -1.760128344579263,
+        1.385179934533508,
+        1.5490740766011528e-16,
+        -0.29614635785865845
+      ],
+      "endpoint_elapsed_s": 1.5210694479992526,
+      "measured_base_error_m": [
+        1.6000000000016e-05,
+        -5.0000000000050004e-06,
+        -0.0005870000000000042
+      ],
+      "contact_feedback": {
+        "samples": 414,
+        "alert_elapsed_s": 6.130533364999792,
+        "current_change_a": [
+          -0.006000000000000005,
+          0.4484999999999997,
+          0.38449999999999995,
+          -0.027500000000000024,
+          0.027499999999999997,
+          0.063
+        ]
+      }
+    },
+    {
+      "group": "episode5",
+      "sample_id": "5abc741761cf9eba23e1_attempt_002",
+      "slot": "C10",
+      "attempt": 2,
+      "obstruction": "clear",
+      "physical_success": null,
+      "flange_difference_m": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "group": "episode6",
+      "sample_id": "4d9cc4eb75841c6450ad_attempt_001",
+      "slot": "F6",
+      "attempt": 1,
+      "obstruction": "blocked",
+      "physical_success": null,
+      "flange_difference_m": [
+        -0.002265000000000017,
+        0.0033460000000000018,
+        0.0013950000000000073
+      ],
+      "q_command": [
+        -0.20404834812264366,
+        1.8397534204801063,
+        -1.469354314113191,
+        1.2874891501024983,
+        1.5143796070816167e-16,
+        -0.2054271582317193
+      ],
+      "endpoint_elapsed_s": 1.5708038989996567,
+      "measured_base_error_m": [
+        -4.599999999999049e-05,
+        9.000000000009e-06,
+        -0.0005750000000000199
+      ],
+      "contact_feedback": {
+        "samples": 443,
+        "alert_elapsed_s": 6.458869882000727,
+        "current_change_a": [
+          0.014500000000000013,
+          0.45850000000000035,
+          0.2350000000000001,
+          0.026500000000000024,
+          -0.006500000000000006,
+          0.020999999999999998
+        ]
+      }
+    },
+    {
+      "group": "episode6",
+      "sample_id": "4d9cc4eb75841c6450ad_attempt_002",
+      "slot": "F6",
+      "attempt": 2,
+      "obstruction": "blocked",
+      "physical_success": null,
+      "flange_difference_m": [
+        -0.0001040000000000485,
+        2.2999999999995246e-05,
+        0.0003160000000000107
+      ],
+      "q_command": [
+        -0.21139960735093344,
+        1.8505015864421366,
+        -1.4846574766113274,
+        1.2920441466386043,
+        1.4796851375620805e-16,
+        -0.2140001479364051
+      ],
+      "endpoint_elapsed_s": 1.420881437999924,
+      "measured_base_error_m": [
+        -4.599999999999049e-05,
+        8.999999999995123e-06,
+        -0.0009530000000000094
+      ]
+    },
+    {
+      "group": "episode6",
+      "sample_id": "4d9cc4eb75841c6450ad_attempt_003",
+      "slot": "F6",
+      "attempt": 3,
+      "obstruction": "clear",
+      "physical_success": null,
+      "flange_difference_m": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "group": "episode7",
+      "sample_id": "c994fba60a8a1cc83f07_attempt_001",
+      "slot": "J2",
+      "attempt": 1,
+      "obstruction": "blocked",
+      "physical_success": null,
+      "flange_difference_m": [
+        -0.0020120000000000138,
+        -0.002707000000000001,
+        0.0009609999999999896
+      ],
+      "q_command": [
+        -0.0976264312228352,
+        1.688864350643869,
+        -1.2663239996837719,
+        1.2353479055093164,
+        1.3409072594839357e-16,
+        -0.09947648022994929
+      ],
+      "endpoint_elapsed_s": 1.521375246999014,
+      "measured_base_error_m": [
+        5.3999999999998494e-05,
+        -4.9999999999980616e-06,
+        -0.00021400000000001973
+      ],
+      "contact_feedback": {
+        "samples": 410,
+        "alert_elapsed_s": 6.132137041999158,
+        "current_change_a": [
+          -0.038000000000000006,
+          0.19399999999999995,
+          0.17400000000000015,
+          0.0030000000000000027,
+          0.0535,
+          -0.006500000000000002
+        ]
+      }
+    },
+    {
+      "group": "episode7",
+      "sample_id": "c994fba60a8a1cc83f07_attempt_002",
+      "slot": "J2",
+      "attempt": 2,
+      "obstruction": "blocked",
+      "physical_success": null,
+      "flange_difference_m": [
+        -0.000144000000000033,
+        1.2999999999999123e-05,
+        0.0006730000000000069
+      ],
+      "q_command": [
+        -0.08907542601152124,
+        1.6940903373494045,
+        -1.272976625240374,
+        1.236774544360383,
+        1.3235600247241676e-16,
+        -0.09143162050171383
+      ],
+      "endpoint_elapsed_s": 0.8672666649999883,
+      "measured_base_error_m": [
+        9.20000000000365e-05,
+        -8.000000000001062e-06,
+        -0.0005340000000000067
+      ]
+    },
+    {
+      "group": "episode7",
+      "sample_id": "c994fba60a8a1cc83f07_attempt_003",
+      "slot": "J2",
+      "attempt": 3,
+      "obstruction": "clear",
+      "physical_success": null,
+      "flange_difference_m": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "scene_sha256": "accfae69d1b345fb7c77fcd50ddd304908e126b099f248a927773ee75ff6164e"
+}

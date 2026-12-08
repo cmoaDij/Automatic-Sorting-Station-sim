@@ -1,0 +1,15 @@
+#usda 1.0
+(
+    subLayers = [
+        @../bevel/station.usda@
+    ]
+)
+
+over "World"
+{
+    over "Physics"
+    {
+        int physxScene:timeStepsPerSecond = 1920
+    }
+}
+

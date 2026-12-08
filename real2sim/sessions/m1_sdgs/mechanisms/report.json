@@ -1,0 +1,19 @@
+{
+  "lid_torque_Nm": 0.065,
+  "torque_duration_s": 0.2,
+  "lid_excursion_deg": 1.938446233247358,
+  "max_hinge_anchor_separation_m": 7.826061955674941e-07,
+  "spare_force_N": 1.2,
+  "force_duration_s": 0.1,
+  "spare_box_displacement_m": [
+    0.033337295055389404,
+    4.035234451293945e-05,
+    5.960464477539063e-08
+  ],
+  "docked_box_displacement_m": [
+    -4.470348358154297e-08,
+    -3.3527612686157227e-08,
+    5.960464477539063e-08
+  ],
+  "scene_sha256": "fa794030cdd4964ffc53b2b313dd9f772e047d3560cca8cc4f140b14bf509834"
+}

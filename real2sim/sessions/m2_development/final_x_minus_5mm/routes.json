@@ -1,0 +1,6581 @@
+[
+  {
+    "rack": "A",
+    "slot": "A1",
+    "pick_levels": 0,
+    "pick_scanner_path": false,
+    "pick_failure": "No within-limit EAIK solution at [7.14200e-02 2.10000e-04 1.03878e+00] m.",
+    "place_levels": 0,
+    "place_scanner_path": false,
+    "place_failure": "No within-limit EAIK solution at [7.14200e-02 2.10000e-04 1.05402e+00] m.",
+    "attempt_reasons": {
+      "No within-limit EAIK solution": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "A2",
+    "pick_levels": 0,
+    "pick_scanner_path": false,
+    "pick_failure": "No within-limit EAIK solution at [0.08031 0.00962 1.03878] m.",
+    "place_levels": 0,
+    "place_scanner_path": false,
+    "place_failure": "No within-limit EAIK solution at [0.08031 0.00962 1.05402] m.",
+    "attempt_reasons": {
+      "No within-limit EAIK solution": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "A3",
+    "pick_levels": 0,
+    "pick_scanner_path": false,
+    "pick_failure": "No within-limit EAIK solution at [0.09735 0.01292 1.03878] m.",
+    "place_levels": 0,
+    "place_scanner_path": false,
+    "place_failure": "No within-limit EAIK solution at [0.09735 0.01292 1.05402] m.",
+    "attempt_reasons": {
+      "No within-limit EAIK solution": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "A4",
+    "pick_levels": 0,
+    "pick_scanner_path": false,
+    "pick_failure": "No within-limit EAIK solution at [0.10683 0.01141 1.03878] m.",
+    "place_levels": 0,
+    "place_scanner_path": false,
+    "place_failure": "No within-limit EAIK solution at [0.10683 0.01141 1.05402] m.",
+    "attempt_reasons": {
+      "No within-limit EAIK solution": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "A5",
+    "pick_levels": 0,
+    "pick_scanner_path": false,
+    "pick_failure": "No within-limit EAIK solution at [0.12244 0.01292 1.03878] m.",
+    "place_levels": 0,
+    "place_scanner_path": false,
+    "place_failure": "No within-limit EAIK solution at [0.12244 0.01292 1.05402] m.",
+    "attempt_reasons": {
+      "No within-limit EAIK solution": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "A6",
+    "pick_levels": 0,
+    "pick_scanner_path": false,
+    "pick_failure": "No within-limit EAIK solution at [0.13192 0.01141 1.03878] m.",
+    "place_levels": 0,
+    "place_scanner_path": false,
+    "place_failure": "No within-limit EAIK solution at [0.13192 0.01141 1.05402] m.",
+    "attempt_reasons": {
+      "No within-limit EAIK solution": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "A7",
+    "pick_levels": 0,
+    "pick_scanner_path": false,
+    "pick_failure": "No within-limit EAIK solution at [0.14446 0.01141 1.03878] m.",
+    "place_levels": 0,
+    "place_scanner_path": false,
+    "place_failure": "No within-limit EAIK solution at [0.14446 0.01141 1.05402] m.",
+    "attempt_reasons": {
+      "No within-limit EAIK solution": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "A8",
+    "pick_levels": 0,
+    "pick_scanner_path": false,
+    "pick_failure": "No within-limit EAIK solution at [0.15701 0.01141 1.03878] m.",
+    "place_levels": 0,
+    "place_scanner_path": false,
+    "place_failure": "No within-limit EAIK solution at [0.15701 0.01141 1.05402] m.",
+    "attempt_reasons": {
+      "No within-limit EAIK solution": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "A9",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link2/FingerCAD/Surface and /World/Workstation/Box_ALid/HandlingCollisions/YHigh.",
+    "place_levels": 0,
+    "place_scanner_path": false,
+    "place_failure": "No within-limit EAIK solution at [0.16955 0.01141 1.05402] m.",
+    "attempt_reasons": {
+      "Collision predicted": 2,
+      "No within-limit EAIK solution": 14
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "A10",
+    "pick_levels": 0,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/flange_link/SDKFlange/WristCamera/Bracket/Surface and /World/Workstation/Box_BLid/HandlingCollisions/XLow.",
+    "place_levels": 0,
+    "place_scanner_path": false,
+    "place_failure": "No within-limit EAIK solution at [0.19194 0.00279 1.05402] m.",
+    "attempt_reasons": {
+      "No within-limit EAIK solution": 13,
+      "Collision predicted": 3
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "B1",
+    "pick_levels": 0,
+    "pick_scanner_path": false,
+    "pick_failure": "No within-limit EAIK solution at [ 0.06703 -0.00509  1.03878] m.",
+    "place_levels": 0,
+    "place_scanner_path": false,
+    "place_failure": "No within-limit EAIK solution at [ 0.06703 -0.00509  1.05402] m.",
+    "attempt_reasons": {
+      "No within-limit EAIK solution": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "B2",
+    "pick_levels": 0,
+    "pick_scanner_path": false,
+    "pick_failure": "No within-limit EAIK solution at [ 0.07962 -0.00738  1.03878] m.",
+    "place_levels": 0,
+    "place_scanner_path": false,
+    "place_failure": "No within-limit EAIK solution at [ 0.07962 -0.00738  1.05402] m.",
+    "attempt_reasons": {
+      "No within-limit EAIK solution": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "B3",
+    "pick_levels": 0,
+    "pick_scanner_path": false,
+    "pick_failure": "No within-limit EAIK solution at [ 0.09217 -0.00738  1.03878] m.",
+    "place_levels": 0,
+    "place_scanner_path": false,
+    "place_failure": "No within-limit EAIK solution at [ 0.09217 -0.00738  1.05402] m.",
+    "attempt_reasons": {
+      "No within-limit EAIK solution": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "B4",
+    "pick_levels": 0,
+    "pick_scanner_path": false,
+    "pick_failure": "No within-limit EAIK solution at [ 0.10471 -0.00738  1.03878] m.",
+    "place_levels": 0,
+    "place_scanner_path": false,
+    "place_failure": "No within-limit EAIK solution at [ 0.10471 -0.00738  1.05402] m.",
+    "attempt_reasons": {
+      "No within-limit EAIK solution": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "B5",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_A_R03_C04/Cap.",
+    "place_levels": 0,
+    "place_scanner_path": false,
+    "place_failure": "No within-limit EAIK solution at [ 0.11794 -0.00292  1.05402] m.",
+    "attempt_reasons": {
+      "Collision predicted": 3,
+      "No within-limit EAIK solution": 13
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "B6",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_A_R03_C05/Cap.",
+    "place_levels": 0,
+    "place_scanner_path": false,
+    "place_failure": "No within-limit EAIK solution at [ 0.13192 -0.00113  1.05402] m.",
+    "attempt_reasons": {
+      "Collision predicted": 4,
+      "No within-limit EAIK solution": 12
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "B7",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_A_R02_C06/Cap.",
+    "place_levels": 0,
+    "place_scanner_path": false,
+    "place_failure": "No within-limit EAIK solution at [ 0.14446 -0.00113  1.05402] m.",
+    "attempt_reasons": {
+      "Collision predicted": 5,
+      "No within-limit EAIK solution": 11
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "B8",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_A_R01_C07/Cap.",
+    "place_levels": 0,
+    "place_scanner_path": false,
+    "place_failure": "No within-limit EAIK solution at [ 0.15558 -0.00292  1.05402] m.",
+    "attempt_reasons": {
+      "Collision predicted": 7,
+      "No within-limit EAIK solution": 9
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "B9",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_A_R01_C08/Cap.",
+    "place_levels": 0,
+    "place_scanner_path": false,
+    "place_failure": "No within-limit EAIK solution at [ 0.16812 -0.00292  1.05402] m.",
+    "attempt_reasons": {
+      "Collision predicted": 8,
+      "No within-limit EAIK solution": 8
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "B10",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_A_R01_C09/Cap.",
+    "place_levels": 0,
+    "place_scanner_path": false,
+    "place_failure": "No within-limit EAIK solution at [ 0.1821  -0.00113  1.05402] m.",
+    "attempt_reasons": {
+      "Collision predicted": 8,
+      "No within-limit EAIK solution": 8
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "C1",
+    "pick_levels": 0,
+    "pick_scanner_path": false,
+    "pick_failure": "No within-limit EAIK solution at [ 0.06703 -0.01764  1.03878] m.",
+    "place_levels": 0,
+    "place_scanner_path": false,
+    "place_failure": "No within-limit EAIK solution at [ 0.06703 -0.01764  1.05402] m.",
+    "attempt_reasons": {
+      "No within-limit EAIK solution": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "C2",
+    "pregrasp_joints": [
+      0.39753511110691786,
+      2.0534676075058425,
+      -1.9320989643269149,
+      1.551421671423956,
+      0.013033435133208648,
+      1.9693141693737548
+    ],
+    "grasp_joints": [
+      0.39681955724423323,
+      2.0517202081303063,
+      -1.841579036091104,
+      1.4626398130640945,
+      0.013044094487746793,
+      1.9685986340842367
+    ],
+    "grasp_orientation": [
+      [
+        0.012754543271790653,
+        -0.9999186575046634,
+        -1.2245471833208046e-16
+      ],
+      [
+        -0.9999186575046634,
+        -0.012754543271790653,
+        -1.5619810592384832e-18
+      ],
+      [
+        0.0,
+        1.2246467991473535e-16,
+        -1.0000000000000002
+      ]
+    ],
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "No within-limit EAIK solution at [ 0.08738 -0.02511  1.03941] m.",
+    "place_levels": 0,
+    "place_scanner_path": false,
+    "place_failure": "No within-limit EAIK solution at [ 0.07962 -0.01993  1.05402] m.",
+    "attempt_reasons": {
+      "No within-limit EAIK solution": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "C3",
+    "pregrasp_joints": [
+      0.353341391400277,
+      2.0553754855953468,
+      -1.9360852184128314,
+      1.5529097304789286,
+      0.013678977253184676,
+      0.354324845976417
+    ],
+    "grasp_joints": [
+      0.3525912081278335,
+      2.05347373449934,
+      -1.8453142515139926,
+      1.4640302492493946,
+      0.013689709320287236,
+      0.3535746692432573
+    ],
+    "grasp_orientation": [
+      [
+        0.9999186574333314,
+        0.012754548864002792,
+        1.561981744086953e-18
+      ],
+      [
+        0.012754548864002792,
+        -0.9999186574333314,
+        -1.2245471832334481e-16
+      ],
+      [
+        0.0,
+        1.2246467991473532e-16,
+        -1.0
+      ]
+    ],
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "No within-limit EAIK solution at [ 0.09993 -0.02511  1.0432 ] m.",
+    "place_levels": 0,
+    "place_scanner_path": false,
+    "place_failure": "No within-limit EAIK solution at [ 0.09217 -0.01993  1.05402] m.",
+    "attempt_reasons": {
+      "No within-limit EAIK solution": 14,
+      "Collision predicted": 2
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "C4",
+    "pregrasp_joints": [
+      0.32633632874686747,
+      2.0361232662490227,
+      -1.906145181590185,
+      1.5418473490339704,
+      0.014060414417755407,
+      0.3273198832063353
+    ],
+    "grasp_joints": [
+      0.3255575173861569,
+      2.035348311680057,
+      -1.8171943966277277,
+      1.4536605642718303,
+      0.014071264082431423,
+      0.32654107039081115
+    ],
+    "grasp_orientation": [
+      [
+        0.9999186574759155,
+        0.012754545525535083,
+        1.5619813352425735e-18
+      ],
+      [
+        0.012754545525535083,
+        -0.9999186574759155,
+        -1.2245471832855985e-16
+      ],
+      [
+        0.0,
+        1.2246467991473532e-16,
+        -1.0
+      ]
+    ],
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "No within-limit EAIK solution at [ 0.10471 -0.01993  1.04131] m.",
+    "place_levels": 0,
+    "place_scanner_path": false,
+    "place_failure": "No within-limit EAIK solution at [ 0.10471 -0.01993  1.05402] m.",
+    "attempt_reasons": {
+      "No within-limit EAIK solution": 14,
+      "Collision predicted": 2
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "C5",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_A_R02_C04/Cap.",
+    "place_levels": 0,
+    "place_scanner_path": false,
+    "place_failure": "No within-limit EAIK solution at [ 0.11721 -0.01764  1.05402] m.",
+    "attempt_reasons": {
+      "Collision predicted": 8,
+      "No within-limit EAIK solution": 8
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "C6",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_A_R03_C05/Cap.",
+    "place_levels": 0,
+    "place_scanner_path": false,
+    "place_failure": "No within-limit EAIK solution at [ 0.12975 -0.01764  1.05402] m.",
+    "attempt_reasons": {
+      "Collision predicted": 8,
+      "No within-limit EAIK solution": 8
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "C7",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_A_R02_C06/Cap.",
+    "place_levels": 0,
+    "place_scanner_path": false,
+    "place_failure": "No within-limit EAIK solution at [ 0.14303 -0.01547  1.05402] m.",
+    "attempt_reasons": {
+      "Collision predicted": 8,
+      "No within-limit EAIK solution": 8
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "C8",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_A_R02_C07_dense/Cap.",
+    "place_levels": 2,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_A_R04_C08/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 9,
+      "No within-limit EAIK solution": 7
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "C9",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_A_R02_C08/Cap.",
+    "place_levels": 2,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_A_R04_C09_dense/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 11,
+      "No within-limit EAIK solution": 5
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "C10",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_A_R03_C09/Cap.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_A_R03_C09/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 12,
+      "No within-limit EAIK solution": 4
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "D1",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Workstation/Box_A/HandlingCollisions/XLow.",
+    "place_levels": 0,
+    "place_scanner_path": false,
+    "place_failure": "No within-limit EAIK solution at [ 0.06708 -0.03247  1.05402] m.",
+    "attempt_reasons": {
+      "Collision predicted": 4,
+      "No within-limit EAIK solution": 12
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "D2",
+    "pregrasp_joints": [
+      0.40930661177494,
+      2.003906240969261,
+      -1.8540323302675745,
+      1.5230687835615688,
+      0.01285712552090068,
+      1.9810853378418356
+    ],
+    "grasp_joints": [
+      0.4085817117205788,
+      2.0049537495672283,
+      -1.7679224576922492,
+      1.4359020787765227,
+      0.012868034552143914,
+      1.9803604599121085
+    ],
+    "grasp_orientation": [
+      [
+        0.012754541400896102,
+        -0.9999186575285275,
+        -1.2245471833500297e-16
+      ],
+      [
+        -0.9999186575285275,
+        -0.012754541400896102,
+        -1.561980830119981e-18
+      ],
+      [
+        0.0,
+        1.2246467991473532e-16,
+        -1.0
+      ]
+    ],
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "No within-limit EAIK solution at [ 0.08738 -0.03765  1.04699] m.",
+    "place_levels": 0,
+    "place_scanner_path": false,
+    "place_failure": "No within-limit EAIK solution at [ 0.07962 -0.03247  1.05402] m.",
+    "attempt_reasons": {
+      "Collision predicted": 6,
+      "No within-limit EAIK solution": 10
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "D3",
+    "pregrasp_joints": [
+      0.36390284179415655,
+      2.0047653512553136,
+      -1.8562964411862657,
+      1.5238747515900268,
+      0.013527071735022211,
+      0.3648861732056523
+    ],
+    "grasp_joints": [
+      0.36314062988093365,
+      2.0057365357610317,
+      -1.7700710563659188,
+      1.4366678679464355,
+      0.013538085355443208,
+      0.36412397108439754
+    ],
+    "grasp_orientation": [
+      [
+        0.9999186573347886,
+        0.012754556589461185,
+        1.5619826901827421e-18
+      ],
+      [
+        0.012754556589461185,
+        -0.9999186573347886,
+        -1.224547183112768e-16
+      ],
+      [
+        0.0,
+        1.2246467991473532e-16,
+        -1.0
+      ]
+    ],
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "No within-limit EAIK solution at [ 0.09217 -0.03247  1.04509] m.",
+    "place_levels": 0,
+    "place_scanner_path": false,
+    "place_failure": "No within-limit EAIK solution at [ 0.09217 -0.03247  1.05402] m.",
+    "attempt_reasons": {
+      "No within-limit EAIK solution": 12,
+      "Collision predicted": 4
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "D4",
+    "pregrasp_joints": [
+      0.35433455199161523,
+      1.963754101404347,
+      -1.7937065843850668,
+      1.502166041324947,
+      0.013664821623821322,
+      1.9261143640179004
+    ],
+    "grasp_joints": [
+      0.3535462467697035,
+      1.9667122148246818,
+      -1.7104179901057803,
+      1.4159085574847872,
+      0.013676109548385273,
+      1.925326065953465
+    ],
+    "grasp_orientation": [
+      [
+        0.012754553110726263,
+        -0.9999186573791619,
+        -1.2245471831671096e-16
+      ],
+      [
+        -0.9999186573791619,
+        -0.012754553110726263,
+        -1.5619822641605835e-18
+      ],
+      [
+        0.0,
+        1.2246467991473532e-16,
+        -1.0
+      ]
+    ],
+    "lift_joints": [
+      0.35472821672020904,
+      1.9654528154523385,
+      -1.8401565247002472,
+      1.5469226456599419,
+      0.013659181468514081,
+      1.9265080250810804
+    ],
+    "pick_levels": 3,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Tubes/Rack_A_R04_C05_dense/Cap.",
+    "place_levels": 0,
+    "place_scanner_path": false,
+    "place_failure": "No within-limit EAIK solution at [ 0.10471 -0.03247  1.05402] m.",
+    "attempt_reasons": {
+      "No within-limit EAIK solution": 11,
+      "Collision predicted": 5
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "D5",
+    "pregrasp_joints": [
+      0.3259243216507688,
+      1.9461295835653347,
+      -1.7677835297314906,
+      1.4934735667821357,
+      0.014066218952134335,
+      1.897704240118406
+    ],
+    "grasp_joints": [
+      0.32510431588720623,
+      1.949850833117372,
+      -1.685568106179921,
+      1.4075253548955988,
+      0.014077637492523998,
+      1.8968842326647168
+    ],
+    "grasp_orientation": [
+      [
+        0.012754550871784842,
+        -0.9999186574077208,
+        -1.2245471832020842e-16
+      ],
+      [
+        -0.9999186574077208,
+        -0.012754550871784842,
+        -1.561981989969339e-18
+      ],
+      [
+        0.0,
+        1.2246467991473532e-16,
+        -1.0
+      ]
+    ],
+    "lift_joints": [
+      0.32633382578670345,
+      1.9473733311195822,
+      -1.8135129726726562,
+      1.5379650210348235,
+      0.014060513085805582,
+      1.898113744999688
+    ],
+    "pick_levels": 3,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Tubes/Rack_A_R04_C06/Cap.",
+    "place_levels": 3,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Foot and /World/Tubes/Rack_A_R04_C06/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 8,
+      "No within-limit EAIK solution": 8
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "D6",
+    "pregrasp_joints": [
+      0.31091190773245003,
+      1.9594885708605565,
+      -1.788183965971281,
+      1.5003023541526677,
+      0.014273779971142986,
+      -2.829697258886442
+    ],
+    "grasp_joints": [
+      0.3100865068725507,
+      1.9626114768789078,
+      -1.7051305132130994,
+      1.4141142093435413,
+      0.014285098021703302,
+      -2.8305226662829215
+    ],
+    "grasp_orientation": [
+      [
+        -0.9999186575470386,
+        -0.012754539949686347,
+        -1.561980652398043e-18
+      ],
+      [
+        -0.012754539949686347,
+        0.9999186575470386,
+        1.224547183372699e-16
+      ],
+      [
+        0.0,
+        1.224646799147353e-16,
+        -0.9999999999999999
+      ]
+    ],
+    "lift_joints": [
+      0.31132411777291447,
+      1.9610885508660987,
+      -1.8344758596889374,
+      1.5450001503789546,
+      0.014268124029183316,
+      -2.829285045681448
+    ],
+    "pick_levels": 3,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Tubes/Rack_A_R04_C07_dense/Cap.",
+    "place_levels": 3,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Foot and /World/Tubes/Rack_A_R04_C07_dense/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 10,
+      "No within-limit EAIK solution": 6
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "D7",
+    "pregrasp_joints": [
+      0.2820186723485367,
+      1.9439758145778594,
+      -1.7655105450146968,
+      1.4927236117568174,
+      0.014664127545799932,
+      -2.8585908921631944
+    ],
+    "grasp_joints": [
+      0.2811628289938959,
+      1.9477618224456776,
+      -1.683385262006946,
+      1.406799765943898,
+      0.014675504924205995,
+      -2.859446751966145
+    ],
+    "grasp_orientation": [
+      [
+        -0.9999186574134096,
+        -0.01275455042580586,
+        -1.5619819353526656e-18
+      ],
+      [
+        -0.01275455042580586,
+        0.9999186574134096,
+        1.2245471832090509e-16
+      ],
+      [
+        0.0,
+        1.2246467991473532e-16,
+        -1.0
+      ]
+    ],
+    "lift_joints": [
+      0.2824460964657938,
+      1.9451811420191696,
+      -1.8111795156886645,
+      1.537193521510904,
+      0.014658441449285853,
+      -2.8581634599383037
+    ],
+    "pick_levels": 3,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Tubes/Rack_A_R04_C08/Cap.",
+    "place_levels": 3,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Foot and /World/Tubes/Rack_A_R04_C08/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 13,
+      "No within-limit EAIK solution": 3
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "D8",
+    "pregrasp_joints": [
+      0.25260806867584407,
+      1.9300219235204805,
+      -1.7453847297176193,
+      1.4861147195593638,
+      0.015048892267810032,
+      -2.888002216328812
+    ],
+    "grasp_joints": [
+      0.2517223029362863,
+      1.9343761377248594,
+      -1.664033744660905,
+      1.4003961854718892,
+      0.015060280063871723,
+      -2.8888880092210796
+    ],
+    "grasp_orientation": [
+      [
+        -0.9999186575172848,
+        -0.012754542282292771,
+        -1.561980938059942e-18
+      ],
+      [
+        -0.012754542282292771,
+        0.9999186575172848,
+        1.2245471833362614e-16
+      ],
+      [
+        0.0,
+        1.224646799147353e-16,
+        -0.9999999999999999
+      ]
+    ],
+    "lift_joints": [
+      0.253050449268466,
+      1.930892205609739,
+      -1.7905348215335006,
+      1.530401185358027,
+      0.015043200406128943,
+      -2.887559822288948
+    ],
+    "pick_levels": 3,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Tubes/Rack_A_R04_C09_dense/Cap.",
+    "place_levels": 3,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Foot and /World/Tubes/Rack_A_R04_C09_dense/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 15,
+      "No within-limit EAIK solution": 1
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "D9",
+    "pregrasp_joints": [
+      0.2068138527383594,
+      1.8911320175134776,
+      -1.689434529568775,
+      1.4683519632047197,
+      0.015621940253436772,
+      1.778590784567272
+    ],
+    "grasp_joints": [
+      0.20587146883080365,
+      1.8969726826968278,
+      -1.6100057988207734,
+      1.3830678398103178,
+      0.015633393364428372,
+      1.777648355161027
+    ],
+    "grasp_orientation": [
+      [
+        0.012754545512469795,
+        -0.9999186574760821,
+        -1.2245471832858026e-16
+      ],
+      [
+        -0.9999186574760821,
+        -0.012754545512469795,
+        -1.5619813336425371e-18
+      ],
+      [
+        0.0,
+        1.2246467991473532e-16,
+        -1.0
+      ]
+    ],
+    "lift_joints": [
+      0.2072845269122916,
+      1.8911397879543923,
+      -1.7332971696469972,
+      1.5122141844369104,
+      0.01561621479537667,
+      1.779061481339168
+    ],
+    "pick_levels": 3,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Tubes/Rack_A_R04_C10_dense/Cap.",
+    "place_levels": 3,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Foot and /World/Tubes/Rack_A_R04_C10_dense/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "D10",
+    "pregrasp_joints": [
+      0.1923920707205613,
+      1.9067158849249557,
+      -1.7124387501359002,
+      1.475545820461159,
+      0.015795716057538378,
+      -2.948220754040147
+    ],
+    "grasp_joints": [
+      0.19144882333360158,
+      1.9119609939480533,
+      -1.632259275873522,
+      1.3901063323314808,
+      0.015806965952884333,
+      -2.949164052074007
+    ],
+    "grasp_orientation": [
+      [
+        -0.9999186574198177,
+        -0.012754549923424624,
+        -1.5619818738287084e-18
+      ],
+      [
+        -0.012754549923424624,
+        0.9999186574198177,
+        1.2245471832168986e-16
+      ],
+      [
+        0.0,
+        1.224646799147353e-16,
+        -0.9999999999999999
+      ]
+    ],
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link2/FingerCAD/Surface and /World/Workstation/Box_A/HandlingCollisions/XHigh.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Workstation/Robot/gripper_link2/FingerCAD/Surface and /World/Workstation/Box_A/HandlingCollisions/XHigh.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "E1",
+    "pregrasp_joints": [
+      0.4297397528090139,
+      1.9987271540833529,
+      -1.8456232540018966,
+      1.5200983432100497,
+      0.012546804185352478,
+      0.43072139559025846
+    ],
+    "grasp_joints": [
+      0.4290302494317819,
+      2.0000534113669826,
+      -1.759935479575446,
+      1.4330754061558233,
+      0.012557665789795447,
+      0.4300119194678089
+    ],
+    "grasp_orientation": [
+      [
+        0.9999186574705591,
+        0.01275454594545511,
+        1.5619813866679452e-18
+      ],
+      [
+        0.01275454594545511,
+        -0.9999186574705591,
+        -1.2245471832790389e-16
+      ],
+      [
+        0.0,
+        1.224646799147353e-16,
+        -0.9999999999999999
+      ]
+    ],
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Workstation/Box_A/HandlingCollisions/XLow.",
+    "place_levels": 0,
+    "place_scanner_path": false,
+    "place_failure": "No within-limit EAIK solution at [ 0.06708 -0.04502  1.05402] m.",
+    "attempt_reasons": {
+      "Collision predicted": 8,
+      "No within-limit EAIK solution": 8
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "E2",
+    "pregrasp_joints": [
+      0.42172762754766335,
+      1.9569879415698175,
+      -1.7821480419124593,
+      1.4982613194422774,
+      0.012669156763875478,
+      1.993505934761914
+    ],
+    "grasp_joints": [
+      0.42099364922070803,
+      1.9602915420567948,
+      -1.6993481769691723,
+      1.4121485515375358,
+      0.012680318762402276,
+      1.9927719823584429
+    ],
+    "grasp_orientation": [
+      [
+        0.01275454958089689,
+        -0.9999186574241868,
+        -1.2245471832222493e-16
+      ],
+      [
+        -0.9999186574241868,
+        -0.01275454958089689,
+        -1.5619818318811592e-18
+      ],
+      [
+        0.0,
+        1.2246467991473532e-16,
+        -1.0
+      ]
+    ],
+    "lift_joints": [
+      0.422094132275574,
+      1.9584801444841045,
+      -1.8282696990326774,
+      1.5428954156775898,
+      0.012663580576801614,
+      1.993872426467437
+    ],
+    "pick_levels": 3,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Tubes/Rack_A_R05_C03_dense/Cap.",
+    "place_levels": 0,
+    "place_scanner_path": false,
+    "place_failure": "No within-limit EAIK solution at [ 0.07962 -0.04502  1.05402] m.",
+    "attempt_reasons": {
+      "Collision predicted": 7,
+      "No within-limit EAIK solution": 9
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "E3",
+    "pregrasp_joints": [
+      0.40610109113724757,
+      1.9679876066622413,
+      -1.7990687574820272,
+      1.503982621216247,
+      0.012905328133121508,
+      -2.7345091145469227
+    ],
+    "grasp_joints": [
+      0.4053583366143765,
+      1.970784383672168,
+      -1.715548356538423,
+      1.4176558541091149,
+      0.012916475142184414,
+      -2.7352518473181955
+    ],
+    "grasp_orientation": [
+      [
+        -0.9999186574897844,
+        -0.012754544438243774,
+        -1.5619812020877914e-18
+      ],
+      [
+        -0.012754544438243774,
+        0.9999186574897844,
+        1.224547183302583e-16
+      ],
+      [
+        0.0,
+        1.224646799147353e-16,
+        -0.9999999999999999
+      ]
+    ],
+    "lift_joints": [
+      0.4064719877741205,
+      1.9697832309442171,
+      -1.8456746049510475,
+      1.548797629674306,
+      0.012899759176421721,
+      -2.7341382288517853
+    ],
+    "pick_levels": 3,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Tubes/Rack_A_R05_C04_dense/Cap.",
+    "place_levels": 3,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Foot and /World/Tubes/Rack_A_R05_C04_dense/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 10,
+      "No within-limit EAIK solution": 6
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "E4",
+    "pregrasp_joints": [
+      0.3783215387765613,
+      1.9478893659858976,
+      -1.7693374289563544,
+      1.4939852995902516,
+      0.013317335366768823,
+      -2.762288005457449
+    ],
+    "grasp_joints": [
+      0.3775458781373846,
+      1.951566532661996,
+      -1.6870601486798642,
+      1.40802051892293,
+      0.013328693440317174,
+      -2.7630636517656098
+    ],
+    "grasp_orientation": [
+      [
+        -0.9999186574105725,
+        -0.012754550648209845,
+        -1.5619819625892986e-18
+      ],
+      [
+        -0.012754550648209845,
+        0.9999186574105725,
+        1.2245471832055764e-16
+      ],
+      [
+        0.0,
+        1.224646799147353e-16,
+        -0.9999999999999998
+      ]
+    ],
+    "lift_joints": [
+      0.37870887347994797,
+      1.9491593174499497,
+      -1.8151083900803169,
+      1.5384914662049791,
+      0.013311660587849161,
+      -2.761900677998274
+    ],
+    "pick_levels": 3,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Tubes/Rack_A_R05_C05_dense/Cap.",
+    "place_levels": 3,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Foot and /World/Tubes/Rack_A_R05_C05_dense/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 13,
+      "No within-limit EAIK solution": 3
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "E5",
+    "pregrasp_joints": [
+      0.3498893420499778,
+      1.9293844158370153,
+      -1.7423515506627079,
+      1.4851198750596772,
+      0.013728379867974816,
+      -2.7907198279960337
+    ],
+    "grasp_joints": [
+      0.34908068129918846,
+      1.9338241688062991,
+      -1.6611138269866847,
+      1.3994312925044587,
+      0.013739909958577101,
+      -2.791528482800017
+    ],
+    "grasp_orientation": [
+      [
+        -0.9999186574422955,
+        -0.012754548161245688,
+        -1.5619816580240292e-18
+      ],
+      [
+        -0.012754548161245688,
+        0.9999186574422955,
+        1.2245471832444259e-16
+      ],
+      [
+        0.0,
+        1.2246467991473532e-16,
+        -1.0
+      ]
+    ],
+    "lift_joints": [
+      0.3502931635826956,
+      1.9302046313869088,
+      -1.787425850396975,
+      1.5293795017182328,
+      0.01372261871697189,
+      -2.79031600952884
+    ],
+    "pick_levels": 3,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Tubes/Rack_A_R05_C06/Cap.",
+    "place_levels": 3,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Foot and /World/Tubes/Rack_A_R05_C06/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "E6",
+    "pregrasp_joints": [
+      0.3208287831515566,
+      1.9124336940946751,
+      -1.7179756761522131,
+      1.4772898125520317,
+      0.0141370399415508,
+      -2.819780333009144
+    ],
+    "grasp_joints": [
+      0.31998721323559476,
+      1.9175341139595536,
+      -1.6376079717793395,
+      1.391809786369766,
+      0.014148698198380494,
+      -2.8206219063235665
+    ],
+    "grasp_orientation": [
+      [
+        -0.9999186574550069,
+        -0.012754547164712852,
+        -1.5619815359839544e-18
+      ],
+      [
+        -0.012754547164712852,
+        0.9999186574550069,
+        1.2245471832599928e-16
+      ],
+      [
+        0.0,
+        1.2246467991473532e-16,
+        -1.0
+      ]
+    ],
+    "lift_joints": [
+      0.321249048126925,
+      1.9128685398920524,
+      -1.7624673968086566,
+      1.5213526273541538,
+      0.014131214267906866,
+      -2.819360066440528
+    ],
+    "pick_levels": 3,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Tubes/Rack_A_R05_C07/Cap.",
+    "place_levels": 3,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Foot and /World/Tubes/Rack_A_R05_C07/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "E7",
+    "pregrasp_joints": [
+      0.2911694653719712,
+      1.8970113400099722,
+      -1.6961016149293469,
+      1.4704127843365766,
+      0.01454180944342598,
+      -2.8494399383244047
+    ],
+    "grasp_joints": [
+      0.29029527794394694,
+      1.9026829578846325,
+      -1.616461274216375,
+      1.385088108517511,
+      0.014553547418250101,
+      -2.850314139434117
+    ],
+    "grasp_orientation": [
+      [
+        -0.9999186574492955,
+        -0.01275454761245602,
+        -1.561981590816678e-18
+      ],
+      [
+        -0.01275454761245602,
+        0.9999186574492955,
+        1.2245471832529986e-16
+      ],
+      [
+        0.0,
+        1.2246467991473532e-16,
+        -1.0
+      ]
+    ],
+    "lift_joints": [
+      0.29160603036678223,
+      1.897116245942878,
+      -1.7401061389648331,
+      1.514318749519104,
+      0.014535943394535344,
+      -2.849003366608791
+    ],
+    "pick_levels": 3,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Tubes/Rack_A_R05_C08_dense/Cap.",
+    "place_levels": 3,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Foot and /World/Tubes/Rack_A_R05_C08_dense/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "E8",
+    "pregrasp_joints": [
+      0.26094642771651255,
+      1.8831014971182762,
+      -1.6766426621244674,
+      1.4644181125219067,
+      0.014941113181849985,
+      -2.879663613773418
+    ],
+    "grasp_joints": [
+      0.2600401286177667,
+      1.8892647189920506,
+      -1.5976085082104956,
+      1.3792071903316838,
+      0.014952878176896167,
+      -2.8805699377292213
+    ],
+    "grasp_orientation": [
+      [
+        -0.9999186575530588,
+        -0.012754539477735626,
+        -1.5619805946007488e-18
+      ],
+      [
+        -0.012754539477735626,
+        0.9999186575530588,
+        1.2245471833800717e-16
+      ],
+      [
+        0.0,
+        1.2246467991473535e-16,
+        -1.0000000000000002
+      ]
+    ],
+    "lift_joints": [
+      0.26139904251543733,
+      1.882924893401995,
+      -1.7202406908431045,
+      1.508199506170155,
+      0.014935233031041939,
+      -2.8792109866799693
+    ],
+    "pick_levels": 3,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Tubes/Rack_A_R05_C09/Cap.",
+    "place_levels": 3,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Foot and /World/Tubes/Rack_A_R05_C09/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "E9",
+    "pregrasp_joints": [
+      0.21392494754938074,
+      1.844809251293185,
+      -1.623236907495611,
+      1.4485878894131075,
+      0.015535070126730943,
+      1.7857022144972419
+    ],
+    "grasp_joints": [
+      0.21295807130431044,
+      1.852246781150411,
+      -1.545678628152096,
+      1.3635770538174716,
+      0.015546927861490367,
+      1.7847352941836991
+    ],
+    "grasp_orientation": [
+      [
+        0.012754542825933413,
+        -0.9999186575103505,
+        -1.2245471833277693e-16
+      ],
+      [
+        -0.9999186575103505,
+        -0.012754542825933413,
+        -1.561981004636719e-18
+      ],
+      [
+        0.0,
+        1.2246467991473532e-16,
+        -1.0
+      ]
+    ],
+    "lift_joints": [
+      0.2144078326136265,
+      1.843913936340666,
+      -1.6658408523715909,
+      1.4920946495475702,
+      0.015529142603890822,
+      1.786185121437022
+    ],
+    "pick_levels": 3,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Tubes/Rack_A_R05_C10/Cap.",
+    "place_levels": 3,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Foot and /World/Tubes/Rack_A_R05_C10/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "E10",
+    "pregrasp_joints": [
+      0.1651335777807761,
+      1.859667610838141,
+      -1.6452984210794395,
+      1.45501877741685,
+      0.01611502810125609,
+      0.1661118109343609
+    ],
+    "grasp_joints": [
+      0.1641410219804258,
+      1.866590765002461,
+      -1.5671627129667687,
+      1.369943913990066,
+      0.01612643382251555,
+      0.16511919171765355
+    ],
+    "grasp_orientation": [
+      [
+        0.9999186574504417,
+        0.012754547522597729,
+        1.5619815798122111e-18
+      ],
+      [
+        0.012754547522597729,
+        -0.9999186574504417,
+        -1.2245471832544022e-16
+      ],
+      [
+        0.0,
+        1.2246467991473532e-16,
+        -1.0
+      ]
+    ],
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link2/FingerCAD/Surface and /World/Workstation/Box_A/HandlingCollisions/XHigh.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Workstation/Robot/gripper_link2/FingerCAD/Surface and /World/Workstation/Box_A/HandlingCollisions/XHigh.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "F1",
+    "pregrasp_joints": [
+      0.44275771299141287,
+      1.9524837254634804,
+      -1.7749783826922307,
+      1.4958589225692211,
+      0.012346400332709173,
+      0.44373882278584587
+    ],
+    "grasp_joints": [
+      0.4420404437672367,
+      1.9559980296649373,
+      -1.6924735775275777,
+      1.4098309540725609,
+      0.012357497038733456,
+      0.4430215846916976
+    ],
+    "grasp_orientation": [
+      [
+        0.9999186574878084,
+        0.012754544593161964,
+        1.561981221059798e-18
+      ],
+      [
+        0.012754544593161964,
+        -0.9999186574878084,
+        -1.224547183300163e-16
+      ],
+      [
+        0.0,
+        1.2246467991473532e-16,
+        -1.0
+      ]
+    ],
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Workstation/Box_A/HandlingCollisions/XLow.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_A_R07_C01/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 12,
+      "No within-limit EAIK solution": 4
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "F2",
+    "pregrasp_joints": [
+      0.4348492714067511,
+      1.9121478534186434,
+      -1.715318261031393,
+      1.4764365431517437,
+      0.01246846319481909,
+      2.006627081948454
+    ],
+    "grasp_joints": [
+      0.4341065829036199,
+      1.9173204913659525,
+      -1.6350421326083062,
+      1.3909785129015546,
+      0.012479880135174426,
+      2.0058844234235025
+    ],
+    "grasp_orientation": [
+      [
+        0.012754547815734318,
+        -0.9999186574467025,
+        -1.224547183249823e-16
+      ],
+      [
+        -0.9999186574467025,
+        -0.012754547815734318,
+        -1.5619816157110898e-18
+      ],
+      [
+        0.0,
+        1.2246467991473532e-16,
+        -1.0
+      ]
+    ],
+    "lift_joints": [
+      0.43522010623479535,
+      1.9125409448589465,
+      -1.7597487391397633,
+      1.520478552230296,
+      0.012462759981469507,
+      2.0069979017287762
+    ],
+    "pick_levels": 3,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Tubes/Rack_A_R06_C03/Cap.",
+    "place_levels": 3,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Foot and /World/Tubes/Rack_A_R06_C03/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 14,
+      "No within-limit EAIK solution": 2
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "F3",
+    "pregrasp_joints": [
+      0.41869769937594414,
+      1.9224225449315,
+      -1.7307122943780944,
+      1.4813525795047546,
+      0.012715203419527032,
+      -2.7219129155147406
+    ],
+    "grasp_joints": [
+      0.4179452673528541,
+      1.9271822272702952,
+      -1.6498983697462772,
+      1.3957694014278186,
+      0.012726617070385693,
+      -2.7226653218393997
+    ],
+    "grasp_orientation": [
+      [
+        -0.9999186573902034,
+        -0.012754552245133985,
+        -1.5619821581561023e-18
+      ],
+      [
+        -0.012754552245133985,
+        0.9999186573902034,
+        1.2245471831806314e-16
+      ],
+      [
+        0.0,
+        1.2246467991473537e-16,
+        -1.0000000000000004
+      ]
+    ],
+    "lift_joints": [
+      0.41907340942601223,
+      1.9230557400433739,
+      -1.775502851302248,
+      1.5255147172181802,
+      0.012709501574389215,
+      -2.721537218378371
+    ],
+    "pick_levels": 3,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Tubes/Rack_A_R06_C04/Cap.",
+    "place_levels": 3,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Foot and /World/Tubes/Rack_A_R06_C04/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "F4",
+    "pregrasp_joints": [
+      0.390279411390309,
+      1.9024645331411518,
+      -1.7020206767844905,
+      1.4722515693940403,
+      0.013141225516460686,
+      -2.750330380993518
+    ],
+    "grasp_joints": [
+      0.38949189834259457,
+      1.9079849216931173,
+      -1.6221888120137509,
+      1.3868889630582224,
+      0.01315288170087614,
+      -2.7511178758239576
+    ],
+    "grasp_orientation": [
+      [
+        -0.9999186574419182,
+        -0.012754548190803192,
+        -1.5619816616437794e-18
+      ],
+      [
+        -0.012754548190803192,
+        0.9999186574419182,
+        1.224547183243964e-16
+      ],
+      [
+        0.0,
+        1.224646799147353e-16,
+        -0.9999999999999999
+      ]
+    ],
+    "lift_joints": [
+      0.3906726446243045,
+      1.9026565930575519,
+      -1.746153587167229,
+      1.5161975860497332,
+      0.013135402118829465,
+      -2.749937156946382
+    ],
+    "pick_levels": 3,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Tubes/Rack_A_R06_C05/Cap.",
+    "place_levels": 3,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Foot and /World/Tubes/Rack_A_R06_C05/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "F5",
+    "pregrasp_joints": [
+      0.36115391579863143,
+      1.8840266531756473,
+      -1.6759042458062394,
+      1.4641840637753312,
+      0.013566836698502005,
+      -2.7794553609966455
+    ],
+    "grasp_joints": [
+      0.3603311363574644,
+      1.890209771871418,
+      -1.596892833700176,
+      1.3789783659770638,
+      0.013578694545495207,
+      -2.7802781307620243
+    ],
+    "grasp_orientation": [
+      [
+        -0.999918657476831,
+        -0.012754545453757659,
+        -1.5619813264523743e-18
+      ],
+      [
+        -0.012754545453757659,
+        0.999918657476831,
+        1.2245471832867197e-16
+      ],
+      [
+        0.0,
+        1.224646799147353e-16,
+        -0.9999999999999999
+      ]
+    ],
+    "lift_joints": [
+      0.3615647667630313,
+      1.8838388032629414,
+      -1.7194870810771963,
+      1.5079603214908897,
+      0.013560912101409528,
+      -2.779044514962926
+    ],
+    "pick_levels": 3,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Tubes/Rack_A_R06_C06/Cap.",
+    "place_levels": 3,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Foot and /World/Tubes/Rack_A_R06_C06/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "F6",
+    "pregrasp_joints": [
+      0.3313457050764592,
+      1.867086917560715,
+      -1.652256125386518,
+      1.4570649436785423,
+      0.013990507560944554,
+      -2.8092633891328185
+    ],
+    "grasp_joints": [
+      0.33048767734271634,
+      1.8738468268297703,
+      -1.5739297554679337,
+      1.3719666554050383,
+      0.014002520656346107,
+      -2.8101214167983963
+    ],
+    "grasp_orientation": [
+      [
+        -0.9999186574917971,
+        -0.012754544280465052,
+        -1.5619811827654707e-18
+      ],
+      [
+        -0.012754544280465052,
+        0.9999186574917971,
+        1.2245471833050479e-16
+      ],
+      [
+        0.0,
+        1.2246467991473532e-16,
+        -1.0
+      ]
+    ],
+    "lift_joints": [
+      0.33177416696177753,
+      1.866571855791313,
+      -1.695378547244204,
+      1.5007084202620007,
+      0.013984504885501181,
+      -2.8088349273895385
+    ],
+    "pick_levels": 3,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Tubes/Rack_A_R06_C07_dense/Cap.",
+    "place_levels": 3,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Foot and /World/Tubes/Rack_A_R06_C07_dense/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "F7",
+    "pregrasp_joints": [
+      0.3008852754995175,
+      1.851633677199275,
+      -1.6309906489885893,
+      1.4508201283157698,
+      0.014410606383002733,
+      -2.839724003283127
+    ],
+    "grasp_joints": [
+      0.29999224050533835,
+      1.8588940564495653,
+      -1.5532350138477988,
+      1.3657912395467964,
+      0.014422722950911293,
+      -2.8406170488656226
+    ],
+    "grasp_orientation": [
+      [
+        -0.9999186573594989,
+        -0.012754554652232086,
+        -1.5619824529406007e-18
+      ],
+      [
+        -0.012754554652232086,
+        0.9999186573594989,
+        1.2245471831430294e-16
+      ],
+      [
+        0.0,
+        1.224646799147353e-16,
+        -0.9999999999999998
+      ]
+    ],
+    "lift_joints": [
+      0.3013312304084379,
+      1.8508373667038676,
+      -1.6737281455075534,
+      1.4943603603551026,
+      0.014404551429529455,
+      -2.8392780432035063
+    ],
+    "pick_levels": 3,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Tubes/Rack_A_R06_C08/Cap.",
+    "place_levels": 3,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Foot and /World/Tubes/Rack_A_R06_C08/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "F8",
+    "pregrasp_joints": [
+      0.26980930134960035,
+      1.8376630995667265,
+      -1.612039076039577,
+      1.4453848326800607,
+      0.014825415756941851,
+      -2.8708005209513354
+    ],
+    "grasp_joints": [
+      0.2688817400525938,
+      1.8453553973390076,
+      -1.534757029270965,
+      1.3603967311019067,
+      0.014837579009569168,
+      -2.87172810449872
+    ],
+    "grasp_orientation": [
+      [
+        -0.9999186574627462,
+        -0.012754546557966708,
+        -1.5619814616789821e-18
+      ],
+      [
+        -0.012754546557966708,
+        0.9999186574627462,
+        1.2245471832694707e-16
+      ],
+      [
+        0.0,
+        1.2246467991473532e-16,
+        -1.0
+      ]
+    ],
+    "lift_joints": [
+      0.27027251178640643,
+      1.8366261185958308,
+      -1.6544557932558102,
+      1.4888453967019313,
+      0.014819336832275098,
+      -2.870337299528306
+    ],
+    "pick_levels": 3,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Tubes/Rack_A_R06_C09/Cap.",
+    "place_levels": 3,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Foot and /World/Tubes/Rack_A_R06_C09/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "F9",
+    "pregrasp_joints": [
+      0.22150116383263718,
+      1.799701436745675,
+      -1.5607398063225142,
+      1.4313159477072883,
+      0.015441653849951109,
+      1.7932787565758792
+    ],
+    "grasp_joints": [
+      0.2205086658095654,
+      1.8084995551829621,
+      -1.4845808148904482,
+      1.346343505789628,
+      0.015453942113382801,
+      1.7922862161840145
+    ],
+    "grasp_orientation": [
+      [
+        0.01275454998443526,
+        -0.9999186574190395,
+        -1.2245471832159455e-16
+      ],
+      [
+        -0.9999186574190395,
+        -0.01275454998443526,
+        -1.5619818813003565e-18
+      ],
+      [
+        0.0,
+        1.2246467991473532e-16,
+        -1.0
+      ]
+    ],
+    "lift_joints": [
+      0.22199682098413343,
+      1.7980574608136468,
+      -1.6023876010147475,
+      1.4746153706427148,
+      0.015435511350776476,
+      1.7937744347453615
+    ],
+    "pick_levels": 3,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Tubes/Rack_A_R06_C10/Cap.",
+    "place_levels": 3,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Foot and /World/Tubes/Rack_A_R06_C10/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "F10",
+    "pregrasp_joints": [
+      0.1710439931195218,
+      1.813728693837672,
+      -1.58101089263208,
+      1.4367652134886644,
+      0.016046781611949168,
+      0.17202259888967175
+    ],
+    "grasp_joints": [
+      0.17002331517391056,
+      1.822099721585424,
+      -1.5044349921480127,
+      1.351801900220103,
+      0.01605860730281261,
+      0.17100185796503986
+    ],
+    "grasp_orientation": [
+      [
+        0.999918657483056,
+        0.012754544965736065,
+        1.561981266686966e-18
+      ],
+      [
+        0.012754544965736065,
+        -0.999918657483056,
+        -1.224547183294343e-16
+      ],
+      [
+        0.0,
+        1.224646799147353e-16,
+        -0.9999999999999999
+      ]
+    ],
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link2/FingerCAD/Surface and /World/Workstation/Box_A/HandlingCollisions/XHigh.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Workstation/Robot/gripper_link2/FingerCAD/Surface and /World/Workstation/Box_A/HandlingCollisions/XHigh.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "G1",
+    "pregrasp_joints": [
+      0.4565044736949191,
+      1.9082612168293016,
+      -1.7092431524893057,
+      1.4745144458129191,
+      0.012132506866876724,
+      0.45748495000317835
+    ],
+    "grasp_joints": [
+      0.4557799407054861,
+      1.9135942655903024,
+      -1.6291724595064936,
+      1.3891019101381241,
+      0.012143837856707584,
+      0.4567604522513875
+    ],
+    "grasp_orientation": [
+      [
+        0.9999186575010391,
+        0.012754543555907768,
+        1.5619810940327949e-18
+      ],
+      [
+        0.012754543555907768,
+        -0.9999186575010391,
+        -1.224547183316366e-16
+      ],
+      [
+        0.0,
+        1.224646799147353e-16,
+        -0.9999999999999999
+      ]
+    ],
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Workstation/Box_A/HandlingCollisions/XLow.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Workstation/Box_A/HandlingCollisions/XLow.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "G2",
+    "pregrasp_joints": [
+      0.4487276182200932,
+      1.8689859200872858,
+      -1.6527495089671358,
+      1.457201269196565,
+      0.012253861082893724,
+      2.020504821339001
+    ],
+    "grasp_joints": [
+      0.4479767078966077,
+      1.8757357918156714,
+      -1.5744099365221629,
+      1.3721026196702066,
+      0.012265533234071757,
+      2.019753945309944
+    ],
+    "grasp_orientation": [
+      [
+        0.012754556206823475,
+        -0.9999186573396693,
+        -1.224547183118745e-16
+      ],
+      [
+        -0.9999186573396693,
+        -0.012754556206823475,
+        -1.5619826433231375e-18
+      ],
+      [
+        0.0,
+        1.2246467991473532e-16,
+        -1.0
+      ]
+    ],
+    "lift_joints": [
+      0.4491025376137143,
+      1.868476629869848,
+      -1.6958808997721573,
+      1.50084654304582,
+      0.012248030749201,
+      2.020879723529431
+    ],
+    "pick_levels": 3,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Tubes/Rack_A_R07_C03_dense/Cap.",
+    "place_levels": 3,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Foot and /World/Tubes/Rack_A_R07_C03_dense/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "G3",
+    "pregrasp_joints": [
+      0.43202154122404535,
+      1.8786219030948592,
+      -1.6668083115159569,
+      1.4614172925846836,
+      0.012511907708376402,
+      -2.708589562851425
+    ],
+    "grasp_joints": [
+      0.43125980391043406,
+      1.8850306869569158,
+      -1.5880671635023336,
+      1.3762578260239922,
+      0.012523590523359385,
+      -2.709351270243843
+    ],
+    "grasp_orientation": [
+      [
+        -0.9999186574156733,
+        -0.012754550248330719,
+        -1.5619819136182294e-18
+      ],
+      [
+        -0.012754550248330719,
+        0.9999186574156733,
+        1.2245471832118232e-16
+      ],
+      [
+        0.0,
+        1.2246467991473532e-16,
+        -1.0
+      ]
+    ],
+    "lift_joints": [
+      0.43240187709328604,
+      1.8783057253854896,
+      -1.7102097223160475,
+      1.505139638435402,
+      0.012506071754929238,
+      -2.708209242005218
+    ],
+    "pick_levels": 3,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Tubes/Rack_A_R07_C04_dense/Cap.",
+    "place_levels": 3,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Foot and /World/Tubes/Rack_A_R07_C04_dense/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "G4",
+    "pregrasp_joints": [
+      0.40294583088941227,
+      1.8586533577911055,
+      -1.6389136749957678,
+      1.4531209952858548,
+      0.012952632029008093,
+      -2.7376642952017547
+    ],
+    "grasp_joints": [
+      0.4021466550963253,
+      1.8657306422676143,
+      -1.5609507398095708,
+      1.3680704199184177,
+      0.012964592886693271,
+      -2.7384634485771278
+    ],
+    "grasp_orientation": [
+      [
+        -0.9999186573452258,
+        -0.01275455577121567,
+        -1.561982589976567e-18
+      ],
+      [
+        -0.01275455577121567,
+        0.9999186573452258,
+        1.2245471831255497e-16
+      ],
+      [
+        0.0,
+        1.2246467991473532e-16,
+        -1.0
+      ]
+    ],
+    "lift_joints": [
+      0.4033448659623211,
+      1.857959726439681,
+      -1.6817912247542544,
+      1.4966973435050779,
+      0.01294665677750828,
+      -2.7372652714148997
+    ],
+    "pick_levels": 3,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Tubes/Rack_A_R07_C05_dense/Cap.",
+    "place_levels": 3,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Foot and /World/Tubes/Rack_A_R07_C05_dense/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "G5",
+    "pregrasp_joints": [
+      0.373102600563064,
+      1.8401510742077907,
+      -1.6134633772874547,
+      1.4457798409834366,
+      0.013393602057126142,
+      -2.7675068538817897
+    ],
+    "grasp_joints": [
+      0.37226568833698304,
+      1.8478129370989684,
+      -1.5361473330373971,
+      1.3607907199096463,
+      0.01340579834990141,
+      -2.768343752359899
+    ],
+    "grasp_orientation": [
+      [
+        -0.9999186573836496,
+        -0.012754552758917171,
+        -1.5619822210763957e-18
+      ],
+      [
+        -0.012754552758917171,
+        0.9999186573836496,
+        1.2245471831726055e-16
+      ],
+      [
+        0.0,
+        1.2246467991473535e-16,
+        -1.0000000000000002
+      ]
+    ],
+    "lift_joints": [
+      0.3735204857655101,
+      1.8391310674131276,
+      -1.655903248080699,
+      1.4892453140651956,
+      0.013387508719034269,
+      -2.767088975646321
+    ],
+    "pick_levels": 3,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Tubes/Rack_A_R07_C06_dense/Cap.",
+    "place_levels": 3,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Foot and /World/Tubes/Rack_A_R07_C06_dense/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "G6",
+    "pregrasp_joints": [
+      0.34251628102592724,
+      1.8231069285657817,
+      -1.5903717998705986,
+      1.4393160077079399,
+      0.013833173726367054,
+      -2.7980928475322897
+    ],
+    "grasp_joints": [
+      0.34164155800443563,
+      1.8312789647449588,
+      -1.5135923782936116,
+      1.3543524446976463,
+      0.013845556446479446,
+      -2.7989675666585536
+    ],
+    "grasp_orientation": [
+      [
+        -0.9999186574007767,
+        -0.012754551416169463,
+        -1.5619820566372274e-18
+      ],
+      [
+        -0.012754551416169463,
+        0.9999186574007767,
+        1.22454718319358e-16
+      ],
+      [
+        0.0,
+        1.2246467991473527e-16,
+        -0.9999999999999997
+      ]
+    ],
+    "lift_joints": [
+      0.34295305593524894,
+      1.821805021153465,
+      -1.6324462282839765,
+      1.4826983839859142,
+      0.013826986708235012,
+      -2.7976560746801735
+    ],
+    "pick_levels": 3,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Tubes/Rack_A_R07_C07_dense/Cap.",
+    "place_levels": 3,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Foot and /World/Tubes/Rack_A_R07_C07_dense/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "G7",
+    "pregrasp_joints": [
+      0.3112180836808389,
+      1.807521228847076,
+      -1.5695703635896394,
+      1.433660463343763,
+      0.014269579156636958,
+      -2.8293910822632804
+    ],
+    "grasp_joints": [
+      0.3103057231195234,
+      1.816136783346054,
+      -1.4932345566255274,
+      1.3486960774244263,
+      0.014282093036348531,
+      -2.83030344995599
+    ],
+    "grasp_orientation": [
+      [
+        -0.9999186575255844,
+        -0.01275454163164088,
+        -1.5619808583780663e-18
+      ],
+      [
+        -0.01275454163164088,
+        0.9999186575255844,
+        1.2245471833464253e-16
+      ],
+      [
+        0.0,
+        1.2246467991473532e-16,
+        -1.0
+      ]
+    ],
+    "lift_joints": [
+      0.3116736645166167,
+      1.805976570923817,
+      -1.6113403424620871,
+      1.4769815995335511,
+      0.014263325992128095,
+      -2.828935497988504
+    ],
+    "pick_levels": 3,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Tubes/Rack_A_R07_C08_dense/Cap.",
+    "place_levels": 3,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Foot and /World/Tubes/Rack_A_R07_C08_dense/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "G8",
+    "pregrasp_joints": [
+      0.279246254013521,
+      1.7934005949293619,
+      -1.5510041924192268,
+      1.4287517730548531,
+      0.014700944418926554,
+      -2.861363367882553
+    ],
+    "grasp_joints": [
+      0.2782966981934645,
+      1.8023993892316827,
+      -1.4750332561957207,
+      1.3437680773160867,
+      0.014713528270295928,
+      -2.862312942995676
+    ],
+    "grasp_orientation": [
+      [
+        -0.999918657374307,
+        -0.012754553491321012,
+        -1.5619823107699975e-18
+      ],
+      [
+        -0.012754553491321012,
+        0.999918657374307,
+        1.224547183161164e-16
+      ],
+      [
+        0.0,
+        1.224646799147353e-16,
+        -0.9999999999999999
+      ]
+    ],
+    "lift_joints": [
+      0.2797204229231274,
+      1.7916479938938394,
+      -1.5925215642213582,
+      1.4720287150659939,
+      0.014694655601505957,
+      -2.860889189470357
+    ],
+    "pick_levels": 3,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Tubes/Rack_A_R07_C09_dense/Cap.",
+    "place_levels": 3,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Foot and /World/Tubes/Rack_A_R07_C09_dense/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "G9",
+    "pregrasp_joints": [
+      0.2295887169184132,
+      1.7555482176554529,
+      -1.5014769963823653,
+      1.4163308364702658,
+      0.01534095480611608,
+      1.8013666437674285
+    ],
+    "grasp_joints": [
+      0.2285694123465154,
+      1.765513144496433,
+      -1.4263407236868793,
+      1.331213993229433,
+      0.015353701679390763,
+      1.8003472988371367
+    ],
+    "grasp_orientation": [
+      [
+        0.012754547061223642,
+        -0.9999186574563267,
+        -1.2245471832616092e-16
+      ],
+      [
+        -0.9999186574563267,
+        -0.012754547061223642,
+        -1.5619815233101813e-18
+      ],
+      [
+        0.0,
+        1.2246467991473532e-16,
+        -1.0
+      ]
+    ],
+    "lift_joints": [
+      0.23009773456450766,
+      1.7532794563424527,
+      -1.5424046597638323,
+      1.4595350684086208,
+      0.015334583338351582,
+      1.801875681418215
+    ],
+    "pick_levels": 3,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Tubes/Rack_A_R07_C10/Cap.",
+    "place_levels": 3,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Foot and /World/Tubes/Rack_A_R07_C10/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "G10",
+    "pregrasp_joints": [
+      0.17735347620807085,
+      1.7688124425143936,
+      -1.5201227549094822,
+      1.4208943449115603,
+      0.01597330863459101,
+      0.17833245537261622
+    ],
+    "grasp_joints": [
+      0.1763031581502834,
+      1.7784221315521735,
+      -1.4446952549191927,
+      1.3358403719995477,
+      0.015985583623434607,
+      0.17728207497114568
+    ],
+    "grasp_orientation": [
+      [
+        0.9999186573898688,
+        0.012754552271325622,
+        1.5619821613636527e-18
+      ],
+      [
+        0.012754552271325622,
+        -0.9999186573898688,
+        -1.2245471831802217e-16
+      ],
+      [
+        0.0,
+        1.2246467991473532e-16,
+        -1.0
+      ]
+    ],
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link2/FingerCAD/Surface and /World/Workstation/Box_A/HandlingCollisions/XHigh.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Workstation/Robot/gripper_link2/FingerCAD/Surface and /World/Workstation/Box_A/HandlingCollisions/XHigh.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "H1",
+    "pregrasp_joints": [
+      0.4710373400400041,
+      1.865682757886936,
+      -1.6476672986870118,
+      1.4556917010594157,
+      0.011903890167557662,
+      0.4720170684969993
+    ],
+    "grasp_joints": [
+      0.47030618044993977,
+      1.872554318705327,
+      -1.5694683390839166,
+      1.3706124733757825,
+      0.011915452503943769,
+      0.4712859484836005
+    ],
+    "grasp_orientation": [
+      [
+        0.9999186575128467,
+        0.01275454263022833,
+        1.5619809806697588e-18
+      ],
+      [
+        0.01275454263022833,
+        -0.9999186575128467,
+        -1.2245471833308263e-16
+      ],
+      [
+        0.0,
+        1.2246467991473532e-16,
+        -1.0
+      ]
+    ],
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Workstation/Box_A/HandlingCollisions/XLow.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Workstation/Box_A/HandlingCollisions/XLow.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "H2",
+    "pregrasp_joints": [
+      0.4634242295821034,
+      1.827208263617555,
+      -1.5938623942846126,
+      1.4402702039184723,
+      0.012024034446536103,
+      2.0352007198272233
+    ],
+    "grasp_joints": [
+      0.4626657299504249,
+      1.8353061970323923,
+      -1.5170053943977497,
+      1.3553061464845078,
+      0.012035959891162573,
+      2.0344422590695075
+    ],
+    "grasp_orientation": [
+      [
+        0.012754554713618138,
+        -0.999918657358716,
+        -1.2245471831420707e-16
+      ],
+      [
+        -0.999918657358716,
+        -0.012754554713618138,
+        -1.561982460458224e-18
+      ],
+      [
+        0.0,
+        1.2246467991473532e-16,
+        -1.0
+      ]
+    ],
+    "lift_joints": [
+      0.4638029159364905,
+      1.8259472110564463,
+      -1.6359899095790704,
+      1.483663323675648,
+      0.01201807799426824,
+      2.0355793866920493
+    ],
+    "pick_levels": 3,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Tubes/Rack_A_R08_C03_dense/Cap.",
+    "place_levels": 3,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Foot and /World/Tubes/Rack_A_R08_C03_dense/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "H3",
+    "pregrasp_joints": [
+      0.4461322989437977,
+      1.8362647919274302,
+      -1.6067256398999885,
+      1.4438667408839247,
+      0.012294184622957172,
+      -2.694479397644722
+    ],
+    "grasp_joints": [
+      0.44536175755010676,
+      1.8440787396804712,
+      -1.5295714221603565,
+      1.3588890981977348,
+      0.012306137324274768,
+      -2.6952499046113676
+    ],
+    "grasp_orientation": [
+      [
+        -0.9999186574406613,
+        -0.012754548289356335,
+        -1.5619816737130585e-18
+      ],
+      [
+        -0.012754548289356335,
+        0.9999186574406613,
+        1.2245471832424246e-16
+      ],
+      [
+        0.0,
+        1.2246467991473532e-16,
+        -1.0
+      ]
+    ],
+    "lift_joints": [
+      0.4465170085132737,
+      1.8351605195806133,
+      -1.6490556347821037,
+      1.4873057363596942,
+      0.01228821424461879,
+      -2.6940947053484665
+    ],
+    "pick_levels": 3,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Tubes/Rack_A_R08_C04/Cap.",
+    "place_levels": 3,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Foot and /World/Tubes/Rack_A_R08_C04/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "H4",
+    "pregrasp_joints": [
+      0.41638124553867195,
+      1.8161607354721,
+      -1.579443873686298,
+      1.4363164749837463,
+      0.012750318679326078,
+      -2.7242292820574683
+    ],
+    "grasp_joints": [
+      0.4155707100955284,
+      1.8245690662317084,
+      -1.502902551023216,
+      1.351356482550357,
+      0.012762589488011233,
+      -2.7250397905515618
+    ],
+    "grasp_orientation": [
+      [
+        -0.9999186575034366,
+        -0.01275454336795816,
+        -1.5619810710156063e-18
+      ],
+      [
+        -0.01275454336795816,
+        0.9999186575034366,
+        1.224547183319302e-16
+      ],
+      [
+        0.0,
+        1.224646799147353e-16,
+        -0.9999999999999999
+      ]
+    ],
+    "lift_joints": [
+      0.41678592895699396,
+      1.8147292830218484,
+      -1.6213552805421607,
+      1.4796644926177809,
+      0.012744188985685412,
+      -2.723824612189188
+    ],
+    "pick_levels": 3,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Tubes/Rack_A_R08_C05/Cap.",
+    "place_levels": 3,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Foot and /World/Tubes/Rack_A_R08_C05/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "H5",
+    "pregrasp_joints": [
+      0.38579592359568915,
+      1.7974826198052352,
+      -1.5545036275387967,
+      1.4296573689514114,
+      0.013207477700333481,
+      -2.7548137701974746
+    ],
+    "grasp_joints": [
+      0.38494495781275484,
+      1.8064116873459293,
+      -1.4784665883636197,
+      1.344680018273193,
+      0.013220022429764278,
+      -2.755664717791155
+    ],
+    "grasp_orientation": [
+      [
+        -0.999918657417692,
+        -0.012754550090046217,
+        -1.5619818942339685e-18
+      ],
+      [
+        -0.012754550090046217,
+        0.999918657417692,
+        1.2245471832142953e-16
+      ],
+      [
+        0.0,
+        1.2246467991473527e-16,
+        -0.9999999999999997
+      ]
+    ],
+    "lift_joints": [
+      0.38622080102706713,
+      1.7957677826948144,
+      -1.596067022463122,
+      1.4729412109697204,
+      0.013201210681405673,
+      -2.7543889019533476
+    ],
+    "pick_levels": 3,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Tubes/Rack_A_R08_C06_dense/Cap.",
+    "place_levels": 3,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Foot and /World/Tubes/Rack_A_R08_C06_dense/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "H6",
+    "pregrasp_joints": [
+      0.3544003381949068,
+      1.7802342636828312,
+      -1.531835766636615,
+      1.423816024493724,
+      0.013663896451892033,
+      -2.7862088599800763
+    ],
+    "grasp_joints": [
+      0.35350875102798973,
+      1.7896182381047243,
+      -1.4562119510865092,
+      1.3387960466812894,
+      0.01367666352409147,
+      -2.787100439030195
+    ],
+    "grasp_orientation": [
+      [
+        -0.9999186575665526,
+        -0.012754538419852418,
+        -1.5619804650474204e-18
+      ],
+      [
+        -0.012754538419852418,
+        0.9999186575665526,
+        1.2245471833965971e-16
+      ],
+      [
+        0.0,
+        1.2246467991473535e-16,
+        -1.0000000000000002
+      ]
+    ],
+    "lift_joints": [
+      0.354845507708073,
+      1.7782745004575142,
+      -1.5731104215932221,
+      1.4670565238019266,
+      0.013657517786501483,
+      -2.7857636946360924
+    ],
+    "pick_levels": 3,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Tubes/Rack_A_R08_C07/Cap.",
+    "place_levels": 3,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Foot and /World/Tubes/Rack_A_R08_C07/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "H7",
+    "pregrasp_joints": [
+      0.32222615823989376,
+      1.764426627267607,
+      -1.511385190071994,
+      1.4187261340552375,
+      0.014117660014832278,
+      -2.818382954228126
+    ],
+    "grasp_joints": [
+      0.32129403355532826,
+      1.774206171204444,
+      -1.436098165623015,
+      1.3336464005262583,
+      0.01413059053624055,
+      -2.81931508218305
+    ],
+    "grasp_orientation": [
+      [
+        -0.9999186574379493,
+        -0.01275454850197206,
+        -1.5619816997509752e-18
+      ],
+      [
+        -0.01275454850197206,
+        0.9999186574379493,
+        1.2245471832391033e-16
+      ],
+      [
+        0.0,
+        1.2246467991473532e-16,
+        -1.0
+      ]
+    ],
+    "lift_joints": [
+      0.32269158098800155,
+      1.762256002670445,
+      -1.5524211081622459,
+      1.461939245766387,
+      0.014111199035067745,
+      -2.817917529974508
+    ],
+    "pick_levels": 3,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Tubes/Rack_A_R08_C08/Cap.",
+    "place_levels": 3,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Foot and /World/Tubes/Rack_A_R08_C08/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "H8",
+    "pregrasp_joints": [
+      0.2893130734394731,
+      1.7500759393519552,
+      -1.4931081384562532,
+      1.4143276904422866,
+      0.014566722503291274,
+      -2.85129636240144
+    ],
+    "grasp_joints": [
+      0.28834079697730886,
+      1.7601971653151418,
+      -1.418093746935046,
+      1.329177903919307,
+      0.01457975057658123,
+      -2.852268654804012
+    ],
+    "grasp_orientation": [
+      [
+        -0.9999186574144178,
+        -0.01275455034675464,
+        -1.5619819256716835e-18
+      ],
+      [
+        -0.01275455034675464,
+        0.9999186574144178,
+        1.2245471832102854e-16
+      ],
+      [
+        0.0,
+        1.224646799147353e-16,
+        -0.9999999999999999
+      ]
+    ],
+    "lift_joints": [
+      0.2897985601726747,
+      1.747724860620389,
+      -1.533947661986015,
+      1.457525362983736,
+      0.014560212041573983,
+      -2.8508108678469055
+    ],
+    "pick_levels": 3,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Tubes/Rack_A_R08_C09/Cap.",
+    "place_levels": 3,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Foot and /World/Tubes/Rack_A_R08_C09/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "H9",
+    "pregrasp_joints": [
+      0.23824000770465537,
+      1.7121417091663762,
+      -1.4450913381794428,
+      1.4034839365414644,
+      0.015232126075224617,
+      1.8100182640135998
+    ],
+    "grasp_joints": [
+      0.23719265828707803,
+      1.7231082735134375,
+      -1.3706688424333624,
+      1.3180789160974538,
+      0.01524536199724702,
+      1.8089708766067734
+    ],
+    "grasp_orientation": [
+      [
+        0.012754544059044581,
+        -0.9999186574946212,
+        -1.2245471833085065e-16
+      ],
+      [
+        -0.9999186574946212,
+        -0.012754544059044581,
+        -1.5619811556492836e-18
+      ],
+      [
+        0.0,
+        1.224646799147353e-16,
+        -0.9999999999999998
+      ]
+    ],
+    "lift_joints": [
+      0.23876300049124755,
+      1.7093515728474546,
+      -1.4854883080002743,
+      1.4466790072713298,
+      0.01522551047670273,
+      1.8105412756118477
+    ],
+    "pick_levels": 3,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Tubes/Rack_A_R08_C10_dense/Cap.",
+    "place_levels": 3,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Foot and /World/Tubes/Rack_A_R08_C10_dense/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "H10",
+    "pregrasp_joints": [
+      0.18410329899822075,
+      1.724687358412238,
+      -1.4622354723227307,
+      1.4072396985083193,
+      0.015894004070931,
+      0.18508268181121323
+    ],
+    "grasp_joints": [
+      0.18302171286585978,
+      1.7353597290545322,
+      -1.3876217804346063,
+      1.3219364379878442,
+      0.015906760582382606,
+      0.1840010342052114
+    ],
+    "grasp_orientation": [
+      [
+        0.9999186575537172,
+        0.012754539426097965,
+        1.5619805882769591e-18
+      ],
+      [
+        0.012754539426097965,
+        -0.9999186575537172,
+        -1.224547183380878e-16
+      ],
+      [
+        0.0,
+        1.224646799147353e-16,
+        -0.9999999999999999
+      ]
+    ],
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link2/FingerCAD/Surface and /World/Workstation/Box_A/HandlingCollisions/XHigh.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Workstation/Robot/gripper_link2/FingerCAD/Surface and /World/Workstation/Box_A/HandlingCollisions/XHigh.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "J1",
+    "pregrasp_joints": [
+      0.4864190274692959,
+      1.8244709211369967,
+      -1.5897003768207545,
+      1.4391178263257833,
+      0.011659183563037967,
+      0.4873978673385504
+    ],
+    "grasp_joints": [
+      0.48568203886779315,
+      1.8326597556722266,
+      -1.5129365130200991,
+      1.354156531601106,
+      0.011670971651580153,
+      0.4866609228778338
+    ],
+    "grasp_orientation": [
+      [
+        0.9999186573919786,
+        0.012754552105931172,
+        1.5619821411086744e-18
+      ],
+      [
+        0.012754552105931172,
+        -0.9999186573919786,
+        -1.2245471831828055e-16
+      ],
+      [
+        0.0,
+        1.2246467991473532e-16,
+        -1.0
+      ]
+    ],
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Workstation/Box_A/HandlingCollisions/XLow.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Workstation/Box_A/HandlingCollisions/XLow.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "J2",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Workstation/Box_A/HandlingCollisions/XLow.",
+    "place_levels": 2,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Workstation/Box_A/HandlingCollisions/XLow.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "J3",
+    "pregrasp_joints": [
+      0.4610956571621383,
+      1.7951104568597573,
+      -1.5499937722221622,
+      1.428471414821514,
+      0.012060633494108686,
+      -2.679516761009886
+    ],
+    "grasp_joints": [
+      0.4603169683709929,
+      1.804132700438175,
+      -1.474042697135882,
+      1.343488700546291,
+      0.012072854475200678,
+      -2.680295410582123
+    ],
+    "grasp_orientation": [
+      [
+        -0.9999186573356111,
+        -0.012754556524974026,
+        -1.561982682285343e-18
+      ],
+      [
+        -0.012754556524974026,
+        0.9999186573356111,
+        1.2245471831137752e-16
+      ],
+      [
+        0.0,
+        1.2246467991473532e-16,
+        -1.0
+      ]
+    ],
+    "lift_joints": [
+      0.46148441057956724,
+      1.7933452943579669,
+      -1.5914974739834848,
+      1.4717449661964679,
+      0.012054529541770886,
+      -2.679128027258062
+    ],
+    "pick_levels": 3,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Tubes/Rack_A_R09_C04_dense/Cap.",
+    "place_levels": 3,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Foot and /World/Tubes/Rack_A_R09_C04_dense/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "J4",
+    "pregrasp_joints": [
+      0.430652554945385,
+      1.7747623302454363,
+      -1.5231807810162599,
+      1.4216321929244033,
+      0.012532898736154596,
+      -2.7099584964007084
+    ],
+    "grasp_joints": [
+      0.4298311023039738,
+      1.7843168735913757,
+      -1.4477040309227933,
+      1.336590599724797,
+      0.012545483015231618,
+      -2.7107799172165383
+    ],
+    "grasp_orientation": [
+      [
+        -0.9999186574043845,
+        -0.012754551133348946,
+        -1.5619820220017033e-18
+      ],
+      [
+        -0.012754551133348946,
+        0.9999186574043845,
+        1.2245471831979982e-16
+      ],
+      [
+        0.0,
+        1.224646799147353e-16,
+        -0.9999999999999999
+      ]
+    ],
+    "lift_joints": [
+      0.43106266346925626,
+      1.7727114382964544,
+      -1.564351710829492,
+      1.464859152950111,
+      0.012526612895986666,
+      -2.709548403862682
+    ],
+    "pick_levels": 3,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Tubes/Rack_A_R09_C05_dense/Cap.",
+    "place_levels": 3,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Foot and /World/Tubes/Rack_A_R09_C05_dense/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "J5",
+    "pregrasp_joints": [
+      0.3993012317894946,
+      1.7558095679297345,
+      -1.4986271686255714,
+      1.4156309745820215,
+      0.013007111624056655,
+      -2.741308795641022
+    ],
+    "grasp_joints": [
+      0.39843640941215774,
+      1.7658304366872333,
+      -1.4235336959137939,
+      1.3305053792278274,
+      0.01302001368740946,
+      -2.742173594993193
+    ],
+    "grasp_orientation": [
+      [
+        -0.999918657325295,
+        -0.01275455733374301,
+        -1.5619827813309777e-18
+      ],
+      [
+        -0.01275455733374301,
+        0.999918657325295,
+        1.2245471831011416e-16
+      ],
+      [
+        0.0,
+        1.2246467991473535e-16,
+        -1.0000000000000002
+      ]
+    ],
+    "lift_joints": [
+      0.39973300042444615,
+      1.7535113627652406,
+      -1.539524103115361,
+      1.4588317286392911,
+      0.013000666537583694,
+      -2.740877038610203
+    ],
+    "pick_levels": 3,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Tubes/Rack_A_R09_C06/Cap.",
+    "place_levels": 3,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Foot and /World/Tubes/Rack_A_R09_C06/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "J6",
+    "pregrasp_joints": [
+      0.3670647858836493,
+      1.7382668038772433,
+      -1.4762770319873746,
+      1.4103966358099793,
+      0.01348138013374145,
+      -2.773544568119824
+    ],
+    "grasp_joints": [
+      0.36615625614303093,
+      1.7486946766794684,
+      -1.401490898441682,
+      1.3251703757038964,
+      0.013494545932487334,
+      -2.774453085091716
+    ],
+    "grasp_orientation": [
+      [
+        -0.9999186574779158,
+        -0.012754545368716608,
+        -1.5619813160378492e-18
+      ],
+      [
+        -0.012754545368716608,
+        0.9999186574779158,
+        1.2245471832880481e-16
+      ],
+      [
+        0.0,
+        1.2246467991473532e-16,
+        -1.0
+      ]
+    ],
+    "lift_joints": [
+      0.36751838612778576,
+      1.7357552176064148,
+      -1.5169492638245148,
+      1.4535865673536703,
+      0.013474802700777833,
+      -2.7730909743714482
+    ],
+    "pick_levels": 3,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Tubes/Rack_A_R09_C07_dense/Cap.",
+    "place_levels": 3,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Foot and /World/Tubes/Rack_A_R09_C07_dense/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "J7",
+    "pregrasp_joints": [
+      0.33397498016867244,
+      1.7221549607710998,
+      -1.456086267891066,
+      1.40586377843284,
+      0.013953631448686998,
+      -2.8066341170217175
+    ],
+    "grasp_joints": [
+      0.3330227103236334,
+      1.732936165171794,
+      -1.381544327334775,
+      1.3205273398444595,
+      0.013966998378576623,
+      -2.8075863858275585
+    ],
+    "grasp_orientation": [
+      [
+        -0.9999186574793522,
+        -0.012754545256120289,
+        -1.561981302248777e-18
+      ],
+      [
+        -0.012754545256120289,
+        0.9999186574793522,
+        1.2245471832898073e-16
+      ],
+      [
+        0.0,
+        1.2246467991473535e-16,
+        -1.0000000000000002
+      ]
+    ],
+    "lift_joints": [
+      0.33445043172311983,
+      1.719460151913224,
+      -1.4965751899037039,
+      1.4490541418121676,
+      0.01394695284001024,
+      -2.8061586661191207
+    ],
+    "pick_levels": 3,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Tubes/Rack_A_R09_C08/Cap.",
+    "place_levels": 3,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Foot and /World/Tubes/Rack_A_R09_C08/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "J8",
+    "pregrasp_joints": [
+      0.30007273626104336,
+      1.707499513431305,
+      -1.4380203209565725,
+      1.401972250579182,
+      0.014421631267766966,
+      -2.8405365446040025
+    ],
+    "grasp_joints": [
+      0.2990770324141043,
+      1.7185852271070896,
+      -1.3636703216741004,
+      1.3165221714556754,
+      0.014435128427143784,
+      -2.841532260592992
+    ],
+    "grasp_orientation": [
+      [
+        -0.9999186574556521,
+        -0.012754547114124104,
+        -1.5619815297886194e-18
+      ],
+      [
+        -0.012754547114124104,
+        0.9999186574556521,
+        1.2245471832607831e-16
+      ],
+      [
+        0.0,
+        1.2246467991473532e-16,
+        -1.0
+      ]
+    ],
+    "lift_joints": [
+      0.3005698900533522,
+      1.7046484293225,
+      -1.4783607002064136,
+      1.4451708819140316,
+      0.014414886799543947,
+      -2.840039384894325
+    ],
+    "pick_levels": 3,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Tubes/Rack_A_R09_C09_dense/Cap.",
+    "place_levels": 3,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Foot and /World/Tubes/Rack_A_R09_C09_dense/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "J9",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link2/FingerCAD/Surface and /World/Workstation/Box_A/HandlingCollisions/XHigh.",
+    "place_levels": 2,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Workstation/Robot/gripper_link2/FingerCAD/Surface and /World/Workstation/Box_A/HandlingCollisions/XHigh.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "J10",
+    "pregrasp_joints": [
+      0.1913405403527979,
+      1.6811646578551578,
+      -1.4070406519371614,
+      1.3956822995407263,
+      0.01580816844478017,
+      0.19232031620522294
+    ],
+    "grasp_joints": [
+      0.1902259405719291,
+      1.692745905213104,
+      -1.3329620112022944,
+      1.310004783942774,
+      0.01582144194747137,
+      0.19120565609926743
+    ],
+    "grasp_orientation": [
+      [
+        0.9999186574645226,
+        0.012754546418705187,
+        1.5619814446243644e-18
+      ],
+      [
+        0.012754546418705187,
+        -0.9999186574645226,
+        -1.2245471832716462e-16
+      ],
+      [
+        0.0,
+        1.2246467991473532e-16,
+        -1.0
+      ]
+    ],
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link2/FingerCAD/Surface and /World/Workstation/Box_A/HandlingCollisions/XHigh.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Workstation/Robot/gripper_link2/FingerCAD/Surface and /World/Workstation/Box_A/HandlingCollisions/XHigh.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "K1",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link2/FingerCAD/Surface and /World/Workstation/Box_A/HandlingCollisions/YLow.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Workstation/Box_A/HandlingCollisions/XLow.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "K2",
+    "pregrasp_joints": [
+      0.48462724141316116,
+      1.7923528844703993,
+      -1.5458883167514834,
+      1.4274029540351068,
+      0.011687840770593372,
+      -1.0851900942753439
+    ],
+    "grasp_joints": [
+      0.4838710047560193,
+      1.801458634897152,
+      -1.47001382320292,
+      1.3424138673724402,
+      0.011699920872866976,
+      -1.0859462861439164
+    ],
+    "grasp_orientation": [
+      [
+        -0.01275455264357156,
+        0.9999186573851206,
+        1.2245471831744068e-16
+      ],
+      [
+        0.9999186573851206,
+        0.01275455264357156,
+        1.5619822069506323e-18
+      ],
+      [
+        0.0,
+        1.2246467991473532e-16,
+        -1.0
+      ]
+    ],
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Workstation/Box_A/HandlingCollisions/YLow.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Workstation/Box_A/HandlingCollisions/YLow.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "K3",
+    "pregrasp_joints": [
+      0.4544743283813961,
+      1.771077477493325,
+      -1.5178823208111552,
+      1.420312757805787,
+      0.012164250976360869,
+      -1.11534139037594
+    ],
+    "grasp_joints": [
+      0.45367472416423116,
+      1.780734835976931,
+      -1.4424925033892235,
+      1.3352558509527146,
+      0.012176735968180363,
+      -1.1161409563329143
+    ],
+    "grasp_orientation": [
+      [
+        -0.012754554928895934,
+        0.99991865735597,
+        1.2245471831387077e-16
+      ],
+      [
+        0.99991865735597,
+        0.012754554928895934,
+        1.5619824868221501e-18
+      ],
+      [
+        0.0,
+        1.2246467991473532e-16,
+        -1.0
+      ]
+    ],
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Workstation/Box_A/HandlingCollisions/YLow.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Workstation/Box_A/HandlingCollisions/YLow.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "K4",
+    "pregrasp_joints": [
+      0.42337361585368516,
+      1.7511804112884644,
+      -1.4921451740797762,
+      1.4140868914935236,
+      0.012644047963115579,
+      -1.1464407888081882
+    ],
+    "grasp_joints": [
+      0.4225298200343124,
+      1.7613215747448692,
+      -1.4171450249810873,
+      1.328934905111054,
+      0.012656897077689244,
+      -1.1472845543078851
+    ],
+    "grasp_orientation": [
+      [
+        -0.012754548978106683,
+        0.9999186574318758,
+        1.2245471832316655e-16
+      ],
+      [
+        0.9999186574318758,
+        0.012754548978106683,
+        1.5619817580606494e-18
+      ],
+      [
+        0.0,
+        1.2246467991473532e-16,
+        -1.0
+      ]
+    ],
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Workstation/Box_A/HandlingCollisions/YLow.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Workstation/Box_A/HandlingCollisions/YLow.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "K5",
+    "pregrasp_joints": [
+      0.39134268449080833,
+      1.7326758505482713,
+      -1.468617672278647,
+      1.4086512260256505,
+      0.013125409923044451,
+      -1.1784707681049504
+    ],
+    "grasp_joints": [
+      0.3904541265435335,
+      1.7432399759373816,
+      -1.3939280479713652,
+      1.3233858083191983,
+      0.013138573534575038,
+      -1.1793593051581688
+    ],
+    "grasp_orientation": [
+      [
+        -0.012754554684744235,
+        0.9999186573590844,
+        1.2245471831425218e-16
+      ],
+      [
+        0.9999186573590844,
+        0.012754554684744235,
+        1.5619824569221906e-18
+      ],
+      [
+        0.0,
+        1.2246467991473532e-16,
+        -1.0
+      ]
+    ],
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Workstation/Box_A/HandlingCollisions/YLow.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Workstation/Box_A/HandlingCollisions/YLow.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "K6",
+    "pregrasp_joints": [
+      0.35840780149625884,
+      1.7155850874853193,
+      -1.4472531838455334,
+      1.4039372753828072,
+      0.013606313299111328,
+      -1.2114050801783194
+    ],
+    "grasp_joints": [
+      0.35747420480790293,
+      1.7265172463275906,
+      -1.3728083868159076,
+      1.3185476108769238,
+      0.013619732705962395,
+      -1.2123386669276597
+    ],
+    "grasp_orientation": [
+      [
+        -0.01275455236248857,
+        0.999918657388706,
+        1.2245471831787978e-16
+      ],
+      [
+        0.999918657388706,
+        0.01275455236248857,
+        1.5619821725278938e-18
+      ],
+      [
+        0.0,
+        1.2246467991473532e-16,
+        -1.0
+      ]
+    ],
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Workstation/Box_A/HandlingCollisions/YLow.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Workstation/Box_A/HandlingCollisions/YLow.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "K7",
+    "pregrasp_joints": [
+      0.3246045630370542,
+      1.6999347501900859,
+      -1.4280152450194334,
+      1.3998816226426767,
+      0.014084547260324598,
+      -1.2452081660430898
+    ],
+    "grasp_joints": [
+      0.3236259837485278,
+      1.7111851082654201,
+      -1.35376106020699,
+      1.3143632905779743,
+      0.01409815473375664,
+      -1.246186747885272
+    ],
+    "grasp_orientation": [
+      [
+        -0.01275454198188436,
+        0.9999186575211167,
+        1.224547183340954e-16
+      ],
+      [
+        0.9999186575211167,
+        0.01275454198188436,
+        1.561980901270522e-18
+      ],
+      [
+        0.0,
+        1.2246467991473532e-16,
+        -1.0
+      ]
+    ],
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Workstation/Box_A/HandlingCollisions/YLow.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Workstation/Box_A/HandlingCollisions/YLow.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "K8",
+    "pregrasp_joints": [
+      0.28997838247290364,
+      1.685755145110809,
+      -1.4108756099934534,
+      1.3964256658265164,
+      0.014557736670095078,
+      -1.279834666928749
+    ],
+    "grasp_joints": [
+      0.2889552449142565,
+      1.6972782989710486,
+      -1.3367676685791046,
+      1.3107796691548108,
+      0.014571455818382262,
+      -1.280857821036476
+    ],
+    "grasp_orientation": [
+      [
+        -0.012754543742132474,
+        0.9999186574986638,
+        1.224547183313457e-16
+      ],
+      [
+        0.9999186574986638,
+        0.012754543742132474,
+        1.5619811168387438e-18
+      ],
+      [
+        0.0,
+        1.2246467991473532e-16,
+        -1.0
+      ]
+    ],
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Workstation/Box_A/HandlingCollisions/YLow.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Workstation/Box_A/HandlingCollisions/YLow.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "K9",
+    "pregrasp_joints": [
+      0.25458477788734646,
+      1.673078696129636,
+      -1.3958126520807632,
+      1.393515614952868,
+      0.015023374003351186,
+      -1.3152290848076924
+    ],
+    "grasp_joints": [
+      0.25351790457240053,
+      1.6848331149815383,
+      -1.321815030079265,
+      1.3077475387512543,
+      0.015037120490657419,
+      -1.3162959900861055
+    ],
+    "grasp_orientation": [
+      [
+        -0.012754547454823018,
+        0.9999186574513063,
+        1.224547183255461e-16
+      ],
+      [
+        0.9999186574513063,
+        0.012754547454823018,
+        1.5619815715122028e-18
+      ],
+      [
+        0.0,
+        1.2246467991473532e-16,
+        -1.0
+      ]
+    ],
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Workstation/Box_A/HandlingCollisions/YLow.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Workstation/Box_A/HandlingCollisions/YLow.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "K10",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Workstation/Box_A/HandlingCollisions/YLow.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Workstation/Box_A/HandlingCollisions/YLow.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "A1",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link2/FingerCAD/Surface and /World/Workstation/Box_B/HandlingCollisions/YHigh.",
+    "place_levels": 0,
+    "place_scanner_path": false,
+    "place_failure": "No within-limit EAIK solution at [0.26721 0.01194 1.05402] m.",
+    "attempt_reasons": {
+      "Collision predicted": 6,
+      "No within-limit EAIK solution": 10
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "A2",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Workstation/Box_BLid/HandlingCollisions/YHigh.",
+    "place_levels": 0,
+    "place_scanner_path": false,
+    "place_failure": "No within-limit EAIK solution at [0.27976 0.01194 1.05402] m.",
+    "attempt_reasons": {
+      "Collision predicted": 6,
+      "No within-limit EAIK solution": 10
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "A3",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Workstation/Box_B/HandlingCollisions/YHigh.",
+    "place_levels": 0,
+    "place_scanner_path": false,
+    "place_failure": "No within-limit EAIK solution at [0.2923  0.01194 1.05402] m.",
+    "attempt_reasons": {
+      "Collision predicted": 6,
+      "No within-limit EAIK solution": 10
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "A4",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Workstation/Box_B/HandlingCollisions/YHigh.",
+    "place_levels": 0,
+    "place_scanner_path": false,
+    "place_failure": "No within-limit EAIK solution at [0.29989 0.01292 1.05402] m.",
+    "attempt_reasons": {
+      "Collision predicted": 5,
+      "No within-limit EAIK solution": 11
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "A5",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Workstation/Box_B/HandlingCollisions/YHigh.",
+    "place_levels": 0,
+    "place_scanner_path": false,
+    "place_failure": "No within-limit EAIK solution at [0.31739 0.01194 1.05402] m.",
+    "attempt_reasons": {
+      "Collision predicted": 4,
+      "No within-limit EAIK solution": 12
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "A6",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Workstation/Box_B/HandlingCollisions/YHigh.",
+    "place_levels": 0,
+    "place_scanner_path": false,
+    "place_failure": "No within-limit EAIK solution at [0.32994 0.01194 1.05402] m.",
+    "attempt_reasons": {
+      "Collision predicted": 4,
+      "No within-limit EAIK solution": 12
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "A7",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link2/FingerCAD/Surface and /World/Workstation/Box_BLid/HandlingCollisions/YHigh.",
+    "place_levels": 0,
+    "place_scanner_path": false,
+    "place_failure": "No within-limit EAIK solution at [0.33753 0.01292 1.05402] m.",
+    "attempt_reasons": {
+      "Collision predicted": 2,
+      "No within-limit EAIK solution": 14
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "A8",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link2/FingerCAD/Surface and /World/Workstation/Box_BLid/HandlingCollisions/YHigh.",
+    "place_levels": 0,
+    "place_scanner_path": false,
+    "place_failure": "No within-limit EAIK solution at [0.347   0.0114  1.05402] m.",
+    "attempt_reasons": {
+      "No within-limit EAIK solution": 14,
+      "Collision predicted": 2
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "A9",
+    "pick_levels": 0,
+    "pick_scanner_path": false,
+    "pick_failure": "No within-limit EAIK solution at [0.35954 0.0114  1.03878] m.",
+    "place_levels": 0,
+    "place_scanner_path": false,
+    "place_failure": "No within-limit EAIK solution at [0.35954 0.0114  1.05402] m.",
+    "attempt_reasons": {
+      "No within-limit EAIK solution": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "A10",
+    "pick_levels": 0,
+    "pick_scanner_path": false,
+    "pick_failure": "No within-limit EAIK solution at [0.38195 0.00281 1.03878] m.",
+    "place_levels": 0,
+    "place_scanner_path": false,
+    "place_failure": "No within-limit EAIK solution at [0.38195 0.00281 1.05402] m.",
+    "attempt_reasons": {
+      "No within-limit EAIK solution": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "B1",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_base/collisions/gripper_base/node_STL_BINARY_/mesh and /World/Workstation/Box_ALid/HandlingCollisions/XHigh.",
+    "place_levels": 0,
+    "place_scanner_path": false,
+    "place_failure": "No within-limit EAIK solution at [ 0.25776 -0.00292  1.05402] m.",
+    "attempt_reasons": {
+      "Collision predicted": 8,
+      "No within-limit EAIK solution": 8
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "B2",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R01_C01/Cap.",
+    "place_levels": 0,
+    "place_scanner_path": false,
+    "place_failure": "No within-limit EAIK solution at [ 0.27031 -0.00292  1.05402] m.",
+    "attempt_reasons": {
+      "Collision predicted": 8,
+      "No within-limit EAIK solution": 8
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "B3",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R01_C02_dense/Cap.",
+    "place_levels": 0,
+    "place_scanner_path": false,
+    "place_failure": "No within-limit EAIK solution at [ 0.28285 -0.00292  1.05402] m.",
+    "attempt_reasons": {
+      "Collision predicted": 8,
+      "No within-limit EAIK solution": 8
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "B4",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_base/collisions/gripper_base/node_STL_BINARY_/mesh and /World/Workstation/Box_BLid/HandlingCollisions/XLow.",
+    "place_levels": 0,
+    "place_scanner_path": false,
+    "place_failure": "No within-limit EAIK solution at [ 0.2954  -0.00292  1.05402] m.",
+    "attempt_reasons": {
+      "Collision predicted": 8,
+      "No within-limit EAIK solution": 8
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "B5",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_base/collisions/gripper_base/node_STL_BINARY_/mesh and /World/Workstation/Box_BLid/HandlingCollisions/XLow.",
+    "place_levels": 0,
+    "place_scanner_path": false,
+    "place_failure": "No within-limit EAIK solution at [ 0.30794 -0.00292  1.05402] m.",
+    "attempt_reasons": {
+      "Collision predicted": 8,
+      "No within-limit EAIK solution": 8
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "B6",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_base/collisions/gripper_base/node_STL_BINARY_/mesh and /World/Workstation/Box_BLid/HandlingCollisions/XLow.",
+    "place_levels": 0,
+    "place_scanner_path": false,
+    "place_failure": "No within-limit EAIK solution at [ 0.32049 -0.00292  1.05402] m.",
+    "attempt_reasons": {
+      "Collision predicted": 8,
+      "No within-limit EAIK solution": 8
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "B7",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R01_C06/Cap.",
+    "place_levels": 0,
+    "place_scanner_path": false,
+    "place_failure": "No within-limit EAIK solution at [ 0.33303 -0.00292  1.05402] m.",
+    "attempt_reasons": {
+      "Collision predicted": 8,
+      "No within-limit EAIK solution": 8
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "B8",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R01_C07/Cap.",
+    "place_levels": 0,
+    "place_scanner_path": false,
+    "place_failure": "No within-limit EAIK solution at [ 0.34558 -0.00292  1.05402] m.",
+    "attempt_reasons": {
+      "Collision predicted": 8,
+      "No within-limit EAIK solution": 8
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "B9",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R01_C08_dense/Cap.",
+    "place_levels": 0,
+    "place_scanner_path": false,
+    "place_failure": "No within-limit EAIK solution at [ 0.35812 -0.00292  1.05402] m.",
+    "attempt_reasons": {
+      "Collision predicted": 6,
+      "No within-limit EAIK solution": 10
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "B10",
+    "pregrasp_joints": [
+      -0.2653577964529945,
+      2.02834438685693,
+      -1.9100458701226435,
+      1.543314530013844,
+      0.01944360205602269,
+      2.877156656839726
+    ],
+    "grasp_joints": [
+      -0.2664371528244005,
+      2.027419531827457,
+      -1.8208636190299086,
+      1.4550361426055387,
+      0.019447610887346478,
+      2.8760771038639596
+    ],
+    "grasp_orientation": [
+      [
+        -0.9999186574442953,
+        -0.01275454800446322,
+        -1.5619816388237144e-18
+      ],
+      [
+        -0.01275454800446322,
+        0.9999186574442953,
+        1.224547183246875e-16
+      ],
+      [
+        0.0,
+        1.2246467991473532e-16,
+        -1.0
+      ]
+    ],
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link2/FingerCAD/Surface and /World/Workstation/Box_B/HandlingCollisions/XHigh.",
+    "place_levels": 0,
+    "place_scanner_path": false,
+    "place_failure": "No within-limit EAIK solution at [ 0.38292 -0.0048   1.05402] m.",
+    "attempt_reasons": {
+      "Collision predicted": 4,
+      "No within-limit EAIK solution": 12
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "C1",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "joint jump",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "joint jump",
+    "attempt_reasons": {
+      "Collision predicted": 12,
+      "joint jump": 2,
+      "No within-limit EAIK solution": 2
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "C2",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R02_C01_dense/Cap.",
+    "place_levels": 2,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Workstation/Box_B/HandlingCollisions/XLow.",
+    "attempt_reasons": {
+      "Collision predicted": 14,
+      "No within-limit EAIK solution": 2
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "C3",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R02_C02/Cap.",
+    "place_levels": 2,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R03_C02_dense/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 14,
+      "No within-limit EAIK solution": 2
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "C4",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R02_C03/Cap.",
+    "place_levels": 2,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R04_C03/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 14,
+      "No within-limit EAIK solution": 2
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "C5",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R02_C04/Cap.",
+    "place_levels": 2,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R03_C04/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 12,
+      "No within-limit EAIK solution": 4
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "C6",
+    "pregrasp_joints": [
+      -0.15431016320375512,
+      1.9366972102534037,
+      -1.7658036225076317,
+      1.4928514957942314,
+      0.018911069837601602,
+      2.9882234593862584
+    ],
+    "grasp_joints": [
+      -0.15541671706868954,
+      1.940469420521219,
+      -1.6836649240026529,
+      1.4069196550790446,
+      0.018917538901810804,
+      2.987116726519284
+    ],
+    "grasp_orientation": [
+      [
+        -0.9999186575221881,
+        -0.01275454189790932,
+        -1.5619808909865455e-18
+      ],
+      [
+        -0.01275454189790932,
+        0.9999186575221881,
+        1.224547183342266e-16
+      ],
+      [
+        0.0,
+        1.2246467991473535e-16,
+        -1.0000000000000002
+      ]
+    ],
+    "lift_joints": [
+      -0.15375717032852654,
+      1.9379102570455293,
+      -1.8114813444506062,
+      1.537326628855328,
+      0.018907828287349826,
+      2.988776541614955
+    ],
+    "pick_levels": 3,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Tubes/Rack_B_R03_C07_dense/Cap.",
+    "place_levels": 3,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Foot and /World/Tubes/Rack_B_R03_C07_dense/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 11,
+      "No within-limit EAIK solution": 5
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "C7",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R02_C06_dense/Cap.",
+    "place_levels": 2,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R03_C06/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 11,
+      "No within-limit EAIK solution": 5
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "C8",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R02_C07/Cap.",
+    "place_levels": 2,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R04_C08/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 10,
+      "No within-limit EAIK solution": 6
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "C9",
+    "pregrasp_joints": [
+      -0.2648303352666832,
+      1.9512101157738986,
+      -1.7908150514197794,
+      1.5012281965254743,
+      0.019441583432626253,
+      1.306887902282158
+    ],
+    "grasp_joints": [
+      -0.26595744476396765,
+      1.9542478738116102,
+      -1.7076477034628088,
+      1.41500117265244,
+      0.019445780613813746,
+      1.305760587464004
+    ],
+    "grasp_orientation": [
+      [
+        0.01275453850978353,
+        -0.9999186575654053,
+        -1.224547183395192e-16
+      ],
+      [
+        -0.9999186575654053,
+        -0.01275453850978353,
+        -1.5619804760608053e-18
+      ],
+      [
+        0.0,
+        1.2246467991473532e-16,
+        -1.0
+      ]
+    ],
+    "lift_joints": [
+      -0.26426696329306143,
+      1.9528604652949992,
+      -1.8371831734905124,
+      1.545956922681973,
+      0.019439476263454214,
+      1.3074513768138045
+    ],
+    "pick_levels": 3,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Tubes/Rack_B_R03_C10_dense/Cap.",
+    "place_levels": 0,
+    "place_scanner_path": false,
+    "place_failure": "No within-limit EAIK solution at [ 0.35744 -0.01993  1.05402] m.",
+    "attempt_reasons": {
+      "Collision predicted": 7,
+      "No within-limit EAIK solution": 9
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "C10",
+    "pregrasp_joints": [
+      -0.27279024697255494,
+      1.9766507054083977,
+      -1.8297815788782268,
+      1.5145992870687284,
+      0.01947074752273359,
+      2.869722856980877
+    ],
+    "grasp_joints": [
+      -0.27390232485637567,
+      1.9784824408641075,
+      -1.7448600162158516,
+      1.4278243310483516,
+      0.01947471667198908,
+      2.868610575358204
+    ],
+    "grasp_orientation": [
+      [
+        -0.9999186575444221,
+        -0.012754540154818448,
+        -1.5619806775194799e-18
+      ],
+      [
+        -0.012754540154818448,
+        0.9999186575444221,
+        1.224547183369495e-16
+      ],
+      [
+        0.0,
+        1.2246467991473532e-16,
+        -1.0
+      ]
+    ],
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link2/FingerCAD/Surface and /World/Workstation/Box_B/HandlingCollisions/XHigh.",
+    "place_levels": 0,
+    "place_scanner_path": false,
+    "place_failure": "No within-limit EAIK solution at [ 0.36998 -0.01993  1.05402] m.",
+    "attempt_reasons": {
+      "Collision predicted": 8,
+      "No within-limit EAIK solution": 8
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "D1",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link2/FingerCAD/Surface and /World/Tubes/Rack_B_R05_C02_dense/Cap.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R03_C01/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "D2",
+    "pregrasp_joints": [
+      -0.052515215820047256,
+      1.854097354060099,
+      -1.6427431996508353,
+      1.4542824709846727,
+      0.018217981928808413,
+      1.5192372970847083
+    ],
+    "grasp_joints": [
+      -0.05364028676512156,
+      1.8610780778514302,
+      -1.564675781664476,
+      1.3692138260230386,
+      0.01822668755678869,
+      1.518112072968738
+    ],
+    "grasp_orientation": [
+      [
+        0.012754545302524456,
+        -0.99991865747876,
+        -1.224547183289082e-16
+      ],
+      [
+        -0.99991865747876,
+        -0.012754545302524456,
+        -1.5619813079316485e-18
+      ],
+      [
+        0.0,
+        1.2246467991473532e-16,
+        -1.0
+      ]
+    ],
+    "lift_joints": [
+      -0.05195308359363571,
+      1.853457600140847,
+      -1.6856909226284464,
+      1.4978801884498125,
+      0.018213623594653505,
+      1.5197995057077858
+    ],
+    "pick_levels": 3,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Tubes/Rack_B_R04_C03/Cap.",
+    "place_levels": 3,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Foot and /World/Tubes/Rack_B_R04_C03/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "D3",
+    "pregrasp_joints": [
+      -0.06412931118475429,
+      1.8744574975136468,
+      -1.672090248191022,
+      1.4630573061576655,
+      0.01830678018295151,
+      3.07841790550307
+    ],
+    "grasp_joints": [
+      -0.06524438566305824,
+      1.8807293006304802,
+      -1.593191169986294,
+      1.377866004922013,
+      0.018315172039359506,
+      3.077302675690661
+    ],
+    "grasp_orientation": [
+      [
+        -0.9999186574498148,
+        -0.01275454757174612,
+        -1.5619815858311534e-18
+      ],
+      [
+        -0.01275454757174612,
+        0.9999186574498148,
+        1.2245471832536343e-16
+      ],
+      [
+        0.0,
+        1.224646799147353e-16,
+        -0.9999999999999999
+      ]
+    ],
+    "lift_joints": [
+      -0.06357215735245614,
+      1.8742187609709662,
+      -1.7155974097389317,
+      1.5068134036728384,
+      0.018302578610929654,
+      3.078975136820512
+    ],
+    "pick_levels": 3,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Tubes/Rack_B_R04_C04_dense/Cap.",
+    "place_levels": 3,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Foot and /World/Tubes/Rack_B_R04_C04_dense/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "D4",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R03_C03_dense/Cap.",
+    "place_levels": 2,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R04_C03/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "D5",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R03_C04/Cap.",
+    "place_levels": 2,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R04_C04_dense/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "D6",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R03_C05/Cap.",
+    "place_levels": 2,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R04_C05_dense/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "D7",
+    "pregrasp_joints": [
+      -0.18977174662903984,
+      1.8955480638162552,
+      -1.7060281980146614,
+      1.4735509854750246,
+      0.01910682023196264,
+      2.9527560119373923
+    ],
+    "grasp_joints": [
+      -0.1909188225734333,
+      1.9009568290141008,
+      -1.626061939940569,
+      1.388154039340007,
+      0.019112752241683406,
+      2.95160874190836
+    ],
+    "grasp_orientation": [
+      [
+        -0.9999186575543455,
+        -0.012754539376853426,
+        -1.5619805822462425e-18
+      ],
+      [
+        -0.012754539376853426,
+        0.9999186575543455,
+        1.2245471833816477e-16
+      ],
+      [
+        0.0,
+        1.2246467991473532e-16,
+        -1.0
+      ]
+    ],
+    "lift_joints": [
+      -0.18919847597494988,
+      1.8958039935682978,
+      -1.7502507964954108,
+      1.5175286079707764,
+      0.019103846186284024,
+      2.953329379490965
+    ],
+    "pick_levels": 3,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Tubes/Rack_B_R04_C08/Cap.",
+    "place_levels": 3,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Foot and /World/Tubes/Rack_B_R04_C08/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "D8",
+    "pregrasp_joints": [
+      -0.22047562049066638,
+      1.904645567986483,
+      -1.7201982149852828,
+      1.4780344263268184,
+      0.019256907867035267,
+      2.9220468534827475
+    ],
+    "grasp_joints": [
+      -0.22162479923818212,
+      1.9096802323022555,
+      -1.6397516851797254,
+      1.3925310969342828,
+      0.01926217368833738,
+      2.920897473690485
+    ],
+    "grasp_orientation": [
+      [
+        -0.9999186575170192,
+        -0.012754542303134404,
+        -1.5619809406123057e-18
+      ],
+      [
+        -0.012754542303134404,
+        0.9999186575170192,
+        1.2245471833359362e-16
+      ],
+      [
+        0.0,
+        1.2246467991473535e-16,
+        -1.0000000000000002
+      ]
+    ],
+    "lift_joints": [
+      -0.21990126705540192,
+      1.905118106321881,
+      -1.764742420514269,
+      1.52211715433807,
+      0.0192542665046882,
+      2.922621307311598
+    ],
+    "pick_levels": 3,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Tubes/Rack_B_R04_C09/Cap.",
+    "place_levels": 3,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Foot and /World/Tubes/Rack_B_R04_C09/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "D9",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R04_C08/Cap.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R04_C08/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 13,
+      "No within-limit EAIK solution": 3
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "D10",
+    "pregrasp_joints": [
+      -0.2806643266618343,
+      1.9274794334215297,
+      -1.7556806316917595,
+      1.4895161690299359,
+      0.01949833242819876,
+      2.8618473341062405
+    ],
+    "grasp_joints": [
+      -0.2818110283500648,
+      1.9315392583257394,
+      -1.6739372261376328,
+      1.4036905747395787,
+      0.019502248797481414,
+      2.8607004211039815
+    ],
+    "grasp_orientation": [
+      [
+        -0.999918657583241,
+        -0.01275453711150195,
+        -1.561980304820699e-18
+      ],
+      [
+        -0.01275453711150195,
+        0.999918657583241,
+        1.2245471834170345e-16
+      ],
+      [
+        0.0,
+        1.224646799147353e-16,
+        -0.9999999999999998
+      ]
+    ],
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link2/FingerCAD/Surface and /World/Workstation/Box_B/HandlingCollisions/XHigh.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Workstation/Robot/gripper_link2/FingerCAD/Surface and /World/Workstation/Box_B/HandlingCollisions/XHigh.",
+    "attempt_reasons": {
+      "Collision predicted": 12,
+      "No within-limit EAIK solution": 4
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "E1",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link2/FingerCAD/Surface and /World/Tubes/Rack_B_R04_C02_dense/Cap.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Workstation/Robot/gripper_link2/FingerCAD/Surface and /World/Tubes/Rack_B_R05_C02_dense/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "E2",
+    "pregrasp_joints": [
+      -0.05380848168793495,
+      1.807434592396449,
+      -1.5777061168449176,
+      1.435884580648855,
+      0.018227987041354865,
+      1.5179438635114035
+    ],
+    "grasp_joints": [
+      -0.054971689322767414,
+      1.815873052949267,
+      -1.501199651140521,
+      1.3509184444072435,
+      0.018236959939198272,
+      1.5167804970835048
+    ],
+    "grasp_orientation": [
+      [
+        0.012754536908444636,
+        -0.9999186575858313,
+        -1.2245471834202065e-16
+      ],
+      [
+        -0.9999186575858313,
+        -0.012754536908444636,
+        -1.56198027995335e-18
+      ],
+      [
+        0.0,
+        1.224646799147353e-16,
+        -0.9999999999999999
+      ]
+    ],
+    "lift_joints": [
+      -0.05322730735424441,
+      1.8059863714839217,
+      -1.61959325328098,
+      1.479230531242198,
+      0.018223494664484807,
+      1.5185251170402463
+    ],
+    "pick_levels": 3,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Tubes/Rack_B_R05_C03/Cap.",
+    "place_levels": 3,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Foot and /World/Tubes/Rack_B_R05_C03/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "E3",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R06_C02/Cap.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R05_C02_dense/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "E4",
+    "pregrasp_joints": [
+      -0.09853824809975409,
+      1.8302861393069936,
+      -1.610462947443294,
+      1.4449670517022888,
+      0.018555198950659157,
+      3.0440040251924714
+    ],
+    "grasp_joints": [
+      -0.0997028985403059,
+      1.838008838082109,
+      -1.5332173533178584,
+      1.359977141725814,
+      0.018563224477703866,
+      3.042839201851237
+    ],
+    "grasp_orientation": [
+      [
+        -0.9999186575023938,
+        -0.012754543449704338,
+        -1.5619810810266258e-18
+      ],
+      [
+        -0.012754543449704338,
+        0.9999186575023938,
+        1.224547183318025e-16
+      ],
+      [
+        0.0,
+        1.224646799147353e-16,
+        -0.9999999999999999
+      ]
+    ],
+    "lift_joints": [
+      -0.09795630079112128,
+      1.829232049960166,
+      -1.652854675185403,
+      1.4884236668067086,
+      0.01855117935992867,
+      3.044586058765219
+    ],
+    "pick_levels": 3,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Tubes/Rack_B_R05_C05_dense/Cap.",
+    "place_levels": 3,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Foot and /World/Tubes/Rack_B_R05_C05_dense/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "E5",
+    "pregrasp_joints": [
+      -0.13110916598346734,
+      1.834798883442902,
+      -1.6176207241372755,
+      1.4470041102234976,
+      0.01877011304295584,
+      3.0114281506432903
+    ],
+    "grasp_joints": [
+      -0.1322833652338784,
+      1.8423599024049073,
+      -1.5402009402533074,
+      1.3620012609245435,
+      0.018777490251027373,
+      3.0102537676666845
+    ],
+    "grasp_orientation": [
+      [
+        -0.9999186575824134,
+        -0.012754537176409191,
+        -1.5619803127695437e-18
+      ],
+      [
+        -0.012754537176409191,
+        0.9999186575824134,
+        1.2245471834160209e-16
+      ],
+      [
+        0.0,
+        1.2246467991473532e-16,
+        -1.0
+      ]
+    ],
+    "lift_joints": [
+      -0.13052241264197173,
+      1.833834572904486,
+      -1.660130637055857,
+      1.4904893471534217,
+      0.018766416916037088,
+      3.0120149956716844
+    ],
+    "pick_levels": 3,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Tubes/Rack_B_R05_C06_dense/Cap.",
+    "place_levels": 3,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Foot and /World/Tubes/Rack_B_R05_C06_dense/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "E6",
+    "pregrasp_joints": [
+      -0.1634315310401595,
+      1.8408385830382263,
+      -1.6269520382139706,
+      1.4496857840098833,
+      0.01896370254885671,
+      2.9791006088580883
+    ],
+    "grasp_joints": [
+      -0.16461264553374155,
+      1.8481861733537404,
+      -1.5492982665131925,
+      1.3646620172917707,
+      0.01897040259530547,
+      2.977919300940723
+    ],
+    "grasp_orientation": [
+      [
+        -0.9999186575329827,
+        -0.012754541051651153,
+        -1.5619807873498102e-18
+      ],
+      [
+        -0.012754541051651153,
+        0.9999186575329827,
+        1.2245471833554856e-16
+      ],
+      [
+        0.0,
+        1.2246467991473535e-16,
+        -1.0000000000000002
+      ]
+    ],
+    "lift_joints": [
+      -0.16284128697794653,
+      1.8399932096824099,
+      -1.6696203835519055,
+      1.4932106961422447,
+      0.018960344387120465,
+      2.979690949468261
+    ],
+    "pick_levels": 3,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Tubes/Rack_B_R05_C07/Cap.",
+    "place_levels": 3,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Foot and /World/Tubes/Rack_B_R05_C07/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "E7",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R05_C06_dense/Cap.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R05_C06_dense/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "E8",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R05_C07/Cap.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R05_C07/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "E9",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R06_C08/Cap.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R05_C08_dense/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "E10",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R06_C09/Cap.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R05_C09_dense/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "F1",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link2/FingerCAD/Surface and /World/Tubes/Rack_B_R06_C02/Cap.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Workstation/Robot/gripper_link2/FingerCAD/Surface and /World/Tubes/Rack_B_R06_C02/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "F2",
+    "pregrasp_joints": [
+      -0.05519088473304423,
+      1.7617570721148255,
+      -1.5160820571602507,
+      1.4199128332729511,
+      0.01823864803357811,
+      1.5165612700297464
+    ],
+    "grasp_joints": [
+      -0.05639489981178514,
+      1.7714413015001265,
+      -1.440719074631336,
+      1.3348436542740254,
+      0.01824790491146322,
+      1.5153570901125466
+    ],
+    "grasp_orientation": [
+      [
+        0.012754538586135011,
+        -0.9999186575644314,
+        -1.2245471833939993e-16
+      ],
+      [
+        -0.9999186575644314,
+        -0.012754538586135011,
+        -1.561980485411165e-18
+      ],
+      [
+        0.0,
+        1.2246467991473532e-16,
+        -1.0
+      ]
+    ],
+    "lift_joints": [
+      -0.054589335551676665,
+      1.7596369124583706,
+      -1.5571718320187333,
+      1.4631337387856433,
+      0.018234013212424127,
+      1.517162901415066
+    ],
+    "pick_levels": 3,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Tubes/Rack_B_R06_C03_dense/Cap.",
+    "place_levels": 3,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Foot and /World/Tubes/Rack_B_R06_C03_dense/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "F3",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R06_C02/Cap.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R06_C02/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "F4",
+    "pregrasp_joints": [
+      -0.10141055088298057,
+      1.784261900968998,
+      -1.5473591172723211,
+      1.427834130183454,
+      0.018574946262281067,
+      3.041131301927676
+    ],
+    "grasp_joints": [
+      -0.10261583463606261,
+      1.793329355213837,
+      -1.4714549418949083,
+      1.3428401053434298,
+      0.01858318704597295,
+      3.0399258383527545
+    ],
+    "grasp_orientation": [
+      [
+        -0.9999186575860451,
+        -0.012754536891688125,
+        -1.5619802779012694e-18
+      ],
+      [
+        -0.012754536891688125,
+        0.9999186575860451,
+        1.2245471834204686e-16
+      ],
+      [
+        0.0,
+        1.2246467991473532e-16,
+        -1.0
+      ]
+    ],
+    "lift_joints": [
+      -0.10080831017753411,
+      1.782472048944899,
+      -1.5888297328289396,
+      1.4711057841910282,
+      0.01857081850182407,
+      3.041733632345764
+    ],
+    "pick_levels": 3,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Tubes/Rack_B_R06_C05_dense/Cap.",
+    "place_levels": 3,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Foot and /World/Tubes/Rack_B_R06_C05_dense/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "F5",
+    "pregrasp_joints": [
+      -0.13506603089398883,
+      1.7888136403836494,
+      -1.5543709292805803,
+      1.4296652308862923,
+      0.01879486965893662,
+      3.007470661056943
+    ],
+    "grasp_joints": [
+      -0.13628122722605163,
+      1.7977380906600482,
+      -1.4783343292093614,
+      1.3446813341289907,
+      0.018802413634926296,
+      3.0062552734496073
+    ],
+    "grasp_orientation": [
+      [
+        -0.9999186575281717,
+        -0.012754541428804533,
+        -1.561980833537778e-18
+      ],
+      [
+        -0.012754541428804533,
+        0.9999186575281717,
+        1.2245471833495938e-16
+      ],
+      [
+        0.0,
+        1.2246467991473532e-16,
+        -1.0
+      ]
+    ],
+    "lift_joints": [
+      -0.13445879873690103,
+      1.7871010349656462,
+      -1.595933645646404,
+      1.4729519655521806,
+      0.018791089542015804,
+      3.008077988664751
+    ],
+    "pick_levels": 3,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Tubes/Rack_B_R06_C06_dense/Cap.",
+    "place_levels": 3,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Foot and /World/Tubes/Rack_B_R06_C06_dense/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "F6",
+    "pregrasp_joints": [
+      -0.16844725857132348,
+      1.7949044663339482,
+      -1.5635061934479944,
+      1.4320788576927503,
+      0.018991972506868127,
+      2.9740840628746517
+    ],
+    "grasp_joints": [
+      -0.1696694572651518,
+      1.8036402399188995,
+      -1.4872909419342155,
+      1.347104613913972,
+      0.01899878876282024,
+      2.9728616627143802
+    ],
+    "grasp_orientation": [
+      [
+        -0.9999186575967889,
+        -0.012754536049415333,
+        -1.5619801747526015e-18
+      ],
+      [
+        -0.012754536049415333,
+        0.9999186575967889,
+        1.2245471834336258e-16
+      ],
+      [
+        0.0,
+        1.2246467991473532e-16,
+        -1.0
+      ]
+    ],
+    "lift_joints": [
+      -0.1678364884536543,
+      1.7932941536057285,
+      -1.6051926470248052,
+      1.4753872239549306,
+      0.01898855558241186,
+      2.974694933552504
+    ],
+    "pick_levels": 3,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Tubes/Rack_B_R06_C07_dense/Cap.",
+    "place_levels": 3,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Foot and /World/Tubes/Rack_B_R06_C07_dense/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "F7",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R06_C06_dense/Cap.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R06_C06_dense/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "F8",
+    "pregrasp_joints": [
+      -0.23411141708033645,
+      1.8116775812351955,
+      -1.5882264420516896,
+      1.4387676066859996,
+      0.01931774899430483,
+      2.908408653931139
+    ],
+    "grasp_joints": [
+      -0.23533905925283083,
+      1.8198887648284927,
+      -1.511492349623698,
+      1.3537986092770549,
+      0.019323050473189163,
+      2.907180794104006
+    ],
+    "grasp_orientation": [
+      [
+        -0.9999186574831056,
+        -0.012754544961840978,
+        -1.5619812662099555e-18
+      ],
+      [
+        -0.012754544961840978,
+        0.9999186574831056,
+        1.224547183294404e-16
+      ],
+      [
+        0.0,
+        1.2246467991473532e-16,
+        -1.0
+      ]
+    ],
+    "lift_joints": [
+      -0.23349784900470594,
+      1.8103538386966482,
+      -1.6302695185671756,
+      1.482146279099462,
+      0.019315088434058936,
+      2.9090223306947927
+    ],
+    "pick_levels": 3,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Tubes/Rack_B_R06_C09/Cap.",
+    "place_levels": 3,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Foot and /World/Tubes/Rack_B_R06_C09/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "F9",
+    "pregrasp_joints": [
+      -0.2895914235396333,
+      1.811180510774932,
+      -1.589030593607227,
+      1.4389907927951517,
+      0.019528091453291374,
+      1.282122262386019
+    ],
+    "grasp_joints": [
+      -0.29083245379848144,
+      1.8193739590576374,
+      -1.512278645497455,
+      1.3540211558791615,
+      0.019532112560010084,
+      1.2808810018722667
+    ],
+    "grasp_orientation": [
+      [
+        0.012754538847808083,
+        -0.9999186575610937,
+        -1.2245471833899118e-16
+      ],
+      [
+        -0.9999186575610937,
+        -0.012754538847808083,
+        -1.561980517456874e-18
+      ],
+      [
+        0.0,
+        1.2246467991473532e-16,
+        -1.0
+      ]
+    ],
+    "lift_joints": [
+      -0.2889711004671467,
+      1.8098664973528447,
+      -1.6310858669009036,
+      1.4823721941446237,
+      0.019526070246505878,
+      1.282742700477053
+    ],
+    "pick_levels": 3,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Tubes/Rack_B_R06_C10_dense/Cap.",
+    "place_levels": 3,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Foot and /World/Tubes/Rack_B_R06_C10_dense/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "F10",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R06_C09/Cap.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R06_C09/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "G1",
+    "pregrasp_joints": [
+      -0.03523116887597544,
+      1.7438447542870525,
+      -1.4919845616316088,
+      1.4140902068646461,
+      0.018081295883709103,
+      -0.034272690689478136
+    ],
+    "grasp_joints": [
+      -0.03644152329376693,
+      1.7539817939769913,
+      -1.4169847411314889,
+      1.3289314542059625,
+      0.01809104034769593,
+      -0.03548320381402936
+    ],
+    "grasp_orientation": [
+      [
+        0.9999186575944013,
+        0.012754536236586074,
+        1.5619801976744063e-18
+      ],
+      [
+        0.012754536236586074,
+        -0.9999186575944013,
+        -1.2245471834307018e-16
+      ],
+      [
+        0.0,
+        1.2246467991473532e-16,
+        -1.0
+      ]
+    ],
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Workstation/Box_B/HandlingCollisions/XLow.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Workstation/Box_B/HandlingCollisions/XLow.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "G2",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R07_C01/Cap.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R07_C01/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "G3",
+    "pregrasp_joints": [
+      -0.06944748557147307,
+      1.7360492828233722,
+      -1.4826213739295466,
+      1.4118991731397639,
+      0.018346599041072498,
+      3.0730989895469945
+    ],
+    "grasp_joints": [
+      -0.07068280747163591,
+      1.7463565608117477,
+      -1.40775013789021,
+      1.3266979874495082,
+      0.018355774060374586,
+      3.0718634937405156
+    ],
+    "grasp_orientation": [
+      [
+        -0.9999186574797013,
+        -0.012754545228742194,
+        -1.5619812988959275e-18
+      ],
+      [
+        -0.012754545228742194,
+        0.9999186574797013,
+        1.2245471832902348e-16
+      ],
+      [
+        0.0,
+        1.2246467991473535e-16,
+        -1.0000000000000002
+      ]
+    ],
+    "lift_joints": [
+      -0.06883028802895774,
+      1.7336005402008308,
+      -1.5233559807285408,
+      1.4550938456346252,
+      0.018342004483251628,
+      3.0737162738214447
+    ],
+    "pick_levels": 3,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Tubes/Rack_B_R07_C04/Cap.",
+    "place_levels": 3,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Foot and /World/Tubes/Rack_B_R07_C04/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "G4",
+    "pregrasp_joints": [
+      -0.10448364640672203,
+      1.7391016291481174,
+      -1.4874494504794826,
+      1.4130276148387741,
+      0.018595904334261615,
+      3.038057733630948
+    ],
+    "grasp_joints": [
+      -0.10573247496455096,
+      1.749320884418455,
+      -1.412512602336588,
+      1.3278482807756484,
+      0.01860437098966683,
+      3.036808717776182
+    ],
+    "grasp_orientation": [
+      [
+        -0.999918657413146,
+        -0.012754550446479196,
+        -1.5619819378844192e-18
+      ],
+      [
+        -0.012754550446479196,
+        0.999918657413146,
+        1.2245471832087282e-16
+      ],
+      [
+        0.0,
+        1.2246467991473535e-16,
+        -1.0000000000000002
+      ]
+    ],
+    "lift_joints": [
+      -0.10385965871804048,
+      1.7366989683541387,
+      -1.5282321244815802,
+      1.4562245530557965,
+      0.018591663031352734,
+      3.0386818147565915
+    ],
+    "pick_levels": 3,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Tubes/Rack_B_R07_C05_dense/Cap.",
+    "place_levels": 3,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Foot and /World/Tubes/Rack_B_R07_C05_dense/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "G5",
+    "pregrasp_joints": [
+      -0.13929748936974118,
+      1.743723483780161,
+      -1.4943531148218279,
+      1.4146579796099505,
+      0.018821018659366473,
+      3.003238530537926
+    ],
+    "grasp_joints": [
+      -0.14055660022240613,
+      1.7538157367579519,
+      -1.4193193245897646,
+      1.3295082313157849,
+      0.018828734502512656,
+      3.001979220254748
+    ],
+    "grasp_orientation": [
+      [
+        -0.999918657470583,
+        -0.012754545943579297,
+        -1.5619813864382244e-18
+      ],
+      [
+        -0.012754545943579297,
+        0.999918657470583,
+        1.224547183279068e-16
+      ],
+      [
+        0.0,
+        1.2246467991473532e-16,
+        -1.0
+      ]
+    ],
+    "lift_joints": [
+      -0.1386683212991242,
+      1.7413875111786732,
+      -1.5352063720760623,
+      1.4578590510677607,
+      0.018817151929687803,
+      3.003867798125219
+    ],
+    "pick_levels": 3,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Tubes/Rack_B_R07_C06_dense/Cap.",
+    "place_levels": 3,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Foot and /World/Tubes/Rack_B_R07_C06_dense/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "G6",
+    "pregrasp_joints": [
+      -0.1738077329197405,
+      1.749906394847665,
+      -1.503342542184447,
+      1.4168113809099587,
+      0.019021657302552786,
+      2.968722697134293
+    ],
+    "grasp_joints": [
+      -0.1750738997410317,
+      1.759831051752137,
+      -1.4281769223635927,
+      1.3316970125355123,
+      0.019028589201469437,
+      2.9674563201668374
+    ],
+    "grasp_orientation": [
+      [
+        -0.9999186575274547,
+        -0.012754541484997673,
+        -1.561980840419453e-18
+      ],
+      [
+        -0.012754541484997673,
+        0.9999186575274547,
+        1.2245471833487157e-16
+      ],
+      [
+        0.0,
+        1.224646799147353e-16,
+        -0.9999999999999999
+      ]
+    ],
+    "lift_joints": [
+      -0.17317499585184715,
+      1.7476587754324004,
+      -1.5442910336229054,
+      1.4600195277021886,
+      0.019018181820110946,
+      2.9693555390924526
+    ],
+    "pick_levels": 3,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Tubes/Rack_B_R07_C07/Cap.",
+    "place_levels": 3,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Foot and /World/Tubes/Rack_B_R07_C07/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "G7",
+    "pregrasp_joints": [
+      -0.20793738628200487,
+      1.7576396423139036,
+      -1.5144318311255596,
+      1.4195150766133766,
+      0.019197803520098145,
+      2.9345872613172546
+    ],
+    "grasp_joints": [
+      -0.20920742712252371,
+      1.7673539725525131,
+      -1.4390947647254941,
+      1.3344392912533634,
+      0.01920392794478598,
+      2.933317001154151
+    ],
+    "grasp_orientation": [
+      [
+        -0.9999186574598293,
+        -0.012754546786611417,
+        -1.561981489679883e-18
+      ],
+      [
+        -0.012754546786611417,
+        0.9999186574598293,
+        1.2245471832658987e-16
+      ],
+      [
+        0.0,
+        1.224646799147353e-16,
+        -0.9999999999999998
+      ]
+    ],
+    "lift_joints": [
+      -0.20730267006679837,
+      1.7555034475733295,
+      -1.5555030637378848,
+      1.462734689563245,
+      0.019194731167989865,
+      2.935222087029084
+    ],
+    "pick_levels": 3,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Tubes/Rack_B_R07_C08_dense/Cap.",
+    "place_levels": 3,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Foot and /World/Tubes/Rack_B_R07_C08_dense/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "G8",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R07_C07/Cap.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R07_C07/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "G9",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R08_C08/Cap.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R07_C08_dense/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "G10",
+    "pregrasp_joints": [
+      -0.3381182619353047,
+      1.8133350281506626,
+      -1.5933228524290974,
+      1.4401773726882174,
+      0.01966282147809073,
+      -0.3372100385194794
+    ],
+    "grasp_joints": [
+      -0.33936555720524497,
+      1.8214349848757854,
+      -1.5164751155188805,
+      1.35520514870875,
+      0.01966567632890026,
+      -0.3384575716569844
+    ],
+    "grasp_orientation": [
+      [
+        0.9999186575388261,
+        0.012754540593513093,
+        1.5619807312440791e-18
+      ],
+      [
+        0.012754540593513093,
+        -0.9999186575388261,
+        -1.2245471833626418e-16
+      ],
+      [
+        0.0,
+        1.2246467991473532e-16,
+        -1.0
+      ]
+    ],
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link2/FingerCAD/Surface and /World/Workstation/Box_B/HandlingCollisions/XHigh.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Workstation/Robot/gripper_link2/FingerCAD/Surface and /World/Workstation/Box_B/HandlingCollisions/XHigh.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "H1",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link2/FingerCAD/Surface and /World/Tubes/Rack_B_R07_C02/Cap.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Workstation/Robot/gripper_link2/FingerCAD/Surface and /World/Tubes/Rack_B_R08_C02/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "H2",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Workstation/Box_B/HandlingCollisions/XLow.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R08_C01_dense/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "H3",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R08_C02/Cap.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R08_C02/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "H4",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R08_C03/Cap.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R08_C03/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "H5",
+    "pregrasp_joints": [
+      -0.14383298401730826,
+      1.6993095275000254,
+      -1.4372043829141463,
+      1.4018377695493207,
+      0.01884867227305076,
+      2.9987023209730594
+    ],
+    "grasp_joints": [
+      -0.14513924421388058,
+      1.7104023130061794,
+      -1.362860765857341,
+      1.316376737965122,
+      0.018856564846932766,
+      2.997395852512436
+    ],
+    "grasp_orientation": [
+      [
+        -0.9999186575364961,
+        -0.01275454077617749,
+        -1.5619807536140162e-18
+      ],
+      [
+        -0.01275454077617749,
+        0.9999186575364961,
+        1.2245471833597884e-16
+      ],
+      [
+        0.0,
+        1.224646799147353e-16,
+        -0.9999999999999999
+      ]
+    ],
+    "lift_joints": [
+      -0.14318026440421727,
+      1.6964547895567499,
+      -1.4775392591535033,
+      1.4450396866321924,
+      0.018844716413856766,
+      2.9993551445068807
+    ],
+    "pick_levels": 3,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Tubes/Rack_B_R08_C06/Cap.",
+    "place_levels": 3,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Foot and /World/Tubes/Rack_B_R08_C06/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "H6",
+    "pregrasp_joints": [
+      -0.17954941973329808,
+      1.7056228863127831,
+      -1.4460885902143894,
+      1.40373161909592,
+      0.019052846797892542,
+      2.962980059018016
+    ],
+    "grasp_joints": [
+      -0.18086274466369634,
+      1.716566953815997,
+      -1.3716540794697125,
+      1.3183280108444313,
+      0.01905989268934638,
+      2.961666514551612
+    ],
+    "grasp_orientation": [
+      [
+        -0.9999186575824205,
+        -0.01275453717585146,
+        -1.5619803127012413e-18
+      ],
+      [
+        -0.01275453717585146,
+        0.9999186575824205,
+        1.2245471834160295e-16
+      ],
+      [
+        0.0,
+        1.2246467991473532e-16,
+        -1.0
+      ]
+    ],
+    "lift_joints": [
+      -0.17889312184922224,
+      1.7028442349762454,
+      -1.4864944759720295,
+      1.4469286607681529,
+      0.019049313491743103,
+      2.9636364664767854
+    ],
+    "pick_levels": 3,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Tubes/Rack_B_R08_C07/Cap.",
+    "place_levels": 3,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Foot and /World/Tubes/Rack_B_R08_C07/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "H7",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R08_C06/Cap.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R08_C06/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "H8",
+    "pregrasp_joints": [
+      -0.2496370007857096,
+      1.722962666085154,
+      -1.4700764652422869,
+      1.4090320795104754,
+      0.019382648049456552,
+      2.892880305145802
+    ],
+    "grasp_joints": [
+      -0.2509539743618774,
+      1.7334923366994817,
+      -1.395366464638812,
+      1.3237668752523772,
+      0.01938793840465891,
+      2.8915630947683937
+    ],
+    "grasp_orientation": [
+      [
+        -0.9999186575552711,
+        -0.01275453930427872,
+        -1.5619805733584044e-18
+      ],
+      [
+        -0.01275453930427872,
+        0.9999186575552711,
+        1.2245471833827812e-16
+      ],
+      [
+        0.0,
+        1.224646799147353e-16,
+        -0.9999999999999999
+      ]
+    ],
+    "lift_joints": [
+      -0.24897878402050555,
+      1.7203979649541719,
+      -1.5106915699302448,
+      1.45222464399568,
+      0.019379991354821602,
+      2.893538640161605
+    ],
+    "pick_levels": 3,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Tubes/Rack_B_R08_C09_dense/Cap.",
+    "place_levels": 3,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Foot and /World/Tubes/Rack_B_R08_C09_dense/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "H9",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R08_C08/Cap.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R08_C08/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "H10",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R09_C09/Cap.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R08_C09_dense/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "J1",
+    "pregrasp_joints": [
+      -0.03684902213425145,
+      1.6548813784627825,
+      -1.379482883485315,
+      1.3905226387235619,
+      0.018094315124329352,
+      -0.03589075841223366
+    ],
+    "grasp_joints": [
+      -0.03815136212490966,
+      1.6668735277796554,
+      -1.3055847584614793,
+      1.304608790687782,
+      0.018104760949265497,
+      -0.037193269801323314
+    ],
+    "grasp_orientation": [
+      [
+        0.9999186575659738,
+        0.012754538465218197,
+        1.561980470603126e-18
+      ],
+      [
+        0.012754538465218197,
+        -0.9999186575659738,
+        -1.2245471833958881e-16
+      ],
+      [
+        0.0,
+        1.2246467991473532e-16,
+        -1.0
+      ]
+    ],
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Workstation/Box_B/HandlingCollisions/XLow.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Workstation/Box_B/HandlingCollisions/XLow.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "J2",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Workstation/Box_B/HandlingCollisions/XLow.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R09_C01_dense/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "J3",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R09_C02_dense/Cap.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R09_C02_dense/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "J4",
+    "pregrasp_joints": [
+      -0.11132247661028893,
+      1.6505409894169123,
+      -1.3758681427790884,
+      1.3898796023330426,
+      0.018641913573388624,
+      3.031217884849603
+    ],
+    "grasp_joints": [
+      -0.11266846417076648,
+      1.6625845670321766,
+      -1.3019893912395355,
+      1.3039321728838429,
+      0.01865086627721002,
+      3.029871693101409
+    ],
+    "grasp_orientation": [
+      [
+        -0.9999186575648548,
+        -0.012754538552947114,
+        -1.5619804813468197e-18
+      ],
+      [
+        -0.012754538552947114,
+        0.9999186575648548,
+        1.2245471833945177e-16
+      ],
+      [
+        0.0,
+        1.224646799147353e-16,
+        -0.9999999999999999
+      ]
+    ],
+    "lift_joints": [
+      -0.11064996784144121,
+      1.6472098716625103,
+      -1.4158059421057,
+      1.4331610559934251,
+      0.01863742779270927,
+      3.031890495470172
+    ],
+    "pick_levels": 3,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Tubes/Rack_B_R09_C05/Cap.",
+    "place_levels": 3,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Foot and /World/Tubes/Rack_B_R09_C05/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "J5",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R09_C04/Cap.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R09_C04/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "J6",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R09_C05/Cap.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R09_C05/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "J7",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R10_C06/Cap.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R09_C06_dense/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "J8",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R09_C07/Cap.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R09_C07/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "J9",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link2/FingerCAD/Surface and /World/Workstation/Box_B/HandlingCollisions/XHigh.",
+    "place_levels": 2,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Workstation/Robot/gripper_link2/FingerCAD/Surface and /World/Workstation/Box_B/HandlingCollisions/XHigh.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "J10",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R09_C09/Cap.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R09_C09/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "K1",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link2/FingerCAD/Surface and /World/Workstation/Box_B/HandlingCollisions/YLow.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Workstation/Box_B/HandlingCollisions/XLow.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "K2",
+    "pregrasp_joints": [
+      -0.05201927549104379,
+      1.629476466276949,
+      -1.3491461065726342,
+      1.3853153940425855,
+      0.01821412608114681,
+      -1.6218593502586243
+    ],
+    "grasp_joints": [
+      -0.05335919831652003,
+      1.641892880829615,
+      -1.275382512911894,
+      1.299110971253171,
+      0.018224503811299808,
+      -1.623199455358709
+    ],
+    "grasp_orientation": [
+      [
+        -0.01275454679112814,
+        0.9999186574597722,
+        1.2245471832658286e-16
+      ],
+      [
+        0.9999186574597722,
+        0.01275454679112814,
+        1.5619814902330223e-18
+      ],
+      [
+        0.0,
+        1.2246467991473535e-16,
+        -1.0000000000000002
+      ]
+    ],
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Workstation/Box_B/HandlingCollisions/YLow.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Workstation/Box_B/HandlingCollisions/YLow.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "K3",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R10_C02_dense/Cap.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R10_C02_dense/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "K4",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R10_C03/Cap.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R10_C03/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "K5",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R10_C04_dense/Cap.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R10_C04_dense/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "K6",
+    "pregrasp_joints": [
+      -0.2035422648394194,
+      1.6484796916937752,
+      -1.3754900633932479,
+      1.3898176476386057,
+      0.0191763248588126,
+      -1.7734058233138557
+    ],
+    "grasp_joints": [
+      -0.2049283094862573,
+      1.66052779312347,
+      -1.3016130690946495,
+      1.30386596487953,
+      0.01918312412118839,
+      -1.7747921063141892
+    ],
+    "grasp_orientation": [
+      [
+        -0.012754540091153455,
+        0.9999186575452341,
+        1.2245471833704893e-16
+      ],
+      [
+        0.9999186575452341,
+        0.012754540091153455,
+        1.561980669722767e-18
+      ],
+      [
+        0.0,
+        1.2246467991473532e-16,
+        -1.0
+      ]
+    ],
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Workstation/Box_B/HandlingCollisions/YLow.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Workstation/Box_B/HandlingCollisions/YLow.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "K7",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R10_C06/Cap.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R10_C06/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "K8",
+    "pregrasp_joints": [
+      -0.27653828672972747,
+      1.6677644650463535,
+      -1.4008944563570984,
+      1.3945254455127616,
+      0.019483986782721896,
+      -1.8464148515739214
+    ],
+    "grasp_joints": [
+      -0.277922918249101,
+      1.6794346389180106,
+      -1.3268596689347707,
+      1.3087934993406858,
+      0.019488824002126925,
+      -1.8477997376292459
+    ],
+    "grasp_orientation": [
+      [
+        -0.012754545718833,
+        0.9999186574734499,
+        1.224547183282579e-16
+      ],
+      [
+        0.9999186574734499,
+        0.012754545718833,
+        1.561981358914741e-18
+      ],
+      [
+        0.0,
+        1.2246467991473535e-16,
+        -1.0000000000000002
+      ]
+    ],
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Workstation/Box_B/HandlingCollisions/YLow.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Workstation/Box_B/HandlingCollisions/YLow.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "K9",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R10_C08_dense/Cap.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R10_C08_dense/Cap.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "K10",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Workstation/Box_B/HandlingCollisions/YLow.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Workstation/Box_B/HandlingCollisions/YLow.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  }
+]

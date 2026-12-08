@@ -1,0 +1,22 @@
+[
+  {
+    "rack": "A",
+    "slot": "F5",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": 0.0,
+    "floor_clearance_um": 17.50901548559086,
+    "continuous_eligible_s": 0.7513020833333334,
+    "dense_release_pass": true
+  },
+  {
+    "rack": "B",
+    "slot": "F5",
+    "floor_contact": true,
+    "inside": true,
+    "minimum_separation_um": -0.4125176928937435,
+    "floor_clearance_um": 17.378921733205573,
+    "continuous_eligible_s": 0.0,
+    "dense_release_pass": false
+  }
+]

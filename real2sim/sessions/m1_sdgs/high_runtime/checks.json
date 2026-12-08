@@ -1,0 +1,125 @@
+{
+  "scene": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/real2sim/sessions/m1_sdgs/high_rate/station.usda",
+  "sensor": "RTX meshes and depth-tested CUDA SDGS",
+  "initial": {
+    "success": false,
+    "stable_s": 0.0,
+    "observed_rest_excursion_m": null,
+    "eligible": false,
+    "worst_target_contact_separation_m": 0.0,
+    "inside_target": false,
+    "floor_contact": false,
+    "withdrawn": true,
+    "finger_contact": false,
+    "relative_tip_m": [
+      -0.0627247341256854,
+      -0.252718925752189,
+      -0.024961907933778144
+    ],
+    "relative_cap_m": [
+      -0.06272469234210445,
+      -0.25271892949582014,
+      0.018638092066201692
+    ]
+  },
+  "primary": {
+    "q_command_rad": [
+      0.0943397730588913,
+      1.4115146398544312,
+      -1.9539391994476318,
+      1.5353409051895142,
+      0.05512155219912529,
+      0.05347844213247299
+    ],
+    "q_measured_rad": [
+      0.0930914506316185,
+      1.4118337631225586,
+      -1.9525587558746338,
+      1.5363519191741943,
+      0.054620932787656784,
+      0.053427282720804214
+    ],
+    "q_error_rad": [
+      0.0012483224272727966,
+      -0.0003191232681274414,
+      -0.0013804435729980469,
+      -0.0010110139846801758,
+      0.0005006194114685059,
+      5.1159411668777466e-05
+    ]
+  },
+  "step_wall_s": [
+    1.8396296870196238,
+    1.7929774450021796
+  ],
+  "opposite": {
+    "q_command_rad": [
+      0.09435337781906128,
+      1.4115428924560547,
+      -1.953881025314331,
+      1.5352619886398315,
+      0.05507927015423775,
+      0.053478360176086426
+    ],
+    "q_measured_rad": [
+      0.09314356744289398,
+      1.4118841886520386,
+      -1.9524438381195068,
+      1.5362064838409424,
+      0.05452499911189079,
+      0.053426072001457214
+    ],
+    "q_error_rad": [
+      0.0012098103761672974,
+      -0.0003412961959838867,
+      -0.0014371871948242188,
+      -0.0009444952011108398,
+      0.0005542710423469543,
+      5.2288174629211426e-05
+    ]
+  },
+  "sdgs_229_changed_pixels": 441188,
+  "sdgs_238_changed_pixels": 420102,
+  "wrong_cell": {
+    "success": false,
+    "stable_s": 0.0,
+    "observed_rest_excursion_m": null,
+    "eligible": false,
+    "worst_target_contact_separation_m": 0.0,
+    "inside_target": false,
+    "floor_contact": true,
+    "withdrawn": true,
+    "finger_contact": false,
+    "relative_tip_m": [
+      -1.3426125922283427e-06,
+      -0.012545015212499247,
+      -0.024961879371219176
+    ],
+    "relative_cap_m": [
+      -1.3231766442202685e-06,
+      -0.012545027163281975,
+      0.018638120628774863
+    ]
+  },
+  "bound_cell": {
+    "success": true,
+    "stable_s": 0.6,
+    "observed_rest_excursion_m": 1.2784744378627772e-07,
+    "eligible": true,
+    "worst_target_contact_separation_m": 0.0,
+    "inside_target": true,
+    "floor_contact": true,
+    "withdrawn": true,
+    "finger_contact": false,
+    "relative_tip_m": [
+      -2.127994089148877e-06,
+      2.5162240374632105e-08,
+      -0.02496186837459238
+    ],
+    "relative_cap_m": [
+      -2.1163745120189334e-06,
+      2.315418396948485e-08,
+      0.018638131625406024
+    ]
+  }
+}

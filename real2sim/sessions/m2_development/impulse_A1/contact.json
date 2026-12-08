@@ -1,0 +1,22 @@
+[
+  {
+    "rack": "A",
+    "slot": "A1",
+    "floor_contact": true,
+    "inside": false,
+    "minimum_separation_um": -214.88615311682224,
+    "floor_clearance_um": 18.49905028517701,
+    "continuous_eligible_s": 0.0,
+    "dense_release_pass": false
+  },
+  {
+    "rack": "B",
+    "slot": "A1",
+    "floor_contact": true,
+    "inside": false,
+    "minimum_separation_um": -210.59473510831594,
+    "floor_clearance_um": 19.688101278912683,
+    "continuous_eligible_s": 0.0,
+    "dense_release_pass": false
+  }
+]

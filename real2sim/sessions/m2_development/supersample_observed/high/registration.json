@@ -1,0 +1,386 @@
+[
+  {
+    "lane": 0,
+    "rms_px": 0.358616976256602,
+    "passed": true,
+    "reason": null
+  },
+  {
+    "lane": 1,
+    "rms_px": 0.3582442768997944,
+    "passed": true,
+    "reason": null
+  },
+  {
+    "lane": 2,
+    "rms_px": 0.37667716303052734,
+    "passed": true,
+    "reason": null
+  },
+  {
+    "lane": 3,
+    "rms_px": 0.36066684762274004,
+    "passed": true,
+    "reason": null
+  },
+  {
+    "lane": 4,
+    "rms_px": 0.36232082032129415,
+    "passed": true,
+    "reason": null
+  },
+  {
+    "lane": 5,
+    "rms_px": 0.35643460285469775,
+    "passed": true,
+    "reason": null
+  },
+  {
+    "lane": 6,
+    "rms_px": 0.7220067835231788,
+    "passed": true,
+    "reason": null
+  },
+  {
+    "lane": 7,
+    "rms_px": 0.3698021712588703,
+    "passed": true,
+    "reason": null
+  },
+  {
+    "lane": 8,
+    "rms_px": 0.35566837240292465,
+    "passed": true,
+    "reason": null
+  },
+  {
+    "lane": 9,
+    "rms_px": null,
+    "passed": false,
+    "reason": "The D435 needs marker IDs [3, 4] and detected [3]."
+  },
+  {
+    "lane": 10,
+    "rms_px": 0.3378873671979396,
+    "passed": true,
+    "reason": null
+  },
+  {
+    "lane": 11,
+    "rms_px": 0.32748624253866865,
+    "passed": true,
+    "reason": null
+  },
+  {
+    "lane": 12,
+    "rms_px": 0.36259233032824345,
+    "passed": true,
+    "reason": null
+  },
+  {
+    "lane": 13,
+    "rms_px": 0.3632105182031984,
+    "passed": true,
+    "reason": null
+  },
+  {
+    "lane": 14,
+    "rms_px": null,
+    "passed": false,
+    "reason": "The D435 needs marker IDs [3, 4] and detected [3]."
+  },
+  {
+    "lane": 15,
+    "rms_px": 0.33728553409403506,
+    "passed": true,
+    "reason": null
+  },
+  {
+    "lane": 16,
+    "rms_px": 0.3720552911124765,
+    "passed": true,
+    "reason": null
+  },
+  {
+    "lane": 17,
+    "rms_px": null,
+    "passed": false,
+    "reason": "The D435 needs marker IDs [3, 4] and detected [3]."
+  },
+  {
+    "lane": 18,
+    "rms_px": 0.3583816753400435,
+    "passed": true,
+    "reason": null
+  },
+  {
+    "lane": 19,
+    "rms_px": 0.35477389097847656,
+    "passed": true,
+    "reason": null
+  },
+  {
+    "lane": 20,
+    "rms_px": 0.3699943230752862,
+    "passed": true,
+    "reason": null
+  },
+  {
+    "lane": 21,
+    "rms_px": 0.3721092065240272,
+    "passed": true,
+    "reason": null
+  },
+  {
+    "lane": 22,
+    "rms_px": null,
+    "passed": false,
+    "reason": "The D435 needs marker IDs [3, 4] and detected [3]."
+  },
+  {
+    "lane": 23,
+    "rms_px": 0.3558445369968696,
+    "passed": true,
+    "reason": null
+  },
+  {
+    "lane": 24,
+    "rms_px": 0.3454019160882774,
+    "passed": true,
+    "reason": null
+  },
+  {
+    "lane": 25,
+    "rms_px": null,
+    "passed": false,
+    "reason": "The D435 needs marker IDs [3, 4] and detected [3]."
+  },
+  {
+    "lane": 26,
+    "rms_px": 0.3548006143865178,
+    "passed": true,
+    "reason": null
+  },
+  {
+    "lane": 27,
+    "rms_px": 0.33112562907379955,
+    "passed": true,
+    "reason": null
+  },
+  {
+    "lane": 28,
+    "rms_px": 0.36142857822970387,
+    "passed": true,
+    "reason": null
+  },
+  {
+    "lane": 29,
+    "rms_px": 0.3450270400331007,
+    "passed": true,
+    "reason": null
+  },
+  {
+    "lane": 30,
+    "rms_px": null,
+    "passed": false,
+    "reason": "The D435 needs marker IDs [3, 4] and detected [3]."
+  },
+  {
+    "lane": 31,
+    "rms_px": 0.334255525542047,
+    "passed": true,
+    "reason": null
+  },
+  {
+    "lane": 32,
+    "rms_px": 0.3426829280866673,
+    "passed": true,
+    "reason": null
+  },
+  {
+    "lane": 33,
+    "rms_px": null,
+    "passed": false,
+    "reason": "The D435 needs marker IDs [3, 4] and detected [3]."
+  },
+  {
+    "lane": 34,
+    "rms_px": 0.33951384276105623,
+    "passed": true,
+    "reason": null
+  },
+  {
+    "lane": 35,
+    "rms_px": 0.35090815427875843,
+    "passed": true,
+    "reason": null
+  },
+  {
+    "lane": 36,
+    "rms_px": 0.6381052942227935,
+    "passed": true,
+    "reason": null
+  },
+  {
+    "lane": 37,
+    "rms_px": 0.363647853618413,
+    "passed": true,
+    "reason": null
+  },
+  {
+    "lane": 38,
+    "rms_px": null,
+    "passed": false,
+    "reason": "The D435 needs marker IDs [3, 4] and detected [3]."
+  },
+  {
+    "lane": 39,
+    "rms_px": 0.3630028957753887,
+    "passed": true,
+    "reason": null
+  },
+  {
+    "lane": 40,
+    "rms_px": 0.3496908330533758,
+    "passed": true,
+    "reason": null
+  },
+  {
+    "lane": 41,
+    "rms_px": null,
+    "passed": false,
+    "reason": "The D435 needs marker IDs [3, 4] and detected [3]."
+  },
+  {
+    "lane": 42,
+    "rms_px": 0.3728501792810589,
+    "passed": true,
+    "reason": null
+  },
+  {
+    "lane": 43,
+    "rms_px": 0.3261566307909019,
+    "passed": true,
+    "reason": null
+  },
+  {
+    "lane": 44,
+    "rms_px": 0.3649752722897874,
+    "passed": true,
+    "reason": null
+  },
+  {
+    "lane": 45,
+    "rms_px": 0.31437000295994183,
+    "passed": true,
+    "reason": null
+  },
+  {
+    "lane": 46,
+    "rms_px": null,
+    "passed": false,
+    "reason": "The D435 needs marker IDs [3, 4] and detected []."
+  },
+  {
+    "lane": 47,
+    "rms_px": 0.34742618558401633,
+    "passed": true,
+    "reason": null
+  },
+  {
+    "lane": 48,
+    "rms_px": 0.35787836839192494,
+    "passed": true,
+    "reason": null
+  },
+  {
+    "lane": 49,
+    "rms_px": null,
+    "passed": false,
+    "reason": "The D435 needs marker IDs [3, 4] and detected [3]."
+  },
+  {
+    "lane": 50,
+    "rms_px": null,
+    "passed": false,
+    "reason": "The D435 needs marker IDs [3, 4] and detected [3]."
+  },
+  {
+    "lane": 51,
+    "rms_px": 0.35518111271258745,
+    "passed": true,
+    "reason": null
+  },
+  {
+    "lane": 52,
+    "rms_px": 0.3557690589418734,
+    "passed": true,
+    "reason": null
+  },
+  {
+    "lane": 53,
+    "rms_px": null,
+    "passed": false,
+    "reason": "The D435 needs marker IDs [3, 4] and detected [3]."
+  },
+  {
+    "lane": 54,
+    "rms_px": null,
+    "passed": false,
+    "reason": "The D435 needs marker IDs [3, 4] and detected [3]."
+  },
+  {
+    "lane": 55,
+    "rms_px": 0.3457716855490258,
+    "passed": true,
+    "reason": null
+  },
+  {
+    "lane": 56,
+    "rms_px": 0.35144351116701683,
+    "passed": true,
+    "reason": null
+  },
+  {
+    "lane": 57,
+    "rms_px": 0.43649371593655417,
+    "passed": true,
+    "reason": null
+  },
+  {
+    "lane": 58,
+    "rms_px": 0.3704061875552148,
+    "passed": true,
+    "reason": null
+  },
+  {
+    "lane": 59,
+    "rms_px": 0.3584810933097754,
+    "passed": true,
+    "reason": null
+  },
+  {
+    "lane": 60,
+    "rms_px": null,
+    "passed": false,
+    "reason": "The D435 needs marker IDs [3, 4] and detected [3]."
+  },
+  {
+    "lane": 61,
+    "rms_px": 0.36262949174666825,
+    "passed": true,
+    "reason": null
+  },
+  {
+    "lane": 62,
+    "rms_px": 0.6909461693834621,
+    "passed": true,
+    "reason": null
+  },
+  {
+    "lane": 63,
+    "rms_px": 0.33703629477115704,
+    "passed": true,
+    "reason": null
+  }
+]

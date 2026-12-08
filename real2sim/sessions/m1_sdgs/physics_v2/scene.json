@@ -1,0 +1,52 @@
+{
+  "boxes": [
+    {
+      "body": "/World/Workstation/SpareBox",
+      "lid": "/World/Workstation/SpareBoxLid",
+      "hinge": "/World/Workstation/SpareBoxHinge",
+      "pivot_world_m": [
+        0.668,
+        0.242888686839001,
+        0.9078055942698398
+      ],
+      "open_deg": 125.00000000000004,
+      "body_mass_kg": 0.12634953754745767,
+      "lid_mass_kg": 0.05019491909479257
+    },
+    {
+      "body": "/World/Workstation/Box_A",
+      "lid": "/World/Workstation/Box_ALid",
+      "hinge": "/World/Workstation/Box_AHinge",
+      "pivot_world_m": [
+        0.135,
+        0.01988868683900089,
+        0.9008055942698396
+      ],
+      "open_deg": 125.00000000000004,
+      "body_mass_kg": 0.12634953754745767,
+      "lid_mass_kg": 0.05019491909479257
+    },
+    {
+      "body": "/World/Workstation/Box_B",
+      "lid": "/World/Workstation/Box_BLid",
+      "hinge": "/World/Workstation/Box_BHinge",
+      "pivot_world_m": [
+        0.325,
+        0.01988868683900089,
+        0.9008055942698396
+      ],
+      "open_deg": 125.00000000000004,
+      "body_mass_kg": 0.12634953754745767,
+      "lid_mass_kg": 0.05019491909479257
+    }
+  ],
+  "profile": {
+    "hz": 480,
+    "position_iterations": 32,
+    "velocity_iterations": 8
+  },
+  "divider_stiffness_prior_N_m": 44309.49265890555,
+  "parent": "../../../configs/automatic_sorting_station/versions/v2/eight_lobe_socket/open/automatic_sorting_station.usda",
+  "contact_skin_m": 1e-05,
+  "background": null
+}

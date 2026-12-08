@@ -1,0 +1,2629 @@
+[
+  {
+    "rack": "A",
+    "slot": "A1",
+    "pick_levels": 0,
+    "pick_scanner_path": false,
+    "pick_failure": "No within-limit EAIK solution at [0.07642 0.00521 1.03878] m.",
+    "place_levels": 0,
+    "place_scanner_path": false,
+    "place_failure": "No within-limit EAIK solution at [0.07624 0.00634 1.04175] m.",
+    "attempt_reasons": {
+      "No within-limit EAIK solution": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "A2",
+    "pick_levels": 0,
+    "pick_scanner_path": false,
+    "pick_failure": "No within-limit EAIK solution at [0.08531 0.01462 1.03878] m.",
+    "place_levels": 0,
+    "place_scanner_path": false,
+    "place_failure": "No within-limit EAIK solution at [0.08645 0.0146  1.04175] m.",
+    "attempt_reasons": {
+      "No within-limit EAIK solution": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "A3",
+    "pick_levels": 0,
+    "pick_scanner_path": false,
+    "pick_failure": "No within-limit EAIK solution at [0.10235 0.01792 1.03878] m.",
+    "place_levels": 0,
+    "place_scanner_path": false,
+    "place_failure": "No within-limit EAIK solution at [0.10307 0.01704 1.04175] m.",
+    "attempt_reasons": {
+      "No within-limit EAIK solution": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "A4",
+    "pick_levels": 0,
+    "pick_scanner_path": false,
+    "pick_failure": "No within-limit EAIK solution at [0.11183 0.01641 1.03878] m.",
+    "place_levels": 0,
+    "place_scanner_path": false,
+    "place_failure": "No within-limit EAIK solution at [0.1129  0.016   1.04175] m.",
+    "attempt_reasons": {
+      "No within-limit EAIK solution": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "A5",
+    "pick_levels": 0,
+    "pick_scanner_path": false,
+    "pick_failure": "No within-limit EAIK solution at [0.12744 0.01792 1.03878] m.",
+    "place_levels": 0,
+    "place_scanner_path": false,
+    "place_failure": "No within-limit EAIK solution at [0.12816 0.01704 1.04175] m.",
+    "attempt_reasons": {
+      "No within-limit EAIK solution": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "A6",
+    "pick_levels": 0,
+    "pick_scanner_path": false,
+    "pick_failure": "No within-limit EAIK solution at [0.13692 0.01641 1.03878] m.",
+    "place_levels": 0,
+    "place_scanner_path": false,
+    "place_failure": "No within-limit EAIK solution at [0.13799 0.016   1.04175] m.",
+    "attempt_reasons": {
+      "No within-limit EAIK solution": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "A7",
+    "pick_levels": 0,
+    "pick_scanner_path": false,
+    "pick_failure": "No within-limit EAIK solution at [0.14946 0.01641 1.03878] m.",
+    "place_levels": 0,
+    "place_scanner_path": false,
+    "place_failure": "No within-limit EAIK solution at [0.15053 0.016   1.04175] m.",
+    "attempt_reasons": {
+      "No within-limit EAIK solution": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "A8",
+    "pick_levels": 0,
+    "pick_scanner_path": false,
+    "pick_failure": "No within-limit EAIK solution at [0.16201 0.01641 1.03878] m.",
+    "place_levels": 0,
+    "place_scanner_path": false,
+    "place_failure": "No within-limit EAIK solution at [0.16308 0.016   1.04175] m.",
+    "attempt_reasons": {
+      "No within-limit EAIK solution": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "A9",
+    "pick_levels": 0,
+    "pick_scanner_path": false,
+    "pick_failure": "No within-limit EAIK solution at [0.17455 0.01641 1.03878] m.",
+    "place_levels": 0,
+    "place_scanner_path": false,
+    "place_failure": "No within-limit EAIK solution at [0.17562 0.016   1.04175] m.",
+    "attempt_reasons": {
+      "No within-limit EAIK solution": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "A10",
+    "pick_levels": 0,
+    "pick_scanner_path": false,
+    "pick_failure": "No within-limit EAIK solution at [0.19694 0.00779 1.03878] m.",
+    "place_levels": 0,
+    "place_scanner_path": false,
+    "place_failure": "No within-limit EAIK solution at [0.1958  0.00791 1.04175] m.",
+    "attempt_reasons": {
+      "No within-limit EAIK solution": 15,
+      "Collision predicted": 1
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "B1",
+    "pick_levels": 0,
+    "pick_scanner_path": false,
+    "pick_failure": "No within-limit EAIK solution at [ 7.20300e-02 -9.00000e-05  1.03878e+00] m.",
+    "place_levels": 0,
+    "place_scanner_path": false,
+    "place_failure": "No within-limit EAIK solution at [7.31100e-02 2.80000e-04 1.04175e+00] m.",
+    "attempt_reasons": {
+      "No within-limit EAIK solution": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "B2",
+    "pick_levels": 0,
+    "pick_scanner_path": false,
+    "pick_failure": "No within-limit EAIK solution at [ 0.08462 -0.00238  1.03878] m.",
+    "place_levels": 0,
+    "place_scanner_path": false,
+    "place_failure": "No within-limit EAIK solution at [ 0.08551 -0.00166  1.04175] m.",
+    "attempt_reasons": {
+      "No within-limit EAIK solution": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "B3",
+    "pick_levels": 0,
+    "pick_scanner_path": false,
+    "pick_failure": "No within-limit EAIK solution at [ 0.09717 -0.00238  1.03878] m.",
+    "place_levels": 0,
+    "place_scanner_path": false,
+    "place_failure": "No within-limit EAIK solution at [ 0.09805 -0.00166  1.04175] m.",
+    "attempt_reasons": {
+      "No within-limit EAIK solution": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "B4",
+    "pick_levels": 0,
+    "pick_scanner_path": false,
+    "pick_failure": "No within-limit EAIK solution at [ 0.10971 -0.00238  1.03878] m.",
+    "place_levels": 0,
+    "place_scanner_path": false,
+    "place_failure": "No within-limit EAIK solution at [ 0.1106  -0.00166  1.04175] m.",
+    "attempt_reasons": {
+      "No within-limit EAIK solution": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "B5",
+    "pick_levels": 0,
+    "pick_scanner_path": false,
+    "pick_failure": "No within-limit EAIK solution at [0.12294 0.00208 1.03878] m.",
+    "place_levels": 0,
+    "place_scanner_path": false,
+    "place_failure": "No within-limit EAIK solution at [0.12408 0.00206 1.04175] m.",
+    "attempt_reasons": {
+      "No within-limit EAIK solution": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "B6",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_A_R03_C05/Cap.",
+    "place_levels": 0,
+    "place_scanner_path": false,
+    "place_failure": "No within-limit EAIK solution at [0.13799 0.00346 1.04175] m.",
+    "attempt_reasons": {
+      "Collision predicted": 2,
+      "No within-limit EAIK solution": 14
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "B7",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_A_R02_C06/Cap.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_0.",
+    "attempt_reasons": {
+      "Collision predicted": 5,
+      "No within-limit EAIK solution": 11
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "B8",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_A_R03_C07/Cap.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Workstation/Robot/gripper_base/collisions/gripper_base/node_STL_BINARY_/mesh and /World/Workstation/Box_ALid/HandlingCollisions/XHigh.",
+    "attempt_reasons": {
+      "Collision predicted": 8,
+      "No within-limit EAIK solution": 8
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "B9",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_A_R01_C08/Cap.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_0.",
+    "attempt_reasons": {
+      "Collision predicted": 11,
+      "No within-limit EAIK solution": 5
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "B10",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_A_R01_C09/Cap.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_0.",
+    "attempt_reasons": {
+      "Collision predicted": 13,
+      "No within-limit EAIK solution": 3
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "C1",
+    "pick_levels": 0,
+    "pick_scanner_path": false,
+    "pick_failure": "No within-limit EAIK solution at [ 0.07203 -0.01264  1.03878] m.",
+    "place_levels": 0,
+    "place_scanner_path": false,
+    "place_failure": "No within-limit EAIK solution at [ 0.07311 -0.01226  1.04175] m.",
+    "attempt_reasons": {
+      "No within-limit EAIK solution": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "C2",
+    "pick_levels": 0,
+    "pick_scanner_path": false,
+    "pick_failure": "No within-limit EAIK solution at [ 0.08462 -0.01493  1.03878] m.",
+    "place_levels": 0,
+    "place_scanner_path": false,
+    "place_failure": "No within-limit EAIK solution at [ 0.08551 -0.01421  1.04174] m.",
+    "attempt_reasons": {
+      "No within-limit EAIK solution": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "C3",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_2.",
+    "place_levels": 0,
+    "place_scanner_path": false,
+    "place_failure": "No within-limit EAIK solution at [ 0.09805 -0.01421  1.04175] m.",
+    "attempt_reasons": {
+      "No within-limit EAIK solution": 14,
+      "Collision predicted": 2
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "C4",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_2.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_1.",
+    "attempt_reasons": {
+      "Collision predicted": 6,
+      "No within-limit EAIK solution": 10
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "C5",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_A_R02_C04/Cap.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_1.",
+    "attempt_reasons": {
+      "Collision predicted": 10,
+      "No within-limit EAIK solution": 6
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "C6",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_A_R03_C05/Cap.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_1.",
+    "attempt_reasons": {
+      "Collision predicted": 14,
+      "No within-limit EAIK solution": 2
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "C7",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_A_R02_C06/Cap.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_1.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "C8",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_A_R02_C07_dense/Cap.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_1.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "C9",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_A_R02_C08/Cap.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_1.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "C10",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_A_R03_C09/Cap.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_1.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "D1",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Workstation/Box_A/HandlingCollisions/XLow.",
+    "place_levels": 0,
+    "place_scanner_path": false,
+    "place_failure": "No within-limit EAIK solution at [ 0.07296 -0.02675  1.04175] m.",
+    "attempt_reasons": {
+      "No within-limit EAIK solution": 13,
+      "Collision predicted": 3
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "D2",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_3.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_2.",
+    "attempt_reasons": {
+      "Collision predicted": 9,
+      "No within-limit EAIK solution": 7
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "D3",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_3.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_2.",
+    "attempt_reasons": {
+      "Collision predicted": 14,
+      "No within-limit EAIK solution": 2
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "D4",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_3.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_2.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "D5",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_3.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_2.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "D6",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_3.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_2.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "D7",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_3.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_2.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "D8",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_3.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_2.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "D9",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_3.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_2.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "D10",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link2/FingerCAD/Surface and /World/Workstation/Box_A/HandlingCollisions/XHigh.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_2.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "E1",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Workstation/Box_A/HandlingCollisions/XLow.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_3.",
+    "attempt_reasons": {
+      "Collision predicted": 15,
+      "No within-limit EAIK solution": 1
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "E2",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_4.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_3.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "E3",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_4.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_3.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "E4",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_4.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_3.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "E5",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_4.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_3.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "E6",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_4.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_3.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "E7",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_4.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_3.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "E8",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_4.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_3.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "E9",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_4.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_3.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "E10",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link2/FingerCAD/Surface and /World/Workstation/Box_A/HandlingCollisions/XHigh.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_3.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "F1",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Workstation/Box_A/HandlingCollisions/XLow.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_4.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "F2",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_5.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_4.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "F3",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_5.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_4.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "F4",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_5.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_4.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "F5",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_5.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_4.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "F6",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_5.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_4.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "F7",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_5.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_4.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "F8",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_5.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_4.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "F9",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_5.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_4.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "F10",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link2/FingerCAD/Surface and /World/Workstation/Box_A/HandlingCollisions/XHigh.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_4.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "G1",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Workstation/Box_A/HandlingCollisions/XLow.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_5.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "G2",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_6.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_5.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "G3",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_6.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_5.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "G4",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_6.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_5.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "G5",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_6.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_5.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "G6",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_6.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_5.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "G7",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_6.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_5.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "G8",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_6.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_5.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "G9",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_6.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_5.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "G10",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link2/FingerCAD/Surface and /World/Workstation/Box_A/HandlingCollisions/XHigh.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_5.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "H1",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Workstation/Box_A/HandlingCollisions/XLow.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_6.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "H2",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_7.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_6.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "H3",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_7.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_6.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "H4",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_7.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_6.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "H5",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_7.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_6.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "H6",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_7.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_6.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "H7",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_7.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_6.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "H8",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_7.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_6.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "H9",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_7.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_6.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "H10",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link2/FingerCAD/Surface and /World/Workstation/Box_A/HandlingCollisions/XHigh.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_6.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "J1",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Workstation/Box_A/HandlingCollisions/XLow.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_7.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "J2",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Workstation/Box_A/HandlingCollisions/XLow.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_7.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "J3",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_8.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_7.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "J4",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_8.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_7.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "J5",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_8.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_7.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "J6",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_8.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_7.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "J7",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_8.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_7.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "J8",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_8.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_7.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "J9",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link2/FingerCAD/Surface and /World/Workstation/Box_A/HandlingCollisions/XHigh.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_7.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "J10",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link2/FingerCAD/Surface and /World/Workstation/Box_A/HandlingCollisions/XHigh.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_7.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "K1",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link2/FingerCAD/Surface and /World/Workstation/Box_A/HandlingCollisions/YLow.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_8.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "K2",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Workstation/Box_A/HandlingCollisions/YLow.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_8.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "K3",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Workstation/Box_A/HandlingCollisions/YLow.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_8.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "K4",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Workstation/Box_A/HandlingCollisions/YLow.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_8.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "K5",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Workstation/Box_A/HandlingCollisions/YLow.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_8.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "K6",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Workstation/Box_A/HandlingCollisions/YLow.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_8.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "K7",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Workstation/Box_A/HandlingCollisions/YLow.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_8.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "K8",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Workstation/Box_A/HandlingCollisions/YLow.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_8.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "K9",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Workstation/Box_A/HandlingCollisions/YLow.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_8.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "A",
+    "slot": "K10",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Workstation/Box_A/HandlingCollisions/YLow.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_A/Dividers/CADGrid/Wall_0_8.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "A1",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link2/FingerCAD/Surface and /World/Workstation/Box_B/HandlingCollisions/YHigh.",
+    "place_levels": 0,
+    "place_scanner_path": false,
+    "place_failure": "No within-limit EAIK solution at [0.27209 0.0158  1.04175] m.",
+    "attempt_reasons": {
+      "Collision predicted": 5,
+      "No within-limit EAIK solution": 11
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "A2",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Workstation/Box_B/HandlingCollisions/XLow.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Workstation/Robot/gripper_base/collisions/gripper_base/node_STL_BINARY_/mesh and /World/Workstation/Box_BLid/HandlingCollisions/Plate.",
+    "attempt_reasons": {
+      "Collision predicted": 5,
+      "No within-limit EAIK solution": 11
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "A3",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link2/FingerCAD/Surface and /World/Workstation/Box_BLid/HandlingCollisions/YHigh.",
+    "place_levels": 0,
+    "place_scanner_path": false,
+    "place_failure": "No within-limit EAIK solution at [0.29718 0.0158  1.04175] m.",
+    "attempt_reasons": {
+      "Collision predicted": 3,
+      "No within-limit EAIK solution": 13
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "A4",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link2/FingerCAD/Surface and /World/Workstation/Box_BLid/HandlingCollisions/YHigh.",
+    "place_levels": 0,
+    "place_scanner_path": false,
+    "place_failure": "No within-limit EAIK solution at [0.30561 0.01704 1.04175] m.",
+    "attempt_reasons": {
+      "Collision predicted": 2,
+      "No within-limit EAIK solution": 14
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "A5",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link2/FingerCAD/Surface and /World/Workstation/Box_BLid/HandlingCollisions/YHigh.",
+    "place_levels": 0,
+    "place_scanner_path": false,
+    "place_failure": "No within-limit EAIK solution at [0.32227 0.0158  1.04175] m.",
+    "attempt_reasons": {
+      "Collision predicted": 2,
+      "No within-limit EAIK solution": 14
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "A6",
+    "pick_levels": 0,
+    "pick_scanner_path": false,
+    "pick_failure": "No within-limit EAIK solution at [0.33494 0.01694 1.03878] m.",
+    "place_levels": 0,
+    "place_scanner_path": false,
+    "place_failure": "No within-limit EAIK solution at [0.33482 0.0158  1.04175] m.",
+    "attempt_reasons": {
+      "No within-limit EAIK solution": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "A7",
+    "pick_levels": 0,
+    "pick_scanner_path": false,
+    "pick_failure": "No within-limit EAIK solution at [0.34253 0.01792 1.03878] m.",
+    "place_levels": 0,
+    "place_scanner_path": false,
+    "place_failure": "No within-limit EAIK solution at [0.34325 0.01704 1.04175] m.",
+    "attempt_reasons": {
+      "No within-limit EAIK solution": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "A8",
+    "pick_levels": 0,
+    "pick_scanner_path": false,
+    "pick_failure": "No within-limit EAIK solution at [0.352   0.0164  1.03878] m.",
+    "place_levels": 0,
+    "place_scanner_path": false,
+    "place_failure": "No within-limit EAIK solution at [0.35306 0.01599 1.04175] m.",
+    "attempt_reasons": {
+      "No within-limit EAIK solution": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "A9",
+    "pick_levels": 0,
+    "pick_scanner_path": false,
+    "pick_failure": "No within-limit EAIK solution at [0.36454 0.0164  1.03878] m.",
+    "place_levels": 0,
+    "place_scanner_path": false,
+    "place_failure": "No within-limit EAIK solution at [0.36561 0.01599 1.04175] m.",
+    "attempt_reasons": {
+      "No within-limit EAIK solution": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "A10",
+    "pick_levels": 0,
+    "pick_scanner_path": false,
+    "pick_failure": "No within-limit EAIK solution at [0.38695 0.00781 1.03878] m.",
+    "place_levels": 0,
+    "place_scanner_path": false,
+    "place_failure": "No within-limit EAIK solution at [0.38581 0.00792 1.04175] m.",
+    "attempt_reasons": {
+      "No within-limit EAIK solution": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "B1",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_base/collisions/gripper_base/node_STL_BINARY_/mesh and /World/Workstation/Box_ALid/HandlingCollisions/XHigh.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Workstation/Robot/gripper_base/collisions/gripper_base/node_STL_BINARY_/mesh and /World/Workstation/Box_ALid/HandlingCollisions/XHigh.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "B2",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R01_C01/Cap.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_0.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "B3",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R01_C02_dense/Cap.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_0.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "B4",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_base/collisions/gripper_base/node_STL_BINARY_/mesh and /World/Workstation/Box_BLid/HandlingCollisions/XLow.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Workstation/Robot/gripper_base/collisions/gripper_base/node_STL_BINARY_/mesh and /World/Workstation/Box_BLid/HandlingCollisions/XLow.",
+    "attempt_reasons": {
+      "Collision predicted": 15,
+      "No within-limit EAIK solution": 1
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "B5",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_base/collisions/gripper_base/node_STL_BINARY_/mesh and /World/Workstation/Box_BLid/HandlingCollisions/XLow.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Workstation/Robot/gripper_base/collisions/gripper_base/node_STL_BINARY_/mesh and /World/Workstation/Box_BLid/HandlingCollisions/XLow.",
+    "attempt_reasons": {
+      "Collision predicted": 14,
+      "No within-limit EAIK solution": 2
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "B6",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_base/collisions/gripper_base/node_STL_BINARY_/mesh and /World/Workstation/Box_BLid/HandlingCollisions/XLow.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_0.",
+    "attempt_reasons": {
+      "Collision predicted": 11,
+      "No within-limit EAIK solution": 5
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "B7",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R01_C06/Cap.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_0.",
+    "attempt_reasons": {
+      "Collision predicted": 10,
+      "No within-limit EAIK solution": 6
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "B8",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R02_C07/Cap.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Workstation/Robot/gripper_base/collisions/gripper_base/node_STL_BINARY_/mesh and /World/Workstation/Box_BLid/HandlingCollisions/XHigh.",
+    "attempt_reasons": {
+      "Collision predicted": 6,
+      "No within-limit EAIK solution": 10
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "B9",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R02_C08/Cap.",
+    "place_levels": 0,
+    "place_scanner_path": false,
+    "place_failure": "No within-limit EAIK solution at [0.36426 0.00206 1.04175] m.",
+    "attempt_reasons": {
+      "No within-limit EAIK solution": 13,
+      "Collision predicted": 3
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "B10",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R03_C09/Cap.",
+    "place_levels": 0,
+    "place_scanner_path": false,
+    "place_failure": "No within-limit EAIK solution at [ 3.87040e-01 -5.20000e-04  1.04175e+00] m.",
+    "attempt_reasons": {
+      "No within-limit EAIK solution": 14,
+      "Collision predicted": 2
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "C1",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Workstation/Box_B/HandlingCollisions/XLow.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_1.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "C2",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R02_C01_dense/Cap.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_1.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "C3",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R02_C02/Cap.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_1.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "C4",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R02_C03/Cap.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_1.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "C5",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R02_C04/Cap.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_1.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "C6",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_2.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_1.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "C7",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R02_C06_dense/Cap.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_1.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "C8",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R02_C07/Cap.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_1.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "C9",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_2.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_1.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "C10",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link2/FingerCAD/Surface and /World/Workstation/Box_B/HandlingCollisions/XHigh.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_1.",
+    "attempt_reasons": {
+      "Collision predicted": 14,
+      "No within-limit EAIK solution": 2
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "D1",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link2/FingerCAD/Surface and /World/Tubes/Rack_B_R05_C02_dense/Cap.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_2.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "D2",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_3.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_2.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "D3",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_3.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_2.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "D4",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R03_C03_dense/Cap.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_2.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "D5",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R03_C04/Cap.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_2.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "D6",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R03_C05/Cap.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_2.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "D7",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_3.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_2.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "D8",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_3.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_2.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "D9",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R04_C08/Cap.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_2.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "D10",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link2/FingerCAD/Surface and /World/Workstation/Box_B/HandlingCollisions/XHigh.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_2.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "E1",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link2/FingerCAD/Surface and /World/Tubes/Rack_B_R04_C02_dense/Cap.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_3.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "E2",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_4.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_3.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "E3",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R06_C02/Cap.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_3.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "E4",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_4.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_3.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "E5",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_4.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_3.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "E6",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_4.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_3.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "E7",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R05_C06_dense/Cap.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_3.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "E8",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R05_C07/Cap.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_3.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "E9",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R06_C08/Cap.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_3.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "E10",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R06_C09/Cap.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_3.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "F1",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link2/FingerCAD/Surface and /World/Tubes/Rack_B_R06_C02/Cap.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_4.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "F2",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_5.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_4.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "F3",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R06_C02/Cap.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_4.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "F4",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_5.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_4.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "F5",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_5.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_4.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "F6",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_5.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_4.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "F7",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R06_C06_dense/Cap.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_4.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "F8",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_5.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_4.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "F9",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_5.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_4.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "F10",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R06_C09/Cap.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_4.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "G1",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Workstation/Box_B/HandlingCollisions/XLow.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_5.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "G2",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R07_C01/Cap.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_5.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "G3",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_6.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_5.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "G4",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_6.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_5.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "G5",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_6.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_5.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "G6",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_6.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_5.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "G7",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_6.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_5.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "G8",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R07_C07/Cap.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_5.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "G9",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R08_C08/Cap.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_5.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "G10",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link2/FingerCAD/Surface and /World/Workstation/Box_B/HandlingCollisions/XHigh.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_5.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "H1",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link2/FingerCAD/Surface and /World/Tubes/Rack_B_R07_C02/Cap.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_6.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "H2",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Workstation/Box_B/HandlingCollisions/XLow.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_6.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "H3",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R08_C02/Cap.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_6.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "H4",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R08_C03/Cap.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_6.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "H5",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_7.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_6.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "H6",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_7.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_6.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "H7",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R08_C06/Cap.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_6.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "H8",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_7.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_6.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "H9",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R08_C08/Cap.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_6.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "H10",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R09_C09/Cap.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_6.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "J1",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Workstation/Box_B/HandlingCollisions/XLow.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_7.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "J2",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Workstation/Box_B/HandlingCollisions/XLow.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_7.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "J3",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R09_C02_dense/Cap.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_7.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "J4",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_8.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_7.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "J5",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R09_C04/Cap.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_7.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "J6",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R09_C05/Cap.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_7.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "J7",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R10_C06/Cap.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_7.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "J8",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R09_C07/Cap.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_7.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "J9",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link2/FingerCAD/Surface and /World/Workstation/Box_B/HandlingCollisions/XHigh.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_7.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "J10",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R09_C09/Cap.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_7.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "K1",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link2/FingerCAD/Surface and /World/Workstation/Box_B/HandlingCollisions/YLow.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_8.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "K2",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Workstation/Box_B/HandlingCollisions/YLow.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_8.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "K3",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R10_C02_dense/Cap.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_8.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "K4",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R10_C03/Cap.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_8.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "K5",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R10_C04_dense/Cap.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_8.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "K6",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Workstation/Box_B/HandlingCollisions/YLow.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_8.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "K7",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R10_C06/Cap.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_8.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "K8",
+    "pick_levels": 2,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Workstation/Box_B/HandlingCollisions/YLow.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_8.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "K9",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Tubes/Rack_B_R10_C08_dense/Cap.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_8.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  },
+  {
+    "rack": "B",
+    "slot": "K10",
+    "pick_levels": 1,
+    "pick_scanner_path": false,
+    "pick_failure": "Collision predicted between /World/Workstation/Robot/gripper_link1/FingerCAD/Surface and /World/Workstation/Box_B/HandlingCollisions/YLow.",
+    "place_levels": 1,
+    "place_scanner_path": false,
+    "place_failure": "Collision predicted between /World/Tubes/Rack_A_R01_C01/Body and /World/Workstation/Box_B/Dividers/CADGrid/Wall_0_8.",
+    "attempt_reasons": {
+      "Collision predicted": 16
+    }
+  }
+]

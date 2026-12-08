@@ -1,0 +1,2178 @@
+[
+  {
+    "rack": "A",
+    "slot": "A1",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 0,
+    "tip_error_mm": [
+      0.03360706238643051,
+      -0.0655728323137568,
+      0.017870729907791368
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": false,
+    "lift_mm": null,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": null
+  },
+  {
+    "rack": "A",
+    "slot": "A2",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 1,
+    "tip_error_mm": [
+      379.2703063843157,
+      -339.8501510841297,
+      787.6784149927392
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": false,
+    "lift_mm": null,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": null
+  },
+  {
+    "rack": "A",
+    "slot": "A3",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 2,
+    "tip_error_mm": [
+      0.04375022316223568,
+      0.04941337909844514,
+      0.017449011826992093
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": false,
+    "lift_mm": null,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": null
+  },
+  {
+    "rack": "A",
+    "slot": "A4",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 3,
+    "tip_error_mm": [
+      -1.7670394907197042,
+      -11.452437643599817,
+      -194.710174089258
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": false,
+    "lift_mm": null,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": null
+  },
+  {
+    "rack": "A",
+    "slot": "A5",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 4,
+    "tip_error_mm": [
+      147.13123358796298,
+      13.485368891574856,
+      -252.51663024693173
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": false,
+    "lift_mm": null,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": null
+  },
+  {
+    "rack": "A",
+    "slot": "A6",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 5,
+    "tip_error_mm": [
+      -1.4055433494664644,
+      -0.08326706306793465,
+      0.0339234960671826
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": false,
+    "lift_mm": null,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": null
+  },
+  {
+    "rack": "A",
+    "slot": "A7",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 6,
+    "tip_error_mm": [
+      -0.4946574887187831,
+      11.716872466424546,
+      1.3226612022287219
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": false,
+    "lift_mm": null,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": null
+  },
+  {
+    "rack": "A",
+    "slot": "A8",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 7,
+    "tip_error_mm": [
+      809.7895274795095,
+      2005.6507348418645,
+      -1623.8524933552214
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": false,
+    "lift_mm": null,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": null
+  },
+  {
+    "rack": "A",
+    "slot": "A9",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 8,
+    "tip_error_mm": [
+      1264.9990988082518,
+      205.6118085757457,
+      759.0012440213561
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": false,
+    "lift_mm": null,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": null
+  },
+  {
+    "rack": "A",
+    "slot": "A10",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 9,
+    "tip_error_mm": [
+      -5417.647164270984,
+      -821.8752079901229,
+      30302.886148026708
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": false,
+    "lift_mm": null,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": null
+  },
+  {
+    "rack": "A",
+    "slot": "B1",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 10,
+    "tip_error_mm": [
+      746.5520572313177,
+      502.86287761388917,
+      -1165.0782069002278
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": false,
+    "lift_mm": null,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": null
+  },
+  {
+    "rack": "A",
+    "slot": "B2",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 11,
+    "tip_error_mm": [
+      -9.40089536138666,
+      -118.28045349936927,
+      97.93810930822174
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": false,
+    "lift_mm": null,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": null
+  },
+  {
+    "rack": "A",
+    "slot": "B3",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 12,
+    "tip_error_mm": [
+      1964.3749783580618,
+      0.7419159997640561,
+      46.541350525472986
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": false,
+    "lift_mm": null,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": null
+  },
+  {
+    "rack": "A",
+    "slot": "B4",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 13,
+    "tip_error_mm": [
+      1.1794072916526497,
+      -11.274639979676687,
+      4.0092434746567465
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": false,
+    "lift_mm": null,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": null
+  },
+  {
+    "rack": "A",
+    "slot": "B5",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 14,
+    "tip_error_mm": [
+      -319604.7264422061,
+      59654.790277629894,
+      113560.60513778275
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": false,
+    "lift_mm": null,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": null
+  },
+  {
+    "rack": "A",
+    "slot": "B6",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 15,
+    "tip_error_mm": [
+      5856.894438372786,
+      3273.078243988476,
+      18773.412075020882
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": false,
+    "lift_mm": null,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": null
+  },
+  {
+    "rack": "A",
+    "slot": "B7",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 16,
+    "tip_error_mm": [
+      -2367.735957284518,
+      759.2661996216675,
+      3566.7017430956134
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": false,
+    "lift_mm": null,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": null
+  },
+  {
+    "rack": "A",
+    "slot": "B8",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 17,
+    "tip_error_mm": [
+      -0.05338284290406018,
+      12.57704322845827,
+      0.01770446886801384
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": false,
+    "lift_mm": null,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": null
+  },
+  {
+    "rack": "A",
+    "slot": "B9",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 18,
+    "tip_error_mm": [
+      1474.6588416973905,
+      1578.9567414832131,
+      -19.893319410889543
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": false,
+    "lift_mm": null,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": null
+  },
+  {
+    "rack": "A",
+    "slot": "B10",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 19,
+    "tip_error_mm": [
+      94143.9926565577,
+      -51005.67590946672,
+      55171.93426608081
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": false,
+    "lift_mm": null,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": null
+  },
+  {
+    "rack": "A",
+    "slot": "C1",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 20,
+    "tip_error_mm": [
+      -1108.1533497549697,
+      395.0921211179823,
+      -53.21867663997268
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": false,
+    "lift_mm": null,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": null
+  },
+  {
+    "rack": "A",
+    "slot": "C2",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 21,
+    "tip_error_mm": [
+      -11596.295176036912,
+      37765.428807491284,
+      104890.39047164735
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": false,
+    "lift_mm": null,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": null
+  },
+  {
+    "rack": "A",
+    "slot": "C3",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 22,
+    "tip_error_mm": [
+      -0.007989667331853592,
+      12.785072659476727,
+      1.0248290821451733
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": false,
+    "lift_mm": null,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": null
+  },
+  {
+    "rack": "A",
+    "slot": "C4",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 23,
+    "tip_error_mm": [
+      -794.6918089600568,
+      -845.0741334299441,
+      617.9700579385687
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": false,
+    "lift_mm": null,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": null
+  },
+  {
+    "rack": "A",
+    "slot": "C5",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 24,
+    "tip_error_mm": [
+      941.6426581524382,
+      218.5673799618333,
+      -6112.366948220027
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": false,
+    "lift_mm": null,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": null
+  },
+  {
+    "rack": "A",
+    "slot": "C6",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 25,
+    "tip_error_mm": [
+      -45398.633072286626,
+      45338.54063286815,
+      -37759.6768969388
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": false,
+    "lift_mm": null,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": null
+  },
+  {
+    "rack": "A",
+    "slot": "C7",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 26,
+    "tip_error_mm": [
+      -4203.0508700258315,
+      8340.880507734355,
+      -4742.113734248426
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": false,
+    "lift_mm": null,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": null
+  },
+  {
+    "rack": "A",
+    "slot": "C8",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 27,
+    "tip_error_mm": [
+      -554.8030014284549,
+      4239.612277839614,
+      472.2908106145634
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": false,
+    "lift_mm": null,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": null
+  },
+  {
+    "rack": "A",
+    "slot": "C9",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 28,
+    "tip_error_mm": [
+      2.771075314835821,
+      -0.4858998669627526,
+      8.176904256725036
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": false,
+    "lift_mm": null,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": null
+  },
+  {
+    "rack": "A",
+    "slot": "C10",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 29,
+    "tip_error_mm": [
+      2271.1983130369836,
+      -8471.627251021255,
+      23427.797775440795
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": false,
+    "lift_mm": null,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": null
+  },
+  {
+    "rack": "A",
+    "slot": "D1",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 30,
+    "tip_error_mm": [
+      308.52086790036793,
+      -2082.0975795329086,
+      -777.4561630503176
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": false,
+    "lift_mm": null,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": null
+  },
+  {
+    "rack": "A",
+    "slot": "D2",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 31,
+    "tip_error_mm": [
+      -1461.2986133884467,
+      1482.8062518634317,
+      -4657.4099567711
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": false,
+    "lift_mm": null,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": null
+  },
+  {
+    "rack": "A",
+    "slot": "D3",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 32,
+    "tip_error_mm": [
+      395.2321895907769,
+      -2385.151812593811,
+      40.807370617280576
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": false,
+    "lift_mm": null,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": null
+  },
+  {
+    "rack": "A",
+    "slot": "D4",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 33,
+    "tip_error_mm": [
+      -0.15798575519838728,
+      -0.17862844659331797,
+      11.508000940608962
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": true,
+    "lift_mm": 7.164180278778076,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": 0.0016258955001831055
+  },
+  {
+    "rack": "A",
+    "slot": "D5",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 34,
+    "tip_error_mm": [
+      0.1325475489835656,
+      14.296398218210696,
+      5.328904720074126
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": true,
+    "lift_mm": 14.505147933959961,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": 0.0016007423400878906
+  },
+  {
+    "rack": "A",
+    "slot": "D6",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 35,
+    "tip_error_mm": [
+      209.8615191590394,
+      22.72676056960404,
+      -150.14620631020114
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": true,
+    "lift_mm": 35.42137145996094,
+    "cleared_mouth": true,
+    "max_joint_tracking_error_at_lift_rad": 0.001649618148803711
+  },
+  {
+    "rack": "A",
+    "slot": "D7",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 36,
+    "tip_error_mm": [
+      386.9959125041495,
+      586.1392520531473,
+      -938.3037175521993
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": true,
+    "lift_mm": -56.202590465545654,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": 0.0013279914855957031
+  },
+  {
+    "rack": "A",
+    "slot": "D8",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 37,
+    "tip_error_mm": [
+      -0.3786851372450008,
+      12.169482507234523,
+      7.218860618831105
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": true,
+    "lift_mm": 7.245957851409912,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": 0.0015032291412353516
+  },
+  {
+    "rack": "A",
+    "slot": "D9",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 38,
+    "tip_error_mm": [
+      -67.79765048319425,
+      153.87091158090809,
+      -104.4928768646354
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": true,
+    "lift_mm": -62.53945827484131,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": 0.0007464885711669922
+  },
+  {
+    "rack": "A",
+    "slot": "D10",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 39,
+    "tip_error_mm": [
+      11945.630034604752,
+      -424.2099874892527,
+      7865.509425218621
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": false,
+    "lift_mm": null,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": null
+  },
+  {
+    "rack": "A",
+    "slot": "E1",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 40,
+    "tip_error_mm": [
+      -1014.9846077919971,
+      750.7203714874828,
+      32.32572080201722
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": false,
+    "lift_mm": null,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": null
+  },
+  {
+    "rack": "A",
+    "slot": "E2",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 41,
+    "tip_error_mm": [
+      17.1069573363093,
+      -143.37552691496603,
+      -77.11544336359518
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": true,
+    "lift_mm": -11.189639568328857,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": 0.0016222000122070312
+  },
+  {
+    "rack": "A",
+    "slot": "E3",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 42,
+    "tip_error_mm": [
+      -82.57106560549447,
+      -93.87695428094855,
+      -89.09026076427232
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": true,
+    "lift_mm": -118.33345890045166,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": 0.010065317153930664
+  },
+  {
+    "rack": "A",
+    "slot": "E4",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 43,
+    "tip_error_mm": [
+      22.840178173756915,
+      -144.89754760271177,
+      -119.68665963101029
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": true,
+    "lift_mm": -0.8426308631896973,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": 0.0015932321548461914
+  },
+  {
+    "rack": "A",
+    "slot": "E5",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 44,
+    "tip_error_mm": [
+      177.52336909156853,
+      93.17767154261335,
+      -172.74891801556305
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": true,
+    "lift_mm": -28.507232666015625,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": 0.001573324203491211
+  },
+  {
+    "rack": "A",
+    "slot": "E6",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 45,
+    "tip_error_mm": [
+      167.5008389884463,
+      76.78524611830468,
+      -152.10257159470808
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": true,
+    "lift_mm": -93.95956993103027,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": 0.002168416976928711
+  },
+  {
+    "rack": "A",
+    "slot": "E7",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 46,
+    "tip_error_mm": [
+      0.04350710975116125,
+      11.884722558553328,
+      0.4725254927473716
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": true,
+    "lift_mm": 6.459176540374756,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": 0.001420736312866211
+  },
+  {
+    "rack": "A",
+    "slot": "E8",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 47,
+    "tip_error_mm": [
+      -442.72342165535713,
+      307.84150822137116,
+      5.9962399747242925
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": true,
+    "lift_mm": 16.14624261856079,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": 0.003236532211303711
+  },
+  {
+    "rack": "A",
+    "slot": "E9",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 48,
+    "tip_error_mm": [
+      -991.6505881284436,
+      2591.0638397825705,
+      -44.57470882001141
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": true,
+    "lift_mm": -839.2265439033508,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": 0.0014622211456298828
+  },
+  {
+    "rack": "A",
+    "slot": "E10",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 49,
+    "tip_error_mm": [
+      2427.7000025803604,
+      256.10546161026497,
+      -2559.079810801945
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": false,
+    "lift_mm": null,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": null
+  },
+  {
+    "rack": "A",
+    "slot": "F1",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 50,
+    "tip_error_mm": [
+      1504.627907102041,
+      4285.5941071478655,
+      186.87890301614243
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": false,
+    "lift_mm": null,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": null
+  },
+  {
+    "rack": "A",
+    "slot": "F2",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 51,
+    "tip_error_mm": [
+      -39.11806848322031,
+      -97.27817145980654,
+      -73.41019886287714
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": true,
+    "lift_mm": 3.452777862548828,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": 0.0015463829040527344
+  },
+  {
+    "rack": "A",
+    "slot": "F3",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 52,
+    "tip_error_mm": [
+      65.15126254515717,
+      360.7955451167951,
+      -149.2132510280706
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": true,
+    "lift_mm": -14.62644338607788,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": 0.001862168312072754
+  },
+  {
+    "rack": "A",
+    "slot": "F4",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 53,
+    "tip_error_mm": [
+      342.97430250790393,
+      3.622504834808042,
+      -142.99696632206494
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": true,
+    "lift_mm": -42.86068677902222,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": 0.0014960765838623047
+  },
+  {
+    "rack": "A",
+    "slot": "F5",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 54,
+    "tip_error_mm": [
+      -0.7333353346543997,
+      0.2751220734266784,
+      16.27273314804834
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": true,
+    "lift_mm": 18.24289560317993,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": 0.008196830749511719
+  },
+  {
+    "rack": "A",
+    "slot": "F6",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 55,
+    "tip_error_mm": [
+      -502.29856498811256,
+      -342.1282590576632,
+      -835.1998057792783
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": true,
+    "lift_mm": -0.021338462829589844,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": 0.001460433006286621
+  },
+  {
+    "rack": "A",
+    "slot": "F7",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 56,
+    "tip_error_mm": [
+      299.73431195690256,
+      -31.632763081414453,
+      -186.716828807088
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": true,
+    "lift_mm": -1.856088638305664,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": 0.0006896257400512695
+  },
+  {
+    "rack": "A",
+    "slot": "F8",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 57,
+    "tip_error_mm": [
+      -220.8304210434765,
+      -18.001631870531256,
+      -94.4839268834237
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": true,
+    "lift_mm": 32.227516174316406,
+    "cleared_mouth": true,
+    "max_joint_tracking_error_at_lift_rad": 0.0014057159423828125
+  },
+  {
+    "rack": "A",
+    "slot": "F9",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 58,
+    "tip_error_mm": [
+      0.7199913831505628,
+      -1.2213461411075903,
+      6.798934901766601
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": true,
+    "lift_mm": 4.282176494598389,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": 0.0014029741287231445
+  },
+  {
+    "rack": "A",
+    "slot": "F10",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 59,
+    "tip_error_mm": [
+      1984.358870704266,
+      2444.9171361718713,
+      -1.0445605761305323
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": false,
+    "lift_mm": null,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": null
+  },
+  {
+    "rack": "A",
+    "slot": "G1",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 60,
+    "tip_error_mm": [
+      10842.740966711704,
+      -2026.4611818342112,
+      -4343.33113991056
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": false,
+    "lift_mm": null,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": null
+  },
+  {
+    "rack": "A",
+    "slot": "G2",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 61,
+    "tip_error_mm": [
+      0.10243236194400451,
+      1.7888381296033777,
+      11.020997873027609
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": true,
+    "lift_mm": 16.384661197662354,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": 0.0076792240142822266
+  },
+  {
+    "rack": "A",
+    "slot": "G3",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 62,
+    "tip_error_mm": [
+      -0.14329929510843933,
+      13.103403909655489,
+      28.25498653364772
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": true,
+    "lift_mm": 8.41599702835083,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": 0.001398324966430664
+  },
+  {
+    "rack": "A",
+    "slot": "G4",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 63,
+    "tip_error_mm": [
+      169.49768173540346,
+      246.25441742182048,
+      -137.75629811163117
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": true,
+    "lift_mm": -139.66327905654907,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": 0.0008451147004961967
+  },
+  {
+    "rack": "A",
+    "slot": "G5",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 0,
+    "tip_error_mm": [
+      0.018591480605901583,
+      0.04961823784997435,
+      0.017281098086178948
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": true,
+    "lift_mm": 5.1403045654296875,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": 0.0014412403106689453
+  },
+  {
+    "rack": "A",
+    "slot": "G6",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 1,
+    "tip_error_mm": [
+      -0.06408270393028961,
+      -0.043480620898344605,
+      0.01782890046082787
+    ],
+    "endpoint_candidate": true,
+    "grasp_trajectory_tested": true,
+    "lift_mm": 5.720853805541992,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": 0.0014443397521972656
+  },
+  {
+    "rack": "A",
+    "slot": "G7",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 2,
+    "tip_error_mm": [
+      0.04362684141880222,
+      -0.046970568771052636,
+      0.017752083022082876
+    ],
+    "endpoint_candidate": true,
+    "grasp_trajectory_tested": true,
+    "lift_mm": 7.367730140686035,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": 0.0014051198959350586
+  },
+  {
+    "rack": "A",
+    "slot": "G8",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 3,
+    "tip_error_mm": [
+      -0.04345512219584135,
+      -0.12006259079136933,
+      0.05849189226260303
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": true,
+    "lift_mm": 8.222818374633789,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": 0.001380324363708496
+  },
+  {
+    "rack": "A",
+    "slot": "G9",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 4,
+    "tip_error_mm": [
+      0.04246408015377982,
+      -0.04987223913525882,
+      0.017812325458342996
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": true,
+    "lift_mm": 3.9247870445251465,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": 0.0013393163681030273
+  },
+  {
+    "rack": "A",
+    "slot": "G10",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 5,
+    "tip_error_mm": [
+      0.04318889559767607,
+      0.3480504912696915,
+      0.017174114536858378
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": false,
+    "lift_mm": null,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": null
+  },
+  {
+    "rack": "A",
+    "slot": "H1",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 6,
+    "tip_error_mm": [
+      -17.94603507839414,
+      286.7880821495383,
+      -5.137243030929883
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": false,
+    "lift_mm": null,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": null
+  },
+  {
+    "rack": "A",
+    "slot": "H2",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 7,
+    "tip_error_mm": [
+      -712.5168654651461,
+      -594.859887835671,
+      -861.9569824788902
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": true,
+    "lift_mm": -455.39894700050354,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": 0.0014215707778930664
+  },
+  {
+    "rack": "A",
+    "slot": "H3",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 8,
+    "tip_error_mm": [
+      -106.3304125569512,
+      -282.0832264375532,
+      -874.8601173779113
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": true,
+    "lift_mm": -154.26450967788696,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": 0.0014162063598632812
+  },
+  {
+    "rack": "A",
+    "slot": "H4",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 9,
+    "tip_error_mm": [
+      -0.19876153966229684,
+      -0.18241806734674126,
+      10.786756233441958
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": true,
+    "lift_mm": 26.59296989440918,
+    "cleared_mouth": true,
+    "max_joint_tracking_error_at_lift_rad": 0.001401066780090332
+  },
+  {
+    "rack": "A",
+    "slot": "H5",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 10,
+    "tip_error_mm": [
+      -12.601431194735776,
+      -0.5594551041437474,
+      6.235050836777125
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": true,
+    "lift_mm": 13.157248497009277,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": 0.0013202428817749023
+  },
+  {
+    "rack": "A",
+    "slot": "H6",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 11,
+    "tip_error_mm": [
+      1.4920101062951139,
+      10.50451280097519,
+      11.788346080062267
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": true,
+    "lift_mm": 31.291961669921875,
+    "cleared_mouth": true,
+    "max_joint_tracking_error_at_lift_rad": 0.0016317330300807953
+  },
+  {
+    "rack": "A",
+    "slot": "H7",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 12,
+    "tip_error_mm": [
+      393.8979879587019,
+      -230.59043588288694,
+      -282.6722138049411
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": true,
+    "lift_mm": -116.9896125793457,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": 0.001353144645690918
+  },
+  {
+    "rack": "A",
+    "slot": "H8",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 13,
+    "tip_error_mm": [
+      240.99151576958855,
+      -73.6168856217917,
+      -152.19444997987068
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": true,
+    "lift_mm": -0.0007152557373046875,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": 0.0019106864929199219
+  },
+  {
+    "rack": "A",
+    "slot": "H9",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 14,
+    "tip_error_mm": [
+      -498.27458643364673,
+      -75.09755577131357,
+      117.87672410042804
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": true,
+    "lift_mm": 0.0,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": 0.001303553581237793
+  },
+  {
+    "rack": "A",
+    "slot": "H10",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 15,
+    "tip_error_mm": [
+      -2748.8509830310163,
+      3362.1747456533994,
+      231.50838955869668
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": false,
+    "lift_mm": null,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": null
+  },
+  {
+    "rack": "A",
+    "slot": "J1",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 16,
+    "tip_error_mm": [
+      -81.81430349722959,
+      -623.2325299575533,
+      -37.880183975368865
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": false,
+    "lift_mm": null,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": null
+  },
+  {
+    "rack": "A",
+    "slot": "J2",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 17,
+    "tip_error_mm": [
+      -4061.9894253045813,
+      582.1145286450559,
+      9169.606599770399
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": false,
+    "lift_mm": null,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": null
+  },
+  {
+    "rack": "A",
+    "slot": "J3",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 18,
+    "tip_error_mm": [
+      202.42020172103105,
+      57.089254016698064,
+      -98.9493376922801
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": true,
+    "lift_mm": -0.05352497100830078,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": 0.0012835077941417694
+  },
+  {
+    "rack": "A",
+    "slot": "J4",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 19,
+    "tip_error_mm": [
+      222.53436244852972,
+      177.1087553812539,
+      -136.54690260597062
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": true,
+    "lift_mm": 0.0,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": 0.0013175010681152344
+  },
+  {
+    "rack": "A",
+    "slot": "J5",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 20,
+    "tip_error_mm": [
+      -159.3367343696949,
+      -23.52692438157436,
+      93.97741077266959
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": true,
+    "lift_mm": -70.2289342880249,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": 0.0013692378997802734
+  },
+  {
+    "rack": "A",
+    "slot": "J6",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 21,
+    "tip_error_mm": [
+      1400.8178852214235,
+      -107.9181303248572,
+      -929.6501409833709
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": true,
+    "lift_mm": -624.009370803833,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": 0.006544589996337891
+  },
+  {
+    "rack": "A",
+    "slot": "J7",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 22,
+    "tip_error_mm": [
+      -131.3360916380159,
+      8.560161811298835,
+      54.11313623945377
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": true,
+    "lift_mm": 25.053977966308594,
+    "cleared_mouth": true,
+    "max_joint_tracking_error_at_lift_rad": 0.003439188003540039
+  },
+  {
+    "rack": "A",
+    "slot": "J8",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 23,
+    "tip_error_mm": [
+      -127.88326442768364,
+      29.022415980759874,
+      57.51907439469249
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": true,
+    "lift_mm": 50.64183473587036,
+    "cleared_mouth": true,
+    "max_joint_tracking_error_at_lift_rad": 0.001188039779663086
+  },
+  {
+    "rack": "A",
+    "slot": "J9",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 24,
+    "tip_error_mm": [
+      -262.92960511303886,
+      51.30469391591957,
+      212.75636851257406
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": false,
+    "lift_mm": null,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": null
+  },
+  {
+    "rack": "A",
+    "slot": "J10",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 25,
+    "tip_error_mm": [
+      185.31200083510163,
+      827.8123861944038,
+      15.299459258159194
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": false,
+    "lift_mm": null,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": null
+  },
+  {
+    "rack": "A",
+    "slot": "K1",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 26,
+    "tip_error_mm": [
+      7951.715219238654,
+      -47.27592419986573,
+      5145.75141742082
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": false,
+    "lift_mm": null,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": null
+  },
+  {
+    "rack": "A",
+    "slot": "K2",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 27,
+    "tip_error_mm": [
+      33723.78886183555,
+      -106836.52522910145,
+      6127.679229188025
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": false,
+    "lift_mm": null,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": null
+  },
+  {
+    "rack": "A",
+    "slot": "K3",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 28,
+    "tip_error_mm": [
+      -48.00056532565906,
+      -1450.8794843920964,
+      55.20083731447673
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": false,
+    "lift_mm": null,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": null
+  },
+  {
+    "rack": "A",
+    "slot": "K4",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 29,
+    "tip_error_mm": [
+      1146.679775901939,
+      -8760.575929599572,
+      37777.13882100925
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": false,
+    "lift_mm": null,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": null
+  },
+  {
+    "rack": "A",
+    "slot": "K5",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 30,
+    "tip_error_mm": [
+      -125.05746902272425,
+      -2006.4590658968573,
+      113.88037908360874
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": false,
+    "lift_mm": null,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": null
+  },
+  {
+    "rack": "A",
+    "slot": "K6",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 31,
+    "tip_error_mm": [
+      -12224.914900060725,
+      -9415.346377004022,
+      24927.70426708949
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": false,
+    "lift_mm": null,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": null
+  },
+  {
+    "rack": "A",
+    "slot": "K7",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 32,
+    "tip_error_mm": [
+      -462.64270476342057,
+      -89.00736411087627,
+      427.82867352028745
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": false,
+    "lift_mm": null,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": null
+  },
+  {
+    "rack": "A",
+    "slot": "K8",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 33,
+    "tip_error_mm": [
+      1962.9649687419567,
+      -3720.7562439180015,
+      -0.9996727543331533
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": false,
+    "lift_mm": null,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": null
+  },
+  {
+    "rack": "A",
+    "slot": "K9",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 34,
+    "tip_error_mm": [
+      -192.0318767038769,
+      2514.092712042737,
+      -761.0003865534759
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": false,
+    "lift_mm": null,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": null
+  },
+  {
+    "rack": "A",
+    "slot": "K10",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 35,
+    "tip_error_mm": [
+      36003.115523070584,
+      -29801.99274382333,
+      17175.141031404448
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": false,
+    "lift_mm": null,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": null
+  },
+  {
+    "rack": "B",
+    "slot": "A1",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 36,
+    "tip_error_mm": [
+      -397.16750544370296,
+      -853.0772554711881,
+      -742.1515664588658
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": false,
+    "lift_mm": null,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": null
+  },
+  {
+    "rack": "B",
+    "slot": "A2",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 37,
+    "tip_error_mm": [
+      624.9916653848002,
+      -1372.4922072138163,
+      -349.66904334122205
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": false,
+    "lift_mm": null,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": null
+  },
+  {
+    "rack": "B",
+    "slot": "A3",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 38,
+    "tip_error_mm": [
+      244.90320055269598,
+      -546.3328063811144,
+      -335.7277783713358
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": false,
+    "lift_mm": null,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": null
+  },
+  {
+    "rack": "B",
+    "slot": "A4",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 39,
+    "tip_error_mm": [
+      207.8196323868811,
+      -141.1304033495815,
+      1076.8091972367324
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": false,
+    "lift_mm": null,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": null
+  },
+  {
+    "rack": "B",
+    "slot": "A5",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 40,
+    "tip_error_mm": [
+      -4690.679228805712,
+      1029.7229032942503,
+      -200590.6650391473
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": false,
+    "lift_mm": null,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": null
+  },
+  {
+    "rack": "B",
+    "slot": "A6",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 41,
+    "tip_error_mm": [
+      469.7595857855101,
+      -139.9215104072658,
+      -398.63831275572875
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": false,
+    "lift_mm": null,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": null
+  },
+  {
+    "rack": "B",
+    "slot": "A7",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 42,
+    "tip_error_mm": [
+      79435.77388102224,
+      -43230.406113194585,
+      -33125.74425517064
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": false,
+    "lift_mm": null,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": null
+  },
+  {
+    "rack": "B",
+    "slot": "A8",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 43,
+    "tip_error_mm": [
+      -74.1077056235721,
+      831.1372265983792,
+      -1.0016296698514482
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": false,
+    "lift_mm": null,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": null
+  },
+  {
+    "rack": "B",
+    "slot": "A9",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 44,
+    "tip_error_mm": [
+      9236.55132505918,
+      12705.206493434362,
+      1806.3258190226118
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": false,
+    "lift_mm": null,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": null
+  },
+  {
+    "rack": "B",
+    "slot": "A10",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 45,
+    "tip_error_mm": [
+      16076.01290081367,
+      -19165.86529653983,
+      42849.205398324666
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": false,
+    "lift_mm": null,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": null
+  },
+  {
+    "rack": "B",
+    "slot": "B1",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 46,
+    "tip_error_mm": [
+      -9532.10058585897,
+      -17428.469172434987,
+      1268.2917778710425
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": false,
+    "lift_mm": null,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": null
+  },
+  {
+    "rack": "B",
+    "slot": "B2",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 47,
+    "tip_error_mm": [
+      3427.1860283554024,
+      5154.265092703896,
+      9952.28478704603
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": false,
+    "lift_mm": null,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": null
+  },
+  {
+    "rack": "B",
+    "slot": "B3",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 48,
+    "tip_error_mm": [
+      -2891.097032298286,
+      3740.5052690965167,
+      -6310.846611440384
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": false,
+    "lift_mm": null,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": null
+  },
+  {
+    "rack": "B",
+    "slot": "B4",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 49,
+    "tip_error_mm": [
+      2021.8149333183542,
+      1368.8457992842602,
+      -2878.3478068920995
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": false,
+    "lift_mm": null,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": null
+  },
+  {
+    "rack": "B",
+    "slot": "B5",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 50,
+    "tip_error_mm": [
+      47.78004013342033,
+      837.0586464242947,
+      658.0993986987941
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": false,
+    "lift_mm": null,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": null
+  },
+  {
+    "rack": "B",
+    "slot": "B6",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 51,
+    "tip_error_mm": [
+      -873.0838455393244,
+      -868.436967478888,
+      8323.369372212757
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": false,
+    "lift_mm": null,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": null
+  },
+  {
+    "rack": "B",
+    "slot": "B7",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 52,
+    "tip_error_mm": [
+      -1234.848314636704,
+      -2092.6720210721287,
+      -1.0038586648291556
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": false,
+    "lift_mm": null,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": null
+  },
+  {
+    "rack": "B",
+    "slot": "B8",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 53,
+    "tip_error_mm": [
+      -341.33907094250065,
+      -107.68071645008543,
+      -260.7494441133981
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": false,
+    "lift_mm": null,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": null
+  },
+  {
+    "rack": "B",
+    "slot": "B9",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 54,
+    "tip_error_mm": [
+      1171.0861771167938,
+      1895.3857129024832,
+      -1408.8739061683245
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": false,
+    "lift_mm": null,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": null
+  },
+  {
+    "rack": "B",
+    "slot": "B10",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 55,
+    "tip_error_mm": [
+      -2403.2006591379245,
+      -10828.411299289237,
+      -5261.310283047113
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": false,
+    "lift_mm": null,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": null
+  },
+  {
+    "rack": "B",
+    "slot": "C1",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 56,
+    "tip_error_mm": [
+      -541.6779399797338,
+      142.93531446366123,
+      -0.9896944696959618
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": false,
+    "lift_mm": null,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": null
+  },
+  {
+    "rack": "B",
+    "slot": "C2",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 57,
+    "tip_error_mm": [
+      -0.08126869603341472,
+      -0.6400527343169757,
+      0.13676155795798722
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": false,
+    "lift_mm": null,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": null
+  },
+  {
+    "rack": "B",
+    "slot": "C3",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 58,
+    "tip_error_mm": [
+      5198.931199672052,
+      7590.84223213354,
+      46450.444284518446
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": false,
+    "lift_mm": null,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": null
+  },
+  {
+    "rack": "B",
+    "slot": "C4",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 59,
+    "tip_error_mm": [
+      499.89316706039614,
+      1177.2650793614314,
+      84630.38816590559
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": false,
+    "lift_mm": null,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": null
+  },
+  {
+    "rack": "B",
+    "slot": "C5",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 60,
+    "tip_error_mm": [
+      -96.52218862436486,
+      -214.65331441089202,
+      -90.27003743404563
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": false,
+    "lift_mm": null,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": null
+  },
+  {
+    "rack": "B",
+    "slot": "C6",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 61,
+    "tip_error_mm": [
+      -77.58824696377292,
+      36.78368766641823,
+      -66.84499869012286
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": true,
+    "lift_mm": -87.59582042694092,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": 0.0038101673126220703
+  },
+  {
+    "rack": "B",
+    "slot": "C7",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 62,
+    "tip_error_mm": [
+      -2042.1681679385717,
+      2031.7331839753417,
+      122418.80028114349
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": false,
+    "lift_mm": null,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": null
+  },
+  {
+    "rack": "B",
+    "slot": "C8",
+    "parameter": "nominal",
+    "value": 0.0,
+    "replica": 63,
+    "tip_error_mm": [
+      11040.053751370342,
+      -418.8013676939541,
+      62886.657466854456
+    ],
+    "endpoint_candidate": false,
+    "grasp_trajectory_tested": false,
+    "lift_mm": null,
+    "cleared_mouth": false,
+    "max_joint_tracking_error_at_lift_rad": null
+  }
+]

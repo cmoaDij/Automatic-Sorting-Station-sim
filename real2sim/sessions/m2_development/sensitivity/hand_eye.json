@@ -1,0 +1,290 @@
+[
+  {
+    "parameter": "translation_mm",
+    "axis": "x",
+    "value": -3.0,
+    "rms_px": 0.38919375722774097,
+    "target_shift_px": {
+      "n": 200,
+      "minimum": 0.00738636863246906,
+      "median": 0.14768478429047283,
+      "maximum": 27.336557797496052
+    }
+  },
+  {
+    "parameter": "translation_mm",
+    "axis": "x",
+    "value": -1.0,
+    "rms_px": 0.38919375722774097,
+    "target_shift_px": {
+      "n": 200,
+      "minimum": 0.0024615068644911475,
+      "median": 0.049218601047241683,
+      "maximum": 9.062574236682723
+    }
+  },
+  {
+    "parameter": "translation_mm",
+    "axis": "x",
+    "value": 1.0,
+    "rms_px": 0.38919375722774097,
+    "target_shift_px": {
+      "n": 200,
+      "minimum": 0.0024608911600318526,
+      "median": 0.04920894445586532,
+      "maximum": 9.013499841614927
+    }
+  },
+  {
+    "parameter": "translation_mm",
+    "axis": "x",
+    "value": 3.0,
+    "rms_px": 0.38919375722774097,
+    "target_shift_px": {
+      "n": 200,
+      "minimum": 0.007380827289560093,
+      "median": 0.1475978749570626,
+      "maximum": 26.894862197273447
+    }
+  },
+  {
+    "parameter": "translation_mm",
+    "axis": "y",
+    "value": -3.0,
+    "rms_px": 0.38919375722774097,
+    "target_shift_px": {
+      "n": 200,
+      "minimum": 4.275593114161875,
+      "median": 6.66260769280257,
+      "maximum": 27.023171619543568
+    }
+  },
+  {
+    "parameter": "translation_mm",
+    "axis": "y",
+    "value": -1.0,
+    "rms_px": 0.38919375722774097,
+    "target_shift_px": {
+      "n": 200,
+      "minimum": 1.4129041059801677,
+      "median": 2.194464521955579,
+      "maximum": 9.032423361322161
+    }
+  },
+  {
+    "parameter": "translation_mm",
+    "axis": "y",
+    "value": 1.0,
+    "rms_px": 0.38919375722774097,
+    "target_shift_px": {
+      "n": 200,
+      "minimum": 1.400820779913876,
+      "median": 2.170132900917178,
+      "maximum": 9.057258675593438
+    }
+  },
+  {
+    "parameter": "translation_mm",
+    "axis": "y",
+    "value": 3.0,
+    "rms_px": 0.38919375722774097,
+    "target_shift_px": {
+      "n": 200,
+      "minimum": 4.166827132304612,
+      "median": 6.443068895542925,
+      "maximum": 27.246692818420275
+    }
+  },
+  {
+    "parameter": "translation_mm",
+    "axis": "z",
+    "value": -3.0,
+    "rms_px": 0.38919375722774097,
+    "target_shift_px": {
+      "n": 200,
+      "minimum": 3.3007772219066407,
+      "median": 8.06170940417999,
+      "maximum": 10.170709932319873
+    }
+  },
+  {
+    "parameter": "translation_mm",
+    "axis": "z",
+    "value": -1.0,
+    "rms_px": 0.38919375722774097,
+    "target_shift_px": {
+      "n": 200,
+      "minimum": 1.1007762043288631,
+      "median": 2.6965356549982236,
+      "maximum": 3.4071087799693296
+    }
+  },
+  {
+    "parameter": "translation_mm",
+    "axis": "z",
+    "value": 1.0,
+    "rms_px": 0.38919375722774097,
+    "target_shift_px": {
+      "n": 200,
+      "minimum": 1.10129382102932,
+      "median": 2.705397796758599,
+      "maximum": 3.42414969034103
+    }
+  },
+  {
+    "parameter": "translation_mm",
+    "axis": "z",
+    "value": 3.0,
+    "rms_px": 0.38919375722774097,
+    "target_shift_px": {
+      "n": 200,
+      "minimum": 3.3054357742625005,
+      "median": 8.142958198046848,
+      "maximum": 10.324085761097992
+    }
+  },
+  {
+    "parameter": "rotation_deg",
+    "axis": "x",
+    "value": -1.0,
+    "rms_px": 0.38919375722774097,
+    "target_shift_px": {
+      "n": 200,
+      "minimum": 9.264516582752512,
+      "median": 14.792984653895836,
+      "maximum": 49.03737562957423
+    }
+  },
+  {
+    "parameter": "rotation_deg",
+    "axis": "x",
+    "value": -0.25,
+    "rms_px": 0.38919375722774097,
+    "target_shift_px": {
+      "n": 200,
+      "minimum": 2.434368219754905,
+      "median": 3.8203941579783187,
+      "maximum": 12.261901152534499
+    }
+  },
+  {
+    "parameter": "rotation_deg",
+    "axis": "x",
+    "value": 0.25,
+    "rms_px": 0.38919375722774097,
+    "target_shift_px": {
+      "n": 200,
+      "minimum": 2.517042759577948,
+      "median": 3.9042086682343085,
+      "maximum": 12.27379764848483
+    }
+  },
+  {
+    "parameter": "rotation_deg",
+    "axis": "x",
+    "value": 1.0,
+    "rms_px": 0.38919375722774097,
+    "target_shift_px": {
+      "n": 200,
+      "minimum": 10.589038908800445,
+      "median": 16.33569917418025,
+      "maximum": 49.22790757893722
+    }
+  },
+  {
+    "parameter": "rotation_deg",
+    "axis": "y",
+    "value": -1.0,
+    "rms_px": 0.38919375722774097,
+    "target_shift_px": {
+      "n": 200,
+      "minimum": 18.74770814232885,
+      "median": 29.51198328452478,
+      "maximum": 46.763728163724934
+    }
+  },
+  {
+    "parameter": "rotation_deg",
+    "axis": "y",
+    "value": -0.25,
+    "rms_px": 0.38919375722774097,
+    "target_shift_px": {
+      "n": 200,
+      "minimum": 4.797479337247128,
+      "median": 7.3254709924251475,
+      "maximum": 11.789536496819828
+    }
+  },
+  {
+    "parameter": "rotation_deg",
+    "axis": "y",
+    "value": 0.25,
+    "rms_px": 0.38919375722774097,
+    "target_shift_px": {
+      "n": 200,
+      "minimum": 4.87520968934086,
+      "median": 7.286727133555026,
+      "maximum": 11.867366023368884
+    }
+  },
+  {
+    "parameter": "rotation_deg",
+    "axis": "y",
+    "value": 1.0,
+    "rms_px": 0.38919375722774097,
+    "target_shift_px": {
+      "n": 200,
+      "minimum": 19.9929019621317,
+      "median": 28.91377354532306,
+      "maximum": 48.013414170095025
+    }
+  },
+  {
+    "parameter": "rotation_deg",
+    "axis": "z",
+    "value": -1.0,
+    "rms_px": 0.38919375722774097,
+    "target_shift_px": {
+      "n": 200,
+      "minimum": 0.9484018840821272,
+      "median": 5.454711880058433,
+      "maximum": 15.674260344919533
+    }
+  },
+  {
+    "parameter": "rotation_deg",
+    "axis": "z",
+    "value": -0.25,
+    "rms_px": 0.38919375722774097,
+    "target_shift_px": {
+      "n": 200,
+      "minimum": 0.2373677462751517,
+      "median": 1.3601154731320995,
+      "maximum": 3.938171544873623
+    }
+  },
+  {
+    "parameter": "rotation_deg",
+    "axis": "z",
+    "value": 0.25,
+    "rms_px": 0.38919375722774097,
+    "target_shift_px": {
+      "n": 200,
+      "minimum": 0.23755537078825054,
+      "median": 1.3589536351749494,
+      "maximum": 3.9510547557281823
+    }
+  },
+  {
+    "parameter": "rotation_deg",
+    "axis": "z",
+    "value": 1.0,
+    "rms_px": 0.38919375722774097,
+    "target_shift_px": {
+      "n": 200,
+      "minimum": 0.951403320612981,
+      "median": 5.441801741565865,
+      "maximum": 15.880348930408912
+    }
+  }
+]
