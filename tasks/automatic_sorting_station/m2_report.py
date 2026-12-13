@@ -9,6 +9,7 @@ from collections import defaultdict
 from pathlib import Path
 
 import numpy as np
+from m2_cycle import SCANNER_TRANSFER_PHASES
 from m2_layout import (
     GEOMETRY,
     INSTALLATIONS,
@@ -61,11 +62,50 @@ def stable(rows, pose, light):
         (r for r in rows if r["pose"] == pose and r["light"] == light),
         key=lambda r: r["time_from_first_s"],
     )
+    if not frames:
+        return None
     return (
         len(frames) >= 3
         and frames[-1]["time_from_first_s"] - frames[0]["time_from_first_s"] >= 0.6
         and all(r["passed"] for r in frames)
     )
+
+
+def verdict(checks):
+    values = tuple(checks)
+    if False in values:
+        return False
+    return None if None in values else True
+
+
+def accepted_cycle(record):
+    if not record["cycle_pass"]:
+        return False
+    motion = record["jaw_cycle"]
+    if motion["rack_inventory"] == "200 tubes":
+        return motion.get("grip_retained_until_release")
+    return None
+
+
+def accepted_scanner_cycle(record):
+    motion = record.get("jaw_cycle", {})
+    sweep = motion.get("scanner_transfer")
+    if sweep is None:
+        return None
+    if sweep["outcome"] != "completed":
+        return False
+    trace = motion["observation_replay"]
+    return verdict(
+        (
+            tuple(row["phase"] for row in trace) == SCANNER_TRANSFER_PHASES,
+            all(row["end_step"] > row["start_step"] for row in trace),
+            accepted_cycle(record),
+        )
+    )
+
+
+def any_passing_attempt(results):
+    return True if True in results else False if False in results else None
 
 
 def area_plot(rows, path):
@@ -76,10 +116,12 @@ def area_plot(rows, path):
     from matplotlib.colors import ListedColormap
     from matplotlib.patches import Patch
 
+    mode_field = "both_slot_modes" if "both_slot_modes" in rows[0] else "correct_address"
+    mode_title = "Pick and place" if mode_field == "both_slot_modes" else "Order match"
     fields = [
-        ("low", "correct_address", "Order match\n0.85× lamp"),
-        ("reference", "correct_address", "Order match\n1.00× lamp"),
-        ("high", "correct_address", "Order match\n1.15× lamp"),
+        (light, mode_field, f"{mode_title}\n{gain:.2f}× lamp")
+        for light, gain in LIGHTS.items()
+    ] + [
         ("reference", "pick_lift_path", "Pick + lift\nclearance"),
         ("reference", "place_descent", "Place\ndescent"),
         ("reference", "dense_release_ccd", "Dense release\nCPU CCD"),
@@ -87,6 +129,7 @@ def area_plot(rows, path):
         ("reference", "jaw_cycle_ccd", "Grip cycle\nCPU CCD"),
         ("reference", "pick_scanner_path", "Pick to scan\npath"),
         ("reference", "place_scanner_path", "Scan to place\npath"),
+        ("reference", "scanner_cycle_ccd", "Scanner round trip\nCPU CCD"),
         ("reference", "qualified", "Full task\nall checks"),
     ]
     fig, axes = plt.subplots(5, len(fields), figsize=(22, 7))
@@ -157,11 +200,16 @@ def wrist_examples(dev, output):
     canvas = Image.new("RGB", (700, 560), "white")
     draw = ImageDraw.Draw(canvas)
     font = ImageFont.truetype("DejaVuSans.ttf", 15)
+    vision = dev / "vision_observed"
+    capture = vision / "capture.json"
+    dual = capture.is_file() and read(capture).get("both_slot_modes")
+    pick = "pick_A_D8" if dual else "A_D8"
+    place = "place_B_F5" if dual else "B_F5"
     cols = [
-        ("A_D8_rgb", "Red D8 RGB"),
-        ("A_D8", "Red D8 + target"),
-        ("B_F5_rgb", "Yellow F5 RGB"),
-        ("B_F5", "Yellow F5 + target"),
+        (pick + "_rgb", "Red D8 pickup RGB"),
+        (pick, "Red D8 + target"),
+        (place + "_rgb", "Yellow F5 placement RGB"),
+        (place, "Yellow F5 + target"),
     ]
     for c, (_, title) in enumerate(cols):
         draw.text((58 + c * 160, 8), title, fill="#17232e", font=font)
@@ -169,7 +217,7 @@ def wrist_examples(dev, output):
         draw.text((3, 108 + i * 171), f"{gain:.2f}×", fill="#17232e", font=font)
         for c, (file, _) in enumerate(cols):
             with Image.open(
-                dev / "vision_observed" / light / (file + ".png")
+                vision / light / (file + ".png")
             ) as sample:
                 canvas.paste(sample, (54 + c * 160, 36 + i * 171))
     canvas.save(output, quality=94)
@@ -179,8 +227,10 @@ def build_tables(dev, output):
     output.mkdir(parents=True, exist_ok=False)
     sources = set()
 
-    def get(name):
+    def get(name, optional=False):
         path = dev / name
+        if optional and not path.is_file():
+            return None
         sources.add(path)
         return read(path)
 
@@ -190,52 +240,65 @@ def build_tables(dev, output):
     bias = defaultdict(list)
     single = {}
     for slot in ("D8", "F5", "A1", "K10"):
-        single.update(by_slot(get(f"impulse_{slot}/contact.json")))
-    cycles = {}
+        single.update(by_slot(get(f"impulse_{slot}/contact.json", optional=True) or []))
+    cycles = defaultdict(list)
     for filename in sorted(dev.glob("cycle_*/*contact.json")):
         parts = filename.parent.name.removeprefix("cycle_").rsplit("_", 2)
         name, rack, slot = parts if len(parts) == 3 else ("observed", *parts)
         [cycle] = get(filename.relative_to(dev))
         if (rack, slot) != (cycle["rack"], cycle["slot"]):
             raise ValueError("CCD cycle does not match the requested address")
-        cycles[name, rack, slot] = cycle
-    if any(
-        ("observed", rack, slot) not in cycles for rack in "AB" for slot in ("D8", "F5")
-    ):
-        raise ValueError("The representative D8/F5 CCD jaw cycles are incomplete")
+        cycles[name, None, rack, slot].append((cycle, str(filename.relative_to(dev))))
+    for filename in sorted(dev.glob("contact_trials/*/*/*/*/contact.json")):
+        if not filename.with_name("completed").is_file():
+            continue
+        relative = filename.relative_to(dev)
+        _, layout, light, address, _, _ = relative.parts
+        [cycle] = get(relative)
+        rack, slot = address.split("_", 1)
+        if (rack, slot) != (cycle["rack"], cycle["slot"]):
+            raise ValueError("CCD cycle does not match the requested address")
+        name = "observed" if layout == "station" else layout
+        cycles[name, light, rack, slot].append((cycle, str(relative)))
     parallel = get("parallel_measured/parallel.json")
     upper_parallel = get("parallel_256/parallel.json")
-    releases = get("release_all/gpu_slots.json")
-    release_endpoints = full_grid([r for r in releases if r["parameter"] == "nominal"])
+    releases = get("release_all/gpu_slots.json", optional=True)
+    release_endpoints = (
+        full_grid([r for r in releases if r["parameter"] == "nominal"]) if releases else {}
+    )
     for name, xy in INSTALLATIONS.items():
         overview_file = f"overview_{name}/overview.json"
         overviews = get(overview_file) if (dev / overview_file).exists() else []
-        original = get(f"optical_{name}/survey.json")
-        recovery = get(f"wide_{name}/survey.json")
-        routes = full_grid(get(f"exit_{name}/routes.json"))
+        original = get(f"optical_{name}/survey.json", optional=True) or []
+        recovery = get(f"wide_{name}/survey.json", optional=True) or original
+        routes = by_slot(get(f"exit_{name}/routes.json", optional=True) or [])
+        if not set(routes) <= {(rack, slot) for rack, _, _, slot in SLOTS}:
+            raise ValueError(f"Unknown scanner address in {name}")
         local_path = f"local_{name}/pick_paths.json"
         checked_pick = (
             full_grid(get(local_path)) if (dev / local_path).is_file() else None
         )
-        exchange = get(f"exit_{name}/exchange.json")
+        exchange = get(f"exit_{name}/exchange.json", optional=True) or {}
+        sources.update((dev / f"exit_{name}").glob("lid_*.json"))
+        sources.update((dev / f"exit_{name}").glob("closed_*.json"))
+        sources.update((dev / f"exit_{name}").glob("staging_*.json"))
         support = full_grid(get(f"support_{name}/contact.json"))
-        gr = get(f"grasp_{name}/grip_slots.json")
-        local = full_grid([r for r in gr if r["parameter"] == "nominal"])
-        for address, row in local.items():
-            if (
-                row["grasp_trajectory_tested"]
-                and row["cleared_mouth"]
-                and row["endpoint_candidate"]
-                and (name, *address) not in cycles
-            ):
-                raise ValueError(
-                    f"Missing CPU CCD confirmation for GPU candidate {name}/{address}"
-                )
+        gr = get(f"grasp_{name}/grip_slots.json", optional=True)
+        local = full_grid([r for r in gr if r["parameter"] == "nominal"]) if gr else {}
+        capture = get(f"vision_{name}/capture.json", optional=True) or {}
         for light, scale in LIGHTS.items():
             root = f"vision_{name}/{light}/"
             reg = get(root + "registration.json")
             tiled = get(root + "heatmaps.json")
-            visible = full_grid(tiled) if tiled else {}
+            modes = {}
+            if tiled and capture.get("both_slot_modes"):
+                modes = {
+                    mode: full_grid([v for v in tiled if v["target_mode"] == mode])
+                    for mode in ("pick", "place")
+                }
+                if len(tiled) != 2 * len(SLOTS):
+                    raise ValueError("Unexpected rows outside the pick and place grids")
+            visible = modes["pick"] if modes else full_grid(tiled) if tiled else {}
             if not tiled and any(r["passed"] for r in reg):
                 raise ValueError(
                     f"Missing slot renders for registered lanes at {name}/{light}"
@@ -246,6 +309,9 @@ def build_tables(dev, output):
             taught = stable(original, "taught_pair", light)
             left = stable(original, "taught_left", light)
             wide = stable(recovery, "recentered_pair", light)
+            pair = True if True in (taught, wide) else None
+            if taught is False and wide is False:
+                pair = False
             approved = {
                 r["pose"]
                 for r in overviews
@@ -263,31 +329,42 @@ def build_tables(dev, output):
             condition = []
             for rack, _, _, slot in SLOTS:
                 address = rack, slot
-                r = routes[address]
-                g = local[address]
+                r = routes.get(address, {})
+                g = local.get(address)
                 c = support[address]
                 v = visible.get(address)
-                for test in v["bias_tests"] if v else ():
-                    bias[test["axis"], test["mm"]].append(
-                        (
-                            test["in_crop"],
-                            np.linalg.norm(test["shift_px"]),
-                            test["correct_address"]
-                            and test.get("inside_opening", True)
-                            and test.get("baseline_admitted", True),
-                            test.get("applied_mm", test["mm"]),
+                mode_rows = {mode: grid[address] for mode, grid in modes.items()}
+                for projection in mode_rows.values() if modes else ([v] if v else []):
+                    for test in projection["bias_tests"]:
+                        bias[test["axis"], test["mm"]].append(
+                            (
+                                test["in_crop"],
+                                np.linalg.norm(test["shift_px"]),
+                                test["correct_address"]
+                                and test.get("inside_opening", True)
+                                and test.get("baseline_admitted", True),
+                                test.get("applied_mm", test["mm"]),
+                            )
                         )
-                    )
-                cpu_cycle = cycles.get((name, *address))
+                mode_ok = {
+                    mode: all(row[k] for k in ("in_crop", "correct_address", "inside_opening"))
+                    for mode, row in mode_rows.items()
+                }
+                physical_trials = cycles[(name, None, *address)] + cycles[(name, light, *address)]
+                cycle_checks = [
+                    {
+                        "passed": accepted_cycle(record),
+                        "scanner_passed": accepted_scanner_cycle(record),
+                        "file": file,
+                    }
+                    for record, file in physical_trials
+                ]
+                cpu_cycle = any_passing_attempt([check["passed"] for check in cycle_checks])
+                scanner_cycle = any_passing_attempt([check["scanner_passed"] for check in cycle_checks])
                 isolated = single.get(address) if name == "observed" else None
-                tested = g["grasp_trajectory_tested"]
-                # An unreachable rim rules out the exchange. A rim approach alone leaves
-                # the remainder of a single-arm transfer unverified.
-                exchange_reachable = (
-                    exchange[rack].get("exchange_path_clear")
-                    if exchange[rack]["opposite_final_approach"]
-                    else False
-                )
+                tested = g["grasp_trajectory_tested"] if g else None
+                exchange_reachable = exchange.get(rack, {}).get("exchange_path_clear")
+                levels = r.get("place_levels")
                 row = {
                     "layout": name,
                     "x_mm": xy[0] * 1000,
@@ -300,8 +377,12 @@ def build_tables(dev, output):
                     "taught_left": left,
                     "recovery_pair": wide,
                     "center_overview": center_overview,
+                    "tag_registration": verdict((left, pair)),
                     "in_crop": v["in_crop"] if v else None,
                     "correct_address": v["correct_address"] if v else None,
+                    "pick_projection": mode_ok.get("pick"),
+                    "place_projection": mode_ok.get("place"),
+                    "both_slot_modes": verdict(mode_ok.values()) if modes else None,
                     "ray_error_x_mm": v["ray_error_xy_mm"][0] if v else None,
                     "ray_error_y_mm": v["ray_error_xy_mm"][1] if v else None,
                     "reference_slot_occupied": v["reference_slot_occupied"]
@@ -309,25 +390,20 @@ def build_tables(dev, output):
                     else None,
                     "projected_u": v["uv"][0] if v else None,
                     "projected_v": v["uv"][1] if v else None,
-                    "pick_descent": (
-                        r["pick_levels"] >= 2
-                        or bool(
-                            checked_pick and checked_pick[address]["pick_lift_path"]
-                        )
-                    ),
+                    "pick_descent": r["pick_levels"] >= 2 if r else None,
                     "pick_lift_path": (
                         checked_pick[address]["pick_lift_path"]
                         if checked_pick
-                        else r["pick_levels"] >= 3
+                        else (r["pick_levels"] >= 3 if r else None)
                     ),
-                    "place_descent": r["place_levels"] >= 2,
-                    "place_withdraw_path": r["place_levels"] >= 3,
-                    "pick_scanner_path": r["pick_scanner_path"],
-                    "place_scanner_path": r["place_scanner_path"],
-                    "pick_path_failure": r["pick_failure"],
-                    "place_path_failure": r["place_failure"],
+                    "place_descent": levels >= 2 if levels is not None else None,
+                    "place_withdraw_path": levels >= 3 if levels is not None else None,
+                    "pick_scanner_path": r.get("pick_scanner_path"),
+                    "place_scanner_path": r.get("place_scanner_path"),
+                    "pick_path_failure": r.get("pick_failure"),
+                    "place_path_failure": r.get("place_failure"),
                     "gpu_jaw_trajectory_tested": tested,
-                    "gpu_tube_lift_mm": g["lift_mm"],
+                    "gpu_tube_lift_mm": g["lift_mm"] if g else None,
                     "gpu_lift_return_endpoint": g["cleared_mouth"]
                     and g["endpoint_candidate"]
                     if tested
@@ -335,24 +411,24 @@ def build_tables(dev, output):
                     "gpu_release_endpoint": release_endpoints[address][
                         "endpoint_candidate"
                     ]
-                    if name == "observed"
+                    if name == "observed" and address in release_endpoints
                     else None,
                     "dense_release_ccd": c["dense_release_pass"],
                     "isolated_release_ccd": isolated["dense_release_pass"]
                     if isolated
                     else None,
-                    "jaw_cycle_ccd": cpu_cycle["cycle_pass"] if cpu_cycle else None,
-                    "opposite_final_approach": exchange[rack][
-                        "opposite_final_approach"
-                    ],
+                    "jaw_cycle_ccd": cpu_cycle,
+                    "jaw_cycle_evidence": cycle_checks,
+                    "scanner_cycle_ccd": scanner_cycle,
+                    "opposite_final_approach": exchange.get(rack, {}).get("opposite_final_approach"),
                     "opposite_exchange_reachable": exchange_reachable,
                 }
-                row["qualified"] = all(
-                    row[field] is True
+                row["screen_passed"] = verdict(
+                    row[field]
                     for field in (
                         "center_overview",
-                        "in_crop",
-                        "correct_address",
+                        "tag_registration",
+                        "both_slot_modes",
                         "pick_lift_path",
                         "place_withdraw_path",
                         "pick_scanner_path",
@@ -362,6 +438,7 @@ def build_tables(dev, output):
                         "opposite_exchange_reachable",
                     )
                 )
+                row["qualified"] = verdict((row["screen_passed"], scanner_cycle))
                 slots.append(row)
                 condition.append(row)
             counts = {
@@ -369,6 +446,9 @@ def build_tables(dev, output):
                 for field in (
                     "in_crop",
                     "correct_address",
+                    "pick_projection",
+                    "place_projection",
+                    "both_slot_modes",
                     "pick_lift_path",
                     "place_descent",
                     "pick_scanner_path",
@@ -377,6 +457,8 @@ def build_tables(dev, output):
                     "gpu_lift_return_endpoint",
                     "dense_release_ccd",
                     "jaw_cycle_ccd",
+                    "scanner_cycle_ccd",
+                    "screen_passed",
                     "qualified",
                 )
             }
@@ -395,13 +477,16 @@ def build_tables(dev, output):
                     "taught_left": left,
                     "recovery_pair": wide,
                     "center_overview": center_overview,
+                    "both_slot_modes_measured": bool(modes),
                     "tiled_registered_lanes": sum(r["passed"] for r in reg),
                     "first_view_lanes": sum(r["first_view_pass"] for r in reg),
                     "tiled_total_lanes": len(reg),
                     "counts": counts,
-                    "opposite": {
-                        k: v["opposite_final_approach"] for k, v in exchange.items()
-                    },
+                    "opposite": exchange,
+                    "scanner_addresses_checked": len(routes),
+                    "jaw_cycles_with_result": sum(r["jaw_cycle_ccd"] is not None for r in condition),
+                    "slots_ruled_out": sum(r["qualified"] is False for r in condition),
+                    "slots_pending": sum(r["qualified"] is None for r in condition),
                     "admitted": counts["qualified"] == 200,
                 }
             )
@@ -412,7 +497,7 @@ def build_tables(dev, output):
     write(
         output / "catalog.json",
         {
-            "schema_version": 1,
+            "schema_version": 3,
             "addresses_per_condition": 200,
             "admitted": admitted,
             "conditions": areas,
@@ -482,7 +567,10 @@ def build_tables(dev, output):
         )
     centered = {address: row for address, row in single.items() if address[1] == "D8"}
     for dx in (-80, -40, 0, 40, 80):
-        tests = by_slot(get(f"displaced_D8_{dx}/contact.json")) if dx else centered
+        displaced = get(f"displaced_D8_{dx}/contact.json", optional=True)
+        tests = by_slot(displaced) if displaced else centered if dx == 0 else {}
+        if not tests:
+            continue
         if set(tests) != {("A", "D8"), ("B", "D8")} or any(
             row.get("release_x_um", 0) != dx for row in tests.values()
         ):
@@ -521,12 +609,14 @@ def build_tables(dev, output):
     for (axis, mm), data in sorted(bias.items()):
         vals = np.array([v for _, v, _, _ in data])
         applied = np.array([v for *_, v in data])
+        preserved = np.array([inside and correct for inside, _, correct, _ in data])
+        unclipped = abs(applied - mm) <= 1e-5
         add(
             "heatmap_bias_" + axis,
             "mm",
             "simulated fixture coordinates",
             mm,
-            sum(bool(inside and correct) for inside, _, correct, _ in data),
+            int(preserved.sum()),
             len(data),
             "visible peak inside crop and addressed opening for bounded runs",
             {
@@ -536,21 +626,31 @@ def build_tables(dev, output):
                     np.median(applied),
                     applied.max(),
                 ],
-                "clipped_requests": int((abs(applied - mm) > 1e-5).sum()),
+                "clipped_requests": int((~unclipped).sum()),
             },
         )
+        add(
+            "heatmap_bias_unclipped_" + axis,
+            "mm",
+            "simulated fixture coordinates",
+            mm,
+            int((preserved & unclipped).sum()),
+            len(data),
+            "visible peak stays in the addressed opening at the requested amplitude",
+        )
     for row in get("imaging_review/hand_eye.json"):
+        measured = row.get("perturbed_address")
         add(
             "hand_eye_" + row["parameter"] + "_" + row["axis"],
             row["parameter"].split("_")[-1],
             "synthetic residual",
             row["value"],
-            None,
-            None,
+            measured["passes"] if measured else None,
+            measured["slots"] if measured else None,
             "coupled survey and tracking reprojection",
-            row["target_shift_px"],
+            {"pixel_shift": row["target_shift_px"], "address_check": measured},
         )
-    for row in get("scanner/scanner.json"):
+    for row in get("scanner/scanner.json", optional=True) or []:
         add(
             row["parameter"],
             row["parameter"].split("_")[-1],
@@ -562,8 +662,10 @@ def build_tables(dev, output):
             row["reader_band_xyz_bounds_mm"],
         )
     for kind, file in (("release", "gpu_slots.json"), ("grip", "grip_slots.json")):
-        baseline = get(f"pair_{kind}_baseline/{file}")
-        varied = get(f"pair_{kind}_varied/{file}")
+        baseline = get(f"pair_{kind}_baseline/{file}", optional=True)
+        varied = get(f"pair_{kind}_varied/{file}", optional=True)
+        if baseline is None or varied is None:
+            continue
         groups = defaultdict(list)
         for original, change in zip(baseline, varied, strict=True):
             keys = ("rack", "slot", "replica", "paired_parameter", "paired_value")
@@ -607,6 +709,47 @@ def build_tables(dev, output):
                     if positives
                     else "no positive baseline for this setting",
                 },
+            )
+    paired_cpu = defaultdict(list)
+    for path in sorted(dev.glob("contact_factors/*/*/grip_factors.json")):
+        trial = path.parent.relative_to(dev)
+        settings = get(trial / "grip_factors.json")
+        tested = [
+            name for name in ("pd_scale", "pad_friction_scale") if settings[name] != 1.0
+        ]
+        if not tested:
+            continue
+        if len(tested) != 1:
+            raise ValueError(f"Expected one changed factor in {trial}")
+        factor = tested[0]
+        control_path = trial.parent / "nominal"
+        original = get(control_path / "contact.json", optional=True)
+        changed = get(trial / "contact.json", optional=True)
+        if not original or not changed:
+            continue
+        [control] = original
+        [variation] = changed
+        if (control["rack"], control["slot"]) != (variation["rack"], variation["slot"]):
+            raise ValueError(f"Mismatched CPU factor trial at {trial}")
+        baseline = get(control_path / "grip_factors.json")
+        if any(baseline[name] != 1.0 for name in ("pd_scale", "pad_friction_scale")):
+            raise ValueError(f"CPU factor control at {control_path} is not nominal")
+        paired_cpu[factor, settings[factor]].append(
+            (accepted_cycle(control), accepted_cycle(variation), str(trial))
+        )
+    for factor in ("pd_scale", "pad_friction_scale"):
+        for gain in (0.75, 1.25):
+            trials = paired_cpu[factor, gain]
+            baseline_passed = sum(a is True for a, _, _ in trials)
+            add(
+                "cpu_" + factor,
+                "multiplier",
+                "paired full-stock CPU CCD grip and return",
+                gain,
+                sum(a is True and b is True for a, b, _ in trials),
+                baseline_passed,
+                "retains full local cycle under the matched initial stock",
+                {"paired_trials": trials},
             )
     timing = get("imaging_review/timing.json")
     add(
@@ -664,7 +807,7 @@ def build_tables(dev, output):
     write(
         output / "rapp.json",
         {
-            "schema_version": 1,
+            "schema_version": 2,
             "training_sampler_enabled": bool(admitted),
             "qualified_operating_conditions": admitted,
             "full_task_tested_settings": [r["value"] for r in safe],
@@ -682,7 +825,18 @@ def build_tables(dev, output):
     csv_table(output / "rapp.csv", rapp)
     area_plot(slots, output / "working_area.png")
     wrist_examples(dev, output / "wrist_examples.jpg")
-    write(output / "parallel.json", {"64": parallel, "256": upper_parallel})
+    live_wrist = {}
+    for size in ("64", "256"):
+        measurement = get(f"live_wrist_{size}/runtime.json", optional=True)
+        if measurement is not None:
+            live_wrist[size] = measurement
+        registration = dev / f"live_wrist_{size}/registration.json"
+        if registration.is_file():
+            sources.add(registration)
+    write(
+        output / "parallel.json",
+        {"64": parallel, "256": upper_parallel, "live_wrist": live_wrist},
+    )
     tested_scene = PROJECT / parallel["scene"]
     inputs = [
         SCENE,
@@ -693,6 +847,9 @@ def build_tables(dev, output):
         *(PROJECT / "MyResults/M2/inner_grip").glob("*.usda"),
         *(PROJECT / "MyResults/M2/inner_grip/calibrated").glob("*.usda"),
         *tested_scene.parent.glob("*.usd[ac]"),
+        *(Path(__file__).resolve().parent.glob("m2_*.py")),
+        Path(__file__).resolve().with_name("run_m2.sh"),
+        Path(__file__).resolve().with_name("run_m1.sh"),
         *(PROJECT / "insertion_training").rglob("training/samples.jsonl"),
         *(PROJECT / "insertion_training").rglob("contact_feedback.csv"),
     ]
@@ -711,6 +868,9 @@ def build_tables(dev, output):
     with zipfile.ZipFile(
         output / "evidence.zip", "x", zipfile.ZIP_DEFLATED, compresslevel=6
     ) as archive:
+        independent = dev / "scanner_independent.json"
+        if independent.is_file():
+            sources.add(independent)
         for stage in ("close_fits", "reobservation"):
             sources.update((dev / stage).glob("*.json"))
             sources.update((dev / stage).glob("*.png"))

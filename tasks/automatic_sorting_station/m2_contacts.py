@@ -7,6 +7,39 @@ from m2_jaw import set_width_target
 from m2_layout import LIGHTS, ROOT, SLOTS, positions, shaft_radius, vision_geometry
 
 
+def apply_grip_factors(stage, pd_scale, pad_friction_scale):
+    """Change one factor in the live session layer for a matched native trial."""
+    from pxr import UsdPhysics
+
+    drives = []
+    for axis in range(1, 7):
+        joint = stage.GetPrimAtPath(f"{ROOT}/Robot/joints/joint{axis}")
+        drive = UsdPhysics.DriveAPI(joint, "angular")
+        if not drive:
+            raise ValueError(f"No drive gains authored for {joint.GetPath()}")
+        gains = [drive.GetStiffnessAttr(), drive.GetDampingAttr()]
+        if pd_scale != 1.0:
+            for attr in gains:
+                attr.Set(attr.Get() * pd_scale)
+        drives.append([attr.Get() for attr in gains])
+    pad = UsdPhysics.MaterialAPI(stage.GetPrimAtPath("/World/Materials/InnerNonSlip"))
+    if pad_friction_scale != 1.0 and not pad:
+        raise ValueError("This scene has no inner-pad material to perturb")
+    friction = None
+    if pad:
+        attrs = [pad.GetStaticFrictionAttr(), pad.GetDynamicFrictionAttr()]
+        if pad_friction_scale != 1.0:
+            for attr in attrs:
+                attr.Set(attr.Get() * pad_friction_scale)
+        friction = [attr.Get() for attr in attrs]
+    return {
+        "pd_scale": pd_scale,
+        "pad_friction_scale": pad_friction_scale,
+        "angular_stiffness_damping": drives,
+        "pad_static_dynamic_friction": friction,
+    }
+
+
 class NeighborMotion:
     """Track motion relative to the rack, including when the rack settles."""
 
@@ -62,6 +95,9 @@ def run(args):
     stage = omni.usd.get_context().get_stage()
     stage.SetEditTarget(stage.GetSessionLayer())
     stage.GetPrimAtPath("/World/SDGS").SetActive(False)
+    if args.grip_routes:
+        factors = apply_grip_factors(stage, args.pd_scale, args.pad_friction_scale)
+        (args.output / "grip_factors.json").write_text(json.dumps(factors, indent=2))
     if args.adaptive_insertion or args.light != "reference":
         from simulation.lighting import apply_light_scale
 
@@ -437,6 +473,13 @@ def run(args):
                     ),
                 }
 
+            def target_contact():
+                return any(
+                    normal_load[i, key] > 0
+                    and (not robot.padded_jaw or "/InnerPad_" in collider_paths[key[1]])
+                    for key in fingers[i]
+                )
+
             if args.jaw_diagnostic:
                 # The same motor targets are measured once above the stock and once at the cap.
                 ax = [arm.dof_names.index(n) for n in robot.arm_names]
@@ -536,6 +579,7 @@ def run(args):
                 args.stop_on_missed_pickup,
                 insertion_agent,
                 args.recover_grasp,
+                target_contact=target_contact,
             )
             if insertion_agent is not None:
                 insertion_agent.close()
@@ -546,14 +590,12 @@ def run(args):
             motion["rack_inventory"] = (
                 "isolated target control" if args.isolated_target else "200 tubes"
             )
-            if (
-                args.stop_on_missed_pickup
-                and not args.lift_only
-                and (
-                    not motion["cleared_mouth_while_gripped"]
-                    or motion.get("insertion_agent", {}).get("outcome") == "blocked"
-                )
-            ):
+            scanner_stop = motion.get("scanner_transfer", {}).get("reason")
+            local_stop = (
+                not motion["cleared_mouth_while_gripped"]
+                or motion.get("insertion_agent", {}).get("outcome") == "blocked"
+            )
+            if not args.lift_only and (scanner_stop or (args.stop_on_missed_pickup and local_stop)):
                 failed = {
                     "rack": SLOTS[i][0],
                     "slot": SLOTS[i][3],
@@ -563,7 +605,7 @@ def run(args):
                     "deepest_contact": deepest_contact.get(i),
                     "cycle_pass": False,
                     "jaw_cycle": motion,
-                    "reason": motion.get("insertion_agent", {}).get("reason")
+                    "reason": scanner_stop or motion.get("insertion_agent", {}).get("reason")
                     or motion.get("pickup_agent", {}).get(
                         "reason",
                         "Target did not clear the mouth under sustained opposed pad contact",
@@ -597,7 +639,7 @@ def run(args):
         rest = np.zeros((2, 200), int)
         low = np.full((2, 200, 6), np.inf)
         high = -low.copy()
-        total_steps = round(0.85 * hz)
+        total_steps = round((0.85 + args.settling_extension_seconds) * hz)
         for step in range(total_steps):
             if step == total_steps - (round(0.6 * hz) + 1):
                 low.fill(np.inf)
@@ -652,6 +694,7 @@ def run(args):
                     "minimum_separation_um": worst[i] * 1e6,
                     "deepest_contact": deepest_contact.get(i),
                     "floor_clearance_um": clearance[i] * 1e6,
+                    "seating_observation_s": total_steps / hz,
                     "continuous_eligible_s": max(0, int(rest[0, i]) - 1) / hz,
                     "dense_release_pass": bool(accepted[0, i]),
                     "supported_in_slot_s": max(0, int(rest[1, i]) - 1) / hz,
@@ -671,6 +714,7 @@ def run(args):
                 completed = (
                     not fingers[i]
                     and motion["cleared_mouth_while_gripped"]
+                    and motion["grip_retained_until_release"]
                     and not motion["unintended_finger_contacts"]
                     and not neighbors.cleared
                 )

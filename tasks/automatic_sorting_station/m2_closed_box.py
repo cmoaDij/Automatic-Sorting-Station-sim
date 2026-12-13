@@ -62,12 +62,13 @@ def pinches(lo, hi, maximum):
             yield "corner",target,att,min(maximum,2*inset+.012)
 
 
-def closed_grasp(stage, box, start):
+def closed_grasp(stage, box, start, *, accept=None):
     model, guard, lo, hi = closed_scene(stage,box)
     fingers = [s for s in guard.moving if s.owner in model.fingers]
     object_parts = [s for s in guard.fixture if s[0].owner == guard.source]
     free_width = model.closed_gap+model.limit_opening
     rejected=Counter()
+    checked_approaches = 0
     start=np.asarray(start)
 
     def checked(q, last, gap, contact=False):
@@ -112,10 +113,32 @@ def closed_grasp(stage, box, start):
                     path.append(next_q.tolist())
                     q=next_q
                 approach=path[::-1]
-                return dict(approach_reachable=True, grasp=kind, open_m=width, closed_slider_m=float(gap),
-                            contact_parts={f:sorted(hits) for f,hits in seen.items()}, local_approach_joints=approach,
-                            box=box, scope="collision-checked local approach and first opposed closure")
+                candidate = dict(
+                    approach_reachable=True,
+                    grasp=kind,
+                    open_m=width,
+                    closed_slider_m=float(gap),
+                    contact_parts={f: sorted(hits) for f, hits in seen.items()},
+                    local_approach_joints=approach,
+                    box=box,
+                    scope="collision-checked local approach and first opposed closure",
+                )
+                checked_approaches += 1
+                if accept is None:
+                    return candidate
+                if accept(candidate):
+                    return dict(candidate, transfer_candidate=True)
+                rejected["candidate did not connect to the requested transfer"] += 1
             except MotionError as e:
                 rejected[str(e)]+=1
-    return dict(approach_reachable=False,box=box,maximum_gap_m=free_width,body_size_m=(hi-lo).tolist(),
-                attempted_failures=rejected.most_common(12),scope="local approach to the closed box and two-finger closure")
+    result = dict(
+        approach_reachable=checked_approaches > 0,
+        box=box,
+        maximum_gap_m=free_width,
+        body_size_m=(hi-lo).tolist(),
+        attempted_failures=rejected.most_common(12),
+        scope="local approach to the closed box and two-finger closure",
+    )
+    if accept is not None:
+        result.update(transfer_candidate=False, checked_approaches=checked_approaches)
+    return result

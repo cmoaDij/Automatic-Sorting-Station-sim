@@ -77,7 +77,8 @@ class Piper:
         tips = []
         for number in (1, 2):
             finger = f"{root}/gripper_link{number}"
-            cad = UsdGeom.Mesh.Get(stage, finger + "/FingerCAD/Surface")
+            cad = (UsdGeom.Mesh.Get(stage, finger + "/FingerCAD/InnerPad_Tip")
+                   or UsdGeom.Mesh.Get(stage, finger + "/FingerCAD/Surface"))
             if cad and cad.GetPrim().IsActive():
                 mesh = cad
             else:
@@ -243,7 +244,7 @@ class CollisionScene:
                 owner_pose = pose(stage, shape.owner, cache) if shape.owner else np.eye(4)
                 self.fixture.append(self.placed(shape, owner_pose))
         self.payload = [shape for shape in self.tubes if shape.owner == source]
-        self.self_pairs = []
+        self_pairs = []
         # The flange, gripper housing and D435 bracket share the wrist assembly.
         wrist_owner = {robot.root + "/" + item for item in ("link6", "flange_link", "gripper_base", "gripper_link",
                                                             "gripper_link1", "gripper_link2")}
@@ -252,8 +253,30 @@ class CollisionScene:
         for i, j in combinations(range(len(self.moving)), 2):
             a, b = self.moving[i].owner, self.moving[j].owner
             if a != b and not ({a, b} <= wrist_owner) and frozenset((a, b)) not in neighbors:
-                self.self_pairs.append((i, j))
+                self_pairs.append((i, j))
+        self.self_pairs = np.asarray(self_pairs, dtype=np.intp).reshape(-1, 2)
+        self.nonfinger_indices = np.array([i for i, shape in enumerate(self.moving)
+                                           if shape.owner not in robot.fingers], dtype=np.intp)
+        self.arm_geometry = self.pack_geometry(self.moving)
+        self.payload_geometry = self.pack_geometry(self.payload)
         self.update_tubes({shape.owner: pose(stage, shape.owner, cache) for shape in self.tubes})
+
+    @staticmethod
+    def pack_geometry(shapes):
+        local = np.array([shape.local for shape in shapes]).reshape(-1, 4, 4)
+        lo = np.array([shape.geometry.aabb_local.min_ for shape in shapes]).reshape(-1, 3, 1)
+        hi = np.array([shape.geometry.aabb_local.max_ for shape in shapes]).reshape(-1, 3, 1)
+        return local, (lo + hi) * .5, (hi - lo) * .5
+
+    @staticmethod
+    def place_batch(shapes, geometry, owner_poses):
+        local, center, half = geometry
+        matrices = owner_poses @ local
+        rotation = matrices[:, :3, :3]
+        centers = (rotation @ center)[:, :, 0] + matrices[:, :3, 3]
+        halves = (np.abs(rotation) @ half)[:, :, 0]
+        lo, hi = centers - halves, centers + halves
+        return list(zip(shapes, matrices, lo, hi, strict=True)), lo, hi
 
     @staticmethod
     def placed(shape, owner_pose):
@@ -281,19 +304,27 @@ class CollisionScene:
     def first_collision(self, q, opening, *, holding=None, fingers_touch=False, payload_fixture_prefix=None):
         self.checked += 1
         bodies = self.robot.bodies(q, opening)
-        parts = [self.placed(shape, bodies[shape.owner]) for shape in self.moving]
+        owner_poses = np.array([bodies[shape.owner] for shape in self.moving]).reshape(-1, 4, 4)
+        parts, arm_lo, arm_hi = self.place_batch(self.moving, self.arm_geometry, owner_poses)
         margin = self.request.security_margin
         self_request = self.self_contact_request if self.self_contact_request is not None else self.request
         self_margin = self_request.security_margin
-        for i, j in self.self_pairs:
+        a_indices, b_indices = self.self_pairs.T
+        overlap = (np.all(arm_lo[a_indices] - self_margin <= arm_hi[b_indices], axis=1)
+                   & np.all(arm_lo[b_indices] - self_margin <= arm_hi[a_indices], axis=1))
+        # Keep the narrow-phase order so the same first contact is reported.
+        for i, j in self.self_pairs[overlap]:
             a, b = parts[i], parts[j]
-            if (np.all(a[2] - self_margin <= b[3]) and np.all(b[2] - self_margin <= a[3])
-                    and self.intersects(a, b, self_request)):
+            if self.intersects(a, b, self_request):
                 return a[0].name, b[0].name
         arm_count = len(parts)
         if holding is not None:
             flange = bodies[self.robot.arm[-1].child] @ self.robot.end_from_flange
-            parts.extend(self.placed(shape, flange @ holding) for shape in self.payload)
+            payload, payload_lo, payload_hi = self.place_batch(self.payload, self.payload_geometry, flange @ holding)
+            parts.extend(payload)
+            arm_indices = self.nonfinger_indices
+            payload_overlap = (np.all(payload_lo[:, None] - margin <= arm_hi[arm_indices], axis=2)
+                               & np.all(arm_lo[arm_indices] - margin <= payload_hi[:, None], axis=2))
         for index, part in enumerate(parts):
             shape, _, lo, hi = part
             if shape.owner == self.robot.base:
@@ -312,11 +343,9 @@ class CollisionScene:
                 if self.intersects(part, other):
                     return shape.name, other[0].name
             if index >= arm_count:
-                for arm_part in parts[:arm_count]:
-                    if arm_part[0].owner in self.robot.fingers:
-                        continue
-                    if (np.all(lo - margin <= arm_part[3]) and np.all(arm_part[2] - margin <= hi)
-                            and self.intersects(part, arm_part)):
+                for j in arm_indices[payload_overlap[index - arm_count]]:
+                    arm_part = parts[j]
+                    if self.intersects(part, arm_part):
                         return shape.name, arm_part[0].name
         return None
 

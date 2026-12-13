@@ -12,7 +12,7 @@ def run(args):
     from motion import CollisionScene, MotionError, pose
     from piper_eaik import AnalyticPiper
     from pxr import Usd
-    from v4_sequence import OBSERVATION_2, SCANNER_JOINTS
+    from v4_sequence import OBSERVATION_1, OBSERVATION_2, SCANNER_JOINTS
 
     stage = Usd.Stage.Open(str(args.scene.resolve()))
     model = AnalyticPiper(stage)
@@ -123,6 +123,20 @@ def run(args):
                     return [*prefix, goal.tolist()]
                 except MotionError as exc:
                     fail["direct transfer"] = str(exc)
+            # The V4 scanner skill exits the rack through its observation pose.
+            # Check both legs while carrying this slot's tube and dense stock.
+            try:
+                joint_carry(OBSERVATION_1, goal, held)
+            except MotionError as exc:
+                fail["observation to scanner"] = str(exc)
+            else:
+                for base, prefix in reversed(departures):
+                    try:
+                        joint_carry(base, OBSERVATION_1, held)
+                    except MotionError as exc:
+                        fail["lift to observation"] = str(exc)
+                        continue
+                    return [*prefix, OBSERVATION_1.tolist(), goal.tolist()]
             # A joint-space shortcut can lower the vial into the next row. Move
             # at constant flange height with the vial upright before turning.
             for base, prefix in reversed(departures[1:]):
@@ -243,13 +257,11 @@ def run(args):
                         path = connect(goal)
                     if path is None:
                         continue
-                    # The same checked sweep can be retraced to the arrival angle.
-                    previous = goal
-                    for endpoint in (-2.7, 2.7, goal[5]):
-                        end = previous.copy()
-                        end[5] = endpoint
-                        joint_carry(previous, end, held)
-                        previous = end
+                    # The sweep and return traverse one interval of the same joint.
+                    low, high = goal.copy(), goal.copy()
+                    low[5], high[5] = min(-2.7, goal[5]), max(2.7, goal[5])
+                    check(low, low, opening, holding=held)
+                    joint_carry(low, high, held)
                     return True, {
                         "lift_to_scanner_waypoints": path,
                         "scanner_joints": goal.tolist(),

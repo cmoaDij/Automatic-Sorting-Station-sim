@@ -55,6 +55,14 @@ class PaddedJaw:
             raise ValueError(
                 "Padded pickup requires an entry above the fixed hardware close width. Regenerate the route."
             )
+        if "pickup_effort_limit_n" in row:
+            limit = row["pickup_effort_limit_n"]
+            if self.slider_effort_limit_n is None or not 0 < limit <= self.slider_effort_limit_n:
+                raise ValueError("Pickup effort must be positive and within the calibrated slider limit")
+        if "lift_time_scale" in row:
+            scale = row["lift_time_scale"]
+            if type(scale) is not int or scale < 1:
+                raise ValueError("Lift time scale must be a positive integer")
         if "descent_widths_m" in row:
             widths = np.asarray(row["descent_widths_m"])
             if not (

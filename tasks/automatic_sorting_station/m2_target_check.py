@@ -50,25 +50,25 @@ class SlotCheck:
             }
         return frames
 
-    def target_planes(self, cases, geometry):
+    def target_planes(self, cases, geometry, pick):
         frames = self.frames()
         centers, axes = [], []
         for lane, (rack, _, _, slot) in enumerate(cases):
             origin, rot = frames[rack][self.lanes[lane]]
             center = self.local[rack, slot].copy()
-            if rack == "A":
+            if pick[lane]:
                 center[2] += geometry["tube_top_m"]
             centers.append(origin + rot @ center)
             axes.append(rot[:, :2])
         return np.asarray(centers), np.asarray(axes)
 
-    def measure(self, cases, flanges, uv, geometry):
+    def measure(self, cases, flanges, uv, geometry, pick):
         frames = self.frames()
         result = []
         for lane, (rack, _, _, slot) in enumerate(cases):
             b, R = frames[rack][self.lanes[lane]]
             center = self.local[rack, slot].copy()
-            if rack == "A":
+            if pick[lane]:
                 center[2] += geometry["tube_top_m"]
             camera = flanges[lane] @ self.eye
             ray = R.T @ camera[:3, :3] @ self.inverse_k @ np.r_[uv[lane], 1.0]

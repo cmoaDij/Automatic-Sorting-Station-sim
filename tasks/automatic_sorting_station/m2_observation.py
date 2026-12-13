@@ -37,9 +37,12 @@ class TargetObservation:
         self.registered[ids] = False
         self.fresh[ids] = True
 
-    def observe(self, rgb, world_from_flange):
+    def observe(self, rgb, world_from_flange, *, ids=None):
+        """Project the supplied frames, which are already indexed by ids when provided."""
+        lanes = slice(None) if ids is None else ids
         camera = world_from_flange @ self.eye
-        world = (self.rack[:, :3, :3] @ self.point[:, :, None]).squeeze(-1) + self.rack[
+        rack = self.rack[lanes]
+        world = (rack[:, :3, :3] @ self.point[lanes, :, None]).squeeze(-1) + rack[
             :, :3, 3
         ]
         xyz = (
@@ -48,8 +51,10 @@ class TargetObservation:
         homogeneous = xyz @ self.K.T
         uv = homogeneous[:, :2] / homogeneous[:, 2:3].clamp_min(1e-8)
         h, w = rgb.shape[1:3]
-        origin = self.crop_origin.clamp_min(0).minimum(
-            self.crop_origin.new_tensor([w - self.side, h - self.side])
+        origin = (
+            self.crop_origin[lanes]
+            .clamp_min(0)
+            .minimum(self.crop_origin.new_tensor([w - self.side, h - self.side]))
         )
         dx = self.axis[None, :] + origin[:, 0, None]
         dy = self.axis[None, :] + origin[:, 1, None]
@@ -64,16 +69,18 @@ class TargetObservation:
             dy - uv[:, 1, None]
         ).square()[:, :, None]
         visible = (
-            self.registered
+            self.registered[lanes]
             & (xyz[:, 2] > 0)
             & (uv >= origin).all(1)
             & (uv < origin + self.side).all(1)
         )
         heat = torch.exp(-dist2 / (2 * self.sigma**2)) * visible[:, None, None]
         current = torch.cat((patch, heat[:, None]), 1)
-        previous = torch.where(self.fresh[:, None, None, None], current, self.history)
-        self.history.copy_(current)
-        self.fresh.fill_(False)
+        previous = torch.where(
+            self.fresh[lanes, None, None, None], current, self.history[lanes]
+        )
+        self.history[lanes] = current
+        self.fresh[lanes] = False
         return torch.cat((previous, current), 1), uv, visible
 
 

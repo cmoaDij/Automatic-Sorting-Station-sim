@@ -184,6 +184,18 @@ def measure(dev, output, scene, *, registered_overviews=None, close_views=None):
         else dev / "vision_observed/reference/heatmaps.json"
     )
     rows = json.loads(path.read_text())
+    modes = [
+        r.get("target_mode", "pick" if r["rack"] == "A" else "place")
+        for r in rows
+    ]
+    addresses = {(rack, slot) for rack, _, _, slot in SLOTS}
+    views = {
+        (r["rack"], r["slot"], mode) for r, mode in zip(rows, modes, strict=True)
+    }
+    paired = {(rack, slot, mode) for rack, slot in addresses for mode in ("pick", "place")}
+    legacy = {(rack, slot, "pick" if rack == "A" else "place") for rack, slot in addresses}
+    if len(rows) != len(views) or (views != paired and views != legacy):
+        raise ValueError("Hand-eye sensitivity requires complete measured close views")
     encoder_poses = all("measured_q_rad" in row for row in rows)
     angles = np.array(
         [
@@ -194,8 +206,8 @@ def measure(dev, output, scene, *, registered_overviews=None, close_views=None):
     points = np.array(
         [
             slot_center(vision.rack, "Rack_" + row["rack"], row["slot"])
-            + [0, 0, vision.rack["tube_top_m"] if row["rack"] == "A" else 0.0]
-            for row in rows
+            + [0, 0, vision.rack["tube_top_m"] if mode == "pick" else 0.0]
+            for row, mode in zip(rows, modes, strict=True)
         ]
     )
 
@@ -211,13 +223,6 @@ def measure(dev, output, scene, *, registered_overviews=None, close_views=None):
     ordered_cells = dict(
         zip(((rack, slot) for rack, _, _, slot in SLOTS), cells, strict=True)
     )
-    if (
-        len(rows) != len(SLOTS)
-        or {(r["rack"], r["slot"]) for r in rows} != ordered_cells.keys()
-    ):
-        raise ValueError(
-            "Hand-eye sensitivity requires a measured close view for every address"
-        )
     centers = np.array([ordered_cells[row["rack"], row["slot"]] for row in rows])
     centers[:, 2] += points[:, 2]
     true_cameras = angles @ vision.flange_from_camera
@@ -245,8 +250,8 @@ def measure(dev, output, scene, *, registered_overviews=None, close_views=None):
             "slots": len(rows),
             "minimum_margin_mm": 1000 * float(margins.min()),
             "failed": [
-                r["rack"] + "_" + r["slot"]
-                for r, ok in zip(rows, passed, strict=True)
+                f"{r['rack']}_{r['slot']}_{mode}"
+                for r, mode, ok in zip(rows, modes, passed, strict=True)
                 if not ok
             ],
         }
@@ -301,6 +306,15 @@ if __name__ == "__main__":
     from m2_run import execute
 
     def run(args):
-        measure(args.development, args.output, args.scene)
+        overviews = {
+            name: args.development / ("overview_" + name) / "overview.json"
+            for name in INSTALLATIONS
+        }
+        measure(
+            args.development,
+            args.output,
+            args.scene,
+            registered_overviews=overviews if all(p.is_file() for p in overviews.values()) else None,
+        )
 
     execute(run)

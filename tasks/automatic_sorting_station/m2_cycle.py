@@ -4,7 +4,29 @@ import numpy as np
 from m2_jaw import LostCarriedTube, set_width_target, smooth_fraction, travel_samples
 
 
-def cycle(
+SCANNER_TRANSFER_PHASES = (
+    "scanner_entry",
+    "scanner_low_wrist_limit",
+    "scanner_high_wrist_limit",
+    "scanner_heading_restored",
+    "back_above_source_slot",
+)
+
+
+def finish_physics_steps(world, steps):
+    while True:
+        try:
+            next(steps)
+        except StopIteration as result:
+            return result.value
+        world.step(render=False)
+
+
+def cycle(world, *args, **kwargs):
+    return finish_physics_steps(world, cycle_steps(world, *args, **kwargs))
+
+
+def cycle_steps(
     world,
     arm,
     robot,
@@ -18,6 +40,12 @@ def cycle(
     stop_on_missed_pickup=False,
     insertion_agent=None,
     recover_grip=False,
+    target_contact=None,
+    control_hz=240,
+    command_array=np.asarray,
+    record_control=None,
+    pickup_overlay=None,
+    at_pregrasp=False,
 ):
     axes = [arm.dof_names.index(i) for i in robot.arm_names]
     jaws = [
@@ -27,6 +55,8 @@ def cycle(
         np.array(plan[key])
         for key in ("pregrasp_joints", "grasp_joints", "lift_joints")
     )
+    phases = tuple(view.get("phase") for view in plan.get("observation_moves", ()))
+    scanner_trial = any(phase is not None for phase in phases)
     if robot.padded_jaw:
         robot.padded_jaw.check_route(plan)
     opened = robot.opening(plan.get("entry_gap_m", 0.030))
@@ -41,41 +71,79 @@ def cycle(
 
     independent = bool(robot.padded_jaw and robot.padded_jaw.direct_finger_drives)
     metered = independent and robot.padded_jaw.slider_effort_limit_n is not None
+    if command_array is np.asarray:
+        clip, concatenate = np.clip, np.concatenate
+    else:
+        import torch
+
+        clip, concatenate = torch.clamp, torch.cat
+    if scanner_trial:
+        if (
+            phases != SCANNER_TRANSFER_PHASES
+            or target_contact is None
+            or not independent
+            or not refined
+            or insertion_agent is not None
+        ):
+            raise ValueError(
+                "A scanner replay requires the ordered wrist sweep and physical target contact reports"
+            )
+        returning = plan["return_path"]
+        stops = [view["stop"] for view in plan["observation_moves"]]
+        boundaries = [0, *stops, len(returning) - 1]
+        if not np.allclose(returning[0], lift) or np.any(np.diff(boundaries) <= 0):
+            raise ValueError(
+                "The scanner route must connect the lift apex to an insertion after the sweep"
+            )
     if metered:
+        effort = plan.get("pickup_effort_limit_n", robot.padded_jaw.slider_effort_limit_n)
         arm.set_max_efforts(
-            np.full((1, 2), robot.padded_jaw.slider_effort_limit_n, dtype=np.float32),
+            command_array(np.full((1, 2), effort, dtype=np.float32)),
             joint_indices=jaws[1:],
         )
+    carrying = False
+    lost_contact_step = None
 
     def advance(n):
+        nonlocal lost_contact_step
         if refined:
             gravity = arm.get_generalized_gravity_forces(joint_indices=driven)
             sliders = (
                 arm.get_generalized_gravity_forces(joint_indices=jaws[1:])
                 if metered
-                else clamp
+                else command_array(clamp)
             )
             arm.set_joint_efforts(
-                np.concatenate((np.clip(gravity, -limits, limits), sliders), axis=1),
+                concatenate((clip(gravity, -limits, limits), sliders), axis=1),
                 joint_indices=driven + jaws[1:],
             )
-        for _ in range(n):
-            world.step(render=False)
+        for step in range(n):
+            if record_control is not None and step % (hz // control_hz) == 0:
+                record_control()
+            yield
             if observe_step is not None:
                 observe_step()
+            if carrying and lost_contact_step is None and not target_contact():
+                lost_contact_step = world.current_time_step_index
 
-    def follow(points, trace=None, widths=None, monitor=None, inspect=None):
-        subdivisions = min(8, hz // 30) if independent else 1
+    def follow(points, trace=None, widths=None, monitor=None, inspect=None, rate_scale=1, pickup_phase=None):
+        subdivisions = min(control_hz // 30, hz // 30) if independent else 1
         if widths is not None:
             points = np.column_stack((points, widths))
         for tick, target in enumerate(
-            travel_samples(np.asarray(points), subdivisions, metered), 1
+            travel_samples(np.asarray(points), subdivisions * rate_scale, metered), 1
         ):
-            if widths is not None:
+            if pickup_phase:
+                width = opened if pickup_phase == "descent" else closed
+                if widths is not None:
+                    width, target = target[-1], target[:-1]
+                target, width = pickup_overlay(target, width, pickup_phase)
+                jaw(width)
+            elif widths is not None:
                 jaw(target[-1])
                 target = target[:-1]
-            arm.set_joint_position_targets(target[None], joint_indices=axes)
-            advance(hz // (30 * subdivisions))
+            arm.set_joint_position_targets(command_array(target[None]), joint_indices=axes)
+            yield from advance(hz // (30 * subdivisions))
             if monitor is not None and tick % subdivisions == 0:
                 monitor()
             if trace is not None and tick % subdivisions == 0:
@@ -95,16 +163,27 @@ def cycle(
                 points = plan["lift"][::-1]
             else:
                 points = plan["lift"]
-            follow(points)
+            yield from follow(points)
             return
         for t in range(1, ticks + 1):
             u = t / ticks
             target = a + (b - a) * u * u * (3 - 2 * u)
-            arm.set_joint_position_targets(target[None], joint_indices=axes)
-            advance(hz // 30)
+            arm.set_joint_position_targets(command_array(target[None]), joint_indices=axes)
+            yield from advance(hz // 30)
+
+    def follow_now(*args, **kwargs):
+        # The existing recovery and insertion callbacks run synchronously.
+        return finish_physics_steps(world, follow(*args, **kwargs))
 
     def jaw(value):
-        set_width_target(arm, jaws, np.array([[value]]), robot.padded_jaw)
+        set_width_target(arm, jaws, command_array([[value]]), robot.padded_jaw)
+
+    def pickup_hold(width, ticks, phase):
+        for _ in range(ticks):
+            target, corrected_width = pickup_overlay(contact, width, phase)
+            arm.set_joint_position_targets(command_array(target[None]), joint_indices=axes)
+            jaw(corrected_width)
+            yield from advance(hz // control_hz)
 
     def jaw_width():
         left, right = arm.get_joint_positions(joint_indices=jaws[1:])[0]
@@ -112,7 +191,7 @@ def cycle(
 
     def measured(target):
         row = sample()
-        q = arm.get_joint_positions(joint_indices=axes)[0]
+        q = np.asarray(row["q_rad"]) if command_array is not np.asarray else arm.get_joint_positions(joint_indices=axes)[0]
         slides = arm.get_joint_positions(joint_indices=jaws)[0]
         row.update(
             q_rad=q.tolist(),
@@ -124,22 +203,23 @@ def cycle(
         )
         return row
 
-    arm.set_joint_positions(pre[None], joint_indices=axes)
-    arm.set_joint_velocities(np.zeros((1, 6)), joint_indices=axes)
-    arm.set_joint_position_targets(pre[None], joint_indices=axes)
-    arm.set_joint_positions(
-        np.array([[opened, opened / 2, -opened / 2]]), joint_indices=jaws
-    )
+    if not at_pregrasp:
+        arm.set_joint_positions(command_array(pre[None]), joint_indices=axes)
+        arm.set_joint_velocities(command_array(np.zeros((1, 6))), joint_indices=axes)
+        arm.set_joint_position_targets(command_array(pre[None]), joint_indices=axes)
+        arm.set_joint_positions(
+            command_array([[opened, opened / 2, -opened / 2]]), joint_indices=jaws
+        )
     jaw(opened)
     pickup_decision = None
     if recover_grip:
         from m2_pick_recovery import recover_grasp
 
-        advance(1)
+        yield from advance(1)
 
         def move_open(points):
-            follow(points)
-            advance(hz // 8)
+            follow_now(points)
+            finish_physics_steps(world, advance(hz // 8))
 
         plan, pickup_decision = recover_grasp(
             insertion_agent,
@@ -161,15 +241,24 @@ def cycle(
     capture_widths = None
     if "descent_widths_m" in plan:
         capture_widths = [robot.opening(gap) for gap in plan["descent_widths_m"]]
-        follow(plan["descent"], widths=capture_widths)
+    if pickup_overlay is not None:
+        yield from follow(plan["descent"], widths=capture_widths, pickup_phase="descent")
+    elif capture_widths is not None:
+        yield from follow(plan["descent"], widths=capture_widths)
     else:
-        move(pre, contact, 7)
+        yield from move(pre, contact, 7)
     at_entry = opened if capture_widths is None else capture_widths[-1]
     if metered:
-        advance(hz // 8)
-        for tick in range(1, 61):
-            jaw(at_entry + (closed - at_entry) * smooth_fraction(tick / 60))
-            advance(hz // 120)
+        if pickup_overlay is None:
+            yield from advance(hz // 8)
+            for tick in range(1, 61):
+                jaw(at_entry + (closed - at_entry) * smooth_fraction(tick / 60))
+                yield from advance(hz // 120)
+        else:
+            yield from pickup_hold(at_entry, control_hz // 8, "settle")
+            for tick in range(1, 61):
+                width = at_entry + (closed - at_entry) * smooth_fraction(tick / 60)
+                yield from pickup_hold(width, 1, "squeeze")
     else:
         jaw(closed)
     if "descent" in plan and not robot.padded_jaw:
@@ -177,19 +266,23 @@ def cycle(
 
         force = GRASP_EFFORT_N / 2
         clamp[:] = [-force, force]
-    advance(hz // 8 if metered else (18 if refined else 5) * (hz // 30))
+    if pickup_overlay is None:
+        yield from advance(hz // 8 if metered else (18 if refined else 5) * (hz // 30))
+    else:
+        yield from pickup_hold(closed, control_hz // 8, "squeeze")
     start = measured(contact)
     trace = []
     if metered and refined:
-        follow(plan["lift"], trace)
+        yield from follow(plan["lift"], trace, rate_scale=plan.get("lift_time_scale", 1),
+                          pickup_phase="lift" if pickup_overlay is not None else None)
     else:
-        move(contact, lift, 9)
+        yield from move(contact, lift, 9)
     hold = []
     held_widths = []
     remaining = max(1, round(hz * hold_s))
     while remaining:
         steps = min(hz // 30, remaining)
-        advance(steps)
+        yield from advance(steps)
         hold.append(sample())
         held_widths.append(jaw_width())
         remaining -= steps
@@ -222,6 +315,8 @@ def cycle(
     if robot.padded_jaw:
         result["padded_jaw"] = robot.padded_jaw.report()
         result["supplemental_slider_effort_N"] = result.pop("applied_pad_effort_N")
+    if metered:
+        result["pickup_effort_limit_n"] = effort
     print(
         "measured lift mm",
         result["lift_mm"],
@@ -229,10 +324,17 @@ def cycle(
         apex["contact_fingers"],
         flush=True,
     )
-    if lift_only or (
-        stop_on_missed_pickup and not result["cleared_mouth_while_gripped"]
-    ):
+    if lift_only:
         return result
+    if not result["cleared_mouth_while_gripped"] and (stop_on_missed_pickup or scanner_trial):
+        if scanner_trial:
+            result["scanner_transfer"] = {
+                "outcome": "blocked",
+                "phase": "pickup",
+                "reason": "The tube did not clear the mouth under opposed pad contact",
+            }
+        return result
+    carrying = target_contact is not None
     if insertion_agent is not None:
 
         def check_carried():
@@ -247,8 +349,8 @@ def cycle(
             return width
 
         def move_loaded(path):
-            follow(path, monitor=check_carried)
-            advance(hz // 8)
+            follow_now(path, monitor=check_carried)
+            finish_physics_steps(world, advance(hz // 8))
             check_carried()
             return arm.get_joint_positions(joint_indices=axes)[0]
 
@@ -267,7 +369,7 @@ def cycle(
                 insertion_agent,
                 plan,
                 decision,
-                follow,
+                follow_now,
                 lambda: arm.get_joint_positions(joint_indices=axes)[0],
                 move_loaded,
                 check_carried,
@@ -282,26 +384,67 @@ def cycle(
             start_index = 0
             if "observation_moves" in plan:
                 result["observation_replay"] = []
+
+                def check_scanner_contact():
+                    if lost_contact_step is not None:
+                        raise LostCarriedTube(
+                            f"Scanner round trip lost target pad contact at step {lost_contact_step}"
+                        )
+
                 for view in plan["observation_moves"]:
                     stop = view["stop"]
-                    follow(return_path[start_index : stop + 1])
-                    advance(hz // 8)
-                    result["observation_replay"].append(measured(return_path[stop]))
+                    if scanner_trial:
+                        start_step = world.current_time_step_index
+                        print("Scanner replay started", view["phase"], flush=True)
+                    try:
+                        yield from follow(
+                            return_path[start_index : stop + 1],
+                            monitor=check_scanner_contact if scanner_trial else None,
+                        )
+                        yield from advance(hz // 8)
+                        if scanner_trial:
+                            check_scanner_contact()
+                    except LostCarriedTube as exc:
+                        result["scanner_transfer"] = dict(
+                            outcome="blocked", phase=view["phase"], reason=str(exc),
+                            last_sample=measured(return_path[stop]),
+                        )
+                        print(str(exc), flush=True)
+                        return result
+                    checkpoint = measured(return_path[stop])
+                    if scanner_trial:
+                        checkpoint.update(
+                            phase=view["phase"], start_step=start_step,
+                            end_step=world.current_time_step_index,
+                        )
+                        print("Scanner replay finished", view["phase"], flush=True)
+                    result["observation_replay"].append(checkpoint)
                     start_index = stop
+                if scanner_trial:
+                    result["scanner_transfer"] = dict(outcome="completed")
             trace = return_trace if metered else None
             if "replay_alignment_end" in plan:
                 stop = plan["replay_alignment_end"]
                 if not start_index <= stop < len(return_path) - 1:
                     raise ValueError("Recorded alignment stop is outside the return path")
                 # The recorded feed had its own speed ramp after wrist alignment.
-                follow(return_path[start_index : stop + 1], trace)
+                yield from follow(return_path[start_index : stop + 1], trace)
                 start_index = stop
-            follow(return_path[start_index:], trace)
+            yield from follow(return_path[start_index:], trace)
         if return_trace:
             result["return_trace"] = return_trace
         result["before_release"] = measured(return_path[-1])
     else:
-        move(lift, contact, 9)
+        yield from move(lift, contact, 9)
+        result["before_release"] = measured(contact)
+    carrying = False
+    if target_contact is not None:
+        before = result["before_release"]
+        contact_field = "contact_pad_fingers" if robot.padded_jaw else "contact_fingers"
+        result["first_target_contact_loss_step"] = lost_contact_step
+        result["grip_retained_until_release"] = (
+            lost_contact_step is None and len(before[contact_field]) == 2
+        )
     if "descent" in plan:
         clamp.fill(0)
     withdraw_widths = (
@@ -313,13 +456,13 @@ def cycle(
     if metered:
         for tick in range(1, 31):
             jaw(closed + (release_width - closed) * smooth_fraction(tick / 30))
-            advance(hz // 120)
+            yield from advance(hz // 120)
     else:
         jaw(release_width)
-        advance(4 * (hz // 30))
+        yield from advance(4 * (hz // 30))
     if independent and refined:
-        follow(plan.get("withdrawal", plan["descent"][-2::-1]), widths=withdraw_widths)
+        yield from follow(plan.get("withdrawal", plan["descent"][-2::-1]), widths=withdraw_widths)
     else:
-        move(contact, pre, 7)
+        yield from move(contact, pre, 7)
     result["at_withdrawal"] = measured(pre)
     return result

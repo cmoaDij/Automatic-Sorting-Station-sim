@@ -1,4 +1,4 @@
-"""Run full-stock wrist-guided CCD cycles and retry failed grasps with optical refitting."""
+"""Run full-stock CCD cycles, including wrist-guided grasps and scripted controls."""
 
 import argparse
 import fcntl
@@ -14,20 +14,7 @@ from m2_layout import CURRENT_SCENE, INSTALLATIONS, LIGHTS, SLOTS
 
 def run(args):
     root = args.runs.resolve()
-    (demonstrated,) = json.loads(args.k7.read_text())
-    motion = demonstrated.get("jaw_cycle", {})
-    if not (
-        (demonstrated["rack"], demonstrated["slot"]) == ("A", "K7")
-        and motion.get("rack_inventory") == "200 tubes"
-        and motion.get("insertion_agent", {}).get("outcome") == "planned"
-        and demonstrated.get(
-            "stable_grasp_return_to_actual_slot", demonstrated["cycle_pass"]
-        )
-    ):
-        raise ValueError(
-            "Complete a native wrist-guided K7 grasp, return, release and seating trial first"
-        )
-    trials = root / "contact_trials"
+    trials = args.output.resolve()
     trials.mkdir(exist_ok=True)
     runner = Path(__file__).with_name("run_m2.sh")
     cores = Queue()
@@ -35,31 +22,32 @@ def run(args):
         cores.put(core)
 
     def routes_for(name):
+        layout = "observed" if name == "station" else name
+        selected = root / ("local_" + layout) / "pick_paths.json"
+        if selected.is_file():
+            return selected
         for folder in ("neighbor_picks", "repaired_picks"):
             repaired = root / folder / (name + ".json")
             if repaired.is_file():
                 return repaired
         return root / ("pick_" + name) / "pick_paths.json"
 
+    def overview_for(name):
+        layout = "observed" if name == "station" else name
+        selected = root / ("overview_" + layout) / "overview.json"
+        return selected if selected.is_file() else root / ("registered_" + name) / "overview.json"
+
     def test(case):
         name, light, rack, slot = case
         destination = trials / name / light / (rack + "_" + slot)
         destination.mkdir(parents=True, exist_ok=True)
-        # Record the verified K7 trial in the map without rerunning it.
-        if case == ("station", "reference", "A", "K7"):
-            alias = destination / "verified_k7"
-            if not alias.exists():
-                alias.symlink_to(args.k7.resolve().parent, target_is_directory=True)
-            return
         routes = routes_for(name)
         base = [
-            "agent-contacts",
+            "contacts" if args.scripted else "agent-contacts",
             "--scene",
             str(CURRENT_SCENE.with_name(name + ".usda")),
             "--grip-routes",
             str(routes),
-            "--overview-catalog",
-            str(root / ("registered_" + name) / "overview.json"),
             "--light",
             light,
             "--contact-rack",
@@ -71,16 +59,19 @@ def run(args):
             "--hold-seconds",
             "0.5",
         ]
+        if not args.scripted:
+            base.extend(("--overview-catalog", str(overview_for(name))))
         core = cores.get()
         try:
-            for phase in ("initial", "wrist_retry"):
+            phases = ("scripted",) if args.scripted else ("initial", "wrist_retry")
+            for phase in phases:
                 outputs = sorted(
                     destination.glob(phase + "_*"), key=lambda p: p.stat().st_mtime_ns
                 )
                 completed = [
                     p / "contact.json"
                     for p in outputs
-                    if p.is_dir() and (p / "contact.json").exists()
+                    if p.is_dir() and (p / "completed").is_file()
                 ]
                 if completed:
                     (record,) = json.loads(completed[-1].read_text())
@@ -114,6 +105,7 @@ def run(args):
                             ),
                         )
                     (record,) = json.loads((output / "contact.json").read_text())
+                    (output / "completed").touch(exist_ok=False)
                 if record["cycle_pass"]:
                     break
         finally:
@@ -144,8 +136,9 @@ def run(args):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("runs", type=Path)
-    parser.add_argument("--k7", required=True, type=Path)
+    parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--jobs", type=int, choices=range(1, 65), default=4)
+    parser.add_argument("--scripted", action="store_true", help="Replay the geometric control")
     parser.add_argument(
         "--installation",
         action="append",

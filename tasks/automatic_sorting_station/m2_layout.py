@@ -30,7 +30,7 @@ INSTALLATIONS = {
 
 
 REGISTERED_FIXTURE = PROJECT / "MyResults/M2/inner_grip/observed"
-CURRENT_SCENE = REGISTERED_FIXTURE.parent / "shaft_11p8/station.usda"
+CURRENT_SCENE = REGISTERED_FIXTURE.parent / "shaft_11p8/station_top_camera.usda"
 RESTING_GAP_M = 0.000017
 
 

@@ -3,7 +3,7 @@
 import unittest
 
 import numpy as np
-from m2_cycle import cycle
+from m2_cycle import SCANNER_TRANSFER_PHASES, cycle
 
 
 class GripCommandTest(unittest.TestCase):
@@ -260,6 +260,9 @@ class GripCommandTest(unittest.TestCase):
             def get_max_efforts(self, joint_indices):
                 return np.full((1, len(joint_indices)), 30.0)
 
+            def set_max_efforts(self, values, joint_indices):
+                self.effort_limits = (values, joint_indices)
+
             def get_generalized_gravity_forces(self, joint_indices):
                 return np.full((1, len(joint_indices)), -9.81)
 
@@ -288,8 +291,11 @@ class GripCommandTest(unittest.TestCase):
         observed = []
 
         class World:
+            current_time_step_index = 0
+
             def step(self, render):
                 observed.append(arm.effort.copy())
+                self.current_time_step_index += 1
 
         def sample():
             return {"tube_z_m": 0.0, "bottom_over_mouth_m": 0.0, "contact_fingers": []}
@@ -324,6 +330,66 @@ class GripCommandTest(unittest.TestCase):
         self.assertEqual(result["padded_jaw"]["motor_torque_limit_nm"], 1.5)
         np.testing.assert_allclose(np.asarray(observed)[:, 1:3], 0)
         self.assertAlmostEqual(result["at_close"]["jaw_positions_m"][0], 0.007)
+
+        def opposed_contact_sample():
+            return dict(
+                sample(),
+                contact_fingers=["gripper_link1", "gripper_link2"],
+            )
+
+        # A tube can touch both fingers again after a slip. The first loss
+        # still invalidates the return, even with opposed contact before opening.
+        world = World()
+        checks = []
+
+        def check_target():
+            checks.append(world.current_time_step_index)
+            return len(checks) != 1
+
+        result = cycle(
+            world, arm, Robot(), plan, 30, opposed_contact_sample,
+            target_contact=check_target,
+        )
+        self.assertEqual(result["first_target_contact_loss_step"], checks[0])
+        self.assertFalse(result["grip_retained_until_release"])
+        self.assertTrue(cycle(
+            World(), arm, Robot(), plan, 30, opposed_contact_sample,
+            target_contact=lambda: True,
+        )["grip_retained_until_release"])
+
+        from m2_report import accepted_scanner_cycle
+
+        robot.padded_jaw = PaddedJaw(0.007, 1.5, 0.00085, None, 30.0, True, 2.0)
+        scanner_plan = dict(
+            plan, entry_gap_m=0.009, closed_gap_m=0.007,
+            return_path=[c, *([c] * len(SCANNER_TRANSFER_PHASES)), b],
+            observation_moves=[
+                {"phase": phase, "stop": i}
+                for i, phase in enumerate(SCANNER_TRANSFER_PHASES, 1)
+            ],
+        )
+
+        def carried_sample():
+            return dict(opposed_contact_sample(), bottom_over_mouth_m=0.007,
+                        contact_pad_fingers=["gripper_link1", "gripper_link2"],
+                        pad_normal_load_N={"gripper_link1": 1.0, "gripper_link2": 1.0})
+
+        with self.subTest(scanner_contact="retained"):
+            result = cycle(World(), arm, robot, scanner_plan, 120, carried_sample,
+                           target_contact=lambda: True)
+            record = {"cycle_pass": True, "jaw_cycle": dict(result, rack_inventory="200 tubes")}
+            self.assertTrue(accepted_scanner_cycle(record))
+            self.assertFalse(accepted_scanner_cycle(dict(record, cycle_pass=False)))
+            record["jaw_cycle"]["observation_replay"].pop()
+            self.assertFalse(accepted_scanner_cycle(record))
+
+        with self.subTest(scanner_contact="lost"):
+            stopped = cycle(World(), arm, robot, scanner_plan, 120, carried_sample,
+                            target_contact=lambda: False)
+            self.assertEqual(stopped["scanner_transfer"]["phase"], "scanner_entry")
+            self.assertNotIn("before_release", stopped)
+            self.assertFalse(accepted_scanner_cycle({"cycle_pass": False, "jaw_cycle": stopped}))
+            self.assertIsNone(accepted_scanner_cycle({"cycle_pass": True, "jaw_cycle": {}}))
 
 
 if __name__ == "__main__":

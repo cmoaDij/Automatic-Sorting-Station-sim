@@ -640,10 +640,7 @@ class V4Sequence:
         fixed = self.task.q()
         self.scan_entry = fixed.copy()
 
-        def read():
-            if self.task.steps % 16:
-                return False
-            rgb = scanner.capture(1)
+        def read(rgb):
             self.task.scan_frame = rgb
             measured = self.task.q()
             self.planner.collision.require_clear(
@@ -672,35 +669,43 @@ class V4Sequence:
                     return True
             return False
 
-        # Precheck the path with the first five joints fixed. No wrist flips or recentering occur in the sweep.
-        for endpoint in (2.7, -2.7, 2.7, -2.7, 2.7):
-            current = self.task.q()
-            finish = fixed.copy()
-            finish[5] = endpoint
-            self.planner.joint(current, finish, self.task.jaws(), holding=self.task.held)
-            distance = endpoint - current[5]
-            schedule = ramped_path_times(abs(distance) / 0.54, self.dt, 0.18)
-            angles = current[5] + np.sign(distance) * 0.54 * schedule
-            for j6, speed in zip(angles[1:], np.diff(angles) / self.dt):
-                demand = fixed.copy()
-                demand[5] = j6
-                velocity = np.zeros(6)
-                velocity[5] = speed
-                self.robot.set_joint_position_targets(demand[None], joint_indices=self.task.arm)
-                self.robot.set_joint_velocity_targets(velocity[None], joint_indices=self.task.arm)
-                self.task.advance(demand)
-                if read():
-                    stopped = self.task.q()
-                    self.robot.set_joint_position_targets(stopped[None], joint_indices=self.task.arm)
-                    self.robot.set_joint_velocity_targets(np.zeros((1, 6)), joint_indices=self.task.arm)
-                    self.task.hold(0.20, stopped)
-                    self.task.held = self.task.current_payload()
-                    self.task.live_scanner = None
-                    scanner.product.hydra_texture.set_updates_enabled(False)
-                    return
-                if (self.task.steps - start) * self.dt >= 90:
-                    raise MotionError("The 90-second simulated scan budget expired.")
-        raise MotionError("No matching QR was decoded in two checked J6 sweeps.")
+        def finish_read():
+            stopped = self.task.q()
+            self.robot.set_joint_position_targets(stopped[None], joint_indices=self.task.arm)
+            self.robot.set_joint_velocity_targets(np.zeros((1, 6)), joint_indices=self.task.arm)
+            self.task.hold(0.20, stopped)
+            self.task.held = self.task.current_payload()
+
+        try:
+            if read(self.task.scan_frame):
+                finish_read()
+                return
+            # Search the checked wrist range once, with the first five joints fixed.
+            for endpoint in (2.7, -2.7):
+                current = self.task.q()
+                finish = fixed.copy()
+                finish[5] = endpoint
+                self.planner.joint(current, finish, self.task.jaws(), holding=self.task.held)
+                distance = endpoint - current[5]
+                schedule = ramped_path_times(abs(distance) / 0.54, self.dt, 0.18)
+                angles = current[5] + np.sign(distance) * 0.54 * schedule
+                for j6, speed in zip(angles[1:], np.diff(angles) / self.dt):
+                    demand = fixed.copy()
+                    demand[5] = j6
+                    velocity = np.zeros(6)
+                    velocity[5] = speed
+                    self.robot.set_joint_position_targets(demand[None], joint_indices=self.task.arm)
+                    self.robot.set_joint_velocity_targets(velocity[None], joint_indices=self.task.arm)
+                    self.task.advance(demand)
+                    if self.task.steps % 16 == 0 and read(scanner.capture(1)):
+                        finish_read()
+                        return
+                    if (self.task.steps - start) * self.dt >= 90:
+                        raise MotionError("The 90-second simulated scan budget expired.")
+            raise MotionError("The checked J6 search found no matching QR.")
+        finally:
+            self.task.live_scanner = None
+            scanner.product.hydra_texture.set_updates_enabled(False)
 
     def return_from_reader(self):
         current = self.task.q()

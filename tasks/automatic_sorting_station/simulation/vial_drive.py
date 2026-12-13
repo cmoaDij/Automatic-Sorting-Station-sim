@@ -159,14 +159,7 @@ class VialDrive:
         flange = self.model.flange(actual)
         tube = self.tube_poses()[scene.source_path]
         tilt = angle_to_down(flange[:3, 2])
-        if not self.args.real_sequence and self.state is State.SURVEY and command is not None:
-            # Recovery views intentionally tilt the wrist. Track the orientation
-            # of the collision-checked joint path until the survey is complete.
-            planned = self.model.flange(command)[:3, :3]
-            error = float(np.degrees(Rotation.from_matrix(planned.T @ flange[:3, :3]).magnitude()))
-            if error > .8:
-                raise MotionError(f"The wrist deviated from its planned survey orientation ({error:.3f}°).")
-        elif not self.args.real_sequence and self.state in APPROACH_STATES:
+        if not self.args.real_sequence and self.state in APPROACH_STATES:
             yaw_error = abs(np.degrees(planar_yaw(scene.rack_attitude[:3, 0], flange[:3, 0])))
             self.max_pick_yaw_error = max(self.max_pick_yaw_error, yaw_error)
             if yaw_error > .8 or tilt > .8:

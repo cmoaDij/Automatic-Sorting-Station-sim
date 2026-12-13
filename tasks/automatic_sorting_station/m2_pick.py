@@ -21,6 +21,7 @@ def dense_scene(stage, model, cells, probe, *, full_stock=True):
         # During mating test actual tube-to-target intersections. The 120-micron
         # free-space buffer can exceed the available clearance inside the slot.
         target_box = ""
+        finger_fit_warnings = None
 
         def update_tubes(self, world_poses):
             super().update_tubes(world_poses)
@@ -55,7 +56,28 @@ def dense_scene(stage, model, cells, probe, *, full_stock=True):
                 self.target_box + "/"
             ):
                 request = self.fit_request
-            return super().intersects(a, b, request)
+            hit = super().intersects(a, b, request)
+            # Optional development check during a measured, loaded return.
+            # Only the clearance reserve between a finger and a neighboring
+            # cap or target rail may be consumed. Keep actual intersections.
+            if (
+                hit
+                and self.finger_fit_warnings is not None
+                and a[0].owner in self.robot.fingers
+                and (
+                    b[0].name.startswith(self.target_box + "/HandlingCollisions/")
+                    or (
+                        b[0].owner.startswith("/World/Tubes/")
+                        and b[0].owner != self.source
+                        and "/Cap/" in b[0].name
+                    )
+                )
+            ):
+                if super().intersects(a, b, self.fit_request):
+                    return True
+                self.finger_fit_warnings.add((a[0].name, b[0].name))
+                return False
+            return hit
 
     collision = FitCollisionScene(stage, model, probe, "")
     collision.fit_request = fcl.CollisionRequest()

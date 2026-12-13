@@ -8,12 +8,15 @@ import numpy as np
 class ParallelStation:
     """State and joint commands are batched CUDA tensors. GPU contacts are preliminary."""
 
-    def __init__(self, scene, count, *, local_stock=False, fixed_optical_stock=False):
+    def __init__(
+        self, scene, count, *, local_stock=False, fixed_optical_stock=False,
+        dense_optical_stock=False, gpu_pgs=False, max_velocity_iterations=None,
+        replica_spacing=None,
+    ):
         import carb.settings
         import omni.usd
         import torch
         from isaacsim.core.api import World
-        from isaacsim.core.cloner import GridCloner
         from isaacsim.core.prims import Articulation, RigidPrim
         from isaacsim.core.simulation_manager import SimulationManager
         from pxr import Gf, PhysxSchema, Sdf, Usd, UsdGeom, UsdPhysics
@@ -33,6 +36,29 @@ class ParallelStation:
             scene, "/World"
         )
         self.inventory_paths = [root + "/env_.*/Tubes/Rack_.*"]
+        fixed_optical_stock |= dense_optical_stock
+        if dense_optical_stock:
+            from m2_layout import RESTING_GAP_M, SLOTS, positions, support_depths
+
+            source = Usd.Stage.Open(scene)
+            cells, depths = positions(source), support_depths(source)
+            parent = first + "/Tubes"
+            inverse = UsdGeom.XformCache().GetLocalToWorldTransform(
+                stage.GetPrimAtPath(parent)
+            ).GetInverse()
+            for (rack, row, col, _), center in zip(SLOTS, cells, strict=True):
+                path = f"{parent}/Rack_{rack}_R{row + 1:02d}_C{col + 1:02d}"
+                prim = stage.GetPrimAtPath(path)
+                if not prim:
+                    prim = stage.OverridePrim(path)
+                    prim.GetReferences().AddInternalReference(parent + "/Rack_A_R01_C01")
+                local = Gf.Vec3d(
+                    center[0], center[1], center[2] - depths[rack] + RESTING_GAP_M
+                )
+                xf = UsdGeom.Xformable(prim)
+                matrix = xf.GetLocalTransformation()
+                matrix.SetTranslateOnly(inverse.Transform(local))
+                xf.MakeMatrixXform().Set(matrix)
         if fixed_optical_stock:
             # The wrist snapshots restore the inventory to its authored pose
             # before each frame. Keep all rendered surfaces while excluding
@@ -88,21 +114,30 @@ class ParallelStation:
             scene, "/World/Physics"
         )
         api = PhysxSchema.PhysxSceneAPI(stage.GetPrimAtPath("/World/Physics"))
-        # Allocate broad-phase pairs for the full articulated and densely stocked scene.
-        # A 16-station bank with the scanned cap needed 186,832 simultaneous
-        # aggregate pairs and 494,974 changed broad-phase pairs during a reset.
-        api.CreateGpuTotalAggregatePairsCapacityAttr(max(262144, count * 32768))
-        api.CreateGpuFoundLostAggregatePairsCapacityAttr(max(262144, count * 32768))
-        fine_cap = stage.GetPrimAtPath(first + "/Tubes/Rack_A_R01_C01/Cap")
-        # The 144-piece scan generated 407,984 patches and 1,226,060 contact
-        # points in 29 replicas. Smaller original caps use the original pools.
-        detailed = len(fine_cap.GetChildren()) >= 144
-        patches = 32768 if detailed else 4096
-        contacts = 131072 if detailed else 16384
-        api.CreateGpuMaxRigidPatchCountAttr(max(262144, count * patches))
-        api.CreateGpuMaxRigidContactCountAttr(max(1048576, count * contacts))
-        api.CreateGpuFoundLostPairsCapacityAttr(max(1048576, count * 65536))
-        api.CreateEnableCCDAttr(False)
+        if gpu_pgs:
+            from m2_physics import CONTROL_HZ, PHYSICS_HZ, configure_gpu_contacts, prepare_colliders
+
+            self.collider_record = prepare_colliders(stage, first)
+            if local_stock:
+                reference = stage.GetPrimAtPath(first + "/Tubes/Rack_A_R01_C01")
+                PhysxSchema.PhysxContactReportAPI.Apply(reference).CreateThresholdAttr(0.)
+            api.CreateTimeStepsPerSecondAttr().Set(PHYSICS_HZ)
+            configure_gpu_contacts(api, replicas=count, max_velocity_iterations=max_velocity_iterations)
+            self.max_velocity_iterations = api.GetMaxVelocityIterationCountAttr().Get()
+            self.control_hz = CONTROL_HZ
+        else:
+            # Size the legacy pools for workstations with the scanned caps.
+            api.CreateGpuTotalAggregatePairsCapacityAttr(max(262144, count * 32768))
+            api.CreateGpuFoundLostAggregatePairsCapacityAttr(max(262144, count * 32768))
+            fine_cap = stage.GetPrimAtPath(first + "/Tubes/Rack_A_R01_C01/Cap")
+            detailed = len(fine_cap.GetChildren()) >= 144
+            patches = 32768 if detailed else 4096
+            contacts = 131072 if detailed else 16384
+            api.CreateGpuMaxRigidPatchCountAttr(max(262144, count * patches))
+            api.CreateGpuMaxRigidContactCountAttr(max(1048576, count * contacts))
+            api.CreateGpuFoundLostPairsCapacityAttr(max(1048576, count * 65536))
+            api.CreateEnableCCDAttr(False)
+            self.control_hz = 30
         self.hz = api.GetTimeStepsPerSecondAttr().Get()
         self.world = World(
             physics_dt=1 / self.hz,
@@ -115,12 +150,9 @@ class ParallelStation:
         )
         # The physics-only pockets need micrometre precision. Give them the
         # same local origin and let PhysX environment IDs isolate interactions.
-        cloner = GridCloner(spacing=0.0 if local_stock else 10.0)
-        cloner.define_base_env(root)
-        paths = cloner.generate_paths(root + "/env", count)
-        origins = cloner.clone(
-            first, paths, replicate_physics=True, enable_env_ids=True
-        )
+        if replica_spacing is None:
+            replica_spacing = 0.0 if local_stock else 10.0
+        _, origins = clone_replicas(stage, root, count, spacing=replica_spacing)
         self.origins = torch.tensor(origins, device=self.device, dtype=torch.float32)
         self.arms = {
             name: self.world.scene.add(
@@ -233,7 +265,7 @@ class ParallelStation:
         self.arms[name].set_joint_position_targets(
             targets.contiguous(), joint_indices=self.axes[name]
         )
-        for _ in range(self.hz // 30 if substeps is None else substeps):
+        for _ in range(self.hz // self.control_hz if substeps is None else substeps):
             self.world.step(render=False)
         return self.arms[name].get_joint_positions(joint_indices=self.axes[name])
 
@@ -256,6 +288,17 @@ class ParallelStation:
             arm.set_joint_positions(q, indices=indices)
             arm.set_joint_velocities(torch.zeros_like(q), indices=indices)
             arm.set_joint_position_targets(q, indices=indices)
+
+
+def clone_replicas(stage, root, count, *, spacing, position_offsets=None):
+    from isaacsim.core.cloner import GridCloner
+
+    cloner = GridCloner(spacing=spacing, stage=stage)
+    cloner.define_base_env(root)
+    paths = cloner.generate_paths(root + "/env", count)
+    origins = cloner.clone(paths[0], paths, position_offsets=position_offsets,
+                           replicate_physics=True, enable_env_ids=True)
+    return paths, origins
 
 
 def probe(args):

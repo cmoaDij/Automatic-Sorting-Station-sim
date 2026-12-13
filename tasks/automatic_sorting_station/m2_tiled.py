@@ -31,7 +31,6 @@ class WristTiles:
         import warp as wp
 
         cols = math.ceil(math.sqrt(self.count))
-        rows = cols
         for _ in range(48):
             world.render()
             data = self.color.get_data()
@@ -43,7 +42,7 @@ class WristTiles:
                     raise RuntimeError("Tiled RGB left the GPU")
                 h, w = 480 * self.scale, 640 * self.scale
                 frames = (
-                    rgba.view(rows, h, cols, w, 4)
+                    rgba.view(-1, h, cols, w, 4)
                     .permute(0, 2, 1, 3, 4)
                     .reshape(-1, h, w, 4)[: self.count, :, :, :3]
                 )
@@ -80,6 +79,8 @@ class StationWrist:
         self.target = TargetObservation(
             self.vision.K, self.vision.flange_from_camera, station.count, station.device
         )
+        # The door visibility check follows the rendered camera calibration.
+        self.render_eye = self.target.eye
         self.survey_valid = torch.zeros_like(self.target.registered)
         self.survey_rack = torch.eye(4, device=station.device).repeat(
             station.count, 1, 1
@@ -103,7 +104,7 @@ class StationWrist:
             self.model,
             arm.get_joint_positions(joint_indices=self.station.axes["primary"]),
         )
-        camera = fk @ self.target.eye
+        camera = fk @ self.render_eye
         local = (self.door[None] - camera[:, :3, 3][:, None, :]) @ camera[:, :3, :3]
         pix = local @ self.target.K.T
         uv = pix[:, :, :2] / pix[:, :, 2:]
@@ -194,19 +195,25 @@ def run(args):
     import omni.usd
     from m2_target_check import SlotCheck
     from perception.vision import slot_center
+    from pxr import Sdf, UsdGeom
     from v4_sequence import OBSERVATION_1
 
     station = ParallelStation(
-        args.scene, args.envs, fixed_optical_stock=args.fixed_optical_stock
+        args.scene, args.envs, fixed_optical_stock=args.fixed_optical_stock,
+        dense_optical_stock=args.both_slot_modes,
     )
+    stock = "dynamic inventory"
+    if args.both_slot_modes:
+        stock = "200 visual tubes with the placement target vacated per lane"
+    elif args.fixed_optical_stock:
+        stock = "authored fixed visual inventory"
     (args.output / "capture.json").write_text(
         json.dumps(
             {
                 "lanes": args.envs,
                 "render_scale": args.render_scale,
-                "stock": "authored fixed visual inventory"
-                if args.fixed_optical_stock
-                else "dynamic inventory",
+                "stock": stock,
+                "both_slot_modes": args.both_slot_modes,
             },
             indent=2,
         )
@@ -234,6 +241,40 @@ def run(args):
         return wrist.frame()
 
     runtime = omni.usd.get_context().get_stage()
+    env_paths = [
+        path.partition("/Workstation/")[0] for path in arm._physics_view.prim_paths
+    ]
+    hidden_targets = []
+
+    def configure_stock(cases, pick):
+        paths = [
+            f"{env}/Tubes/Rack_{rack}_R{row + 1:02d}_C{col + 1:02d}"
+            for env, (rack, row, col, _) in zip(env_paths, cases, strict=True)
+        ]
+        targets = [UsdGeom.Imageable(runtime.GetPrimAtPath(p)) for p in paths]
+        # The clone prims inherit env_0. Override that tube's visibility in the
+        # other lanes before hiding it in env_0 for its own placement case.
+        source_lane = env_paths.index("/World/envs/env_0")
+        source_tube = paths[source_lane].split("/Tubes/", 1)[1]
+        with Sdf.ChangeBlock():
+            for attr in hidden_targets:
+                attr.Set(UsdGeom.Tokens.inherited)
+            hidden_targets.clear()
+            if not pick[source_lane]:
+                for env in env_paths:
+                    if env != env_paths[source_lane]:
+                        UsdGeom.Imageable(
+                            runtime.GetPrimAtPath(f"{env}/Tubes/{source_tube}")
+                        ).CreateVisibilityAttr(UsdGeom.Tokens.inherited)
+            for target, loaded in zip(targets, pick, strict=True):
+                if not loaded:
+                    hidden_targets.append(
+                        target.CreateVisibilityAttr(UsdGeom.Tokens.invisible)
+                    )
+        for target, loaded in zip(targets, pick, strict=True):
+            if (target.ComputeVisibility() == UsdGeom.Tokens.inherited) != loaded:
+                raise RuntimeError(f"Wrong optical target stock at {target.GetPath()}")
+
     light_root = "/World/envs/env_0/Lighting/SideLamp/Head/"
     light_attrs = [
         runtime.GetAttributeAtPath(light_root + x + ".inputs:intensity")
@@ -373,22 +414,30 @@ def run(args):
                 continue
             racks = wrist.survey_rack
             records = []
-            for start in range(0, 200, len(passed)):
-                cases = [SLOTS[0]] * n
+            orders = (
+                [(case, loaded) for loaded in (True, False) for case in SLOTS]
+                if args.both_slot_modes
+                else [(case, case[0] == "A") for case in SLOTS]
+            )
+            for start in range(0, len(orders), len(passed)):
+                batch = [orders[0]] * n
                 for j, lane in enumerate(passed):
-                    cases[lane] = SLOTS[(start + j) % 200]
+                    batch[lane] = orders[(start + j) % len(orders)]
+                cases, modes = zip(*batch)
+                pick = np.array(modes)
+                if args.both_slot_modes:
+                    configure_stock(cases, pick)
                 seed_q = tensor([seeds[r, l] for r, _, _, l in cases])
                 pts = np.array(
                     [slot_center(vision.rack, "Rack_" + r, l) for r, _, _, l in cases]
                 )
-                pick = np.array([r == "A" for r, _, _, _ in cases])
                 pts[pick, 2] += vision.rack["tube_top_m"]
                 teach = tensor(
                     np.where(pick[:, None], [[339.0, 336.0]], [[338.0, 317.0]])
                 )
                 points = tensor(pts)
                 ids = torch.tensor(passed, device=device)
-                used = passed[: min(len(passed), 200 - start)]
+                used = passed[: min(len(passed), len(orders) - start)]
                 recovery = {j: [] for j in used}
                 attempts = len(eligible) if approved_views is not None else 1
                 initial_views = choices.copy() if approved_views is not None else None
@@ -403,7 +452,7 @@ def run(args):
                     measured_q = (
                         arm.get_joint_positions(joint_indices=axes).cpu().numpy()
                     )
-                    centers, axes_true = evaluator.target_planes(cases, vision.rack)
+                    centers, axes_true = evaluator.target_planes(cases, vision.rack, pick)
                     camera_np = (flange.cpu().numpy() @ vision.flange_from_camera)[None]
                     wrist.set_orders(
                         ids,
@@ -446,7 +495,7 @@ def run(args):
                             wrist.survey_rack[j] = before[k]
                             wrist.survey_valid[j] = True
                 checks = evaluator.measure(
-                    cases, flange.cpu().numpy(), uv.cpu().numpy(), vision.rack
+                    cases, flange.cpu().numpy(), uv.cpu().numpy(), vision.rack, pick
                 )
                 for j in used:
                     r, _, _, l = cases[j]
@@ -454,6 +503,7 @@ def run(args):
                         {
                             "rack": r,
                             "slot": l,
+                            "target_mode": "pick" if pick[j] else "place",
                             "lane": j,
                             "uv": uv[j].tolist(),
                             "in_crop": bool(mask[j]),
@@ -467,15 +517,16 @@ def run(args):
                         }
                     )
                     if l in ("D8", "F5") or (r, l) == ("A", "A1"):
+                        prefix = records[-1]["target_mode"] + "_" if args.both_slot_modes else ""
                         crop = channels[j, 4:7].permute(1, 2, 0).cpu().numpy()
                         heat = channels[j, 7].cpu().numpy()
                         cv2.imwrite(
-                            str(folder / f"{r}_{l}_rgb.png"),
+                            str(folder / f"{prefix}{r}_{l}_rgb.png"),
                             (crop[:, :, ::-1] * 255).astype("uint8"),
                         )
                         crop[:, :, 0] = np.maximum(crop[:, :, 0], heat)
                         cv2.imwrite(
-                            str(folder / f"{r}_{l}.png"),
+                            str(folder / f"{prefix}{r}_{l}.png"),
                             (crop[:, :, ::-1] * 255).astype("uint8"),
                         )
                 for axis in range(2):
@@ -500,6 +551,7 @@ def run(args):
                             flange.cpu().numpy(),
                             shift.cpu().numpy(),
                             vision.rack,
+                            pick,
                         )
                         for ix, j in enumerate(used):
                             records[start + ix].setdefault("bias_tests", []).append(
@@ -526,6 +578,10 @@ def run(args):
                     flush=True,
                 )
             (folder / "heatmaps.json").write_text(json.dumps(records, indent=2) + "\n")
+            if args.both_slot_modes:
+                for attr in hidden_targets:
+                    attr.Set(UsdGeom.Tokens.inherited)
+                hidden_targets.clear()
     finally:
         wrist.tiles.close()
 

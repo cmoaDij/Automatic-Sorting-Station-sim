@@ -9,7 +9,7 @@ from m2_layout import ROOT, SLOTS, positions
 
 def verify_return(model, collision, plan):
     """Replay a measured insertion and the unloaded withdrawal with full stock."""
-    from motion import MotionError
+    from motion import MotionError, PredictedContact
 
     returning = np.array(plan["return_path"])
     withdrawal = np.array(plan["withdrawal"])
@@ -54,7 +54,16 @@ def verify_return(model, collision, plan):
                     > 30
                 ):
                     raise MotionError("Ill-conditioned insertion or withdrawal")
-                collision.require_clear(q, width, holding=payload)
+                try:
+                    collision.require_clear(q, width, holding=payload)
+                except PredictedContact as error:
+                    frame = model.flange(q)
+                    point = frame if payload is None else frame @ payload
+                    phase = "withdrawal" if payload is None else "held return"
+                    error.add_note(
+                        f"{phase} check {count}, position in m {point[:3, 3].tolist()}, joints {q.tolist()}"
+                    )
+                    raise
                 count += 1
     for width in np.linspace(closed, opened, 9):
         collision.require_clear(returning[-1], width, holding=held)

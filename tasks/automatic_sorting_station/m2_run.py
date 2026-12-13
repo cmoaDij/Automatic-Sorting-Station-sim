@@ -7,7 +7,7 @@ from pathlib import Path
 PROJECT = Path(__file__).resolve().parents[2]
 
 
-def execute(operation, *, tiled=False, contact=False):
+def execute(operation, *, tiled=False, contact=False, pgs_trials=False):
     import sys
     import traceback
 
@@ -26,9 +26,17 @@ def execute(operation, *, tiled=False, contact=False):
             action="store_true",
             help="Retain the full rendered inventory at authored poses for tiled wrist snapshots",
         )
+        p.add_argument(
+            "--both-slot-modes",
+            action="store_true",
+            help="Render each address filled for pickup and vacated for placement with dense neighbors",
+        )
     if contact:
         from m2_layout import LIGHTS
 
+        factors = p.add_mutually_exclusive_group()
+        factors.add_argument("--pd-scale", type=float, default=1.0)
+        factors.add_argument("--pad-friction-scale", type=float, default=1.0)
         p.add_argument(
             "--light",
             choices=tuple(LIGHTS),
@@ -39,6 +47,12 @@ def execute(operation, *, tiled=False, contact=False):
             "--recover-grasp",
             action="store_true",
             help="Refit the addressed cap and replan a failed grip from live wrist RGB-D",
+        )
+        p.add_argument(
+            "--settling-extension-seconds",
+            type=float,
+            default=0.0,
+            help="Add stationary settling time before checking the final 0.6 s",
         )
     p.add_argument("--experience", required=True)
     p.add_argument(
@@ -80,6 +94,15 @@ def execute(operation, *, tiled=False, contact=False):
         help="Requested rack-plane perturbation for close-view replay",
     )
     p.add_argument("--grip-routes", type=Path)
+    p.add_argument("--grip-candidates", type=Path, help="Evaluate additional per-address routes in the GPU sweep")
+    p.add_argument("--gpu-pgs", action="store_true", help="Use the registered M2 GPU PGS profile in the batched sweep")
+    if pgs_trials:
+        p.add_argument("--max-velocity-iterations", type=int, choices=range(1, 256), metavar="1..255",
+                       help="Override the PhysX GPU PGS scene's velocity iteration cap for this run")
+    p.add_argument("--empty-grip", action="store_true", help="Park the test vial away from the jaw for the unloaded GPU control")
+    p.add_argument("--slot-list", type=Path, help="Limit the batched sweep to a list of rack/slot addresses")
+    p.add_argument("--authored-neighbors", action="store_true",
+                   help="Only populate neighbors occupied in the registered fixture")
     p.add_argument(
         "--adaptive-insertion",
         action="store_true",
@@ -102,7 +125,7 @@ def execute(operation, *, tiled=False, contact=False):
     p.add_argument(
         "--isolated-target",
         action="store_true",
-        help="CPU lift diagnostic with the surrounding tubes removed from the rack",
+        help="Lift diagnostic with the surrounding tubes removed from the rack",
     )
     p.add_argument(
         "--hold-seconds",
@@ -129,11 +152,25 @@ def execute(operation, *, tiled=False, contact=False):
     args = p.parse_args()
     if args.hold_seconds <= 0 or not math.isfinite(args.hold_seconds):
         p.error("--hold-seconds must be finite and positive")
+    if contact:
+        extension = args.settling_extension_seconds
+        if extension < 0 or not math.isfinite(extension):
+            p.error("--settling-extension-seconds must be finite and non-negative")
+        for factor in (args.pd_scale, args.pad_friction_scale):
+            if factor <= 0 or not math.isfinite(factor):
+                p.error("RAPP multipliers must be finite and positive")
+        if (args.pd_scale != 1.0 or args.pad_friction_scale != 1.0) and not args.grip_routes:
+            p.error("Controller and pad perturbations require a grip route")
     if args.scene is None:
         from m2_layout import CURRENT_SCENE
 
         args.scene = CURRENT_SCENE
     args.output.mkdir(parents=True, exist_ok=False)
+    render = "rendering" in Path(args.experience).stem
+    asynchronous_materials = [
+        "--/rtx/materialDb/syncLoads=false",
+        "--/rtx/hydra/materialSyncLoads=false",
+    ]
     app = SimulationApp(
         {
             "headless": True,
@@ -147,6 +184,7 @@ def execute(operation, *, tiled=False, contact=False):
                 "--/rtx/reflections/enabled=true",
                 "--/rtx/post/aa/op=1",
                 "--/app/file/ignoreUnsavedOnExit=true",
+                *([] if render else asynchronous_materials),
             ],
         },
         experience=args.experience,

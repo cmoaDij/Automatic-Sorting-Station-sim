@@ -15,7 +15,9 @@ class Camera:
         self.shape = resolution[::-1]
         self.warmup_reads = 0
         self.rebinds = 0
+        self.rendered_frames = 0
         self.ready = False
+        self._retired_products = []
         self.attach()
 
     def attach(self, *, force_new=False):
@@ -34,12 +36,16 @@ class Camera:
             if attempt == 2 and not self.ready and not self.rebinds:
                 # An empty startup texture can persist for the life of a reused
                 # render product. Rebind optics before returning the first frame.
-                self.close()
+                # Removing a render product from USD can invalidate physics views.
+                self.pause()
+                self._retired_products.append((self.product, self.sensor, self.depth))
                 self.world.render()
+                self.rendered_frames += 1
                 self.attach(force_new=True)
                 self.rebinds += 1
             for _ in range(renders):
                 self.world.render()
+            self.rendered_frames += renders
             if attempt:
                 self.warmup_reads += 1
             rgba = self.sensor.get_data()
@@ -57,17 +63,22 @@ class Camera:
                 return image, values.reshape(self.shape).copy()
         raise MotionError("The D435 did not return depth aligned to the color frame.")
 
+    def pause(self):
+        self.product.hydra_texture.set_updates_enabled(False)
+
     def close(self):
-        for annotator in (self.depth, self.sensor):
-            if annotator is not None:
-                try:
-                    annotator.detach([self.product.path])
-                except TypeError as error:
-                    # A failed cold texture can already have an invalidated graph
-                    # node. Keep the original acquisition error and destroy its product.
-                    if "Invalid NodeObj" not in str(error):
-                        raise
-        self.product.destroy()
+        for product, sensor, depth in [(self.product, self.sensor, self.depth), *self._retired_products]:
+            for annotator in (depth, sensor):
+                if annotator is not None:
+                    try:
+                        annotator.detach([product.path])
+                    except TypeError as error:
+                        # A failed cold texture can already have an invalidated graph
+                        # node. Keep the original acquisition error and destroy its product.
+                        if "Invalid NodeObj" not in str(error):
+                            raise
+            product.destroy()
+        self._retired_products.clear()
 
 
 class StationCameras:

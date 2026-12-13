@@ -5,7 +5,6 @@ import math
 import cv2
 import numpy as np
 
-
 SCANNER_PATH = "/World/Workstation/BarcodeScanner"
 SCANNER_CAMERA = SCANNER_PATH + "/ReadingView"
 
@@ -53,22 +52,40 @@ def decode_frame(frame, detector, minimum_contrast=0.):
     if frame.ndim != 3 or frame.shape[2] not in (3, 4) or not frame.size or frame.dtype != np.uint8:
         raise ValueError("Expected an RGB or RGBA byte image from the scanner camera")
     gray = cv2.cvtColor(frame[..., :3], cv2.COLOR_RGB2GRAY)
-    payload, corners, _ = detector.detectAndDecode(gray)
+    payload, original_corners, _ = detector.detectAndDecode(gray)
     if not minimum_contrast:
         return payload or None
-    if not payload:
-        # Small or skewed symbols at the aim point can fall between pixels in the first pass.
-        h, w = gray.shape
-        y, x = h//5, w//5
-        crop = cv2.resize(gray[y:h-y, x:w-x], None, fx=3., fy=3., interpolation=cv2.INTER_CUBIC)
-        payload, corners, _ = detector.detectAndDecode(crop)
-        if not payload:
-            return None
-        corners = corners/3. + [x, y]
-    # Evaluate contrast in the original sensor image, even if the detector used the resized crop.
+    if payload and _symbol_contrast(gray, original_corners) >= minimum_contrast:
+        return payload
+    h, w = gray.shape
+    y, x = h // 5, w // 5
+    # Detector sampling at 3x can locate the finder patterns missed at 2x.
+    # Retry the whole frame as well as the crop, whose origin changes the detector input.
+    for view, scale, origin, interpolation in (
+        (gray, 2., (0, 0), cv2.INTER_CUBIC),
+        (gray[y:h-y, x:w-x], 3., (x, y), cv2.INTER_CUBIC),
+        (gray, 3., (0, 0), cv2.INTER_CUBIC),
+        (gray, 2., (0, 0), cv2.INTER_NEAREST),
+        (gray, 1.25, (0, 0), cv2.INTER_CUBIC),
+    ):
+        enlarged = cv2.resize(view, None, fx=scale, fy=scale, interpolation=interpolation)
+        payload, corners, _ = detector.detectAndDecode(enlarged)
+        if payload and _symbol_contrast(gray, corners / scale + origin) >= minimum_contrast:
+            return payload
+    if original_corners is None or _symbol_contrast(gray, original_corners) < minimum_contrast:
+        return None
+    # Decode the observed quadrilateral with room for its surrounding quiet zone.
+    square = np.array([[16, 16], [183, 16], [183, 183], [16, 183]], dtype=np.float32)
+    warp = cv2.getPerspectiveTransform(original_corners.reshape(4, 2).astype(np.float32), square)
+    rectified = cv2.warpPerspective(gray, warp, (200, 200))
+    payload, _, _ = detector.detectAndDecode(rectified)
+    return payload or None
+
+
+def _symbol_contrast(gray, corners):
+    """Measure decoded symbol contrast in the original sensor image."""
     plane = np.array([[0., 0.], [83., 0.], [83., 83.], [0., 83.]], dtype=np.float32)
     warp = cv2.getPerspectiveTransform(corners.reshape(4, 2).astype(np.float32), plane)
     symbol = cv2.warpPerspective(gray, warp, (84, 84))
     dark, light = np.percentile(symbol, [10., 90.])
-    contrast = (light-dark)/max(light, 1.)
-    return payload if contrast >= minimum_contrast else None
+    return (light - dark) / max(light, 1.)

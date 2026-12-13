@@ -17,7 +17,7 @@ from m2_insertion_plan import (
 )
 from m2_jaw import travel_samples
 from m2_layout import CURRENT_SCENE, ROOT, SLOTS, positions, vision_geometry
-from m2_slot_faces import box_local_bounds, slot_faces
+from m2_slot_faces import box_local_bounds, lateral_separation, slot_faces
 from motion import MotionError, transform
 from pxr import Usd
 from scipy.spatial.transform import Rotation
@@ -25,6 +25,20 @@ from simulation.config import ARM_SPEED_SCALE, INSERT_FEED_M_S
 
 
 class InsertionObservationTest(unittest.TestCase):
+    def test_scanner_dip_requires_the_entire_vial_to_clear_both_racks(self):
+        angle = Rotation.from_euler("z", 90, degrees=True).as_quat()
+        boxes = np.array([[0, 0, 0, 0, 0, 0, 1], [0.2, 0, 0, *angle]])
+        rack = [[-0.06, -0.06], [0.06, 0.06]]
+        bounds = np.array([rack, rack])
+        profile = np.array([[[0.0, 0.0059], [0.047, 0.00605]]])
+        base = np.array([0.1, 0.0, -0.04])
+        for direction, near in ((1, 1), (-1, 0)):
+            overlap = lateral_separation(base, [direction, 0, 0], profile, boxes, bounds)
+            self.assertLess(overlap[near], 0)
+            self.assertGreater(overlap[1 - near], 0)
+        away = lateral_separation(base, [0, 0, 1], profile, boxes, bounds)
+        np.testing.assert_allclose(away, [0.03395, 0.03395])
+
     def test_central_floor_patch_survives_partial_occlusion_but_not_an_occupied_cell(self):
         vision = SimpleNamespace(
             rack={"shaft_radius_m": .0059, "clear_width_m": .012095},

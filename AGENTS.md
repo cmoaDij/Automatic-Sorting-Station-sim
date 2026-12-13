@@ -7,6 +7,9 @@ written in English.
 
 ## Read by scope
 
+For simulation debugging, local verification and full acceptance, apply the
+[short-first simulation testing skill](skills/sim-test-short-first/SKILL.md) alongside the relevant workflow below.
+
 | The request is about | Go to |
 |---|---|
 | Building a twin, cousins, or calibrating physics from photos or video | [`real2sim/AGENTS.md`](real2sim/AGENTS.md) and [its skill index](real2sim/skills/README.md). Run that part's commands from `real2sim/`. |
@@ -43,6 +46,7 @@ score. See [transfer rules](end_to_end/docs/transfer.md).
   positive review.
 - No physical robot operation and no external publication are part of this repository's tools. Prepare a
   human-operated hand-over and keep real validation pending.
+- Use at most two GPUs at a time across all concurrent jobs for this repository.
 - State which checks ran on a simulator, a GPU or a physical robot when reporting results.
 
 These instructions do not require a particular model provider, or more than one agent.
