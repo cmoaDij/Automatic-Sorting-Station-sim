@@ -17,3 +17,12 @@ real2sim/sessions/automatic_sorting_station/piper_x_urdf_import/configuration/ro
 outputs/automatic_sorting_station/runs/goal-pick-ppo/rgb_lk_pose_videos_01/ten_clips.zip filter=lfs diff=lfs merge=lfs -text
 real2sim/sessions/automatic_sorting_station/cad_revision_04/piper_x.usdc filter=lfs diff=lfs merge=lfs -text
 real2sim/sessions/automatic_sorting_station/photo_revision_02/piper_x.usdc filter=lfs diff=lfs merge=lfs -text
+
+# Preserve the V4 runtime XML hash and POSIX launcher line endings on Windows.
+/mujoco_sim/** text=auto eol=lf
+/mujoco_sim/models/**/*.msh binary
+/mujoco_sim/models/**/*.ply binary
+/mujoco_sim/models/**/*.png binary
+/isaac_stock_center/** text=auto eol=lf
+/isaac_stock_center/**/*.jpg binary
+/isaac_stock_center/*.usdc binary

@@ -1,0 +1,6 @@
+# M2 RGB Pick PPO v1 development contract
+
+- Leaf, one A100 and at most 15 CPU equivalents. No hardware, publication, sealed evaluation or changes to existing experiments.
+- A/F5 to B/F6, dense 199 free vials, slim 12.50 mm, 720/120/30 Hz. Keep native collision and support dynamics. Initial curriculum begins after physical open-jaw approach and descent. The reset cache is an entire independent MuJoCo data copy from that approach. Only subsequent decisions count. Full orders must begin at the common survey pose and have a separate denominator. Place training follows Pick.
+- Independent wrist RGB context, RGB-localized crop, recurrent history and structured address actor. Training critic and judge can see simulation state. No imitation, teacher targets, residuals, force in execution, depth or special markings. Bounded pinch displacement and roll/pitch, fixed yaw, absolute jaw width, IK and interpolation.
+- Require bilateral retention through lift, 0.5 s loaded hold above the dividers, original drift and inventory constraints. Report side contacts and strict stops separately. First check scalar controls, then parallel parity and throughput. Train 8 x 128 x 10 on-policy decisions, with a bounded diagnostic follow-up driven by data. No claim of transfer or generalization.

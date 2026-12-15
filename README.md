@@ -1,5 +1,7 @@
 # Real2Worlds2Real: Scaling Self-Improving Agentic Real2Sim2Real for Robot Manipulation
 
+**V4 stock gripper and side D415.** [Start the Isaac Sim handoff here](isaac_stock_center/README.md) · [RTX workstation prompt](isaac_stock_center/PROMPT.md) · [Composed scene](isaac_stock_center/station.usdc)
+
 **Automatic sorting station.** [Clone and run on a new workstation](LOCAL_SETUP.md#install-on-a-new-workstation).
 The checkout contains the dual Piper-X station, portable V1 and V2 scenes, the M1 and M2 scene revisions, and policy replay assets.
 

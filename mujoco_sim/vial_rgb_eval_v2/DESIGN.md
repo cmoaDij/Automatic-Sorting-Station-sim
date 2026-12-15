@@ -1,0 +1,7 @@
+# M2 common-view survey · open development only
+
+Use independent resets of the archived dense M2 station with unmodified slim fingers, native wrist RGB, the second robot parked and all 199 vials dynamic. Use the same survey trajectory for every address. Solve feasible views from station layout once. Record and test several frames, rack poses, illumination, vacancies and an identity swap. Do not move a body after reset except through physical simulation. Compare the survey against the two original oblique full-rack photographs in RealScene without artificial markers.
+
+Test whether a metric grid registered from visible cap contours can locate the requested address and distinguish an opening from another cap. Fit from unmarked RGB, fixed calibration and pitch, no per-frame simulator pose, true centers, depth or ID. Keep projection and identity labels in an external scorer. Report abstentions and errors separately. Reuse existing station camera calibration and rim-based color measurement concepts. The old depth vacancy test is out of scope.
+
+Run a bounded framing check, a dynamic center pilot and validation, then expand. Save raw frames, overlays, videos, decisions, camera model and per-address errors, including incorrect and unknown cases. No controller deployment, hardware access, sealed evaluation or training. Writes only in the new leaf folders. CPU MuJoCo 720 Hz, 120 Hz commands and GPU 0 rendering. Deterministic, no randomized source labels.

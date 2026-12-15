@@ -1,0 +1,10 @@
+.venv/
+.tmp/
+.cache/
+.home/
+__pycache__/
+models/
+runs/
+MUJOCO_LOG.TXT
+
+.m2_deps/
