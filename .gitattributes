@@ -26,3 +26,7 @@ real2sim/sessions/automatic_sorting_station/photo_revision_02/piper_x.usdc filte
 /isaac_stock_center/** text=auto eol=lf
 /isaac_stock_center/**/*.jpg binary
 /isaac_stock_center/*.usdc binary
+/isaac_stock_center/**/*.usdc binary
+# Keep the exact bytes of frozen simulation inputs, including CSV line endings.
+/outputs/isaac_stock_center_v2/** -text
+/outputs/isaac_stock_center_v2/**/*.usdc binary

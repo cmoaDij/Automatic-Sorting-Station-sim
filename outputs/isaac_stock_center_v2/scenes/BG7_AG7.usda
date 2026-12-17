@@ -1,0 +1,17 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    upAxis = "Z"
+    subLayers = [@BG7_AG7.usdc@]
+)
+
+over "World"
+{
+    # As in M2, exclude the optional neural door field before Hydra initializes.
+    over "SDGS" (
+        active = false
+    )
+    {
+    }
+}

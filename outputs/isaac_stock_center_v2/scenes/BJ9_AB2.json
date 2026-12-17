@@ -1,0 +1,17 @@
+{
+  "order": [
+    "B/J9",
+    "A/B2"
+  ],
+  "tips": "stock",
+  "slots": 200,
+  "dynamic_vials": 199,
+  "eligible": 128,
+  "seam_y_mm": -171.0,
+  "lids_deg": 145,
+  "stand_colliders": 11,
+  "side": "/World/Cameras/SideD415",
+  "wrist": "/World/Workstation/Robot/flange_link/SDKFlange/WristCamera/OpticalView",
+  "top_camera_present": true,
+  "checks": "USD composition and geometry only"
+}

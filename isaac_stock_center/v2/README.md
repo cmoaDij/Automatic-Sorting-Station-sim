@@ -2,7 +2,7 @@
 
 This directory runs independent, cross-rack vial transfers with the original stock gripper. It uses the registered V4 station and the collision conversion validated in I2. The privileged baseline sees solved poses, rack transforms, finger encoders and contacts. It does not implement a deployable policy. There is no training, hardware interface or sealed evaluation in these commands.
 
-Use the project root on branch `codex/isaac-stock-center-v1` or the extracted v2 source archive. The application and offline checks run in separate existing Python environments. The commands below use this machine's installed runtime read-only. The launcher puts those modules on the child process path, disables proxy variables and the extension registry, and selects a single visible CUDA device per process. It uses a native CPython binary when the prior environment's interpreter link does not resolve. No installation is required here.
+Use the project root on branch `isaac-sim` or the extracted v2 source archive. The application and offline checks run in separate existing Python environments. The commands below use this machine's installed runtime read-only. The launcher puts those modules on the child process path, disables proxy variables and the extension registry, and selects a single visible CUDA device per process. It uses a native CPython binary when the prior environment's interpreter link does not resolve. No installation is required here.
 
 ```bash
 export STATION_RUNTIME_ROOT=/data/HHQ/Real2Sim2Real/Automatic-Sorting-Station-sim
@@ -18,7 +18,7 @@ The examples use GPU 5 on the second NUMA node and GPU 0 on the first. Launch on
 
 ## Inputs
 
-The source archive supplies the CSV inputs and USD compositions used in the experiments. To create them **only in a new tree without those files**, use the commands below. The scene builder writes a binary composition and a text layer with the same optional visual field excluded as in I2. It derives the actual inventory from the registered base and uses the recovered top-camera layer. No additional camera calibration is implied.
+The branch and the source archive supply the CSV inputs and USD compositions used in the experiments. To create them **only in a new tree without those files**, use the commands below. The scene builder writes a binary composition and a text layer with the same optional visual field excluded as in I2. It derives the actual inventory from the registered base and uses the recovered top-camera layer. No additional camera calibration is implied.
 
 ```bash
 "$v/offline.sh" orders "$out/orders"

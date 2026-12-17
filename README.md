@@ -1,6 +1,26 @@
-# Real2Worlds2Real: Scaling Self-Improving Agentic Real2Sim2Real for Robot Manipulation
+# Piper-X sorting station · Isaac Sim
 
-**V4 stock gripper and side D415.** [Current Isaac Sim code, I3 results and next task](isaac_stock_center/CURRENT.md) · [Task specification](isaac_stock_center/PROMPT.md) · [Composed scene](isaac_stock_center/station.usdc)
+Develop on `isaac-sim`. Start with the [I3 controller](isaac_stock_center/v2/README.md), [orders](isaac_stock_center/v2/orders.py) and [station map](isaac_stock_center/CURRENT.md). The [MuJoCo V4 policies](https://github.com/cmoaDij/Automatic-Sorting-Station-sim/tree/mujoco/mujoco_sim/v4) live on `mujoco`. [Main](https://github.com/cmoaDij/Automatic-Sorting-Station-sim/tree/main) keeps the shared baseline.
+
+The [I3 simulation record](outputs/isaac_stock_center_v2/transfers.csv) covers 128 matching and 12 mixed cross-rack transfers in the inner 8 × 8 region. The mechanical controller uses simulator state. This result does not measure RGB policy performance or hardware success.
+
+## Get the current station
+
+```bash
+GIT_LFS_SKIP_SMUDGE=1 git clone --single-branch --branch isaac-sim https://github.com/cmoaDij/Automatic-Sorting-Station-sim.git station-isaac
+cd station-isaac
+git lfs pull --include="RealScene/**/assets/baseline/cad_revision_06/automatic_sorting_station.usdz"
+sha256sum --quiet --check outputs/isaac_stock_center_v2/candidates/stock_i3_01/manifest.sha256
+```
+
+With NumPy and OpenUSD in an offline Python environment, run `python isaac_stock_center/station.py --tips stock --check` to check the base scene. See the [run guide](isaac_stock_center/v2/README.md) for the Isaac Sim 5.1 runtime and camera layers.
+
+The I3 manifest pins the original scene notes, v1 code, MuJoCo reference tree and experiment inputs. Keep those files unchanged when reproducing I3. Older branch names in frozen files record the original checkout. The v2_1, v2_2 and v2_3 directories cover separate scaling experiments. Use v2 for new transfers. Raw worker traces and videos stay on the experiment host.
+
+<details>
+<summary>Shared project documentation and earlier experiments</summary>
+
+# Real2Worlds2Real: Scaling Self-Improving Agentic Real2Sim2Real for Robot Manipulation
 
 **Automatic sorting station.** [Clone and run on a new workstation](LOCAL_SETUP.md#install-on-a-new-workstation).
 The checkout contains the dual Piper-X station, portable V1 and V2 scenes, the M1 and M2 scene revisions, and policy replay assets.
@@ -148,3 +168,5 @@ The licence does not cover what this repository carries from others, which keeps
   archivePrefix = {arXiv}
 }
 ```
+
+</details>

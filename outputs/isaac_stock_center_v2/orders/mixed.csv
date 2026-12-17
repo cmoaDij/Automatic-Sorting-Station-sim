@@ -1,0 +1,13 @@
+source,destination
+A/B2,B/F6
+A/B2,B/J9
+A/B9,B/J2
+A/F5,B/B9
+A/J2,B/B9
+A/J9,B/B2
+B/B2,A/J9
+B/B9,A/F5
+B/B9,A/J2
+B/F6,A/B2
+B/J2,A/B9
+B/J9,A/B2
