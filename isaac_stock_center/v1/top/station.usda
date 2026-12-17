@@ -1,0 +1,7 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    subLayers = [@../../../MyResults/M2/inner_grip/shaft_11p8/station.usda@]
+    upAxis = "Z"
+)
