@@ -1,0 +1,68 @@
+# Where transfers stopped
+
+The failure field records the first condition that stopped the order. A stop during insertion can originate in an earlier registration or grip error. The sections below distinguish the measured event from its possible causes. All examples refer to original worker records. Indices start at zero. Supplemental controls and replays have their own outcomes.
+
+[Grid stops](results/grid/failures.csv) · [Paired stops and exclusions](results/paired/failures.csv) · [Continuous first stops](results/continuous/batches.csv) · [Counts by factor and phase](results/effects/stop_modes.csv) · [Contact pairs at the stops](results/effects/contacts.csv) · [Separate reproductions](results/effects/replays.csv)
+
+## Nominal scan failures
+
+The **19** independent failures are confined to A → B. All 19 had a retained, visually confirmed lift. None reached placement. A/H2 accounts for 15 exhausted reads and both slips. The other two exhausted reads are one each at A/C2 and A/H4.
+
+- [A/H2 → B/H8](runs/grid_scan_AB/r02/00473/report.json) began at +141.842°. The first proposal was +145°. The scanner returned no string on any of the nine poses. The episode stopped at tick 19,296. Two alternate symbol patterns read at the same first pose under the same optics in the [detached control](READER_RESULTS.md). This localizes a sensitivity to the printed pattern. The independent grid alone conflates it with the source slot. [Watch all nine polls](videos/10_nine_no_reads.mp4).
+- [A/H2 → B/F2](runs/grid_scan_AB/r01/00222/report.json) began at −116.020°. After the first two unsuccessful polls the requested offsets changed from −108° to +228°, a commanded change of 336°. The commanded travel from the first poll to the attempted ninth pose totaled 2,112°. The order stopped at tick 39,644 on the way to poll nine. The measured peak relative motion was 0.8500169 mm, over the frozen 0.85 mm limit. The 30 Hz movie samples alone give a maximum estimate of 0.84964 mm. The 720 Hz judge determines the result. [Motion](videos/06_scan_slip.mp4) · [Numerical trace](results/first_nominal_stop/profile.json).
+
+![Motion at the first nominal stop](figures/first_nominal_stop.png)
+
+## All paired first stops
+
+Each count is one stopped independent order. The printed baselines are included in the two denominators of 6,130 valid scenes. A given physical reason can occur in more than one phase.
+
+| Recorded first condition | Direct | Scan |
+|---|---:|---:|
+| Order could not be confirmed in wrist RGB | 210 | 210 |
+| Robot surface contacted a prohibited object | 295 | 295 |
+| Lost support while clamping | 71 | 71 |
+| D415 could not confirm the lifted shaft | 17 | 17 |
+| No decode in nine polls | — | 467 |
+| Relative movement in the fingers exceeded 0.85 mm | 4 | 297 |
+| Negative signed separation in any phase | 684 | 644 |
+| Contact with a neighboring vial | 31 | 30 |
+| Destination did not meet the seating checks | 26 | 25 |
+| Lost support during opening | 4 | 1 |
+| **Total valid stops** | **1,342** | **2,057** |
+| Invalid support at initialization, outside the totals | 14 | 14 |
+
+Of the 1,199 valid stops before a confirmed pickup on each route, 210 occurred at the survey, 972 during pickup and 17 at the side check. Of the remaining 143 direct stops, five occurred in transport and 138 after Place began. The 858 additional scan stops split into 544 before a match, 215 after a match but before Place, and 99 after Place began. Negative separation can occur during either pickup or placement. The [solved contacts](results/effects/contacts.csv) retain physical geometry names and distances.
+
+## Physical initialization
+
+An initial inventory failure precedes the robot command. In [paired direct 676](runs/paired_direct/r07/00676/report.json), the perturbed racks had a vial at B/E5 with no slot-floor contact at tick zero. The scene could not prove support for all 199 vials. [The saved contact analysis](results/effects/reset_contacts.csv) identifies the affected slot in each world and compares the initialized centers with the recorded rack transforms. These initializations stay visible in the trial lists and are excluded from valid paired comparisons. Counting them as successful, failed actions or replacement samples would change what was measured.
+
+## Registration, pickup and side confirmation
+
+| First stop | Original observation | Interpretation |
+|---|---|---|
+| [Order unverified, 41](runs/paired_direct/r02/00041/report.json) | Under the strong lighting change the wrist saw B/G4 as occupied but A/C6 as unknown. The survey ended at tick 180. | The controller could not verify the requested vacancy. It did not dispatch a pick. |
+| [Robot contact, 9](runs/paired_direct/r01/00009/report.json) | At tick 788 the finger surface touched the cap of tube 62. The source estimate was off by −1.246 mm in x and −0.308 mm in y. | A large wrist calibration error shifts the whole approach. The [third-person film](videos/08_wrist_stop.mp4) ends during descent. |
+| [Negative separation, 11](runs/paired_direct/r01/00011/report.json) | During descent the signed separation from the B divider reached −24.566 µm. The y registration error was −0.860 mm. | The original contact judge rejects negative separation. Ordinary positive-margin contact is a different event. |
+| [Unsupported pick, 6](runs/paired_direct/r01/00006/report.json) | During clamping, measured floor support was zero and pad loads were 0 and 0.00727 N. | Floor contact disappeared before both fingers supported the vial. |
+| [Side image rejected, 322](runs/paired_direct/r05/00322/report.json) | The vial rose 36.643 mm and completed the 360 ticks. The D415 center sample rose from 15 to 87. The mean of the two flanks was 87.6875. | The frozen check requires a brighter center than both the earlier center and the new flank average. Physical pickup passed, visual dispatch did not. |
+
+[Recomputed survey observations](results/effects/survey_rejections.csv) · [D415 profiles](results/effects/side_rejections.csv) · [Source and destination offsets](results/effects/paired_registration.csv)
+
+## Heading, travel and seating
+
+- In [scan 4](runs/paired_scan/r01/00004/report.json), changing lamp direction by 30° accompanied a change from a −61° paired proposal to +43°. At the first poll the label normal was about 100° from the device ray. The preset offsets never got it closer than 55°. All nine polls failed. See the [fixed-pose light comparison](results/light_check/matched_lights.csv) for the separate effects of illumination on heading and optical reads.
+- In [scan 5](runs/paired_scan/r01/00005/report.json), low combined changes still allowed the supervisor to obtain A0209 on poll eight. During entry the measured grip drift reached 0.850422 mm at tick 23,638. This counts as a correct eventual read and a failed route. [Watch the read and subsequent slip](videos/11_match_then_slip.mp4).
+- The [direct slip at 176](runs/paired_direct/r03/00176/report.json) happened during insertion with no scan. The shared 1° rotation left the source estimate within 0.01 mm, but the destination y estimate differed by 0.423 mm. Peak drift reached 0.851156 mm. In [direct 230](runs/paired_direct/r04/00230/report.json) the destination y error was 1.162 mm and the target touched the neighboring cap of tube 9.
+- [Direct 441](runs/paired_direct/r06/00441/report.json) stopped before opening despite 0.811 N of floor load. The 53.58 µm gap exceeded the original 47.5 µm band. Floor force alone does not establish seating. [Direct 1572](runs/paired_direct/r08/01572/report.json) passed the initial support check and then lost support during opening. At tick 8,007 the floor load was zero. The two finger pads registered 0.00593 N and zero.
+
+- [Scan 6014](runs/paired_scan/r17/06014/report.json) is the first unsupported opening in the paired scan series. For B/G4 → A/C6 with the middle independent rack changes, the scanner matched B0704 on the first poll. The initial floor load was 0.6353 N and the immersed wall clearance was only 1.49 µm. At tick 21,042 the floor still carried 0.0375 N. Three ticks later the floor load and one pad load were zero. The [separate replay](diagnostics/paired_scan_r17_6014/comparison.json) reproduced the entire physical report, scene and files. The original result stayed in place when the final 109 cases resumed.
+
+## Continuous failures
+
+The 32 original worlds had 25 first stops. Seven reached a negative signed separation and seven lost support during opening. The remaining eleven were six unverified orders, three exhausted reads, one slip and one unsupported release request. The [batch table](results/continuous/batches.csv) includes the stopping move and ID. A failed batch has no observations for its suffix.
+
+The reproduced nominal scan problem occurs after a correct second read. In the specified sequence B0902 reached a divider during insertion. In other worlds the gripper began opening but floor support disappeared. Native and reference contact checks agreed at every compared solve in the detailed repeat1 control. The [assignment test](FOLLOWUP.md) found that the first 32 Pick decisions in isolated comparisons agreed, then physical contact loads and subsequent commands diverged. The detailed-cap body reached a different lateral position at entry than either solid-cap body. Body ordering and cap profile changed together. The test identifies a dependence on initial assignment without proving one isolated mesh effect.
+
+The [two-direction comparison](SECOND.md) separates the choice of the second source from a repeated first move. The [original batches](CONTINUOUS.md) remain the evidence for long uninterrupted operation. No failed transfer was advanced past the first stop to test a hypothetical recovery.

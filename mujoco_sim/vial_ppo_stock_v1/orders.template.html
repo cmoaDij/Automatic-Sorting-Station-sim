@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>V4 · Vial transfers</title>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f4f6f8,#0c161d);--fg:light-dark(#132b35,#e8f3f7);
+--paper:light-dark(#fff,#13232e);--note:light-dark(#475e6a,#abbdc8);--line:light-dark(#dbe4e8,#304552);
+--ink:light-dark(#006453,#69dec6);--tint:light-dark(#c6f5e7,#164839);--hot:light-dark(#137887,#75c5da);
+--warn:light-dark(#8c4806,#f2bd85);font:16px/1.5 system-ui,sans-serif}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font-variant-numeric:tabular-nums}
+main{max-width:1170px;margin:auto;padding:26px clamp(10px,3vw,34px) 44px}
+h1,h2,h3,p,dl,dd{margin:0}h1{font-weight:650;letter-spacing:-.04em;font-size:clamp(26px,4vw,37px)}
+h2{font-weight:600;letter-spacing:-.025em;font-size:22px}h3{font-size:16px;font-weight:600}
+small,dt,.meta{color:var(--note);font-size:14px}a{color:var(--ink);text-underline-offset:4px}
+header,.bar,.row,.files,.choice,.turns{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+header,.bar{justify-content:space-between}header{margin-bottom:20px}
+.chip{color:var(--ink);background:var(--tint);font-size:14px;padding:5px 12px;border-radius:20px;font-weight:600}
+.choice{gap:3px;border-radius:10px;background:var(--bg);padding:3px}
+button{color:inherit;font:inherit;background:none;border:0;cursor:pointer;border-radius:7px}
+.choice button{padding:7px 13px;font-weight:550;font-size:14px}
+.choice button[aria-pressed=true]{color:var(--paper);background:var(--fg)}
+button:hover,a:hover{text-decoration:underline;text-underline-offset:3px}
+main>section,.panel{padding:20px;background:var(--paper);border:1px solid var(--line);border-radius:17px}
+main>section{margin-top:16px}.split{display:grid;grid-template-columns:1.1fr 1fr;gap:16px;margin-top:16px}
+.panel{min-width:0}.row{justify-content:space-between;margin-bottom:10px}
+.summary{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;border-top:1px solid var(--line);margin-top:16px;padding-top:14px}
+.summary dd{font-size:clamp(19px,2.6vw,27px);font-weight:590;letter-spacing:-.03em}
+.map{display:grid;grid-template-columns:20px repeat(8,minmax(0,1fr));gap:5px;align-items:center;text-align:center;margin:10px 0}
+.map button{height:clamp(35px,4vw,49px);font-size:14px;font-weight:550}
+.map button[aria-pressed=true],.mixed button[aria-pressed=true],.turns button[aria-pressed=true]{box-shadow:inset 0 0 0 2px var(--fg);text-decoration:underline;text-underline-offset:4px}
+.map span{font-size:13px;color:var(--note);font-weight:600}
+.scale{height:8px;width:110px;border-radius:4px;background:linear-gradient(to right,color-mix(in srgb,var(--hot) 4%,var(--paper)),color-mix(in srgb,var(--hot) 55%,var(--paper)))}
+.mixed,.data{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
+.mixed button,.turns button{padding:6px;background:var(--bg);font-size:14px}
+hr{border:0;border-top:1px solid var(--line);margin:16px 0}
+.data{grid-template-columns:repeat(2,minmax(0,1fr));margin:13px 0;gap:10px}
+.data dd{font-size:17px;font-weight:530}
+.photo{position:relative;display:block;width:100%;background:var(--bg);border-radius:10px;overflow:hidden}
+.photo img{display:block;width:100%;aspect-ratio:4/3;object-fit:contain;max-height:265px}
+.photo span{position:absolute;top:8px;left:8px;background:var(--paper);border-radius:5px;font-size:13px;padding:4px 8px}
+.turns{margin:10px 0;gap:6px}.turns button{flex:1}
+.files{gap:10px 20px;font-size:14px}.files a{white-space:normal}
+[hidden]{display:none!important}.note{color:var(--warn);font-size:14px;margin:8px 0}
+@media(max-width:880px){.split{grid-template-columns:1fr}.summary{grid-template-columns:repeat(2,minmax(0,1fr))}
+.map button{height:46px}main{max-width:670px}.photo img{max-height:360px}}
+@media(max-width:500px){main>section,.panel{padding:12px}.map{gap:3px;grid-template-columns:14px repeat(8,minmax(0,1fr))}.map button{font-size:12px;padding:0}.mixed{grid-template-columns:repeat(2,minmax(0,1fr))}.choice button{padding:7px 9px}dt,.meta,small{font-size:13px}.data dd{font-size:15px}.summary{gap:10px}.summary dt{font-size:12px}}
+</style>
+<main>
+<header>
+<div><h1>Vial transfer results</h1><p class="meta">MuJoCo · V4 station · Stock fingers · 199 vials · 15 Dec 2026</p></div>
+<span class="chip">Open simulation tests</span>
+</header>
+<section>
+<div class="bar">
+<div class="choice" role="group" aria-label="Route">
+<button data-mode="direct">Pick and place</button><button data-mode="scan">Pick, scan and place</button>
+</div>
+<div class="choice" role="group" aria-label="Transfer direction">
+<button data-rack="A">A → B</button><button data-rack="B">B → A</button>
+</div></div>
+<dl id="summary" class="summary" aria-live="polite"></dl>
+</section>
+<div class="split">
+<article class="panel">
+<div class="row"><h2>Matching positions</h2><small>64 orders</small></div>
+<p class="meta">Final distance from the destination center, in micrometers</p>
+<div id="map" class="map" role="group" aria-label="Select a source position"></div>
+<div class="row"><small>Rounded to 1 µm</small><div class="files"><span>0</span><span class="scale"></span><span id="max"></span></div></div>
+<hr>
+<div class="row"><h3>Different positions</h3><small>6 orders</small></div>
+<div class="mixed" id="mixed" role="group" aria-label="Select a cross-position transfer"></div>
+</article>
+<article class="panel" id="detail">
+<div class="row" aria-live="polite"><h2 id="selection"></h2><span class="chip">Passed</span></div>
+<div id="scanner">
+<div class="row"><strong id="code"></strong><small id="azimuth"></small></div>
+<a class="photo" id="full" target="_blank" rel="noopener"><img id="shot" alt="Original EW-3200 simulated exposure"><span id="capture"></span></a>
+<div id="turns" class="turns" role="group" aria-label="Reader captures by commanded wrist offset"></div>
+<p class="meta" id="scanline"></p>
+</div>
+<div id="transfer"><p>Wrist RGB located the two racks and the empty slot. Side D415 RGB confirmed that a vial had been lifted before transit.</p><hr>
+<p class="meta">The two recurrent policies use both RGB streams and command history. The station planner handles the approach and cross-rack path.</p></div>
+<dl class="data" id="data"></dl>
+<p class="note" id="gap"></p>
+<div class="files" id="links"></div>
+</article>
+</div>
+<section>
+<div class="row"><h2>Recordings</h2><small>30 Hz replay · 720 Hz physics</small></div>
+<div class="files" id="clips"></div>
+<hr>
+<div class="files"><a href="grid01/orders.csv">Direct CSV</a><a href="scan_grid01/orders.csv">Scan CSV</a>
+<a href="verify.json">Verification</a><a href="decode_check.json">Reader audit</a><a href="stock_v4_ppo.tar.gz">Simulation package</a></div>
+</section>
+<p class="meta" style="margin:16px 4px">One deterministic run per order and route on a fixed station. The 140 orders include 128 matching and 12 different-position transfers. Only the scan route uses the reader. Hardware validation is pending.</p>
+</main>
+<script>
+const info=/* EVIDENCE */
+const id=s=>document.getElementById(s)
+let mode="scan", rack="A", key="B2B2"
+const fmt=s=>s[0]+"/"+s.slice(1)
+const tag=r=>r.a.slice(1)+r.b.slice(1)
+const pair=r=>fmt(r.a)+" → "+fmt(r.b)
+const metric=(label,value)=>"<div><dt>"+label+"</dt><dd>"+value+"</dd></div>"
+const link=(href,label)=>'<a href="'+href+'" target="_blank" rel="noopener">'+label+'</a>'
+const high=Math.max(...Object.values(info.rows).flat().map(r=>r.err))
+id("max").textContent=high.toFixed(1)+" µm"
+function press(btn,on){btn.setAttribute("aria-pressed",String(on))}
+function button(text,action,selected,label){
+ const b=document.createElement("button")
+ b.textContent=text
+ b.onclick=action
+ b.setAttribute("aria-label",label)
+ press(b,selected)
+ return b
+}
+function show(r){
+ const p=info.stats[mode].suite+"/"+r.a+"_"+r.b+"/"
+ id("selection").textContent=pair(r)
+ id("detail").setAttribute("aria-label",pair(r))
+ id("scanner").hidden=mode!=="scan"
+ id("transfer").hidden=mode==="scan"
+ if(mode==="scan"){
+   id("code").textContent="Read "+r.code
+   id("azimuth").textContent="Initial label "+r.angle+"°"
+   const expose=i=>{
+     const img=p+"reader_"+String(i).padStart(2,"0")+".png"
+     id("shot").src=id("full").href=img
+     id("shot").alt=pair(r)+", reading attempt "+(i+1)
+     id("capture").textContent=i===r.turns.length-1?"Verified "+r.code:"No read"
+     ;[...id("turns").children].forEach((b,j)=>press(b,i===j))
+   }
+   id("turns").replaceChildren(...r.turns.map((t,i)=>button((t>0?"+":"")+t+"°",()=>expose(i),false,"Capture "+(i+1)+" at "+t+" degrees")))
+   expose(r.turns.length-1)
+   id("scanline").textContent="Joint 6 offsets · "+(r.turns.length-1)+" moves · "+r.scan.toFixed(2)+" s at the reader"
+ }
+ id("data").innerHTML=metric("Center error",r.err.toFixed(2)+" µm")+metric("Lift height",r.lift.toFixed(3)+" mm")+
+ metric("Peak grip drift",r.grip.toFixed(3)+" mm")+metric("Support before release",r.support.toFixed(3)+" N")+
+ metric("Supported vials","199 / 199")+metric("Simulated time",r.sim.toFixed(2)+" s")
+ id("gap").hidden=!r.divider
+ id("gap").textContent=r.divider?"Two near-contact ticks during withdrawal. The replay recorded 2.4 µm minimum separation and zero normal force.":""
+ id("links").innerHTML=link(p+"report.json","Order report")+link(p+"pick.npz","Pick actions")+link(p+"place.npz","Place actions")+
+ (r.divider?link("divider_replay/contacts.json","Contact log"):"")
+}
+function update(){
+ document.querySelectorAll("[data-mode]").forEach(b=>press(b,b.dataset.mode===mode))
+ document.querySelectorAll("[data-rack]").forEach(b=>press(b,b.dataset.rack===rack))
+ const rows=info.rows[mode].filter(x=>x.a[0]===rack)
+ const current=rows.find(r=>tag(r)===key)||rows[0]
+ key=tag(current)
+ const sorted=rows.map(r=>r.err).sort((a,b)=>a-b)
+ const median=(sorted[34]+sorted[35])/2
+ id("summary").innerHTML=metric("Orders passed",rows.length+" / 70")+metric("Median error",median.toFixed(1)+" µm")+
+ metric("Largest error",sorted[69].toFixed(1)+" µm")+(mode==="scan"?metric("Codes verified",rows.filter(r=>r.code).length+" / 70"):metric("Hold per order","360 ticks"))
+ function item(r,label){
+   const b=button(label,()=>{
+     key=tag(r)
+     document.querySelectorAll("[data-key]").forEach(node=>press(node,node.dataset.key===key))
+     show(r)
+   },tag(r)===key,pair(r)+", "+r.err+" micrometers")
+   b.dataset.key=tag(r)
+   return b
+ }
+ const map=id("map")
+ map.replaceChildren()
+ const axis=value=>{const s=document.createElement("span");s.textContent=value;map.append(s)}
+ axis("")
+ for(let n=2;n<=9;n++)axis(n)
+ for(const row of "BCDEFGHJ"){
+   axis(row)
+   for(let n=2;n<=9;n++){
+     const code=row+n
+     const r=rows.find(x=>tag(x)===code+code)
+     const b=item(r,Math.round(r.err))
+     b.style.backgroundColor="color-mix(in srgb,var(--hot) "+(4+51*r.err/high)+"%,var(--paper))"
+     map.append(b)
+   }
+ }
+ id("mixed").replaceChildren(...rows.filter(x=>x.a.slice(1)!==x.b.slice(1)).map(r=>item(r,r.a.slice(1)+" → "+r.b.slice(1))))
+ id("clips").innerHTML=(mode==="scan"?
+   link("movies/scan_forward.mp4","A/B2 → B/B2")+link("movies/scan_reverse.mp4","B/J9 → A/J9")+link("movies/scan_cross.mp4","A/B2 → B/J9"):
+   link("movies/mixed.mp4","A/B2 → B/J9")+link("movies/reverse.mp4","B/J9 → A/J9")+link("movies/transfer.mp4","Development · A/F5 → B/F6"))
+ show(current)
+}
+document.querySelectorAll("[data-mode]").forEach(b=>b.onclick=()=>{mode=b.dataset.mode;update()})
+document.querySelectorAll("[data-rack]").forEach(b=>b.onclick=()=>{
+ if(rack!==b.dataset.rack)key=key.slice(2)+key.slice(0,2)
+ rack=b.dataset.rack;update()
+})
+update()
+</script>
+</html>

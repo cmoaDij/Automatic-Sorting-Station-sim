@@ -1,0 +1,3 @@
+# Revised physical placement
+
+Interpret forward along the active arm's approach to the two racks as +75 mm along table Y. The camera of the barcode scanner looks along -X, so retract the scanner by +50 mm along table X. Keep the opposite arm, racks, table and markers registered. Keep both working lids at 145 degrees and use the original stock gripper, 199 dynamic vials and all original contact and placement checks. Both order endpoints remain inside the central 8 by 8 grid. Recompute survey and manipulation from world targets. Check the new physical and visual geometry, a pickup, a complete order, then bounded groups. Simulator only.

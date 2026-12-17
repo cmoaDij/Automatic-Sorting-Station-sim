@@ -1,0 +1,5 @@
+# Preorientation under the overhead camera
+
+The user proposes bringing the held vial toward the top camera, finding the orientation in which the label faces that camera, and preserving the orientation while delivering it to the fixed reader. Test this proposal as the preferred scan route. The in-place wrist and top policy remains a comparison. No previous evaluation is overwritten.
+
+Use the registered wrist and Overhead RGB only for scan decisions. The simulator keeps its existing overhead viewpoint, lens and resolution. The device still emits only a code or no result to a separate supervisor. Require a true optical match, continuous retention and full placement checks. Use commanded kinematics, known calibration and visual history, without label pose, actual joint measurements, contacts or other sensors in the policy. Test how much the changed route improves first-read success and how tilt affects slip. Keep unsuccessful transfers and any remaining device searches visible. No changes to grasp, contact or solver checks. No hardware or sealed tests.

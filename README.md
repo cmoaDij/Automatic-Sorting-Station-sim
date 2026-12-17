@@ -1,3 +1,9 @@
+# MuJoCo V4 sorting station
+
+[Install and run the portable policies](mujoco_sim/v4/README.md) · [Side D415 preview](mujoco_sim/v4/smoke/side.png)
+
+The notes below are inherited from the original project. Use the portable instructions above for this branch.
+
 # Real2Worlds2Real: Scaling Self-Improving Agentic Real2Sim2Real for Robot Manipulation
 
 **V4 stock gripper and side D415.** [Start the Isaac Sim handoff here](isaac_stock_center/README.md) · [RTX workstation prompt](isaac_stock_center/PROMPT.md) · [Composed scene](isaac_stock_center/station.usdc)

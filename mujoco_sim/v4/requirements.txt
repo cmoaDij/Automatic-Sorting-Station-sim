@@ -1,0 +1,7 @@
+mujoco==3.17.0
+numpy==2.4.6
+scipy==1.17.1
+opencv-python-headless==4.14.0.94
+pillow==12.3.0
+PyOpenGL==3.1.10
+glfw==2.11.1
