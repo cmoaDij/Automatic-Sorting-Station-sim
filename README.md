@@ -1,12 +1,15 @@
-# MuJoCo V4 sorting station
+# Piper-X sorting station · MuJoCo V4
 
-[Install and run the portable policies](mujoco_sim/v4/README.md) · [Side D415 preview](mujoco_sim/v4/smoke/side.png)
+Develop on `mujoco`. Start with the [V4 installation and replay guide](mujoco_sim/v4/README.md), [launcher](mujoco_sim/v4/run.sh) and [four frozen actors](mujoco_sim/v4/actors). See the [Isaac Sim controller](https://github.com/cmoaDij/Automatic-Sorting-Station-sim/tree/isaac-sim/isaac_stock_center/v2) on `isaac-sim` or the [shared baseline](https://github.com/cmoaDij/Automatic-Sorting-Station-sim/tree/main) on `main`.
 
-The notes below are inherited from the original project. Use the portable instructions above for this branch.
+The [direct](mujoco_sim/v4/direct.csv) and [scan](mujoco_sim/v4/scan.csv) tables contain independent simulation orders. Read the [continuous transfer results](mujoco_sim/v4/evidence/CONTINUOUS.txt) before combining orders. Hardware validation is pending.
+
+The V4 launcher uses the [RGB runner](mujoco_sim/vial_fast_rgb_v1/run.py) and the [V4 station](mujoco_sim/vial_stock_center_v4/station.py). Earlier module names remain where V4 imports them. The [side camera preview](mujoco_sim/v4/smoke/side.png) shows the registered station.
+
+<details>
+<summary>Shared project documentation and earlier experiments</summary>
 
 # Real2Worlds2Real: Scaling Self-Improving Agentic Real2Sim2Real for Robot Manipulation
-
-**V4 stock gripper and side D415.** [Start the Isaac Sim handoff here](isaac_stock_center/README.md) · [RTX workstation prompt](isaac_stock_center/PROMPT.md) · [Composed scene](isaac_stock_center/station.usdc)
 
 **Automatic sorting station.** [Clone and run on a new workstation](LOCAL_SETUP.md#install-on-a-new-workstation).
 The checkout contains the dual Piper-X station, portable V1 and V2 scenes, the M1 and M2 scene revisions, and policy replay assets.
@@ -154,3 +157,5 @@ The licence does not cover what this repository carries from others, which keeps
   archivePrefix = {arXiv}
 }
 ```
+
+</details>

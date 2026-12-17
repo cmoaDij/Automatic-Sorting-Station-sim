@@ -9,7 +9,7 @@ Each independent order starts with 199 vials and one vacancy. Git contains the r
 Use Linux x86-64, Python 3.11 with venv, a C compiler available as `cc`, and an NVIDIA driver with EGL. The default path runs physics and inference on CPU and rendering on GPU.
 
 ```bash
-GIT_LFS_SKIP_SMUDGE=1 git clone --depth 1 --single-branch --sparse --branch codex/mujoco-v4 https://github.com/cmoaDij/Automatic-Sorting-Station-sim.git sorting-v4
+GIT_LFS_SKIP_SMUDGE=1 git clone --depth 1 --single-branch --sparse --branch mujoco https://github.com/cmoaDij/Automatic-Sorting-Station-sim.git sorting-v4
 cd sorting-v4
 GIT_LFS_SKIP_SMUDGE=1 git sparse-checkout set mujoco_sim tasks/automatic_sorting_station MyResults/M2/inner_grip/observed/review
 python3.11 -m venv mujoco_sim/.venv

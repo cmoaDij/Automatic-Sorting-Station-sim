@@ -23,6 +23,3 @@ real2sim/sessions/automatic_sorting_station/photo_revision_02/piper_x.usdc filte
 /mujoco_sim/models/**/*.msh binary
 /mujoco_sim/models/**/*.ply binary
 /mujoco_sim/models/**/*.png binary
-/isaac_stock_center/** text=auto eol=lf
-/isaac_stock_center/**/*.jpg binary
-/isaac_stock_center/*.usdc binary

@@ -1,3 +1,0 @@
-# Dual plate assembly
-
-Rebuild from the registered v1 station. The active arm and adapter move +75 mm along Y and +13 mm along Z. The scanner and its reader move -50 mm along Y toward the arm from v1, with no X or Z shift. The added mounting plate is 13 mm thick. Model its unmeasured footprint as 602 by 302 mm with the same 25 mm pitch and edge margins as the existing perforated plate. Keep the station's original collision settings, parked arm, registered rack addresses, unmodified stock gripper, working lids at 145 degrees, 199 dynamic vials and the strict transfer checks. Verify support surfaces against the compiled model, then check pickup and complete transfers in bounded groups. Nominal simulation only.
