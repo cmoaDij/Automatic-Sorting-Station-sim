@@ -1,0 +1,7 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    upAxis = "Z"
+    subLayers = [@./outputs/handoff_20261217/usd06/take_B.usda@]
+)

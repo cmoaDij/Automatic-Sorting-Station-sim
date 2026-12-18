@@ -1,1 +1,0 @@
-policies/scripted-skills/box_skills.py

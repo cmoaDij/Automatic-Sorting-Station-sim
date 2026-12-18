@@ -1,5 +1,0 @@
-group,direction,success,orders
-matching,A_to_B,True,64
-matching,B_to_A,True,64
-mixed,A_to_B,True,6
-mixed,B_to_A,True,6

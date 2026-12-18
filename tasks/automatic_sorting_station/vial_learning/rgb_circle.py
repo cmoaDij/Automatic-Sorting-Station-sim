@@ -1,1 +1,0 @@
-../policies/vial-pick-ppo/rgb_circle.py

@@ -1,1 +1,0 @@
-../policies/vial-reinflow/goal_image.py

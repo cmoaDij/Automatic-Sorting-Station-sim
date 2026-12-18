@@ -1,11 +1,0 @@
-ply
-format binary_little_endian 1.0
-element vertex 35
-property float x
-property float y
-property float z
-property uchar red
-property uchar green
-property uchar blue
-end_header
-	Â¿æ,AC∫5Aı˚˛(	Ì¿âù(A1x7A˘ˇˇ(	Ì¿âù(A1x7A˘ˇˇ§ç›¿ﬂ+A…◊5A%+A6z¡£8Mø¿BñA".=+(O¿^…¢øs	ñA.í¶øå3@ÕñâAY8û.®øÇÈ,@h9äAS4}◊úø‹¿@ˇ¥ãA_:mñX>Û©@«·åAb@ÄÀ"øÆ€·?îÎéAäb##*˚øi9√?a8êAqO %ÿßø˘1ã?ÚííAäb'e∂ôø|£Ä?U÷íAëj/e∂ôø|£Ä?U÷íAëj/≈Âøj~w?ì˝íA_=·ËÅørïø”uöAcBbUøø∂‚Uø˜"úAàa(ü#∫øH≈døsSúAY;õûZø‡A¡DOA≠ÜRÓ%Âæ¢pAÌæNA√õaiC’øhDA®◊LAãg3¨µΩøÕAgLKAãg3–>t¡3≥¿øqµA|b?G's¡¶¿Ñ-≥Aö}U<4¡Es¿∆¶´A{a<pæˆøÃjöAñm+S¿€◊?\’îAZ$ﬂŒÁø∫7∑?CƒêAS4ªl-¡Ÿ¿S€∫Aõ~R”¿1¡¯º¿¿?)∑Az`;(·w¡î∆¿ŸI∏AqY:[‰:¡[lµ¿TÖµAr]>&çm¡4ıÆ¿>ó¥At[<^9¡|ï°¿P≤AànF

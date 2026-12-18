@@ -1,0 +1,151 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    subLayers = [
+        @./take_A.usda@
+    ]
+    upAxis = "Z"
+)
+
+over "World"
+{
+    over "Workstation"
+    {
+        over "Robot"
+        {
+            matrix4d xformOp:transform = ( (-0.004435735823754638, 0.9993824329447799, 0.03485795417224612, 0), (-0.9999606454371813, -0.004700735719868519, 0.007524005618520688, 0), (0.00768321707082641, -0.03482320785143872, 0.9993639539078731, 0), (0.24000135136998693, -0.3476106671871062, 0.7677812510494425, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+
+            over "root_joint"
+            {
+                point3f physics:localPos0 = (0.24000135, -0.34761065, 0.76778126)
+                quatf physics:localRot0 = (0.7053771, 0.015008714, -0.00963128, 0.70860785)
+            }
+
+            over "joints"
+            {
+                over "joint1"
+                {
+                    float drive:angular:physics:targetPosition = -1.264
+                    float state:angular:physics:position = -1.264
+                }
+
+                over "joint2"
+                {
+                    float drive:angular:physics:targetPosition = 0
+                    float state:angular:physics:position = 0
+                }
+
+                over "joint3"
+                {
+                    float drive:angular:physics:targetPosition = 0
+                    float state:angular:physics:position = 0
+                }
+
+                over "joint4"
+                {
+                    float drive:angular:physics:targetPosition = 33.924
+                    float state:angular:physics:position = 33.924
+                }
+
+                over "joint5"
+                {
+                    float drive:angular:physics:targetPosition = 4.134
+                    float state:angular:physics:position = 4.134
+                }
+
+                over "joint6"
+                {
+                    float drive:angular:physics:targetPosition = 0
+                    float state:angular:physics:position = 0
+                }
+
+                over "gripper"
+                {
+                    float drive:linear:physics:targetPosition = 0.0301
+                    float state:linear:physics:position = 0.0301
+                }
+
+                over "gripper_joint1"
+                {
+                    float drive:linear:physics:targetPosition = 0.01505
+                    float state:linear:physics:position = 0.01505
+                }
+
+                over "gripper_joint2"
+                {
+                    float drive:linear:physics:targetPosition = -0.01505
+                    float state:linear:physics:position = -0.01505
+                }
+            }
+
+            over "link1"
+            {
+                matrix4d xformOp:transform = ( (-0.9997566635217396, 0.022059323287486894, -3.806235589057548e-19, 0), (-0.02205932328748689, -0.9997566635217399, 6.641525778220429e-19, 0), (-1.2452002473475555e-18, -5.4206329331648685e-19, 0.9999999999999999, 0), (-1.5315963465427331e-19, 2.7688901828709343e-17, 0.12300000339746486, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            over "link2"
+            {
+                matrix4d xformOp:transform = ( (-0.9905540503651367, 0.02185612371114679, 0.13536980992095413, 0), (0.13533687431971667, -0.00298594833327441, 0.9907952673855123, 0), (0.02205916790480233, 0.9997567906360705, -1.9739034185137218e-7, 0), (0, 2.7755575615628914e-17, 0.12300000339746497, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            over "link3"
+            {
+                matrix4d xformOp:transform = ( (0.9857270772627905, -0.021749559535292222, 0.16694099651871028, 0), (0.166900333111597, -0.00368276885899837, -0.9859671124762078, 0), (0.02205916790480233, 0.9997567906360707, -1.9739034185154307e-7, 0), (-0.28233762826839615, 0.006229651102300974, 0.1615844613158767, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            over "link4"
+            {
+                matrix4d xformOp:transform = ( (0.8749647745476093, -0.019305770513976146, -0.4838017895173787, 0), (-0.4836840239354865, 0.010672082793343262, -0.8751778512569425, 0), (0.022059167904802328, 0.9997567906360709, -1.9739034185154418e-7, 0), (-0.012603264162361072, 0.00027810148358801794, 0.20726619673522084, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            over "link5"
+            {
+                matrix4d xformOp:transform = ( (-0.08507736101793553, -0.9957639002404675, 0.034877083812326785, 0), (-0.871098102469919, 0.09132724682165581, 0.482542976367494, 0), (-0.4836839601224469, 0.010672081385325728, -0.8751779205945257, 0), (0.05272160869236438, -0.0011632674044795325, 0.17114555358881306, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            over "link6"
+            {
+                matrix4d xformOp:transform = ( (-0.08507736101793553, -0.9957639002404676, 0.034877083812326785, 0), (-0.48368401415457657, 0.010672085045623609, -0.8751779478937005, 0), (0.8710981295257829, -0.0913272510286787, -0.48254303048214636, 0), (0.08321004240861526, -0.004359721056846302, 0.1542565493440463, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            over "flange_link"
+            {
+                matrix4d xformOp:transform = ( (-0.08507736101793553, -0.9957639002404677, 0.034877083812326785, 0), (-0.4836840141545765, 0.010672085045623609, -0.8751779478937005, 0), (0.871098129525783, -0.09132725102867871, -0.48254303048214636, 0), (0.08321004240861521, -0.0043597210568462885, 0.1542565493440463, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            over "gripper_base"
+            {
+                matrix4d xformOp:transform = ( (-0.48368404128236503, 0.010672051496376928, -0.8751779905158273, 0), (0.08507734872154822, 0.9957639504588305, -0.0348771155145183, 0), (0.8710981295257831, -0.09132725102867872, -0.48254303048214636, 0), (0.08712998382273632, -0.004770693668783876, 0.15208510580035264, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            over "gripper_link"
+            {
+                matrix4d xformOp:transform = ( (-0.4836840412823651, 0.01067205149637693, -0.8751779905158272, 0), (0.08507734872154822, 0.9957639504588305, -0.0348771155145183, 0), (0.8710981295257832, -0.09132725102867874, -0.48254303048214636, 0), (0.11335003752146242, -0.007519643924747112, 0.1375605605828401, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            over "gripper_link1"
+            {
+                matrix4d xformOp:transform = ( (-0.4836840412823651, 0.01067205149637693, -0.8751779905158272, 0), (0.8710981760495187, -0.09132722151744363, -0.4825430558345302, 0), (-0.08507732316454004, -0.9957640034379045, 0.03487710074390218, 0), (0.20606110897222144, -0.032360102246757366, 0.086019069628197, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            over "gripper_link2"
+            {
+                matrix4d xformOp:transform = ( (0.4836840284360395, -0.010672201852562015, 0.8751779957821137, 0), (0.8710981617065464, -0.09132738939070342, -0.482543049954705, 0), (0.08507754305497577, 0.9957639864298394, -0.03487704994636871, 0), (0.20862193970882514, -0.002387605999247821, 0.08496926966030843, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+        }
+    }
+}
+

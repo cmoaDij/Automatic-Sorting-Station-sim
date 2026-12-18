@@ -1,1 +1,0 @@
-{"event": "interruption", "phase": "pick_vial", "reason": "Responses API request failed (APIConnectionError, HTTP None).", "verified_subgoals": [], "last_observation": 1}

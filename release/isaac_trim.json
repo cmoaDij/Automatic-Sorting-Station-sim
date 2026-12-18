@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "source": "MuJoCo place_v3 commands, training orders only",
+  "units": [
+    "mm",
+    "mm",
+    "mm",
+    "mrad",
+    "mrad",
+    "mm"
+  ],
+  "samples": 1088,
+  "input_command_hashes": {
+    "AF5_BE6": "bf1859c25e030932349a99ac91519b7b45eff25664c60c8d12ba411d20a428f1",
+    "AG7_BD5": "cd073205a0fba2e80f97aefe72565dce149a57ee813b6ce05fde06a6d3ba6169",
+    "BG6_AH5": "3b57905dd04bd7f3ba30b9f169bc27e2799f6d0be6c31d58bebd20e0923b00ff",
+    "BF6_AH8": "d752dc099d1fcbf5c2a50761489789c9f3fc53d783abb940ef0b5da5836a3c4b",
+    "AG8_BF3": "19f059b40c0d2aebabfeaddb474f22794a6caf8ec9cfe1d3656d28d17c2fd67f",
+    "AE6_BE7": "6025ce380141f8c97195ae68726210b9927f7b9a8d777f15e79a6dd2b5478c67",
+    "BF4_AJ8": "845b8951347d9e66ad99a5b0b9989733e07f6e85390b7f1b741908e71199f119",
+    "AF4_BH8": "72ee711f451b843baff82f20c6dcaa18a5e3c1721ea155d57230dc2be664a150",
+    "AB2_BB9": "763b589f507b9e19683a1b2deed56d156a711131367f2a410be8894f1a97c042",
+    "AC4_BC3": "f0d0478fb01997020ee419fa286367bfd900dbb11cf758e1fae2f8ba74c9414a",
+    "BD3_AH8": "424653b4cd21afd6ecdd08b17949c0ac9066d34cfd46db038a7a3da19a1e445a",
+    "BJ9_AC7": "b641f9d15e97c827fc69617d464b498f0125ef8bf8204ff3a034698d2c037904",
+    "BE2_AH5": "4ad149c0efdd64f6ca92d7bf4871d3533f6b7b9dc6c7815097411b0ed9025448",
+    "AJ5_BC8": "75b7fd7d960be2fc91ccfb9e05bfd4446fc5710295f1e0bd44182f40343ac72c",
+    "AD6_BD7": "5556162d6dc8b1d1824f7a193333c2d1322060743cbad03d4a0b05e639b5841e",
+    "AF3_BB7": "548ab6ac362ecb4928bce9e235b0bd0a732818a11d69e62e17cb0aa42ff8ee71"
+  },
+  "range_k_inclusive": [
+    1,
+    68
+  ],
+  "median": [
+    0.0003122764319414273,
+    0.09396528080105782,
+    4.866514682769775,
+    1.6862465739250183,
+    0.0009634205780457705,
+    7.0
+  ],
+  "datum": [
+    0.0,
+    0.094,
+    0.0,
+    1.686,
+    0.0,
+    0.0
+  ],
+  "min": [
+    -0.0001936252083396539,
+    0.09328515082597733,
+    0.06360731273889542,
+    1.6858285665512085,
+    -0.0018432802753522992,
+    7.0
+  ],
+  "max": [
+    0.0008487675804644823,
+    0.09421475231647491,
+    35.9429817199707,
+    1.686805009841919,
+    0.005321560427546501,
+    7.0
+  ]
+}

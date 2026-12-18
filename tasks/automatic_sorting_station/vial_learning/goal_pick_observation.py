@@ -1,1 +1,0 @@
-../policies/vial-pick-ppo/goal_pick_observation.py

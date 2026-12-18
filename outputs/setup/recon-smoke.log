@@ -1,2 +1,0 @@
-[transformers] `Siglip2ImageProcessorFast` is deprecated. The `Fast` suffix for image processors has been removed; use `Siglip2ImageProcessor` instead.
-RECON_SMOKE_OK torch=2.7.0+cu128, torchvision=0.22.0+cu128, OpenCV=4.14.0, Open3D=0.20.0, real2sim=0.2.0

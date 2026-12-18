@@ -1,1 +1,0 @@
-policies/box-residual/vision_torque_residual.py

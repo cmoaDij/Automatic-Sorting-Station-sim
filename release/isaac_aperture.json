@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "selection": "Largest minimum CAD gap in three development poses, same drive for every order",
+  "limitations": "Static 3x3 stock CAD check using the recorded trial encoders. Confirm dynamically in PhysX.",
+  "inputs": {
+    "handoff_isaac_AG4_BE4_20261217T121210051581402": "5ab6859f27c830311d05153980df14efb15bcea86f9312e51a1b219d9b6825e9",
+    "handoff_isaac_BH7_AH5_20261217T115229115053185": "6759d04eda8ae1f39ebcc3f44f6c7cc1bfd8151009a51bb051f942b54702998b",
+    "handoff_isaac_AG4_BE4_20261217T112436543965967": "2baf185bdf75a13fd0a4da74e6a88ec22107689f5fe7c6e51c1cb0fcd0521940"
+  },
+  "contact_generation_offset_mm_per_body": 0.09,
+  "checks": [
+    {
+      "open_mm": 8.4,
+      "minimum_mm": 0.16692074640914517
+    },
+    {
+      "open_mm": 8.6,
+      "minimum_mm": 0.22694978488485687
+    },
+    {
+      "open_mm": 8.8,
+      "minimum_mm": 0.29127999280368605
+    },
+    {
+      "open_mm": 9.0,
+      "minimum_mm": 0.3353777679152122
+    },
+    {
+      "open_mm": 9.2,
+      "minimum_mm": 0.26474169076737236
+    },
+    {
+      "open_mm": 9.4,
+      "minimum_mm": 0.19410561361949333
+    },
+    {
+      "open_mm": 9.6,
+      "minimum_mm": 0.12346953647165843
+    },
+    {
+      "open_mm": 9.8,
+      "minimum_mm": 0.052833459323779405
+    },
+    {
+      "open_mm": 10.15,
+      "minimum_mm": -0.07077967568495154
+    },
+    {
+      "open_mm": 11.55,
+      "minimum_mm": -0.5652320883214993
+    }
+  ],
+  "release_map_mm": [
+    7.9,
+    8.4,
+    9.0
+  ],
+  "meaning": "Placement only. Map nominal widths [knee, policy maximum] to [knee, open drive]. Other widths pass through."
+}

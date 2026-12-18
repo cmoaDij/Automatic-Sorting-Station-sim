@@ -1,1 +1,0 @@
-"""Library asset fetchers."""

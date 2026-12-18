@@ -1,172 +1,23 @@
-# Piper-X sorting station · Isaac Sim
+# Automatic Sorting Station · isaac-sim · V5
 
-Develop on `isaac-sim`. Start with the [I3 controller](isaac_stock_center/v2/README.md), [orders](isaac_stock_center/v2/orders.py) and [station map](isaac_stock_center/CURRENT.md). The [MuJoCo V4 policies](https://github.com/cmoaDij/Automatic-Sorting-Station-sim/tree/mujoco/mujoco_sim/v4) live on `mujoco`. [Main](https://github.com/cmoaDij/Automatic-Sorting-Station-sim/tree/main) keeps the shared baseline.
+Simulation only. Use the central 8 × 8 slots of each rack. The order must go from an occupied slot to a vacant slot on the other rack. Both branches ship the same pick and place actors, D415 pixel map and calibration in `release/`. Wrist RGB supplies local feedback. Shared modules and assets retain their original paths for imports and scene references.
 
-The [I3 simulation record](outputs/isaac_stock_center_v2/transfers.csv) covers 128 matching and 12 mixed cross-rack transfers in the inner 8 × 8 region. The mechanical controller uses simulator state. This result does not measure RGB policy performance or hardware success.
-
-## Get the current station
+Run from the checkout on the prepared HHQ Linux host with a free NVIDIA GPU. Set `STATION_GPU` to its index (default 1). The Python environments and GPU drivers are external. See `env.sh` for defaults. On another installation set `STATION_PYTHON_BIN` to the Python 3.11 environment's bin directory and `STATION_RUNTIME_ROOT` to the installed dependency tree. The marking step needs NumPy, Pillow and OpenCV.
 
 ```bash
-GIT_LFS_SKIP_SMUDGE=1 git clone --single-branch --branch isaac-sim https://github.com/cmoaDij/Automatic-Sorting-Station-sim.git station-isaac
-cd station-isaac
-git lfs pull --include="RealScene/**/assets/baseline/cad_revision_06/automatic_sorting_station.usdz"
-sha256sum --quiet --check outputs/isaac_stock_center_v2/candidates/stock_i3_01/manifest.sha256
+bash run.sh mark AG4 BE4
+(cd release && sha256sum -c actors.sha256 release.sha256)
 ```
 
-With NumPy and OpenUSD in an offline Python environment, run `python isaac_stock_center/station.py --tips stock --check` to check the base scene. See the [run guide](isaac_stock_center/v2/README.md) for the Isaac Sim 5.1 runtime and camera layers.
+See `validation/` for prior simulation results across both engines (1,208 MuJoCo transfers and 29 Isaac Sim transfers), per-order records and training metrics. These results do not establish physical robot accuracy.
 
-The I3 manifest pins the original scene notes, v1 code, MuJoCo reference tree and experiment inputs. Keep those files unchanged when reproducing I3. Older branch names in frozen files record the original checkout. The v2_1, v2_2 and v2_3 directories cover separate scaling experiments. Use v2 for new transfers. Raw worker traces and videos stay on the experiment host.
+## Isaac Sim
 
-<details>
-<summary>Shared project documentation and earlier experiments</summary>
+Use the HHQ Isaac Sim 5.1 environment with Isaac Lab 2.3.0. See `isaac_stock_center/handoff_v5/run.sh` for the Kit, Python and native library layout. This launcher accepts the Omniverse EULA. Run only if authorized to accept it. Use `STATION_CPUS` to override CPU affinity.
 
-# Real2Worlds2Real: Scaling Self-Improving Agentic Real2Sim2Real for Robot Manipulation
-
-**Automatic sorting station.** [Clone and run on a new workstation](LOCAL_SETUP.md#install-on-a-new-workstation).
-The checkout contains the dual Piper-X station, portable V1 and V2 scenes, the M1 and M2 scene revisions, and policy replay assets.
-
-Code for the paper
-(<a href="https://real2worlds2real.github.io" target="_blank" rel="noopener noreferrer">project page</a> · <a href="https://arxiv.org/abs/2611.31098" target="_blank" rel="noopener noreferrer">arXiv:2611.31098</a>).
-
-Jinzhong Gu<sup>1,&#42;</sup>, <a href="https://jiaka1chen.github.io/" target="_blank" rel="noopener noreferrer">Jiakai Chen</a><sup>3,&#42;</sup>, Xinyi Cao<sup>4,&#42;</sup>, <a href="https://sxy7147.github.io/" target="_blank" rel="noopener noreferrer">Yan Shen</a><sup>1,&#42;</sup>,
-<a href="https://suihangke.github.io/" target="_blank" rel="noopener noreferrer">Hangke Sui</a><sup>3,&#42;</sup>, Shutian Zheng<sup>1</sup>, Xiang Xiao<sup>2</sup>, Haoran Lu<sup>1</sup>, Fan Xu<sup>1</sup>,
-Lu Shi<sup>2</sup>, Daochen Shi<sup>2</sup>, Ruihua Zhang<sup>2</sup>, <a href="https://zhanwei.site/" target="_blank" rel="noopener noreferrer">Wei Zhan</a><sup>1</sup>,
-<a href="https://me.berkeley.edu/people/masayoshi-tomizuka/" target="_blank" rel="noopener noreferrer">Masayoshi Tomizuka</a><sup>1</sup>, <a href="https://warshallrho.github.io/" target="_blank" rel="noopener noreferrer">Ruihai Wu</a><sup>1</sup>
-
-<sup>1</sup>University of California, Berkeley · <sup>2</sup>NVIDIA · <sup>3</sup>University of Illinois Urbana-Champaign · <sup>4</sup>Carnegie Mellon University · <strong>&#42; Equal contribution</strong>
-
-[Citation and source history](CONTRIBUTORS.md)
-
-From observations of a real scene to a policy prepared for the real robot. An agent (ASTRA) does the work through
-layered skills and tools it selects as needed, inspects the evidence each step produces and revises its own results.
-Simulation success is intermediate evidence; real validation is run and reported by people.
-
-Start a reconstruction with the [agent module workflow](end_to_end/docs/reconstruction.md). One `astra-e2e` run can use calibrated cameras and poses, individual object workers, native physics checks and scene assembly. Choose an object, scene or policy handover as the goal.
-
-For the dual Piper-X automatic sorting station in this checkout, start with its [code and operating guide](tasks/automatic_sorting_station/README.md). See the [V1/V2 scene comparison and versioned training guide](tasks/automatic_sorting_station/docs/scene_versions.md) for the December workstation. The application also covers the measured V4 teaching setup, vial and box skills, and [PhyAgentOS task and experience records](tasks/automatic_sorting_station/station_agent/README.md).
-
-## Policy directory
-
-| Where you are working | Available methods | Start here |
-| --- | --- | --- |
-| Automatic sorting station | RGB-only PPO for instructed vial pickup, separate ReinFlow pickup and placement, box ACT, grip residuals and scripted experts | [Code, training entry points and weights](tasks/automatic_sorting_station/policies/README.md) · [Results and recordings](tasks/automatic_sorting_station/docs/results.md#policy-results) |
-| General policy-development station | Site-provided point-cloud ACT trainer, residual TD3, programmed policies and stage composition | [Methods and site requirements](policy_development/docs/station_harness.md#methods-tools) · [runtime implementations](policy_development/runtime/) |
-| Reconstructed manipulation scenes | LeRobot and upstream Diffusion Policy, OpenPI adapters for pick-and-place, and the LeHome garment adapter | [Pick-and-place data and training](real2sim/docs/policy/pick_place.md) · [policy adapters](real2sim/src/calibrated_scene_reconstruction/policy/) · [garment adapter](real2sim/src/calibrated_scene_reconstruction/tasks/lehome/policy.py) |
-| End-to-end training on an accepted reconstruction | Behavior cloning by ridge regression or a small neural network on the bound world's vector observations and actions | [Training contract](end_to_end/unified/BOUND_TRAINING.md) · [policy packaging](end_to_end/unified/package_bound_policy.py) |
-
-## Demos
-
-### Real Robot
-
-<table>
-  <tr>
-    <td width="50%"><video src="https://github.com/user-attachments/assets/fb331a54-a5bb-4163-8788-1d12cccdd1ec" controls></video></td>
-    <td width="50%"><video src="https://github.com/user-attachments/assets/a7254908-0239-4a49-8969-71dd2717fe54" controls></video></td>
-  </tr>
-  <tr>
-    <td width="50%"><video src="https://github.com/user-attachments/assets/62120449-aec9-4d36-aa19-8d7adfa50f79" controls></video></td>
-    <td width="50%"><video src="https://github.com/user-attachments/assets/891a9233-c2d3-46ed-8ba5-dd44b8067148" controls></video></td>
-  </tr>
-  <tr>
-    <td width="50%"><video src="https://github.com/user-attachments/assets/ef91cf6c-b585-4544-b1f1-a384eccdac75" controls></video></td>
-    <td width="50%"><video src="https://github.com/user-attachments/assets/671c8806-6378-4c84-8216-77cc7312800b" controls></video></td>
-  </tr>
-  <tr>
-    <td width="50%"><video src="https://github.com/user-attachments/assets/667171b0-b92e-49c4-8795-dcaad1ff87cc" controls></video></td>
-    <td width="50%"><video src="https://github.com/user-attachments/assets/72c8d713-eb26-4c10-882c-7affe5f98852" controls></video></td>
-  </tr>
-</table>
-
-### Simulation
-
-<table>
-  <tr>
-    <td width="33%"><video src="https://github.com/user-attachments/assets/86f26d17-8d71-42b9-97ce-14b3a6071050" controls></video></td>
-    <td width="33%"><video src="https://github.com/user-attachments/assets/2fb208f8-2a69-4426-b12d-c7fde06a3a1e" controls></video></td>
-    <td width="33%"><video src="https://github.com/user-attachments/assets/3dccb9c1-250c-4b47-b4fc-1573cb4e1e6b" controls></video></td>
-  </tr>
-  <tr>
-    <td width="33%"><video src="https://github.com/user-attachments/assets/bbde5ee6-dbc1-4ccd-8f17-95589e0d35bb" controls></video></td>
-    <td width="33%"><video src="https://github.com/user-attachments/assets/c4fb0301-8a04-4231-8bc2-870f70017040" controls></video></td>
-    <td width="33%"><video src="https://github.com/user-attachments/assets/53b0d2ad-8009-41ac-b5c4-c19b52891721" controls></video></td>
-  </tr>
-</table>
-
-## Public interfaces
-
-| Component | Python package | Command |
-|---|---|---|
-| [Real2Sim Harness](real2sim/README.md) builds and reviews editable assets in task workspaces. | `real2sim_harness` | `real2sim-harness` |
-| [Calibrated Scene Reconstruction](real2sim/docs/scene/twin_pipeline.md) reconstructs metric scenes from capture, places the robot, and checks physics and delivery. | `calibrated_scene_reconstruction` | `calibrated-scene-reconstruction` |
-| [Policy station](policy_development/README.md) develops, freezes and evaluates a policy under a task budget. | `astra_station` | `astra-station` |
-| [End-to-end workflow](end_to_end/README.md) binds the accepted scene to a station task and prepares the handover. | `astra_e2e` | `astra-e2e` |
-
-Use the [configuration templates](configs/README.md) to start a run. The [reconstructed examples](examples/README.md) include interactive USDZ scenes for screw closure, gear meshing, insertion, cup nesting and pushing.
-
-```text
-real-world observations          real2sim/                    policy_development/              real robot
- photos, walk-around video, ──>  twin · cousins · physics ──>  station: methods chosen, run ──>  hand-over package,
- motion video, task in words     delivery record               and compared; one frozen          validation by people
-                                                               deliverable, sealed evaluation    (pending until reported)
-                                 └──────────────── end_to_end/: the chain checks each hand-over ────────────────┘
+```bash
+bash run.sh survey AG4 BE4
+bash run.sh isaac AG4 BE4
 ```
 
-The two parts do not import each other. Part 1 hands over a small JSON record of an accepted twin
-([delivery record](real2sim/docs/DELIVERY.md)); Part 2 starts from it
-(`astra-station new-twin-task --delivery <record>`); the chain orders the stages
-([how it runs](end_to_end/docs/chain.md)).
-
-## Start
-
-From the checkout root on Linux, create a virtual environment with Python 3.11 or 3.12 and install the three local packages together:
-
-```sh
-python3.11 -m venv .venv
-source .venv/bin/activate
-python -m pip install ./real2sim ./policy_development ./end_to_end
-source env.sh
-real2sim-harness --help
-calibrated-scene-reconstruction --help
-astra-station --help
-astra-e2e schemas
-```
-
-Use `python3.12` in the first command if that is your installed version. In a new shell, activate the same virtual environment and source `env.sh` before running the [examples](examples/README.md). The [offline installation guide](end_to_end/README.md#install-the-commands) describes how to prepare a wheel directory.
-
-The default Vega 1P with Sharpa hands and the standard Franka Panda are included. Optional grasp synthesis uses a separate hand descriptor and solver. See the [robot inventory and expected layout](real2sim/assets/robots/README.md).
-
-- An agent working here starts from [AGENTS.md](AGENTS.md).
-- Each part documents its own environments. Part 1's reconstruction needs a GPU workstation, Blender 4.5 and Isaac
-  Sim 5.1; Part 2's controller is standard library only and its stations run where the site file says.
-## Scope and limits
-
-- The agent does not operate the real robot. Every record keeps real validation pending until a person has run it.
-- A twin is evidence about one capture. Scale comes from legal evidence in the capture, never from the task's true
-  dimensions; a simulation score never justifies changing geometry, friction or success definitions.
-- The shared policy-development harness takes site-specific tasks and workers in the
-  [station harness format](policy_development/docs/station_harness.md#what-is-generic-and-what-a-task-supplies).
-  The [sorting-station application](tasks/automatic_sorting_station/) has its own Isaac runner and development evidence.
-
-## License
-
-The source code and documentation written for this project are released under the [MIT License](LICENSE).
-
-The licence does not cover what this repository carries from others, which keeps its own terms:
-
-- For bundled robot models, Blender Cell Fracture and patches to upstream code, see the [repository notices](THIRD_PARTY.md). Optional tabletop grasp synthesis requires a compatible solver supplied separately under its own terms. See the [grasp setup guide](real2sim/docs/robots/grasping.md).
-
-## Citation
-
-```bibtex
-@misc{real2worlds2real,
-  title         = {Real2Worlds2Real: Scaling Self-Improving Agentic Real2Sim2Real for Robot Manipulation},
-  author        = {Gu, Jinzhong and Chen, Jiakai and Cao, Xinyi and Shen, Yan and Sui, Hangke and Zheng, Shutian and
-                   Xiao, Xiang and Lu, Haoran and Xu, Fan and Shi, Lu and Shi, Daochen and Zhang, Ruihua and Zhan, Wei and
-                   Tomizuka, Masayoshi and Wu, Ruihai},
-  year          = {2026},
-  eprint        = {2611.31098},
-  archivePrefix = {arXiv}
-}
-```
-
-</details>
+The survey stops after camera inspection. The full run includes transfer verification. Results go under `outputs/isaac_stock_center_v2/`. The USD layers under `outputs/handoff_20261217/usd06/` are required scene inputs. The XML and JSON in `mujoco_sim/models/` supply shared geometry. For PPO training switch to the mujoco branch.

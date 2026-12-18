@@ -1,8 +1,0 @@
-{
-  "supersedes_input": "loaded_original_start",
-  "reason": "The initial file named open_calibrated composes the pre-docked green-box opening fixture. The archived RGB-D views show a closed green cover over H2. The continuous original-start reference report identifies station_markerless. All six subgoals, model, controller, load, acceptance and objective are retained.",
-  "previous_report": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/phyagentos/validation/all-modules-za0qz6ei/loaded-01/report.json",
-  "source_reference": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/markerless_box_01/native_full_calibrated/report.json",
-  "path": "/data/HHQ/LJH/Automatic-Sorting-Station-sim/outputs/automatic_sorting_station/vlm_skills/markerless_box_01/station_markerless/automatic_sorting_station.usda",
-  "sha256": "5ada1fe7a477960c8035ba708b3acc2053248d7081e468dc3f8066a9caf4f901"
-}
