@@ -1,9 +1,0 @@
-{
-  "weights": "/data/HHQ/cache/torch/hub/checkpoints/dinov2_vitl14_reg4_pretrain.pth",
-  "weight_sha256": "36e4deffbaef061a2576705b0c36f93621e2ae20bf6274694821b0b492551b51",
-  "weights_source": "https://dl.fbaipublicfiles.com/dinov2/dinov2_vitl14/dinov2_vitl14_reg4_pretrain.pth",
-  "repo_cache": "/data/HHQ/cache/torch/hub/facebookresearch_dinov2_main",
-  "repo_commit": "7764ea0f912e53c92e82eb78a2a1631e92725fc8",
-  "repo_source": "https://github.com/facebookresearch/dinov2",
-  "transport": "direct HTTPS, proxy variables unset"
-}

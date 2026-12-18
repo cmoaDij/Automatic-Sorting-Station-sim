@@ -24,10 +24,10 @@ def local_pose(action, step):
 class MotionPlan:
     """Arm contains a kinematic solver with private scratch data, never the live world."""
 
-    def __init__(self, arm, tip, survey, src, dst, wrist):
+    def __init__(self, arm, tip, survey, src, dst, wrist, *, register=locate):
         self.arm, self.tip = arm, np.asarray(tip)
         self.src, self.dst = src, dst
-        self.xy = locate(wrist,src,dst)
+        self.xy = register(wrist,src,dst)
         self.q = survey.copy()
         self.flange = self.arm.fk(self.q)
         self.u = np.array([0.,0.,24.,0.,0.,W*1000])

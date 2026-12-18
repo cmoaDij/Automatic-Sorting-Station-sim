@@ -1,11 +1,14 @@
-# source env.sh   (from anywhere; bash or zsh)
-# Puts the three source roots of this repository on PYTHONPATH:
-#   real2sim/src            Part 1  packages real2sim_harness (agent harness) and calibrated_scene_reconstruction (metric scene pipeline)
-#   policy_development/src  Part 2  package astra_station (policy-development controller)
-#   end_to_end/src          chain   package astra_e2e (oversight, unified agent tools, the end-to-end chain)
-# Commands of Part 1 that use relative paths (configs/, sessions/, tools/, apps/, pipeline/) run from real2sim/.
-_astra_root="$(cd "$(dirname "${BASH_SOURCE[0]:-$0}")" && pwd)"
-export ASTRA_REPO="$_astra_root"
-export PATH="$_astra_root/bin:$PATH"
-export PYTHONPATH="$_astra_root/real2sim/src:$_astra_root/policy_development/src:$_astra_root/end_to_end/src${PYTHONPATH:+:$PYTHONPATH}"
-unset _astra_root
+set -eu
+root=$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)
+run=$root
+project=$root
+isim=$root
+export STATION_RUNTIME_ROOT=${STATION_RUNTIME_ROOT:-/data/HHQ/Real2Sim2Real/Automatic-Sorting-Station-sim}
+export PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 OMP_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1
+export PYTHONPATH=$project/mujoco_sim:$project/tasks/automatic_sorting_station:$STATION_RUNTIME_ROOT/real2sim/envs/recon/lib/python3.11/site-packages
+export PATH=${STATION_PYTHON_BIN:-/data/HHQ/Real2Sim2Real/handoff_20261217/mjenv/bin}:$PATH
+gpu=${STATION_GPU:-1}
+export MUJOCO_GL=egl MUJOCO_EGL_DEVICE_ID=$gpu CUDA_VISIBLE_DEVICES=$gpu CUDA_DEVICE_ORDER=PCI_BUS_ID
+export FAST=$run/cache TMPDIR=$run/tmp XDG_CACHE_HOME=$run/cache
+mkdir -p "$FAST" "$TMPDIR"
+cd "$project"

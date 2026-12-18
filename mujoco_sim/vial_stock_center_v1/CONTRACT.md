@@ -1,3 +1,0 @@
-# Stock center workcell
-
-Use the registered stock fingers, both working lids opened farther in simulation and only the 8 by 8 inner targets on each rack. Rows B through J exclude I in this station. Columns 2 through 9 are one-based. Both ends must be interior. Keep all 199 vials, the parked arm, all contacts, 720 Hz dynamics, 120 Hz commands and the original independent checks. Keep the spare lid unchanged. Determine a modest extra opening using the actual hinge frame, support and contact evidence. Test short stages before complete cross-rack motions in both directions. No robot, sealed evaluation, new large training or edits to the registered scene. Check stock transfer mechanics before considering retraining. No slim weights are validated for this derivative.

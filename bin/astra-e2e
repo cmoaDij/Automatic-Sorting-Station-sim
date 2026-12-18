@@ -1,2 +1,0 @@
-#!/usr/bin/env sh
-exec "${PYTHON:-python}" -m astra_e2e "$@"

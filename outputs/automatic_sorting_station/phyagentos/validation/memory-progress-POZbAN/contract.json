@@ -1,6 +1,0 @@
-{
-  "request": "Integrate PragmaBot-style accumulated experience and VoLoAgent-style monitored subgoals and replanning into the existing station agent and test both.",
-  "implementation": "Use the existing PhyAgentOS 1.2.0 worker, skill authority, evidence store and simulator. Carry observation-linked short-term experience into verified scoped cases; retrieve by current subgoal and problem. Compare fresh checkpoint views and measured task state before another authorized motion.",
-  "experiment": "Exercise normal F1 to H2 and the established removable-stop fixture in the same white-table development scene. Compare the previous and new station behavior on unchanged versus changed evidence, memory relevance and motion receipts. Test scoped isolation, uncertainty, earlier episodes, and repeated observation. Use local Qwen and actual recorded camera frames to check the model-facing path.",
-  "constraints": "No change to movements, geometry, acceptance, sealed evaluations or physical robots. New run directories and an isolated validation memory. Offline and model decisions remain distinguishable."
-}

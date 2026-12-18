@@ -1,0 +1,42 @@
+{
+  "source": "Initial 16 uncorrected MuJoCo training orders",
+  "samples": 16,
+  "reports": {
+    "AF5_BE6": "7ef4b5df96e65d8c8ef807f95bf58be5badace573f738ab5962a4115e2c22ec4",
+    "AG7_BD5": "6c2528f9d563f75bd0e0bd80f40de264c0ef53f5bf4c32a69805d2f206bc13b6",
+    "BG6_AH5": "83eb1114a6b43f31258774e338c47b2df2810e1e2153e7784f7b711f261c7418",
+    "BF6_AH8": "7c3d7535e8c58cbfd87edaf4bac70df5520bf29b1a4d35a22ec3aecd8cb50d4b",
+    "AG8_BF3": "fc9674b6047ecca206e3480a0ded33884d2fc31e6794aa00e4ace44714f8b4f5",
+    "AE6_BE7": "3c4c3024a53c39c845d0825bf772b0b83c4c9cad31070700ba96b7d9a0835aae",
+    "BF4_AJ8": "43377569f73abc0444f8af0d58e55e268ccd2a92a1251dfdf3d603bc503acace",
+    "AF4_BH8": "a186ce56f00adc6a0fd9a0a170d90e792c96f410d0ad98af2855c8360667f603",
+    "AB2_BB9": "3abc18aa963b65911bcc4d8cc82d07f58a798af989e3f6a926899a83e8e0aab1",
+    "AC4_BC3": "c10919af6089c0eec47688e08031170de4b87f085f4e8965e9b5b8ac1c80bb89",
+    "BD3_AH8": "3784deb0d3b59b4c4b149a825c5d03c0692e96411fd106b375c9604915af63ad",
+    "BJ9_AC7": "70c565aeae687b47cf132c1a8b90ade1ea7cfcefa0378dc9aa9d70682530f20a",
+    "BE2_AH5": "2bc7b86dfd2627cab47c1d8b255bfe2f192e8e6330283f99acd0fbceb45bf888",
+    "AJ5_BC8": "5b2111ec16cc1bc9c169311e9c309a941e60f1a0f9742c32de581b2b5b7ac320",
+    "AD6_BD7": "b04054f1aed5e491327d405055467abf854f807cb622df259791b50744e51106",
+    "AF3_BB7": "92cd5c33bd50b4e2f73585789ae01aa61c937f3023082b1a09c522c1ae6b991c"
+  },
+  "minimum_mm": [
+    -0.027497597264471096,
+    0.04936560123765332
+  ],
+  "median_mm": [
+    0.00795609909779671,
+    0.069298339167009
+  ],
+  "maximum_mm": [
+    0.034975648533190906,
+    0.08527357458378049
+  ],
+  "common_sign": [
+    false,
+    true
+  ],
+  "station_zero_mm": [
+    0.0,
+    0.07
+  ]
+}

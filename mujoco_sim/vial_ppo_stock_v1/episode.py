@@ -30,9 +30,9 @@ class Episode(Transfer):
         self.result["initial_supported"] = s.verify_inventory(s.order)
         self.wait("survey", 30)
 
-    def approach(self, wrist):
+    def approach(self, wrist, *, planner=MotionPlan):
         s = self.s
-        self.plan = m = MotionPlan(self.motion.arm,s.info["pinch_in_flange_m"],
+        self.plan = m = planner(self.motion.arm,s.info["pinch_in_flange_m"],
                                   s.survey,s.src,s.dst,wrist)
         self.result["registration_mm"] = m.xy
         self.drive("approach",m.approach())

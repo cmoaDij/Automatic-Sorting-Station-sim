@@ -30,12 +30,12 @@ def order(source, destination):
 class VialEnv:
     """Seven primary-arm targets, SI units. Simulated contact channels are separate."""
 
-    def __init__(self, stock="dense", hz=720, *, tips="stock"):
+    def __init__(self, stock="dense", hz=720, *, tips="stock", builder=model_for):
         if stock not in INVENTORIES or hz not in RATES:
             raise ValueError(f"Expected dense or sparse stock and one of {RATES} Hz")
         self.info = json.loads((SCENE / "station.json").read_text())
         self.tips = tips
-        self.model, self.model_key = model_for(stock, tips=tips)
+        self.model, self.model_key = builder(stock, tips=tips)
         m = self.model
         m.opt.enableflags |= mj.mjtEnableBit.mjENBL_SLEEP
         # Loaded racks can exhaust the original 32 Newton iterations. Keep
@@ -48,7 +48,7 @@ class VialEnv:
         self.reset_gap = self._configure_support()
         self.target = self.contacts.target
         self.zero = m.joint("free_0").qposadr[0]
-        self.tubes = slice(self.target, self.target + INVENTORIES[stock])
+        self.tubes = slice(self.target, self.target + (m.nq - self.zero) // 7)
         self.orders = routes()
         if tips == "slim":
             self.slim = SlimRoutes(m, self.info, self.orders, self.contacts.names)
