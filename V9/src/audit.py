@@ -34,6 +34,22 @@ def check_design():
     assert (spec["components"], spec["material"]) == (2, "PLA")
     assert isclose(spec["tip_below_cap_mm"] - spec["extension_mm"], 9.15)
     assert isclose(spec["above_divider_mm"] + spec["tip_below_cap_mm"], 15.0)
+    assert isclose(spec["entry_mm"], spec["datum_mm"] + 2 * spec["inset_mm"])
+    assert isclose(spec["entry_mm"] - spec["close_mm"], 1.40)
+    assert (
+        spec["working_range_mm"][1] > spec["shaft_depth_mm"] > spec["red_end_depth_mm"]
+    )
+    assert isclose(spec["assembly"][-1]["min_gap_mm"], 0.30)
+    gauge = {
+        (float(x["slide_mm"]), float(x["depth_mm"])): x
+        for x in read(OUT / "aperture.csv")
+    }
+    assert isclose(float(gauge[0.07, 8.0]["empty_stop_mm"]), 0.37)
+    assert float(gauge[0.07, 8.0]["centered_diameter_mm"]) < float(
+        gauge[4.4, 8.0]["centered_diameter_mm"]
+    )
+    assert float(gauge[4.4, 12.1]["centered_diameter_mm"]) < 12.10
+    assert min(float(x["whole_path_mm"]) for x in read(OUT / "entry_offsets.csv")) > 0
     for j in (1, 2):
         for refine in (1.0, 1.4):
             study = json.loads((OUT / f"fea/fea_J{j}_{refine}.json").read_bytes())

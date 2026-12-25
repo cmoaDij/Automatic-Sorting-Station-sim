@@ -12,7 +12,9 @@ from scipy.spatial.transform import Rotation
 
 from common import ROOT, sha
 
-sys.path[:0] = [str(ROOT.parent / x) for x in ("mujoco_sim", "tasks/automatic_sorting_station")]
+sys.path[:0] = [
+    str(ROOT.parent / x) for x in ("mujoco_sim", "tasks/automatic_sorting_station")
+]
 from handoff_v5 import station as station
 from mj_station.plan import ArmPath
 from mj_station.station import Stop
@@ -36,12 +38,16 @@ def attach(tree, geometry, j):
     inertia.attrib.update(
         pos=station.vector(info["com_m"]),
         mass=str(info["mass_kg"]),
-        fullinertia=station.vector([*matrix.diagonal(), matrix[0, 1], matrix[0, 2], matrix[1, 2]]),
+        fullinertia=station.vector(
+            [*matrix.diagonal(), matrix[0, 1], matrix[0, 2], matrix[1, 2]]
+        ),
     )
 
     def add(label, points, bearing=False):
         key = f"v9_{j}_{label}"
-        ET.SubElement(tree.find("asset"), "mesh", name=key, vertex=station.vector(points.ravel()))
+        ET.SubElement(
+            tree.find("asset"), "mesh", name=key, vertex=station.vector(points.ravel())
+        )
         props = dict(
             name=f"Robot_gripper_link{j}_FingerCAD_{label}",
             mesh=key,
@@ -100,11 +106,16 @@ def compile_model(geometry):
 
 
 class FullRacks(VialEnv):
+    bias_mm = 0.0
+
     def __init__(self):
         with np.load(MODEL / "model.npz") as data:
             self.geometry = dict(data)
         super().__init__(
-            "dense", 1920, tips="v9", builder=lambda *a, **kw: compile_model(self.geometry)
+            "dense",
+            1920,
+            tips="v9",
+            builder=lambda *a, **kw: compile_model(self.geometry),
         )
         self.info["jaw"].update(pad_thickness_mm=0.0, command_width_mm=SPEC["entry_mm"])
         assert SPEC["parts"] == 2 and SPEC["material"] == "PLA"
@@ -130,24 +141,28 @@ class FullRacks(VialEnv):
         camera[:3, :3] = station.CV_TO_GL
         camera[:3, 3] = [0.230, -0.071, 1.220]
         flange = camera @ np.linalg.inv(station.REG["wrist"]["flange_from_cv_m"])
-        self.start = self.ik.solve(flange, np.array([0.107, 1.067, -1.385, 1.439, 0.0486, 0.0836]))
+        self.start = self.ik.solve(
+            flange, np.array([0.107, 1.067, -1.385, 1.439, 0.0486, 0.0836])
+        )
 
     def initial_state(self, src, dst):
         stock = [src] + [s for s in self.home if s != src]
         q = self.model.key_qpos[0].copy()
-        q[:8] = [*self.start, ENTRY / 2, -ENTRY / 2]
+        half = SPEC["entry_mm"] / 2000.0
+        q[:8] = [*self.start, half, -half]
         q[self.zero :].reshape(200, 7)[:, :3] = [self.home[s] for s in stock]
         return stock, q
 
     def plan_for(self, src, dst):
         frame = np.eye(4)
-        frame[:3, :3] = Rotation.from_euler("x", 17, degrees=True).as_matrix() @ np.diag(
-            [1.0, -1.0, -1.0]
-        )
+        frame[:3, :3] = Rotation.from_euler(
+            "x", 17, degrees=True
+        ).as_matrix() @ np.diag([1.0, -1.0, -1.0])
         # Match the existing 3.70 mm datum. Added tip length is in the mesh.
         z = self.info["geometry"]["rack"]["tube_top_m"] - 3.7 * 0.001
         point = self.info["slots"][src] + np.array([0.0, 0.0, z])
         frame[:3, 3] = point - frame[:3, :3] @ self.info["pinch_in_flange_m"]
+        frame[2, 3] += self.bias_mm * 0.001
         q = np.array(self.orders["AF5"]["grasp_joints"])
         path = []
         for h in np.linspace(0.0, 0.036, 19)[:13]:

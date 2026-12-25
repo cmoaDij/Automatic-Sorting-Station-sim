@@ -1,53 +1,70 @@
 {
   "material": "PLA",
   "components": 2,
-  "extension_mm": 2.2,
-  "end_z_mm": -7.65,
-  "entry_mm": 4.4,
+  "extension_mm": 5.2,
+  "end_z_mm": -10.65,
+  "entry_mm": 6.800000000000001,
+  "inset_mm": 1.2,
+  "close_mm": 5.4,
+  "datum_mm": 4.4,
+  "red_end_depth_mm": 13.1,
+  "shaft_depth_mm": 13.15,
   "wall_y_mm": 5.96,
-  "foot_y_mm": 5.6,
+  "foot_y_mm": 5.68,
+  "spine_mm": 6.28,
+  "relief_mm": 6.1,
+  "neck_z_mm": -0.93,
   "clearance_mm": [
-    0.47,
-    0.275
+    0.3615,
+    0.34
   ],
   "tangent_center_mm": 0.33,
   "width_mm": 2.6,
   "bands": [
     {
-      "z0": 0.48,
-      "z1": 3.12,
-      "r": 5.452,
-      "slope": 0.04,
-      "run": 0.36,
-      "seat": 5.690319872102298
+      "z0": -8.4,
+      "z1": -1.66,
+      "lo": -8.4,
+      "hi": -2.0,
+      "r": 6.7907,
+      "slope": -0.048,
+      "seat": 6.726319872102298,
+      "shift": 1.2,
+      "seat_slope": 0.0
     },
     {
-      "z0": -7.2,
-      "z1": -2.4,
-      "r": 6.16979375,
-      "slope": 0.016,
-      "run": 0.4,
-      "seat": 6.390319872102298
+      "z0": -10.34,
+      "z1": -8.4,
+      "lo": -10.23,
+      "hi": -9.45,
+      "r": 6.24,
+      "slope": 0.0,
+      "seat": 6.390319872102298,
+      "shift": 1.2
     }
   ],
-  "tip_below_cap_mm": 11.350000000000001,
-  "above_divider_mm": 3.6500000000000004,
+  "tip_below_cap_mm": 14.350000000000001,
+  "above_divider_mm": 0.6500000000000004,
+  "working_range_mm": [
+    5.7,
+    13.93
+  ],
   "assembly": [
     {
       "state": "entry",
-      "slide": 4.4,
-      "min_gap_mm": 5.3999999999999995
+      "slide": 6.800000000000001,
+      "min_gap_mm": 7.1
     },
     {
       "state": "free",
-      "slide": 3.0,
-      "min_gap_mm": 3.999999999999999
+      "slide": 5.4,
+      "min_gap_mm": 5.699999999999999
     },
     {
       "state": "closed",
       "slide": 0.0,
-      "min_gap_mm": 0.9999999999999991
+      "min_gap_mm": 0.2999999999999994
     }
   ],
-  "land_area_mm2": 0.4150697940025039
+  "land_area_mm2": 0.2749738376466374
 }

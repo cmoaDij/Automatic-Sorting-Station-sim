@@ -81,9 +81,11 @@ def loads(path, j, spec, refine):
     for sign in (1, -1):
         for band in bands:
             slope = band["slope"]
-            d = (vt[:, :, 0] + sign * vt[:, :, 1]) / sqrt(2) + slope * vt[:, :, 2]
+            d = (vt[:, :, 0] + spec["inset_mm"] + sign * vt[:, :, 1]) / sqrt(
+                2
+            ) + slope * vt[:, :, 2]
             mask = np.max(abs(d - band["r"]), axis=1) < 1.0e-5
-            length = band["z1"] - band["z0"] - 2 * band["run"]
+            length = band["hi"] - band["lo"]
             target = spec["width_mm"] * length * hypot(1, slope)
             assert abs(area[mask].sum() - target) < 1.0e-4
             load(mask, [1.0, sign, sqrt(2) * slope])
@@ -147,7 +149,7 @@ def loads(path, j, spec, refine):
     return summary
 
 
-def condense(p, j, spec, refine, strip):
+def condense(p, j, spec, refine, strip, include_upper=False):
     m = mesh_of(p, refine)
     b = Basis(m, ElementVector(ElementTetP1()), intorder=1)
     lam, mu = lame_parameters(2000.0, 0.36)
@@ -170,20 +172,24 @@ def condense(p, j, spec, refine, strip):
     x, y, z = verts.mean(1).T
     columns = []
     cells = []
+    red, shaft = spec["bands"]
+    bottom, top = shaft["hi"], red["lo"]
+    shoulder = (shaft["r"] - (red["r"] - red["slope"] * top)) / (top - bottom)
+    flare = dict(lo=bottom, hi=top, r=shaft["r"] + shoulder * bottom, slope=shoulder)
     for side, sign in enumerate((1, -1)):
-        t = (x - sign * y) / sqrt(2)
-        for i, band in enumerate(spec["bands"]):
+        t = (x + spec["inset_mm"] - sign * y) / sqrt(2)
+        for i, band in ((0, red), (1, flare), (1, shaft)):
             slope = band["slope"]
             dist = (
-                (verts[:, :, 0] + sign * verts[:, :, 1]) / sqrt(2)
+                (verts[:, :, 0] + spec["inset_mm"] + sign * verts[:, :, 1]) / sqrt(2)
                 + slope * verts[:, :, 2]
                 - band["r"]
             )
             face = (np.max(abs(dist), axis=1) < 1e-5) & (
                 abs(t - spec["tangent_center_mm"]) < 0.45
             )
-            lo, hi = band["z0"] + band["run"], band["z1"] - band["run"]
-            edges = np.linspace(lo, hi, 1 + max(2, round((hi - lo) / strip)))
+            lo, hi = band["lo"], band["hi"]
+            edges = np.linspace(lo, hi, 1 + max(1, round((hi - lo) / strip)))
             for start, end in zip(edges, edges[1:]):
                 mask = face & (start <= z) & (z < end)
                 a = area[mask]
@@ -202,6 +208,36 @@ def condense(p, j, spec, refine, strip):
                 cells.append(
                     [2 * side + i, pos, band["r"] - slope * pos, slope, float(a.sum())]
                 )
+        if include_upper:
+            # Include the lead-in and the exposed solid all the way up to the
+            # cap top. Select actual inward-facing boundary triangles,
+            # including the curved change of section inherited from V8.
+            n = np.cross(verts[:, 1] - verts[:, 0], verts[:, 2] - verts[:, 0])
+            adjacent = m.f2t[0, m.boundary_facets()]
+            inward = work.apply(m.p.T[m.t[:, adjacent].T].mean(1)) - verts.mean(1)
+            n *= np.sign(np.sum(n * inward, axis=1))[:, None]
+            nr = (n[:, 0] + sign * n[:, 1]) / sqrt(2.0)
+            radius = (x + spec["inset_mm"] + sign * y) / sqrt(2.0)
+            front = (
+                (nr > 0) & (abs(t - spec["tangent_center_mm"]) < 0.45) & (y * sign > 0)
+            )
+            edges = np.linspace(red["hi"], 3.70, 1 + round((3.70 - red["hi"]) / strip))
+            for start, end in zip(edges, edges[1:]):
+                mask = front & (start <= z) & (z < end)
+                a = area[mask]
+                assert len(a) > 0, (j, start, end)
+                slope = n[mask, 2].sum() / nr[mask].sum()
+                pos = float(a @ z[mask] / a.sum())
+                d = float(a @ radius[mask] / a.sum())
+                load = np.zeros(m.nvertices)
+                np.add.at(load, tri[mask], a[:, None] / 3)
+                direction = work.inv().apply([1.0, sign, sqrt(2.0) * slope])
+                columns.append(
+                    np.outer(
+                        load / load.sum(), direction / np.linalg.norm(direction)
+                    ).ravel()
+                )
+                cells.append([4 + side, pos, d, slope, float(a.sum())])
     F = np.array(columns).T
     rhs = matrix(F[free])
     cholmod.linsolve(A, rhs)
@@ -227,12 +263,16 @@ def condense(p, j, spec, refine, strip):
 
 def contacts(doc, E, z, errors):
     idx, x, r, s, area = np.asarray(doc["sections"]).T
-    cap = np.interp(
-        x + z,
-        [-7.9, -1.50, -0.70, 2.75, 3.05, 3.70],
-        [6.05, 5.78, 5.01, 4.872, 4.86, 4.50],
+    height = 3.7 - (x + z)
+    shell = np.interp(
+        height,
+        [0.0, 0.65, 0.95, 4.4, 5.2, 11.6, 12.1, 12.75, 13.1],
+        [4.5, 4.86, 4.872, 5.01, 5.78, 6.05, 6.05, 5.93, 5.56],
+        left=0.0,
+        right=0.0,
     )
-    cap = np.where(x + z > 3.7, 0.0, cap)
+    neck = np.interp(height, [12.50, 13.15], [5.55, 5.90], left=0.0)
+    cap = np.maximum(shell, neck)
     slope_scale = np.hypot(1.0, s)
     a = 1 / np.sqrt(2.0) / slope_scale
     # Single-sided force feedback from the original slide position servo.
@@ -314,6 +354,9 @@ def main():
                 flush=True,
             )
             docs.append(condense(path, j, spec, refine, strip))
+            (out / f"strip_{refine}_{strip}_J{j}.json").write_text(
+                json.dumps(docs[-1], indent=2) + "\n", encoding="utf8", newline="\n"
+            )
         rows = sweep(docs)
         with (out / f"strip_{refine}_{strip}.csv").open(
             "w", encoding="utf8", newline=""

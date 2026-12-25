@@ -44,7 +44,9 @@ def layers(points):
         normal = sum(r[2] for r in band)
         stats[name + "_count"] = len({(j, p) for j, p, f, z in band})
         stats[name + "_N"] = normal
-        stats[name + "_center_mm"] = sum(f * z for j, p, f, z in band) / normal if normal else None
+        stats[name + "_center_mm"] = (
+            sum(f * z for j, p, f, z in band) / normal if normal else None
+        )
         stats[name + "_deepest_mm"] = max((r[-1] for r in band), default=None)
     u, l = (stats[name + "_center_mm"] for name in ("upper", "lower"))
     stats["span_mm"] = l - u if u is not None and l is not None else None

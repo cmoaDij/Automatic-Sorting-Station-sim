@@ -7,12 +7,17 @@ import os
 from concurrent.futures import ProcessPoolExecutor
 from multiprocessing import get_context
 
-for key in ("OPENBLAS_NUM_THREADS", "MKL_NUM_THREADS", "OMP_NUM_THREADS", "NUMEXPR_NUM_THREADS"):
+for key in (
+    "OPENBLAS_NUM_THREADS",
+    "MKL_NUM_THREADS",
+    "OMP_NUM_THREADS",
+    "NUMEXPR_NUM_THREADS",
+):
     os.environ[key] = "1"
 
 import mujoco as mj
 import numpy as np
-from cell import ADDRESSES, ENTRY, FullRacks
+from cell import ADDRESSES, ENTRY, SPEC, FullRacks
 from common import ROOT
 from contact import layers, snapshot
 from m2_retention import MIN_FINGER_NORMAL_N
@@ -21,6 +26,8 @@ from vial_task.transfer import Transfer
 
 
 class Pick(Transfer):
+    target_mm = SPEC["close_mm"]
+
     def monitor(self):
         super().monitor()
         s = self.s
@@ -40,7 +47,10 @@ class Pick(Transfer):
         n = max(30, int(np.ceil(180 * np.max(abs(diff) / self.motion.arm.speed))))
         self.drive(
             "approach",
-            ((start + diff * t * t * (3 - 2 * t), ENTRY) for t in np.arange(1, n + 1) / n),
+            (
+                (start + diff * t * t * (3 - 2 * t), ENTRY)
+                for t in np.arange(1, n + 1) / n
+            ),
         )
         self.wait("settle", 16)
         if s.contacts.floor != s.src[0]:
@@ -48,12 +58,16 @@ class Pick(Transfer):
         self.follow("descent", path)
         self.wait("pause", 16)
         self.entry = snapshot(s, s.geometry, mj)
-        self.grip("clamp", 0.003, 60)
+        self.grip("clamp", self.target_mm * 0.001, 60)
         self.wait("close", 15)
+        self.ctrl_mm = (s.data.ctrl[6] - s.data.ctrl[7]) * 1000
+        self.slide_mm = (s.data.qpos[6] - s.data.qpos[7]) * 1000
         if min(s.contacts.loads) < MIN_FINGER_NORMAL_N:
             raise Stop("no_bilateral_grip")
         z = s.relative(s.src)[0][2]
-        self.follow("lift", self.motion.move(np.array([0.0, 0.0, 36.0]) * 0.001, 30 * 0.001))
+        self.follow(
+            "lift", self.motion.move(np.array([0.0, 0.0, 36.0]) * 0.001, 30 * 0.001)
+        )
         self.wait("hold", 60)
         self.result["lift_mm"] = 1000 * (s.relative(s.src)[0][2] - z)
         if s.relative(s.src)[0][2] <= 0:
@@ -80,7 +94,9 @@ def run(source):
         stage=r["phase"],
         warning_count=int(sum(r["warnings"])),
         steps=r["steps"],
-        min_jaw_N=float(min(r["min_pad_n"])) if r.get("min_pad_n") is not None else None,
+        min_jaw_N=float(min(r["min_pad_n"]))
+        if r.get("min_pad_n") is not None
+        else None,
         initial_supported=r.get("initial_supported"),
         lift_mm=r.get("lift_mm"),
         max_drift_mm=r.get("max_grip_drift_mm"),
@@ -90,14 +106,18 @@ def run(source):
     )
     if r["success"]:
         assert r["initial_supported"] == 200 and r["phase"] == "hold"
-        assert r["max_grip_drift_mm"] <= 0.4 and min(r["min_pad_n"]) >= MIN_FINGER_NORMAL_N
+        assert (
+            r["max_grip_drift_mm"] <= 0.4 and min(r["min_pad_n"]) >= MIN_FINGER_NORMAL_N
+        )
         result.update(layers(pick.held["points"]))
     return result
 
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("slots", nargs="*", help="Space-separated slot names. Omit with --all.")
+    parser.add_argument(
+        "slots", nargs="*", help="Space-separated slot names. Omit with --all."
+    )
     parser.add_argument(
         "--all", action="store_true", help="Check both full racks, one reset per slot."
     )
@@ -107,7 +127,9 @@ def main():
         parser.error("Choose --all or a list of slots.")
     slots = ADDRESSES if args.all else [s.upper() for s in args.slots]
     if len(set(slots)) != len(slots) or not set(slots).issubset(ADDRESSES):
-        parser.error("Expected distinct rack A/B addresses with rows ABCDEFGHJK and columns 1-10.")
+        parser.error(
+            "Expected distinct rack A/B addresses with rows ABCDEFGHJK and columns 1-10."
+        )
     if args.workers == 1:
         init()
         rows = [run(s) for s in slots]
