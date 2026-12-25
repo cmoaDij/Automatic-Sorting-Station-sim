@@ -1,5 +1,7 @@
 # Automatic Sorting Station · V9
 
+> **The +2.20 mm prototype has been retired. Hold fabrication until the narrow jaw revision is published.**
+
 [V9 一体式 PLA 加长夹指](V9/README.md)
 
 The earlier design with bonded pads is retired. The revised V9 uses one PLA part per jaw. No hardware validation has been performed.
