@@ -38,6 +38,35 @@ MuJoCo 3.17.0，动力学 1,920 Hz，控制 120 Hz。使用已知源孔，每次
 
 ![逐孔最大相对漂移](figures/loaded.png)
 
+## 下发零目标时的提离和回放
+
+闭得更窄可以提早接触试管。带管时滑块会提前停止，反馈接近零并非夹持稳定的判据。以下数字来自工作站的两个独立滑块，实物联动方式和传感器换算尚未验证。
+
+| 零目标下的提离 | 保持通过 | 闭合时滑块合计中位数 |
+| --- | --- | --- |
+| 原高度 | 200 / 200 | 5.819 mm |
+| 抬高 2.20 mm | 200 / 200 | 6.186 mm |
+| 抬高 5.20 mm | 200 / 200 | 5.775 mm |
+
+[逐孔结果](results/zero.csv)中，抬高仅用来模拟夹得过浅。对照的旧裸指在抬高 5.20 mm 时，200 孔均无接触。不能反推现场发生了同样的高度偏差。末档未另提取下段接触中心和最深点。
+
+![闭合目标和实到位置](figures/zero.png)
+
+在另行设置的 199 管场景中，每向选 100 条路线，源孔和目标孔各覆盖一遍。闭抓时的模拟宽度与载荷逐单配对相同。两组都已提起并到达目标上方，差别出现在对位与插入。
+
+| 目标时序 | 提离 | 搬运到位后管底到孔心距离 | 整单通过 |
+| --- | --- | --- | --- |
+| [持续零目标](results/zero_transfer.csv) | 200 / 200 | 2.572 至 2.580 mm | 0 / 200 |
+| [提离后恢复常规目标](results/staged_transfer.csv) | 200 / 200 | 最大 0.00682 mm 以内 | 200 / 200 |
+
+持续零目标时，两侧驱动在搬运中可同时达到力限，[两指中点](results/centre_brake.csv)相对安装基准偏移。入孔时 180 次触及邻管，20 次与外框发生干涉，全部保留为失败。分段试验仅利用提离 36 mm 后原有 0.5 秒停留恢复模型常规目标，未改路径、时长、力限或终检要求。上述时序用于解释仿真现象，未用于硬件。
+
+![相同路线的两指中点](figures/centre.png)
+
+[刚体接触统计](results/contact_zones.csv)显示，原高度提离保持时，直管身承担的平均法向力份额在常规目标下为 27.3%，零目标下为 25.4%。抬高 2.20 mm 的零目标组已失去管身接触。计入夹指弯曲后，静力结果中直管身仍有[细小间隙](results/shaft_clearance.csv)。**几何覆盖管身不保证实物在管身处有载荷。**
+
+![刚体和静力计算的差异](figures/force_share.png)
+
 ## 结构与成形误差
 
 [结构复算](src/structural.py)使用两档四面体网格，固定安装端。均匀各向同性假设取弹性模量 2 GPa 和泊松比 0.36。细网格下，3 N 单趾侧载时两指中较大的挠度为 1.194 mm。6 N 由下段一处承担时，计算峰值应力为 59.18 MPa。峰值依赖网格和载荷位置，未测层间强度、冲击、疲劳和蠕变。不能据此给出实物额定载荷。
@@ -62,6 +91,7 @@ uv run --isolated --python 3.12 --with-requirements requirements-sim.txt -- pyth
 uv run --isolated --python 3.12 --with-requirements requirements-sim.txt -- python src/pickup.py --all --workers 1
 python src/audit.py --replay
 uv run --isolated --python 3.12 --with-requirements requirements-sim.txt -- python src/zero.py --all
+python src/zero.py --audit
 ```
 
 - `design.py` 保留本次发布的 STEP 安装端，重建工作端并做双向布尔差，默认输出到 `work/rebuild/`。仅尺寸研究使用 `--extra-mm`，新几何不会替换冻结模型。`plate.py` 用 lib3mf 严格回读通用双件排版。
