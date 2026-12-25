@@ -30,6 +30,7 @@
 ```sh
 uv run --isolated --python 3.12 --with-requirements requirements-cad.txt -- python src/design.py
 uv run --isolated --python 3.12 --with-requirements requirements-cad.txt -- python src/plate.py
+uv run --isolated --python 3.12 --with-requirements requirements-fea.txt -- python src/structural.py
 uv run --isolated --python 3.12 --with-requirements requirements-sim.txt -- python src/pickup.py AA1 BK8 BF5
 uv run --isolated --python 3.12 --with-requirements requirements-sim.txt -- python src/pickup.py --all --workers 1
 ```
@@ -37,3 +38,18 @@ uv run --isolated --python 3.12 --with-requirements requirements-sim.txt -- pyth
 `design.py` 以本版 STEP 保留安装端，重建一体式夹持面和加长端，再回读 STEP 做双向布尔差。默认输出在 `work/rebuild/`。`--extra-mm` 只用于尺寸研究，结果存入 `work/study/`，不会更新已验证的模型。通用排版由 `plate.py` 重建并通过 lib3mf 严格回读。
 
 `pickup.py` 使用仓库公开的工作站模型和本次的刚性碰撞几何，每次重置为 200 支试管。行标为 A B C D E F G H J K，列号为 1 到 10，地址第一位为架号。全架结果写入 `work/loaded.csv`。提起约 36 mm 并保持 0.5 s，逐帧按已有判据检查双侧法向力与相对漂移。代码中的 `pad` 是工作站旧接触通道名称，V9 不包含软垫或弹性夹层。此复核不使用视觉权重，也不操作设备。
+
+## 侧向挠度与成形偏差
+
+[结构计算](src/structural.py) 用 STEP 重划两档四面体网格。安装端固定，假设均匀各向同性，取弹性模量 2 GPa、泊松比 0.36。较细网格的单趾横向载荷为 3 N，J1 与 J2 尖端挠度分别为 0.462、0.450 mm，峰值应力取二者最大为 15.82 MPa。峰值依赖网格和施力方式。未计打印层间强度、蠕变和疲劳。
+
+计算夹持时再将斜面分为窄条带，求出每条带的柔度，对固定居中的锥形管盖求解只能受压的接触力。对每个夹指的四个面独立给定负、零、正法向误差，四档弹性模量为 1.5、2、2.5 和 3 GPa。每个高度和误差幅度有 2 × 4 × 81 = 648 组。下表统计同一只夹指内两侧均有法向力的组合数。
+
+| 径向误差幅度 | 标称高度 | 夹指偏高 1.10 mm | 夹指偏高 2.20 mm |
+| --- | --- | --- | --- |
+| ±0.05 mm | 648 / 648 | 648 / 648 | 648 / 648 |
+| ±0.10 mm | 600 / 648 | 500 / 648 | 360 / 648 |
+
+[细网格结果](results/fea/strip_1.4_0.35.csv) · [粗网格结果](results/fea/strip_1.0_0.5.csv) · [各载荷工况](results/fea/)
+
+当误差为 ±0.10 mm 时，粗网格在标称高度有 570 组两侧受力。对网格敏感的计数只能用于识别薄弱处。实际概率取决于加工偏差分布、摩擦和管盖形变。
