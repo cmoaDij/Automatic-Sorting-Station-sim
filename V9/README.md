@@ -23,6 +23,23 @@
 - [尺寸参数](design.json) 的滑块位移和指间净距是两个不同量。模型仅在偏置按压时将高度参考抬高 2.20 mm。不能将仿真位移作为真机指令，也不能沿用未复核的旧按压高度。
 - 结构校核为各向同性近似。尖端在单侧 3 N 横向工况下的最大挠度从 0.284 mm 增至 0.462 mm。硬接触对尺寸差敏感，首件需用实物检查双侧接触、插入余量和释放。未执行打印、硬件部署或实机抓取。
 
+## 满架逐孔仿真
+
+MuJoCo 3.17.0，动力学 1,920 Hz、控制 120 Hz，硬质接触对的标称摩擦系数取 0.3655。两架均为满载，每孔使用一次已知孔位轨迹，独立重置。
+
+| 区域 | A 架 | B 架 | 合计 |
+| --- | --- | --- | --- |
+| 角位 | 4 / 4 | 4 / 4 | 8 / 8 |
+| 去角边缘 | 32 / 32 | 32 / 32 | 64 / 64 |
+| 内部 | 64 / 64 | 64 / 64 | 128 / 128 |
+| 提起并保持 | 100 / 100 | 100 / 100 | 200 / 200 |
+
+[逐孔结果](results/loaded.csv)中，最大相对漂移约 0.01173 mm，最低单侧法向载荷约 5.62 N，求解器警告为 0。原监测上限为 0.40 mm，双指最低法向载荷要求为每侧 0.028 N。这里的摩擦和刚性均为模型假设。该测试不覆盖相机误差、成形偏差或实机可靠性。
+
+从匿名克隆的设计提交 `3a42c6f` 独立运行公开的满架脚本，结果为 200 / 200。逐孔对照本地完整工作站记录，提离高度、最小单侧载荷和最大相对漂移的最大绝对差均为 0。两次计算使用同一物理模型，不将它们合并成 400 次独立试验。
+
+![每孔一次，图中数字为微米](figures/loaded.png)
+
 ## 离线复核
 
 使用 Python 3.12，从仓库的 `V9` 目录运行。以下命令用 uv 隔离 CAD 和仿真依赖。
@@ -33,7 +50,10 @@ uv run --isolated --python 3.12 --with-requirements requirements-cad.txt -- pyth
 uv run --isolated --python 3.12 --with-requirements requirements-fea.txt -- python src/structural.py
 uv run --isolated --python 3.12 --with-requirements requirements-sim.txt -- python src/pickup.py AA1 BK8 BF5
 uv run --isolated --python 3.12 --with-requirements requirements-sim.txt -- python src/pickup.py --all --workers 1
+python src/audit.py --replay
 ```
+
+`python src/audit.py` 可直接检查文件摘要和满架统计。加 `--replay` 会读取本机逐孔复跑文件，并逐项核对提离高度、最小载荷和最大漂移。
 
 `design.py` 以本版 STEP 保留安装端，重建一体式夹持面和加长端，再回读 STEP 做双向布尔差。默认输出在 `work/rebuild/`。`--extra-mm` 只用于尺寸研究，结果存入 `work/study/`，不会更新已验证的模型。通用排版由 `plate.py` 重建并通过 lib3mf 严格回读。
 

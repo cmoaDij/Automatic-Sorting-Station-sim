@@ -304,6 +304,7 @@ def main():
             (out / f"fea_J{j}_{refine}.json").write_text(
                 json.dumps(sim, indent=2, default=lambda v: v.item()) + "\n",
                 encoding="utf8",
+                newline="\n",
             )
             print(
                 "3 N lateral deflection (mm)",
