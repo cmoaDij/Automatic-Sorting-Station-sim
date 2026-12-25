@@ -1,8 +1,8 @@
 # Automatic Sorting Station · V9
 
-[V9 加长夹指、试制图和全区域仿真](V9/README.md) · [J1](V9/parts/hard/V9_J1.step) · [J2](V9/parts/hard/V9_J2.step) · [两指 3MF](V9/parts/hard/V9_J1_J2.3mf)
+[V9 一体式 PLA 加长夹指](V9/README.md)
 
-The V9 prototype extends both fingers by 2.20 mm. Its mechanical simulation covers both 10 × 10 racks. Physical performance is unverified. See the [V9 instructions](V9/README.md) for the new entry point and the separate pad dimensions.
+The earlier design with bonded pads is retired. The revised V9 uses one PLA part per jaw. No hardware validation has been performed.
 
 ## Original MuJoCo V5 workflow
 
