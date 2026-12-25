@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.step binary
+*.stl binary
+*.dxf binary
+*.3mf binary
+*.png binary
+*.pdf binary
+*.npz binary

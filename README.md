@@ -1,4 +1,10 @@
-# Automatic Sorting Station · mujoco · V5
+# Automatic Sorting Station · V9
+
+[V9 加长夹指、试制图和全区域仿真](V9/README.md) · [J1](V9/parts/hard/V9_J1.step) · [J2](V9/parts/hard/V9_J2.step) · [两指 3MF](V9/parts/hard/V9_J1_J2.3mf)
+
+The V9 prototype extends both fingers by 2.20 mm. Its mechanical simulation covers both 10 × 10 racks. Physical performance is unverified. See the [V9 instructions](V9/README.md) for the new entry point and the separate pad dimensions.
+
+## Original MuJoCo V5 workflow
 
 Simulation only. Use the central 8 × 8 slots of each rack. The order must go from an occupied slot to a vacant slot on the other rack. Both branches ship the same pick and place actors, D415 pixel map and calibration in `release/`. Wrist RGB supplies local feedback. Shared modules and assets retain their original paths for imports and scene references.
 

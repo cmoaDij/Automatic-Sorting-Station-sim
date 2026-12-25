@@ -1,0 +1,20 @@
+{
+  "sha256": "5cd7f349da5d839c9d1455c085d491a4e41c8ffcef3b92c93889ab7d6039b4d2",
+  "dimensions_mm": {
+    "UPPER": [
+      2.8,
+      2.8
+    ],
+    "LOWER": [
+      2.8,
+      4.4
+    ]
+  },
+  "closed_polylines": {
+    "UPPER": 4,
+    "LOWER": 4
+  },
+  "thickness_including_adhesive_mm": 0.4,
+  "units": "mm",
+  "kerf_compensation": false
+}
