@@ -1,9 +1,10 @@
 {
+  "V9_drawing.pdf": "5c60f650dfd9b3ba1ab56f582780364adab993147abd663936a008abf299b7a5",
   "check/compiled/model.json": "02fad3eca08096f36ad1330249811375affd1875a51c62d6a4ce22b8fc6ad1a0",
   "check/compiled/model.npz": "9c47ac48a1ad0ceef67972ae4a6dfb0d37a3a9d107a18939c1866a51efd85add",
   "design.json": "c6c0498ea3ff374b2582160e1719a765cf7e3d3a4c4059567aae089eb2a06baf",
   "figures/aperture.png": "8c5cb87895a60583381d5ca18fd30a4286dc20a93afe9a04f8814dd6cd42d71c",
-  "figures/loaded.png": "9824a1f8327de02713e4aaaf26d569377abc0766316c0826c23944ef146d0c0e",
+  "figures/loaded.png": "914b8b2613496f35eb58f661494e42f64d67d857d213d5a62da3c6a17cc1c6c7",
   "figures/spread.png": "57c73fd836bdee1f7c53d20ac02d5e744df3e52667ce0b5abfca7273525d418b",
   "parts/hard/V9_J1.step": "368eeba52d9cc816b47a27536899289a7ec500f25556677198f649876863ae6f",
   "parts/hard/V9_J1.stl": "f4be889dc837ea5775b906ce12e3265eccb2db2fbf2d460888ee570e4fc42dc7",
@@ -21,9 +22,13 @@
   "results/fea/fea_J2_1.4.json": "c8204a018fb0e7772bc2728db172f6d22a8532ed17f07b3783b96d4dd2f5e4fb",
   "results/fea/strip_1.0_0.5.csv": "43b375710a9dfebed16fdbc5efeb6e5f2cc8986142ba092d9e892ff4ca021beb",
   "results/fea/strip_1.4_0.35.csv": "06500ab794438b22da51943fc9939721b7d8283d4ae8de6f4052b3cffffa5776",
+  "results/fea_linux/fea_J1_1.0.json": "f7d460880ef8e14d4bb5131b3c464b4004478cd9776fe4761dd23a28c42b724e",
+  "results/fea_linux/fea_J2_1.0.json": "84c761687db9a3e5c777266195440e1c3157a1047bf0dfafd7bbb8c54a24aa9f",
+  "results/fea_linux/static_stop.csv": "deb5ed1226915fe5f4adc50eab6f6a00d42efa231812d898008235ac80347326",
+  "results/fea_linux/strip_1.0_0.5.csv": "ba55a12190984ea138db35ff58bccd8d451025f42a4643b0e5a36499fadcfae3",
+  "results/fea_linux/upper.csv": "3fbc49edbdda6ecc8b0dce0853ce7089bb5df91e4705285a8c0a8fa8f067bf6d",
   "results/first_touch.csv": "d87af9c033aa12435f31def5a5edb574ad4d7dfbdc4a881fac3f274a802e6c00",
-  "results/loaded.csv": "e0157422038984df58ea4150e4ac6a3ab5ef885ee1cba25bd07bf485cc9c605d",
+  "results/loaded.csv": "7f8e5386c5ae41f578e26d9789208e9ffa337ccc9ab408904620d0a61162659f",
   "results/static_stop.csv": "f4fa83105a3024ef59ab749a74e4f78c66c842a56d916b134aa514424edd476a",
-  "results/upper.csv": "944b395d4d45c5d17aec3ee32499cd2e0f7a2095a722d814eeac7547a134dea3",
-  "V9_drawing.pdf": "5c60f650dfd9b3ba1ab56f582780364adab993147abd663936a008abf299b7a5"
+  "results/upper.csv": "944b395d4d45c5d17aec3ee32499cd2e0f7a2095a722d814eeac7547a134dea3"
 }

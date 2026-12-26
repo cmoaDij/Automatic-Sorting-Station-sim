@@ -1,9 +1,9 @@
 """V9 gripper in the public MuJoCo station. No device interface."""
 
-from copy import deepcopy
 import json
 import os
 import sys
+from copy import deepcopy
 from xml.etree import ElementTree as ET
 
 import mujoco as mj
@@ -15,7 +15,7 @@ from common import ROOT, sha
 sys.path[:0] = [
     str(ROOT.parent / x) for x in ("mujoco_sim", "tasks/automatic_sorting_station")
 ]
-from handoff_v5 import station as station
+from handoff_v5 import station
 from mj_station.plan import ArmPath
 from mj_station.station import Stop
 from vial_task.environment import VialEnv
@@ -48,16 +48,16 @@ def attach(tree, geometry, j):
         ET.SubElement(
             tree.find("asset"), "mesh", name=key, vertex=station.vector(points.ravel())
         )
-        props = dict(
-            name=f"Robot_gripper_link{j}_FingerCAD_{label}",
-            mesh=key,
-            type="mesh",
-            mass="0",
-            margin="0",
-            group="3",
-            rgba="0 0 0 0",
-            friction=".3655 .0001 .00001",
-        )
+        props = {
+            "name": f"Robot_gripper_link{j}_FingerCAD_{label}",
+            "mesh": key,
+            "type": "mesh",
+            "mass": "0",
+            "margin": "0",
+            "group": "3",
+            "rgba": "0 0 0 0",
+            "friction": ".3655 .0001 .00001",
+        }
         if bearing:
             # The material pair is the hard PLA surface and cap. Normal contact
             # parameters come from the same defaults as the rest of the fork.
@@ -71,12 +71,12 @@ def attach(tree, geometry, j):
         add(f"Bearing_{k}", geometry[f"land{j}_{k}"], True)
 
 
-def compile_model(geometry):
+def compile_model(geometry, count):
     tree = station.scene_tree("A", False)
     tree.find("compiler").set("assetdir", os.path.relpath(SCENE))
     world = tree.find("worldbody")
-    # 200 separately simulated vials. The source gets the detailed cap.
-    for i in range(station.COUNT, 200):
+    # Each vial is free. The source gets the detailed cap.
+    for i in range(station.COUNT, count):
         other = deepcopy(world.find("body[@name='vial_1']"))
         other.set("name", f"vial_{i}")
         other.find("freejoint").set("name", f"free_{i}")
@@ -106,7 +106,9 @@ def compile_model(geometry):
 
 
 class FullRacks(VialEnv):
+    count = 200
     bias_mm = 0.0
+    bias_xy_mm = (0.0, 0.0)
 
     def __init__(self):
         with np.load(MODEL / "model.npz") as data:
@@ -115,7 +117,7 @@ class FullRacks(VialEnv):
             "dense",
             1920,
             tips="v9",
-            builder=lambda *a, **kw: compile_model(self.geometry),
+            builder=lambda *a, **kw: compile_model(self.geometry, self.count),
         )
         self.info["jaw"].update(pad_thickness_mm=0.0, command_width_mm=SPEC["entry_mm"])
         assert SPEC["parts"] == 2 and SPEC["material"] == "PLA"
@@ -135,7 +137,7 @@ class FullRacks(VialEnv):
         self.rigid = self.contacts.fingers & (self.contacts.pad == 0)
         assert self.model.neq == 0 and np.count_nonzero(self.contacts.pad) == 8
         assert set(self.home) == set(ADDRESSES)
-        assert len(self.model.key_qpos[0, self.zero :]) == 200 * 7
+        assert len(self.model.key_qpos[0, self.zero :]) == self.count * 7
         self.ik = ArmPath(self.model, mj.MjData(self.model), self.info)
         camera = np.eye(4)
         camera[:3, :3] = station.CV_TO_GL
@@ -146,14 +148,16 @@ class FullRacks(VialEnv):
         )
 
     def initial_state(self, src, dst):
-        stock = [src] + [s for s in self.home if s != src]
+        stock = [src] + [
+            s for s in self.home if s != src and (self.count == 200 or s != dst)
+        ]
         q = self.model.key_qpos[0].copy()
         half = SPEC["entry_mm"] / 2000.0
         q[:8] = [*self.start, half, -half]
-        q[self.zero :].reshape(200, 7)[:, :3] = [self.home[s] for s in stock]
+        q[self.zero :].reshape(self.count, 7)[:, :3] = [self.home[s] for s in stock]
         return stock, q
 
-    def plan_for(self, src, dst):
+    def pose(self, src):
         frame = np.eye(4)
         frame[:3, :3] = Rotation.from_euler(
             "x", 17, degrees=True
@@ -162,7 +166,11 @@ class FullRacks(VialEnv):
         z = self.info["geometry"]["rack"]["tube_top_m"] - 3.7 * 0.001
         point = self.info["slots"][src] + np.array([0.0, 0.0, z])
         frame[:3, 3] = point - frame[:3, :3] @ self.info["pinch_in_flange_m"]
-        frame[2, 3] += self.bias_mm * 0.001
+        frame[:3, 3] += np.array([*self.bias_xy_mm, self.bias_mm]) * 0.001
+        return frame
+
+    def plan_for(self, src, dst):
+        frame = self.pose(src)
         q = np.array(self.orders["AF5"]["grasp_joints"])
         path = []
         for h in np.linspace(0.0, 0.036, 19)[:13]:

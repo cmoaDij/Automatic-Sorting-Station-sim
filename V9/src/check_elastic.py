@@ -1,5 +1,6 @@
 """Compare the four remeshed cases and pressure calculations with release data."""
 
+import argparse
 import csv
 import json
 from math import isclose
@@ -33,6 +34,14 @@ def read(path):
 
 
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument(
+        "--reference",
+        choices=("windows", "linux"),
+        default="windows",
+        help="Gmsh builds differ on the coarse mesh. The fine mesh uses one shared reference.",
+    )
+    reference = parser.parse_args().reference
     results = ROOT / "results"
     files = sorted((results / "fea").glob("fea_J*.json")) + sorted(
         (results / "fea").glob("strip_*.csv")
@@ -45,6 +54,8 @@ def main():
             / ("" if path.name == "static_stop.csv" else "fea")
             / path.name
         )
+        if reference == "linux" and "1.4" not in path.name:
+            path = results / "fea_linux" / path.name
         diff = list(fields(read(path), read(local), path.name))
         print(path.name, len(diff), "compared, max absolute difference", max(diff))
 

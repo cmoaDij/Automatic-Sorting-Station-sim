@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'">
+<title>V9 · 双架逐孔验证</title>
+<style>
+:root{color-scheme:light;--ink:#102f36;--muted:#486467;--paper:#f2f6f5;--line:#d0e0de;--sea:#096e69;--sky:#e5f4f0;--bad:#ac391f}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--paper);font:15px/1.5 system-ui,"Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+main{width:min(1180px,96%);margin:26px auto}
+header,nav,.row,.split,.choices,.legend{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+h1,h2,h3,p,dl,dd{margin:0}
+h1{font-size:clamp(23px,3.1vw,34px);font-weight:720;letter-spacing:.02em}
+h2{font-size:18px}
+h3{font-size:16px}
+header,.split{justify-content:space-between}
+.kicker{color:var(--sea);font-weight:700;letter-spacing:.09em;font-size:12px;margin-bottom:3px}
+.badge{color:var(--muted);background:white;border:1px solid var(--line);padding:6px 11px;border-radius:7px;font-size:13px}
+button,select{color:var(--ink);border:1px solid var(--line);background:white;border-radius:7px;padding:8px 14px;font:inherit;font-weight:600;cursor:pointer}
+button:hover,select:hover{border-color:var(--sea)}
+button:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #e89233;outline-offset:1px}
+button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:white}
+button:disabled{opacity:.55;cursor:default}
+nav{margin:19px 0 12px;gap:7px}
+#controls,.rack,aside,.breakdown{background:white;border:1px solid var(--line);border-radius:13px;padding:16px}
+#controls{padding:14px 19px}
+#controls .split{gap:12px}
+#controls label{font-size:13px;color:var(--muted)}
+#controls select{min-width:170px;background:var(--paper)}
+#next{font-size:13px;border-color:#bdd5d2}
+#numbers{font-size:13px;color:var(--muted);display:flex;align-items:baseline;gap:9px;flex-wrap:wrap}
+#score{font-size:25px;line-height:1.1;color:var(--sea)}
+#hint{margin-top:9px;color:var(--muted);font-size:14px}
+.layout{display:grid;grid-template-columns:1fr 1fr minmax(238px,.7fr);gap:12px;margin:12px 0;align-items:stretch}
+.rack{min-width:0;padding:16px 18px 17px 13px}
+.rack .split{margin-left:6px}
+.summary{font-size:13px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:16px repeat(10,minmax(0,1fr));gap:clamp(3px,.4vw,6px);margin-top:13px}
+.grid span{display:grid;place-content:center;line-height:16px;color:var(--muted);font-size:12px;font-weight:600}
+.grid button{width:100%;min-width:0;padding:0;font-size:clamp(12px,1.1vw,15px);aspect-ratio:1;line-height:1;border:1px solid transparent;border-radius:22%;font-weight:700}
+.grid .pass,.key.pass{background:#d3eee8;color:var(--sea)}
+.grid .fail,.key.fail{background:var(--bad);color:white}
+.grid .absent,.key.absent{background:#eff2f2;color:#829195}
+.grid button[aria-current=true]{box-shadow:0 0 0 2px #fff,0 0 0 4px var(--ink);z-index:1}
+.grid button:hover{border-color:var(--ink)}
+.legend{gap:18px;justify-content:center;margin:12px 0 18px;font-size:13px;color:var(--muted)}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.key{display:inline-grid;place-content:center;width:23px;height:23px;font-size:13px;border-radius:5px}
+aside{min-width:0}
+#slot{font:700 28px/1.3 ui-monospace,Consolas,monospace}
+#zone{background:var(--paper);padding:3px 9px;border-radius:6px;color:var(--muted)}
+#outcome{margin:10px 0;font-size:16px;font-weight:700;color:var(--sea)}
+#outcome.bad{color:var(--bad)}
+#errors{list-style:none;padding:0;margin:0 0 16px;max-height:120px;overflow:auto;color:var(--bad);font-size:13px;overflow-wrap:anywhere}
+aside h3{padding:13px 0 6px;border-top:1px solid var(--line);font-size:14px}
+dl div{display:flex;justify-content:space-between;gap:8px;font-size:13px;padding:5px 0}
+dt{color:var(--muted)}
+dd{font-weight:650}
+small,footer{display:block;font-size:12px;color:var(--muted);line-height:1.7}
+small{margin-top:9px}
+.breakdown{padding:14px 20px}
+summary{font-weight:700;cursor:pointer}
+table{width:100%;text-align:right;border-collapse:collapse;margin:10px 0 2px;font-size:14px}
+th,td{padding:7px 4px;border-top:1px solid var(--line)}
+th:first-child,td:first-child{text-align:left}
+footer{margin:15px 0 30px}
+@media(max-width:1000px){
+.layout{grid-template-columns:repeat(2,minmax(0,1fr))}aside{grid-column:1/-1}
+dl{display:grid;grid-template-columns:repeat(2,1fr);column-gap:23px}
+}
+@media(max-width:650px){
+main{width:94%;margin:15px auto}nav button{font-size:13px;padding:8px 10px}
+.layout{grid-template-columns:1fr}.grid{gap:5px}
+#controls{padding:13px 14px}.legend{gap:10px;font-size:12px}
+#controls select{min-width:0;max-width:100%;font-size:14px}
+dl{grid-template-columns:1fr}table{font-size:12px}.breakdown{padding:13px}
+#numbers{gap:6px}#score{font-size:21px}
+}
+@media print{main{width:100%;margin:0}.layout{grid-template-columns:1fr 1fr}aside{grid-column:1/-1}#next,nav button[aria-pressed=false]{display:none}*{print-color-adjust:exact} .rack,aside,.breakdown{break-inside:avoid}}
+</style>
+<main>
+<header>
+<div><div class="kicker">自动分拣工作站　/　V9　/　PLA</div><h1>双架逐孔验证</h1></div>
+<div class="badge">MuJoCo 离线仿真　·　尚无实机记录</div>
+</header>
+<nav id="tabs" aria-label="验证类别"></nav>
+<section id="controls">
+ <div class="split">
+  <div class="choices"><label for="scenario">工况</label><select id="scenario"></select><button id="next">下一个异常孔</button></div>
+  <div id="numbers"><span>通过次数</span><strong id="score"></strong><span id="tested"></span></div>
+ </div>
+ <p id="hint"></p>
+</section>
+<div class="layout">
+<section class="rack"><div class="split"><h2>A 架</h2><span class="summary" id="sumA"></span></div>
+<div class="grid" id="A" role="group" aria-label="A 架孔位"></div></section>
+<section class="rack"><div class="split"><h2>B 架</h2><span class="summary" id="sumB"></span></div>
+<div class="grid" id="B" role="group" aria-label="B 架孔位"></div></section>
+<aside aria-live="polite">
+<div class="split"><h2 id="slot"></h2><span id="zone"></span></div>
+<p id="outcome"></p><ul id="errors"></ul>
+<h3>该孔的满架提起对照</h3>
+<dl>
+<div><dt>标称受力深度</dt><dd id="normal"></dd></div>
+<div><dt>偏高时受力深度</dt><dd id="raised"></dd></div>
+<div><dt>标称最大漂移</dt><dd id="drift"></dd></div>
+<div><dt>标称单侧最小力</dt><dd id="force"></dd></div>
+<div><dt>0 目标 · 原高滑块</dt><dd id="zslide"></dd></div>
+<div><dt>0 目标 · 高 2.20</dt><dd id="hslide"></dd></div>
+<div><dt>0 目标 · 高 5.20</dt><dd id="eslide"></dd></div>
+<div><dt>标称双指触红盖</dt><dd id="atcap"></dd></div>
+<div><dt>标称双指触管身</dt><dd id="atbody"></dd></div>
+</dl>
+<small>受力深度从盖顶向下量，偏高组抬升 2.20 mm。0 目标栏为原高及两种人为抬升下，闭合后两滑块的位移之和。与实物间距需分别标定。承力区域取原高、常规目标的刚体保持值，PLA 形变会改变受力位置。</small>
+</aside>
+</div>
+<div class="legend"><span><b class="key pass">✓</b>全部通过</span><span><b class="key fail">1</b>数字表示未通过次数</span><span><b class="key absent">–</b>此组未测</span><span>点击孔位或使用方向键查看</span></div>
+<details class="breakdown" open><summary>本组分区通过次数</summary>
+<table><thead><tr><th>区域</th><th>角位</th><th>去角边缘</th><th>内部</th><th>合计</th></tr></thead><tbody id="regions"></tbody></table>
+</details>
+<footer>编号规则以 AA1 为例，第一个 A 是料架，第二个 A 是行号，1 是列号。视图按地址排列，未表示物理朝向。成绩以通过次数和有效测试次数计，各组有重复用例。真实印件的尺寸、摩擦、装配和接触力仍需实测。</footer>
+</main>
+<script>
+"use strict";
+const data=__RESULTS__;
+const $=id=>document.getElementById(id);
+const slots=Object.keys(data.numbers), buttons=new Map(), tabs=new Map();
+let active, layer, selected="AA1", bad=[];
+function tag(name,text){const el=document.createElement(name);el.textContent=text;return el}
+function count(qs){
+ let ok=0,total=0;
+ for(const k of qs){const v=layer.cells[k];if(v){ok+=v[0];total+=v[1]}}
+ return total?ok.toLocaleString("en-US")+" / "+total.toLocaleString("en-US"):"未测试";
+}
+function choose(a,focus=false){
+ buttons.get(selected).removeAttribute("aria-current");
+ selected=a;
+ const b=buttons.get(a);
+ b.setAttribute("aria-current","true");
+ if(focus)b.focus();
+ const [area,h,z,d,n,zero,high,extension,red,shaft]=data.numbers[a], result=layer.cells[a];
+ $("slot").textContent=a;
+ $("zone").textContent=area;
+ $("outcome").textContent=result?"通过 "+result[0]+" / "+result[1]:"当前工况未测试";
+ $("outcome").className=result&&result[2].length?"bad":"";
+ const why=t=>t.replace("negative_separation","触发间距保护").replace("close_not_confirmed","闭合未确认").replace("neighbor_contact","碰到邻管").replace("robot_contact","机械臂或夹爪接触障碍物").replace("target_not_supported","未通过支承检查").replace("dwell","静置终检");
+ $("errors").replaceChildren(...(result?result[2]:[]).map(t=>tag("li",why(t))));
+ $("normal").textContent=h.toFixed(3)+" mm";
+ $("raised").textContent=z.toFixed(3)+" mm";
+ $("drift").textContent=(d*1000).toFixed(2)+" μm";
+ $("force").textContent=n.toFixed(3)+" N";
+ $("zslide").textContent=zero===null?"未到闭合":zero.toFixed(3)+" mm";
+ $("hslide").textContent=high===null?"未到闭合":high.toFixed(3)+" mm";
+ $("eslide").textContent=extension===null?"未到闭合":extension.toFixed(3)+" mm";
+ $("atcap").textContent=red?"是":"否";
+ $("atbody").textContent=shaft?"是":"否";
+}
+function show(){
+ layer=data.groups[active][$("scenario").selectedIndex];
+ const keys=Object.keys(layer.cells);
+ bad=keys.filter(a=>layer.cells[a][2].length);
+ $("score").textContent=count(keys);
+ $("tested").textContent="已测 "+keys.length+" 孔，异常 "+bad.length+" 孔";
+ $("hint").textContent=layer.note;
+ $("next").disabled=!bad.length;
+ $("regions").replaceChildren();
+ for(const rack of ["A","B",""]){
+  const s=slots.filter(q=>q.startsWith(rack));
+  if(rack)$("sum"+rack).textContent=count(s);
+  const tr=tag("tr","");
+  tr.append(tag("td",rack?rack+" 架":"两架"));
+  for(const area of ["角位","边缘","内部",""])tr.append(tag("td",count(s.filter(a=>!area||data.numbers[a][0]===area))));
+  $("regions").append(tr);
+ }
+ for(const [a,b] of buttons){
+  const x=layer.cells[a], k=x?x[2].length:0;
+  b.className=!x?"absent":k?"fail":"pass";
+  b.textContent=!x?"–":k?String(k):"✓";
+  b.title=a+(x?"　通过 "+x[0]+" / "+x[1]:"　未测试");
+  b.setAttribute("aria-label",b.title);
+ }
+ choose(layer.cells[selected]?selected:keys[0]);
+}
+function category(name){
+ active=name;
+ for(const [k,b] of tabs)b.setAttribute("aria-pressed",String(k===name));
+ $("scenario").replaceChildren(...data.groups[name].map(r=>tag("option",r.title)));
+ show();
+}
+for(const rack of ["A","B"]){
+ const grid=$(rack);
+ for(let i=0;i<=10;i++)grid.append(tag("span",i||""));
+ for(const row of "ABCDEFGHJK"){
+  grid.append(tag("span",row));
+  for(let i=1;i<=10;i++){
+   const a=rack+row+i,b=tag("button","");
+   b.id="hole-"+a;
+   b.onclick=()=>choose(a);
+   b.onkeydown=e=>{
+    const move={ArrowLeft:-1,ArrowRight:1,ArrowUp:-10,ArrowDown:10}[e.key];
+    if(!move)return;
+    e.preventDefault();
+    if((i===1&&move===-1)||(i===10&&move===1))return;
+    const target=slots[slots.indexOf(a)+move];
+    if(target&&target[0]===rack)choose(target,true);
+   };
+   buttons.set(a,b);grid.append(b);
+  }
+ }
+}
+for(const name of Object.keys(data.groups)){
+ const b=tag("button",name);
+ b.onclick=()=>category(name);
+ tabs.set(name,b);$("tabs").append(b);
+}
+$("next").onclick=()=>choose(bad[(bad.indexOf(selected)+1)%bad.length],true);
+$("scenario").onchange=show;
+category(Object.keys(data.groups)[0]);
+</script>
+</html>
