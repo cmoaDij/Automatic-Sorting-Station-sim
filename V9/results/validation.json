@@ -1790,6 +1790,700 @@
       "max_drift_mm": 0.050064753039229165
     }
   },
+  "overhead": {
+    "matched": {
+      "n": 200,
+      "previous": 199,
+      "passed": 199,
+      "gained": 1,
+      "lost": 1,
+      "warnings": 0,
+      "collisions": 1,
+      "expert": 0,
+      "reasons": {
+        "negative_separation": 1
+      },
+      "joint_passes": 198,
+      "median_extra_s_on_joint_pass": 0.06666666666666643,
+      "sources": 200,
+      "nominal": {
+        "n": 0,
+        "previous": 0,
+        "passed": 0,
+        "gained": 0,
+        "lost": 0,
+        "warnings": 0,
+        "collisions": 0,
+        "expert": 0,
+        "reasons": {}
+      },
+      "protocol": {
+        "n": 0,
+        "previous": 0,
+        "passed": 0,
+        "gained": 0,
+        "lost": 0,
+        "warnings": 0,
+        "collisions": 0,
+        "expert": 0,
+        "reasons": {}
+      },
+      "mixed": {
+        "n": 200,
+        "previous": 199,
+        "passed": 199,
+        "gained": 1,
+        "lost": 1,
+        "warnings": 0,
+        "collisions": 1,
+        "expert": 0,
+        "reasons": {
+          "negative_separation": 1
+        }
+      },
+      "by_zone": {
+        "corner": {
+          "n": 8,
+          "previous": 8,
+          "passed": 7,
+          "gained": 0,
+          "lost": 1,
+          "warnings": 0,
+          "collisions": 1,
+          "expert": 0,
+          "reasons": {
+            "negative_separation": 1
+          }
+        },
+        "edge": {
+          "n": 64,
+          "previous": 63,
+          "passed": 64,
+          "gained": 1,
+          "lost": 0,
+          "warnings": 0,
+          "collisions": 0,
+          "expert": 0,
+          "reasons": {}
+        },
+        "middle": {
+          "n": 128,
+          "previous": 128,
+          "passed": 128,
+          "gained": 0,
+          "lost": 0,
+          "warnings": 0,
+          "collisions": 0,
+          "expert": 0,
+          "reasons": {}
+        }
+      },
+      "by_block": {
+        "protocol": {
+          "n": 0,
+          "previous": 0,
+          "passed": 0,
+          "gained": 0,
+          "lost": 0,
+          "warnings": 0,
+          "collisions": 0,
+          "expert": 0,
+          "reasons": {}
+        },
+        "fresh": {
+          "n": 0,
+          "previous": 0,
+          "passed": 0,
+          "gained": 0,
+          "lost": 0,
+          "warnings": 0,
+          "collisions": 0,
+          "expert": 0,
+          "reasons": {}
+        },
+        "confirm": {
+          "n": 0,
+          "previous": 0,
+          "passed": 0,
+          "gained": 0,
+          "lost": 0,
+          "warnings": 0,
+          "collisions": 0,
+          "expert": 0,
+          "reasons": {}
+        }
+      },
+      "previous_warnings": 0,
+      "previous_collision": 1,
+      "median_first_move_s": 0.06666666666666667,
+      "failed_addresses": {
+        "AK10": 1
+      },
+      "details": {
+        "corner": {
+          "n": 8,
+          "previous": 8,
+          "passed": 7,
+          "gained": 0,
+          "lost": 1,
+          "warnings": 0,
+          "collisions": 1,
+          "expert": 0,
+          "reasons": {
+            "negative_separation": 1
+          }
+        },
+        "edge": {
+          "n": 64,
+          "previous": 63,
+          "passed": 64,
+          "gained": 1,
+          "lost": 0,
+          "warnings": 0,
+          "collisions": 0,
+          "expert": 0,
+          "reasons": {}
+        },
+        "middle": {
+          "n": 128,
+          "previous": 128,
+          "passed": 128,
+          "gained": 0,
+          "lost": 0,
+          "warnings": 0,
+          "collisions": 0,
+          "expert": 0,
+          "reasons": {}
+        }
+      }
+    },
+    "fresh": {
+      "n": 200,
+      "previous": 199,
+      "passed": 199,
+      "gained": 1,
+      "lost": 1,
+      "warnings": 0,
+      "collisions": 1,
+      "expert": 0,
+      "reasons": {
+        "robot_contact": 1
+      },
+      "joint_passes": 198,
+      "median_extra_s_on_joint_pass": 0.050000000000000266,
+      "sources": 200,
+      "nominal": {
+        "n": 0,
+        "previous": 0,
+        "passed": 0,
+        "gained": 0,
+        "lost": 0,
+        "warnings": 0,
+        "collisions": 0,
+        "expert": 0,
+        "reasons": {}
+      },
+      "protocol": {
+        "n": 0,
+        "previous": 0,
+        "passed": 0,
+        "gained": 0,
+        "lost": 0,
+        "warnings": 0,
+        "collisions": 0,
+        "expert": 0,
+        "reasons": {}
+      },
+      "mixed": {
+        "n": 200,
+        "previous": 199,
+        "passed": 199,
+        "gained": 1,
+        "lost": 1,
+        "warnings": 0,
+        "collisions": 1,
+        "expert": 0,
+        "reasons": {
+          "robot_contact": 1
+        }
+      },
+      "by_zone": {
+        "corner": {
+          "n": 8,
+          "previous": 7,
+          "passed": 8,
+          "gained": 1,
+          "lost": 0,
+          "warnings": 0,
+          "collisions": 0,
+          "expert": 0,
+          "reasons": {}
+        },
+        "edge": {
+          "n": 64,
+          "previous": 64,
+          "passed": 63,
+          "gained": 0,
+          "lost": 1,
+          "warnings": 0,
+          "collisions": 1,
+          "expert": 0,
+          "reasons": {
+            "robot_contact": 1
+          }
+        },
+        "middle": {
+          "n": 128,
+          "previous": 128,
+          "passed": 128,
+          "gained": 0,
+          "lost": 0,
+          "warnings": 0,
+          "collisions": 0,
+          "expert": 0,
+          "reasons": {}
+        }
+      },
+      "by_block": {
+        "protocol": {
+          "n": 0,
+          "previous": 0,
+          "passed": 0,
+          "gained": 0,
+          "lost": 0,
+          "warnings": 0,
+          "collisions": 0,
+          "expert": 0,
+          "reasons": {}
+        },
+        "fresh": {
+          "n": 0,
+          "previous": 0,
+          "passed": 0,
+          "gained": 0,
+          "lost": 0,
+          "warnings": 0,
+          "collisions": 0,
+          "expert": 0,
+          "reasons": {}
+        },
+        "confirm": {
+          "n": 0,
+          "previous": 0,
+          "passed": 0,
+          "gained": 0,
+          "lost": 0,
+          "warnings": 0,
+          "collisions": 0,
+          "expert": 0,
+          "reasons": {}
+        }
+      },
+      "previous_warnings": 0,
+      "previous_collision": 1,
+      "median_first_move_s": 0.06666666666666667,
+      "failed_addresses": {
+        "BA9": 1
+      },
+      "details": {
+        "corner": {
+          "n": 8,
+          "previous": 7,
+          "passed": 8,
+          "gained": 1,
+          "lost": 0,
+          "warnings": 0,
+          "collisions": 0,
+          "expert": 0,
+          "reasons": {}
+        },
+        "edge": {
+          "n": 64,
+          "previous": 64,
+          "passed": 63,
+          "gained": 0,
+          "lost": 1,
+          "warnings": 0,
+          "collisions": 1,
+          "expert": 0,
+          "reasons": {
+            "robot_contact": 1
+          }
+        },
+        "middle": {
+          "n": 128,
+          "previous": 128,
+          "passed": 128,
+          "gained": 0,
+          "lost": 0,
+          "warnings": 0,
+          "collisions": 0,
+          "expert": 0,
+          "reasons": {}
+        }
+      }
+    },
+    "both": {
+      "n": 1400,
+      "previous": 1400,
+      "passed": 1397,
+      "gained": 0,
+      "lost": 3,
+      "warnings": 0,
+      "collisions": 3,
+      "expert": 0,
+      "reasons": {
+        "robot_contact": 1,
+        "negative_separation": 2
+      },
+      "joint_passes": 1397,
+      "median_extra_s_on_joint_pass": 0.033333333333333215,
+      "sources": 200,
+      "nominal": {
+        "n": 200,
+        "previous": 200,
+        "passed": 200,
+        "gained": 0,
+        "lost": 0,
+        "warnings": 0,
+        "collisions": 0,
+        "expert": 0,
+        "reasons": {}
+      },
+      "protocol": {
+        "n": 1000,
+        "previous": 1000,
+        "passed": 998,
+        "gained": 0,
+        "lost": 2,
+        "warnings": 0,
+        "collisions": 2,
+        "expert": 0,
+        "reasons": {
+          "negative_separation": 2
+        }
+      },
+      "mixed": {
+        "n": 600,
+        "previous": 600,
+        "passed": 598,
+        "gained": 0,
+        "lost": 2,
+        "warnings": 0,
+        "collisions": 2,
+        "expert": 0,
+        "reasons": {
+          "robot_contact": 1,
+          "negative_separation": 1
+        }
+      },
+      "by_zone": {
+        "corner": {
+          "n": 24,
+          "previous": 24,
+          "passed": 23,
+          "gained": 0,
+          "lost": 1,
+          "warnings": 0,
+          "collisions": 1,
+          "expert": 0,
+          "reasons": {
+            "robot_contact": 1
+          }
+        },
+        "edge": {
+          "n": 192,
+          "previous": 192,
+          "passed": 191,
+          "gained": 0,
+          "lost": 1,
+          "warnings": 0,
+          "collisions": 1,
+          "expert": 0,
+          "reasons": {
+            "negative_separation": 1
+          }
+        },
+        "middle": {
+          "n": 384,
+          "previous": 384,
+          "passed": 384,
+          "gained": 0,
+          "lost": 0,
+          "warnings": 0,
+          "collisions": 0,
+          "expert": 0,
+          "reasons": {}
+        }
+      },
+      "by_block": {
+        "protocol": {
+          "n": 200,
+          "previous": 200,
+          "passed": 199,
+          "gained": 0,
+          "lost": 1,
+          "warnings": 0,
+          "collisions": 1,
+          "expert": 0,
+          "reasons": {
+            "negative_separation": 1
+          }
+        },
+        "fresh": {
+          "n": 200,
+          "previous": 200,
+          "passed": 200,
+          "gained": 0,
+          "lost": 0,
+          "warnings": 0,
+          "collisions": 0,
+          "expert": 0,
+          "reasons": {}
+        },
+        "confirm": {
+          "n": 200,
+          "previous": 200,
+          "passed": 199,
+          "gained": 0,
+          "lost": 1,
+          "warnings": 0,
+          "collisions": 1,
+          "expert": 0,
+          "reasons": {
+            "robot_contact": 1
+          }
+        }
+      },
+      "previous_warnings": 0,
+      "previous_collision": 0,
+      "median_first_move_s": 0.06666666666666667,
+      "failed_addresses": {
+        "AA10": 1,
+        "AA4": 1,
+        "AA8": 1
+      },
+      "details": {
+        "corner": {
+          "n": 56,
+          "previous": 56,
+          "passed": 55,
+          "gained": 0,
+          "lost": 1,
+          "warnings": 0,
+          "collisions": 1,
+          "expert": 0,
+          "reasons": {
+            "robot_contact": 1
+          }
+        },
+        "edge": {
+          "n": 448,
+          "previous": 448,
+          "passed": 446,
+          "gained": 0,
+          "lost": 2,
+          "warnings": 0,
+          "collisions": 2,
+          "expert": 0,
+          "reasons": {
+            "negative_separation": 2
+          }
+        },
+        "middle": {
+          "n": 896,
+          "previous": 896,
+          "passed": 896,
+          "gained": 0,
+          "lost": 0,
+          "warnings": 0,
+          "collisions": 0,
+          "expert": 0,
+          "reasons": {}
+        }
+      }
+    },
+    "repeat": {
+      "n": 1400,
+      "previous": 1387,
+      "passed": 1392,
+      "gained": 8,
+      "lost": 3,
+      "warnings": 0,
+      "collisions": 8,
+      "expert": 0,
+      "reasons": {
+        "negative_separation": 8
+      },
+      "joint_passes": 1384,
+      "median_extra_s_on_joint_pass": 0.033333333333333215,
+      "sources": 200,
+      "nominal": {
+        "n": 200,
+        "previous": 200,
+        "passed": 200,
+        "gained": 0,
+        "lost": 0,
+        "warnings": 0,
+        "collisions": 0,
+        "expert": 0,
+        "reasons": {}
+      },
+      "protocol": {
+        "n": 1000,
+        "previous": 995,
+        "passed": 996,
+        "gained": 3,
+        "lost": 2,
+        "warnings": 0,
+        "collisions": 4,
+        "expert": 0,
+        "reasons": {
+          "negative_separation": 4
+        }
+      },
+      "mixed": {
+        "n": 600,
+        "previous": 590,
+        "passed": 594,
+        "gained": 6,
+        "lost": 2,
+        "warnings": 0,
+        "collisions": 6,
+        "expert": 0,
+        "reasons": {
+          "negative_separation": 6
+        }
+      },
+      "by_zone": {
+        "corner": {
+          "n": 24,
+          "previous": 23,
+          "passed": 24,
+          "gained": 1,
+          "lost": 0,
+          "warnings": 0,
+          "collisions": 0,
+          "expert": 0,
+          "reasons": {}
+        },
+        "edge": {
+          "n": 192,
+          "previous": 183,
+          "passed": 186,
+          "gained": 5,
+          "lost": 2,
+          "warnings": 0,
+          "collisions": 6,
+          "expert": 0,
+          "reasons": {
+            "negative_separation": 6
+          }
+        },
+        "middle": {
+          "n": 384,
+          "previous": 384,
+          "passed": 384,
+          "gained": 0,
+          "lost": 0,
+          "warnings": 0,
+          "collisions": 0,
+          "expert": 0,
+          "reasons": {}
+        }
+      },
+      "by_block": {
+        "protocol": {
+          "n": 200,
+          "previous": 198,
+          "passed": 198,
+          "gained": 1,
+          "lost": 1,
+          "warnings": 0,
+          "collisions": 2,
+          "expert": 0,
+          "reasons": {
+            "negative_separation": 2
+          }
+        },
+        "fresh": {
+          "n": 200,
+          "previous": 197,
+          "passed": 198,
+          "gained": 2,
+          "lost": 1,
+          "warnings": 0,
+          "collisions": 2,
+          "expert": 0,
+          "reasons": {
+            "negative_separation": 2
+          }
+        },
+        "confirm": {
+          "n": 200,
+          "previous": 195,
+          "passed": 198,
+          "gained": 3,
+          "lost": 0,
+          "warnings": 0,
+          "collisions": 2,
+          "expert": 0,
+          "reasons": {
+            "negative_separation": 2
+          }
+        }
+      },
+      "previous_warnings": 0,
+      "previous_collision": 13,
+      "median_first_move_s": 0.06666666666666667,
+      "failed_addresses": {
+        "AA8": 3,
+        "AA1": 1,
+        "AA7": 2,
+        "BB10": 1,
+        "BD10": 1
+      },
+      "details": {
+        "corner": {
+          "n": 56,
+          "previous": 54,
+          "passed": 55,
+          "gained": 1,
+          "lost": 0,
+          "warnings": 0,
+          "collisions": 1,
+          "expert": 0,
+          "reasons": {
+            "negative_separation": 1
+          }
+        },
+        "edge": {
+          "n": 448,
+          "previous": 437,
+          "passed": 441,
+          "gained": 7,
+          "lost": 3,
+          "warnings": 0,
+          "collisions": 7,
+          "expert": 0,
+          "reasons": {
+            "negative_separation": 7
+          }
+        },
+        "middle": {
+          "n": 896,
+          "previous": 896,
+          "passed": 896,
+          "gained": 0,
+          "lost": 0,
+          "warnings": 0,
+          "collisions": 0,
+          "expert": 0,
+          "reasons": {}
+        }
+      }
+    }
+  },
   "independent_routes": {
     "regular": {
       "n": 200,

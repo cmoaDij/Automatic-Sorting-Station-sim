@@ -343,12 +343,18 @@ def build(folder):
                 slots=SLOTS[:100] if mode == "camera" else SLOTS,
             )
         )
+    photo = read(folder, "overhead")
     for title, method, note in [
         ("上方对中", "prealign", "第一次下降前先横移。对照为原路径。"),
         ("两段对中", "two_moves", "两次下降前均先横移。对照为仅在上方先横移。"),
+        (
+            "取像前对中",
+            "overhead",
+            "第一张图前先移动到配准孔位上方，再执行两段对中。对照为原两段对中。",
+        ),
     ]:
         groups[title] = []
-        pick_paths = read(folder, method)
+        pick_paths = photo if method == "overhead" else read(folder, method)
         for setting, desc in (("repeat", "原扰动"), ("both", "相机复原")):
             for block, mode in (
                 ("protocol", "nominal"),
@@ -403,6 +409,30 @@ def build(folder):
             read(folder, "holdout_registered"),
         )
     )
+    # The first pair has already been shown under 新批配对. Only add the new leg.
+    selected = [r for r in photo if r["study"] == "matched"]
+    groups["新批配对"].append(
+        test(
+            "取像前对中",
+            "同一批含 BK9 的 200 个孔。第一张图前在当前高度横移至配准孔位上方，仍保留配准误差。此批用于定位问题。",
+            selected,
+        )
+    )
+    repeated = [r for r in photo if r["study"] == "fresh"]
+    groups["独立复测"] = [
+        test(
+            "原两段对中",
+            "独立混合扰动，两相机处于标定位姿。与本页下一项共用起始状态。",
+            repeated,
+            passes="previous",
+            label=lambda r: r["previous_reason"],
+        ),
+        test(
+            "取像前再对中",
+            "同一批扰动，在第一张图前先移动到配准孔位上方，再按两段对中路径提离。未改模型或保护。",
+            repeated,
+        ),
+    ]
     return {"numbers": numbers, "groups": groups}
 
 

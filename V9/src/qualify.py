@@ -4,7 +4,7 @@ import json
 from collections import Counter
 from itertools import product
 from math import cos, pi, sin
-from statistics import fmean
+from statistics import fmean, median
 
 from audit import OUT, A, B, check_design, loaded, read, region
 
@@ -709,6 +709,172 @@ def prealign(doc):
     assert sample["previous_reason"] == "robot_contact" and sample["success"] == "1"
 
 
+def verify_ak10(rows):
+    (pair,) = [r for r in rows if r["source"] == "AK10" and r["study"] == "matched"]
+    assert pair["previous"] == "1" and pair["success"] == "0"
+    assert pair["phase"] == "clamp" and pair["failure"] == "negative_separation"
+    for name in ("double", "waypoint"):
+        trace = read(OUT / f"ak10_{name}.csv")
+        assert all(float(r["clamp_s"]) == i / 1920 for i, r in enumerate(trace, 1))
+        for r in trace:
+            assert all(
+                float(r[f"{zone}_J{jaw}_N"]) >= 0
+                for zone in ("cap", "body")
+                for jaw in (1, 2)
+            )
+        assert not any(float(r["wall_um"]) < 0 for r in trace[:-1] if r["wall_um"])
+        if name == "double":
+            assert len(trace) == 960 and all(
+                float(trace[-1][f"body_J{j}_N"]) > 0 for j in (1, 2)
+            )
+        else:
+            assert (
+                len(trace) < 960
+                and float(trace[-1]["wall_um"]) == float(pair["worst_um"]) < 0
+            )
+            assert min(float(trace[-1][f"cap_J{j}_N"]) for j in (1, 2)) > 0
+            assert all(float(r[f"body_J{j}_N"]) == 0 for r in trace for j in (1, 2))
+
+
+def verify_bk9(rows):
+    profiles = {r["case"]: r for r in read(OUT / "bk9_summary.csv")}
+    assert set(profiles) == {
+        "diagonal",
+        "double",
+        "waypoint",
+        "reg",
+        "drift",
+        "approach",
+    }
+    (hold,) = [r for r in read(OUT / "holdout.csv") if r["source"] == "BK9"]
+    (after,) = [r for r in rows if r["source"] == "BK9" and r["study"] == "matched"]
+    for name, passed in (
+        ("diagonal", hold["previous"]),
+        ("double", hold["success"]),
+        ("waypoint", after["success"]),
+    ):
+        info = profiles[name]
+        assert info["passed"] == passed and info["source"] == "BK9"
+        path = read(OUT / f"bk9_{name}.csv")
+        assert len(path) == int(info["n"]) and all(
+            float(r["t_s"]) == i / 1920 for i, r in enumerate(path)
+        )
+        assert min(float(r["distance_mm"]) for r in path) == float(
+            info["min_distance_mm"]
+        )
+        last = path[-1]
+        assert (
+            last["height_mm"] == info["last_height_mm"]
+            and last["t_s"] == info["last_time_s"]
+        )
+        assert all(r["reported_pairs"] == "0" for r in path[:-1])
+        assert last["reported_pairs"] == info["contacts"]
+        if passed == "0":
+            assert int(last["reported_pairs"]) > 0 and info["phase"] == "descent"
+            assert float(last["contact_distance_mm"]) <= float(
+                last["contact_margin_mm"]
+            )
+            assert last["contact_distance_mm"] == info["contact_distance_mm"]
+            assert last["contact_margin_mm"] == info["contact_margin_mm"]
+        else:
+            assert info["phase"] == "hold" and last["reported_pairs"] == "0"
+
+
+def overhead(doc):
+    def key(r):
+        return r["reset"], r["block"], r["mode"], r["source"]
+
+    old = read(OUT / "two_moves.csv") + read(OUT / "holdout.csv")
+    ref = {key(r): r for r in old}
+    rows = read(OUT / "overhead.csv")
+    assert len(ref) == 2300 and len({key(r) for r in rows}) == len(rows) == 2500
+    assert Counter(r["study"] for r in rows) == {
+        "reference": 1400,
+        "shifted": 700,
+        "matched": 200,
+        "fresh": 200,
+    }
+    assert {key(r) for r in rows if r["study"] != "fresh"} == set(ref)
+    for r in rows:
+        assert r["zone"] == region(r["source"]) and int(r["added_ticks"]) > 0
+        assert r["previous"] in {"0", "1"} and bool(r["previous_reason"]) == (
+            r["previous"] == "0"
+        )
+        assert r["expert_steps"] == "0" and int(r["observations"]) > 0
+        if r["success"] == "1":
+            assert r["phase"] == "hold" and r["collision"] == "0"
+        if r["study"] == "fresh":
+            assert key(r)[:3] == ("both", "replication", "mixed")
+            continue
+        before = ref[key(r)]
+        for col, value in (
+            ("previous", "success"),
+            ("previous_reason", "failure"),
+            ("prior_seconds", "seconds"),
+            ("previous_warnings", "warnings"),
+            ("previous_collision", "collision"),
+        ):
+            assert r[col] == before[value]
+        expected = "reference"
+        if r["block"] == "holdout":
+            expected = "matched"
+        elif r["mode"] in ("camera", "mixed") and r["reset"] == "repeat":
+            expected = "shifted"
+        assert r["study"] == expected
+    verify_bk9(rows)
+    verify_ak10(rows)
+    known = [r for r in rows if r["study"] in ("reference", "shifted")]
+    for block in ("matched", "fresh", "both", "repeat"):
+        if block in ("matched", "fresh"):
+            seq = [r for r in rows if r["study"] == block]
+            assert Counter(r["source"] for r in seq) == Counter(A + B)
+        else:
+            seq = [
+                r
+                for r in known
+                if r["reset"] == block or r["mode"] not in ("mixed", "camera")
+            ]
+            assert len(seq) == 1400
+        stats = doc["overhead"][block]
+        audit_rows(seq, stats)
+        assert stats["sources"] == len({r["source"] for r in seq}) == 200
+        assert stats["previous_warnings"] == sum(
+            int(r["previous_warnings"]) for r in seq
+        )
+        assert stats["previous_collision"] == sum(
+            int(r["previous_collision"]) for r in seq
+        )
+        assert stats["failed_addresses"] == Counter(
+            r["source"] for r in seq if r["success"] == "0"
+        )
+        mixed = [r for r in seq if r["mode"] == "mixed"]
+        audit_rows(mixed, stats["mixed"])
+        for kind in ("corner", "edge", "middle"):
+            audit_rows([r for r in seq if r["zone"] == kind], stats["details"][kind])
+            audit_rows([r for r in mixed if r["zone"] == kind], stats["by_zone"][kind])
+        times = [
+            float(r["seconds"]) - float(r["prior_seconds"])
+            for r in seq
+            if r["success"] == r["previous"] == "1"
+        ]
+        assert stats["joint_passes"] == len(times) and stats[
+            "median_extra_s_on_joint_pass"
+        ] == median(times)
+        assert (
+            stats["median_first_move_s"]
+            == median(int(r["added_ticks"]) for r in seq) / 1920
+        )
+        print(
+            "Before imaging",
+            block,
+            stats["previous"],
+            "to",
+            stats["passed"],
+            "/",
+            len(seq),
+        )
+
+
 def terminal():
     rows = read(OUT / "terminal.csv")
     assert Counter(r["mode"] for r in rows) == {"regular": 20, "staged": 1}
@@ -999,6 +1165,7 @@ if __name__ == "__main__":
     renderer(summary)
     mounting(summary)
     prealign(summary)
+    overhead(summary)
     full_staged(summary)
     terminal()
     weight(summary)
