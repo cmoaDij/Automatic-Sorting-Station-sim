@@ -1,0 +1,97 @@
+block,method,rack,mode,region,total,success,warnings,collisions,expert_steps,failures,failed_slots
+protocol,stock,A,camera,all,100,7,0,33,0,"{""close_not_confirmed"": 60, ""negative_separation"": 21, ""robot_contact"": 12}",AA1 AA10 AA2 AA3 AA4 AA5 AA6 AA7 AA8 AA9 AB1 AB10 AB4 AB5 AB7 AB8 AB9 AC1 AC10 AC2 AC3 AC4 AC5 AC6 AC7 AC8 AC9 AD1 AD10 AD2 AD3 AD4 AD5 AD6 AD7 AD8 AD9 AE1 AE10 AE2 AE3 AE4 AE5 AE6 AE7 AE8 AE9 AF1 AF10 AF2 AF4 AF5 AF7 AF8 AF9 AG1 AG10 AG2 AG3 AG4 AG5 AG6 AG7 AG8 AG9 AH1 AH10 AH2 AH3 AH4 AH5 AH6 AH7 AH8 AH9 AJ10 AJ2 AJ3 AJ4 AJ5 AJ6 AJ7 AJ8 AJ9 AK10 AK2 AK3 AK4 AK5 AK6 AK7 AK8 AK9
+protocol,stock,A,camera,corner,4,1,0,3,0,"{""negative_separation"": 1, ""robot_contact"": 2}",AA1 AA10 AK10
+protocol,stock,A,camera,edge,32,1,0,19,0,"{""close_not_confirmed"": 12, ""negative_separation"": 9, ""robot_contact"": 10}",AA2 AA3 AA4 AA5 AA6 AA7 AA8 AA9 AB1 AB10 AC1 AC10 AD1 AD10 AE1 AE10 AF1 AF10 AG1 AG10 AH1 AH10 AJ10 AK2 AK3 AK4 AK5 AK6 AK7 AK8 AK9
+protocol,stock,A,camera,middle,64,5,0,11,0,"{""close_not_confirmed"": 48, ""negative_separation"": 11}",AB4 AB5 AB7 AB8 AB9 AC2 AC3 AC4 AC5 AC6 AC7 AC8 AC9 AD2 AD3 AD4 AD5 AD6 AD7 AD8 AD9 AE2 AE3 AE4 AE5 AE6 AE7 AE8 AE9 AF2 AF4 AF5 AF7 AF8 AF9 AG2 AG3 AG4 AG5 AG6 AG7 AG8 AG9 AH2 AH3 AH4 AH5 AH6 AH7 AH8 AH9 AJ2 AJ3 AJ4 AJ5 AJ6 AJ7 AJ8 AJ9
+protocol,stock,A,lighting,all,100,3,0,21,0,"{""close_not_confirmed"": 76, ""negative_separation"": 10, ""robot_contact"": 11}",AA1 AA10 AA4 AA5 AA6 AA7 AA8 AA9 AB1 AB10 AB2 AB3 AB4 AB5 AB6 AB7 AB8 AB9 AC1 AC10 AC3 AC4 AC5 AC6 AC7 AC8 AC9 AD1 AD10 AD2 AD3 AD4 AD5 AD6 AD7 AD8 AD9 AE1 AE10 AE2 AE3 AE4 AE5 AE6 AE7 AE8 AE9 AF1 AF10 AF2 AF3 AF4 AF5 AF6 AF7 AF8 AF9 AG1 AG10 AG2 AG3 AG4 AG5 AG6 AG7 AG8 AG9 AH1 AH10 AH2 AH3 AH4 AH5 AH6 AH7 AH8 AH9 AJ1 AJ10 AJ2 AJ3 AJ4 AJ5 AJ6 AJ7 AJ8 AJ9 AK1 AK10 AK2 AK3 AK4 AK5 AK6 AK7 AK8 AK9
+protocol,stock,A,lighting,corner,4,0,0,4,0,"{""negative_separation"": 2, ""robot_contact"": 2}",AA1 AA10 AK1 AK10
+protocol,stock,A,lighting,edge,32,2,0,17,0,"{""close_not_confirmed"": 13, ""negative_separation"": 8, ""robot_contact"": 9}",AA4 AA5 AA6 AA7 AA8 AA9 AB1 AB10 AC1 AC10 AD1 AD10 AE1 AE10 AF1 AF10 AG1 AG10 AH1 AH10 AJ1 AJ10 AK2 AK3 AK4 AK5 AK6 AK7 AK8 AK9
+protocol,stock,A,lighting,middle,64,1,0,0,0,"{""close_not_confirmed"": 63}",AB2 AB3 AB4 AB5 AB6 AB7 AB8 AB9 AC3 AC4 AC5 AC6 AC7 AC8 AC9 AD2 AD3 AD4 AD5 AD6 AD7 AD8 AD9 AE2 AE3 AE4 AE5 AE6 AE7 AE8 AE9 AF2 AF3 AF4 AF5 AF6 AF7 AF8 AF9 AG2 AG3 AG4 AG5 AG6 AG7 AG8 AG9 AH2 AH3 AH4 AH5 AH6 AH7 AH8 AH9 AJ2 AJ3 AJ4 AJ5 AJ6 AJ7 AJ8 AJ9
+protocol,stock,A,micro,all,100,2,0,23,0,"{""close_not_confirmed"": 75, ""negative_separation"": 12, ""robot_contact"": 11}",AA1 AA10 AA3 AA4 AA5 AA6 AA7 AA8 AA9 AB1 AB10 AB2 AB3 AB4 AB5 AB6 AB7 AB8 AB9 AC1 AC10 AC2 AC3 AC4 AC5 AC6 AC7 AC8 AC9 AD1 AD10 AD2 AD3 AD4 AD5 AD6 AD7 AD8 AD9 AE1 AE10 AE2 AE3 AE4 AE5 AE6 AE7 AE8 AE9 AF1 AF10 AF2 AF3 AF4 AF5 AF6 AF7 AF8 AF9 AG1 AG10 AG2 AG4 AG5 AG6 AG7 AG8 AG9 AH1 AH10 AH2 AH3 AH4 AH5 AH6 AH7 AH8 AH9 AJ1 AJ10 AJ2 AJ3 AJ4 AJ5 AJ6 AJ7 AJ8 AJ9 AK1 AK10 AK2 AK3 AK4 AK5 AK6 AK7 AK8 AK9
+protocol,stock,A,micro,corner,4,0,0,4,0,"{""negative_separation"": 1, ""robot_contact"": 3}",AA1 AA10 AK1 AK10
+protocol,stock,A,micro,edge,32,1,0,16,0,"{""close_not_confirmed"": 15, ""negative_separation"": 8, ""robot_contact"": 8}",AA3 AA4 AA5 AA6 AA7 AA8 AA9 AB1 AB10 AC1 AC10 AD1 AD10 AE1 AE10 AF1 AF10 AG1 AG10 AH1 AH10 AJ1 AJ10 AK2 AK3 AK4 AK5 AK6 AK7 AK8 AK9
+protocol,stock,A,micro,middle,64,1,0,3,0,"{""close_not_confirmed"": 60, ""negative_separation"": 3}",AB2 AB3 AB4 AB5 AB6 AB7 AB8 AB9 AC2 AC3 AC4 AC5 AC6 AC7 AC8 AC9 AD2 AD3 AD4 AD5 AD6 AD7 AD8 AD9 AE2 AE3 AE4 AE5 AE6 AE7 AE8 AE9 AF2 AF3 AF4 AF5 AF6 AF7 AF8 AF9 AG2 AG4 AG5 AG6 AG7 AG8 AG9 AH2 AH3 AH4 AH5 AH6 AH7 AH8 AH9 AJ2 AJ3 AJ4 AJ5 AJ6 AJ7 AJ8 AJ9
+protocol,stock,A,mixed,all,100,10,0,33,0,"{""close_not_confirmed"": 57, ""negative_separation"": 17, ""robot_contact"": 16}",AA1 AA10 AA2 AA4 AA5 AA6 AA7 AA8 AA9 AB1 AB10 AB3 AB4 AB6 AB7 AB8 AB9 AC1 AC10 AC3 AC4 AC5 AC7 AC8 AC9 AD1 AD10 AD2 AD3 AD4 AD5 AD6 AD7 AD8 AD9 AE1 AE10 AE3 AE4 AE5 AE6 AE7 AE8 AE9 AF10 AF3 AF4 AF6 AF7 AF8 AG1 AG10 AG2 AG3 AG4 AG5 AG6 AG7 AG8 AG9 AH1 AH10 AH2 AH3 AH4 AH5 AH6 AH7 AH8 AH9 AJ1 AJ10 AJ2 AJ3 AJ4 AJ5 AJ6 AJ7 AJ8 AJ9 AK1 AK10 AK2 AK3 AK4 AK5 AK6 AK7 AK8 AK9
+protocol,stock,A,mixed,corner,4,0,0,4,0,"{""negative_separation"": 1, ""robot_contact"": 3}",AA1 AA10 AK1 AK10
+protocol,stock,A,mixed,edge,32,2,0,21,0,"{""close_not_confirmed"": 9, ""negative_separation"": 8, ""robot_contact"": 13}",AA2 AA4 AA5 AA6 AA7 AA8 AA9 AB1 AB10 AC1 AC10 AD1 AD10 AE1 AE10 AF10 AG1 AG10 AH1 AH10 AJ1 AJ10 AK2 AK3 AK4 AK5 AK6 AK7 AK8 AK9
+protocol,stock,A,mixed,middle,64,8,0,8,0,"{""close_not_confirmed"": 48, ""negative_separation"": 8}",AB3 AB4 AB6 AB7 AB8 AB9 AC3 AC4 AC5 AC7 AC8 AC9 AD2 AD3 AD4 AD5 AD6 AD7 AD8 AD9 AE3 AE4 AE5 AE6 AE7 AE8 AE9 AF3 AF4 AF6 AF7 AF8 AG2 AG3 AG4 AG5 AG6 AG7 AG8 AG9 AH2 AH3 AH4 AH5 AH6 AH7 AH8 AH9 AJ2 AJ3 AJ4 AJ5 AJ6 AJ7 AJ8 AJ9
+protocol,stock,A,nominal,all,100,2,0,19,0,"{""close_not_confirmed"": 79, ""negative_separation"": 8, ""robot_contact"": 11}",AA1 AA10 AA4 AA5 AA6 AA7 AA8 AA9 AB1 AB10 AB2 AB3 AB4 AB5 AB6 AB7 AB8 AB9 AC1 AC10 AC2 AC3 AC4 AC5 AC6 AC7 AC8 AC9 AD1 AD10 AD2 AD3 AD4 AD5 AD6 AD7 AD8 AD9 AE1 AE10 AE2 AE3 AE4 AE5 AE6 AE7 AE8 AE9 AF1 AF10 AF2 AF3 AF4 AF5 AF6 AF7 AF8 AF9 AG1 AG10 AG2 AG3 AG4 AG5 AG6 AG7 AG8 AG9 AH1 AH10 AH2 AH3 AH4 AH5 AH6 AH7 AH8 AH9 AJ1 AJ10 AJ2 AJ3 AJ4 AJ5 AJ6 AJ7 AJ8 AJ9 AK1 AK10 AK2 AK3 AK4 AK5 AK6 AK7 AK8 AK9
+protocol,stock,A,nominal,corner,4,0,0,3,0,"{""close_not_confirmed"": 1, ""robot_contact"": 3}",AA1 AA10 AK1 AK10
+protocol,stock,A,nominal,edge,32,2,0,16,0,"{""close_not_confirmed"": 14, ""negative_separation"": 8, ""robot_contact"": 8}",AA4 AA5 AA6 AA7 AA8 AA9 AB1 AB10 AC1 AC10 AD1 AD10 AE1 AE10 AF1 AF10 AG1 AG10 AH1 AH10 AJ1 AJ10 AK2 AK3 AK4 AK5 AK6 AK7 AK8 AK9
+protocol,stock,A,nominal,middle,64,0,0,0,0,"{""close_not_confirmed"": 64}",AB2 AB3 AB4 AB5 AB6 AB7 AB8 AB9 AC2 AC3 AC4 AC5 AC6 AC7 AC8 AC9 AD2 AD3 AD4 AD5 AD6 AD7 AD8 AD9 AE2 AE3 AE4 AE5 AE6 AE7 AE8 AE9 AF2 AF3 AF4 AF5 AF6 AF7 AF8 AF9 AG2 AG3 AG4 AG5 AG6 AG7 AG8 AG9 AH2 AH3 AH4 AH5 AH6 AH7 AH8 AH9 AJ2 AJ3 AJ4 AJ5 AJ6 AJ7 AJ8 AJ9
+protocol,stock,A,pad,all,100,3,0,21,0,"{""close_not_confirmed"": 76, ""negative_separation"": 10, ""robot_contact"": 11}",AA1 AA10 AA3 AA4 AA5 AA6 AA7 AA8 AA9 AB1 AB10 AB2 AB3 AB4 AB5 AB6 AB7 AB8 AB9 AC1 AC10 AC2 AC3 AC4 AC5 AC6 AC7 AC8 AC9 AD1 AD10 AD2 AD3 AD4 AD5 AD6 AD7 AD8 AD9 AE1 AE10 AE2 AE3 AE4 AE5 AE6 AE7 AE8 AE9 AF1 AF10 AF2 AF3 AF4 AF5 AF6 AF7 AF8 AF9 AG1 AG10 AG2 AG3 AG4 AG5 AG6 AG7 AG8 AH1 AH10 AH2 AH3 AH4 AH5 AH6 AH7 AH8 AH9 AJ1 AJ10 AJ2 AJ3 AJ4 AJ5 AJ6 AJ7 AJ8 AJ9 AK10 AK2 AK3 AK4 AK5 AK6 AK7 AK8 AK9
+protocol,stock,A,pad,corner,4,1,0,3,0,"{""negative_separation"": 1, ""robot_contact"": 2}",AA1 AA10 AK10
+protocol,stock,A,pad,edge,32,1,0,17,0,"{""close_not_confirmed"": 14, ""negative_separation"": 8, ""robot_contact"": 9}",AA3 AA4 AA5 AA6 AA7 AA8 AA9 AB1 AB10 AC1 AC10 AD1 AD10 AE1 AE10 AF1 AF10 AG1 AG10 AH1 AH10 AJ1 AJ10 AK2 AK3 AK4 AK5 AK6 AK7 AK8 AK9
+protocol,stock,A,pad,middle,64,1,0,1,0,"{""close_not_confirmed"": 62, ""negative_separation"": 1}",AB2 AB3 AB4 AB5 AB6 AB7 AB8 AB9 AC2 AC3 AC4 AC5 AC6 AC7 AC8 AC9 AD2 AD3 AD4 AD5 AD6 AD7 AD8 AD9 AE2 AE3 AE4 AE5 AE6 AE7 AE8 AE9 AF2 AF3 AF4 AF5 AF6 AF7 AF8 AF9 AG2 AG3 AG4 AG5 AG6 AG7 AG8 AH2 AH3 AH4 AH5 AH6 AH7 AH8 AH9 AJ2 AJ3 AJ4 AJ5 AJ6 AJ7 AJ8 AJ9
+protocol,stock,A,register,all,100,2,0,22,0,"{""close_not_confirmed"": 76, ""negative_separation"": 11, ""robot_contact"": 11}",AA1 AA10 AA3 AA4 AA5 AA6 AA7 AA8 AA9 AB1 AB10 AB2 AB3 AB4 AB5 AB6 AB7 AB8 AB9 AC1 AC10 AC2 AC3 AC4 AC5 AC6 AC7 AC8 AC9 AD1 AD10 AD2 AD3 AD4 AD5 AD6 AD7 AD8 AD9 AE1 AE10 AE2 AE3 AE4 AE5 AE6 AE7 AE8 AE9 AF1 AF10 AF2 AF3 AF4 AF5 AF6 AF7 AF8 AF9 AG1 AG10 AG2 AG3 AG4 AG5 AG6 AG7 AG8 AG9 AH1 AH10 AH2 AH3 AH4 AH5 AH6 AH7 AH8 AH9 AJ1 AJ10 AJ2 AJ3 AJ4 AJ5 AJ6 AJ7 AJ8 AJ9 AK10 AK2 AK3 AK4 AK5 AK6 AK7 AK8 AK9
+protocol,stock,A,register,corner,4,1,0,3,0,"{""negative_separation"": 1, ""robot_contact"": 2}",AA1 AA10 AK10
+protocol,stock,A,register,edge,32,1,0,18,0,"{""close_not_confirmed"": 13, ""negative_separation"": 9, ""robot_contact"": 9}",AA3 AA4 AA5 AA6 AA7 AA8 AA9 AB1 AB10 AC1 AC10 AD1 AD10 AE1 AE10 AF1 AF10 AG1 AG10 AH1 AH10 AJ1 AJ10 AK2 AK3 AK4 AK5 AK6 AK7 AK8 AK9
+protocol,stock,A,register,middle,64,0,0,1,0,"{""close_not_confirmed"": 63, ""negative_separation"": 1}",AB2 AB3 AB4 AB5 AB6 AB7 AB8 AB9 AC2 AC3 AC4 AC5 AC6 AC7 AC8 AC9 AD2 AD3 AD4 AD5 AD6 AD7 AD8 AD9 AE2 AE3 AE4 AE5 AE6 AE7 AE8 AE9 AF2 AF3 AF4 AF5 AF6 AF7 AF8 AF9 AG2 AG3 AG4 AG5 AG6 AG7 AG8 AG9 AH2 AH3 AH4 AH5 AH6 AH7 AH8 AH9 AJ2 AJ3 AJ4 AJ5 AJ6 AJ7 AJ8 AJ9
+protocol,stock,A,tube,all,100,5,0,27,0,"{""close_not_confirmed"": 68, ""negative_separation"": 16, ""robot_contact"": 11}",AA1 AA10 AA3 AA4 AA5 AA6 AA7 AA8 AA9 AB1 AB10 AB2 AB3 AB4 AB5 AB6 AB7 AB8 AB9 AC1 AC10 AC2 AC3 AC4 AC5 AC6 AC7 AC8 AC9 AD1 AD10 AD3 AD4 AD5 AD6 AD7 AD8 AD9 AE1 AE10 AE3 AE4 AE5 AE6 AE7 AE8 AE9 AF1 AF10 AF2 AF3 AF4 AF5 AF6 AF8 AF9 AG1 AG10 AG2 AG3 AG4 AG5 AG6 AG7 AG8 AG9 AH1 AH10 AH2 AH3 AH4 AH5 AH6 AH7 AH8 AH9 AJ1 AJ10 AJ2 AJ3 AJ4 AJ5 AJ6 AJ7 AJ8 AJ9 AK10 AK2 AK3 AK4 AK5 AK6 AK7 AK8 AK9
+protocol,stock,A,tube,corner,4,1,0,3,0,"{""negative_separation"": 1, ""robot_contact"": 2}",AA1 AA10 AK10
+protocol,stock,A,tube,edge,32,1,0,17,0,"{""close_not_confirmed"": 14, ""negative_separation"": 8, ""robot_contact"": 9}",AA3 AA4 AA5 AA6 AA7 AA8 AA9 AB1 AB10 AC1 AC10 AD1 AD10 AE1 AE10 AF1 AF10 AG1 AG10 AH1 AH10 AJ1 AJ10 AK2 AK3 AK4 AK5 AK6 AK7 AK8 AK9
+protocol,stock,A,tube,middle,64,3,0,7,0,"{""close_not_confirmed"": 54, ""negative_separation"": 7}",AB2 AB3 AB4 AB5 AB6 AB7 AB8 AB9 AC2 AC3 AC4 AC5 AC6 AC7 AC8 AC9 AD3 AD4 AD5 AD6 AD7 AD8 AD9 AE3 AE4 AE5 AE6 AE7 AE8 AE9 AF2 AF3 AF4 AF5 AF6 AF8 AF9 AG2 AG3 AG4 AG5 AG6 AG7 AG8 AG9 AH2 AH3 AH4 AH5 AH6 AH7 AH8 AH9 AJ2 AJ3 AJ4 AJ5 AJ6 AJ7 AJ8 AJ9
+protocol,stock,B,mixed,all,100,10,0,32,0,"{""close_not_confirmed"": 58, ""negative_separation"": 13, ""robot_contact"": 19}",BA1 BA10 BA2 BA3 BA4 BA5 BA6 BA8 BA9 BB1 BB10 BB2 BB3 BB5 BB6 BB7 BB8 BB9 BC1 BC10 BC2 BC3 BC4 BC6 BC7 BC8 BC9 BD1 BD10 BD2 BD3 BD5 BD6 BD7 BD8 BD9 BE1 BE10 BE2 BE3 BE4 BE5 BE6 BE7 BE8 BE9 BF1 BF10 BF2 BF3 BF4 BF5 BF6 BF7 BF9 BG1 BG10 BG3 BG4 BG5 BG6 BG8 BG9 BH1 BH10 BH2 BH4 BH5 BH7 BH8 BJ1 BJ10 BJ2 BJ3 BJ4 BJ5 BJ6 BJ7 BJ8 BJ9 BK1 BK10 BK2 BK3 BK4 BK5 BK6 BK7 BK8 BK9
+protocol,stock,B,mixed,corner,4,0,0,4,0,"{""negative_separation"": 1, ""robot_contact"": 3}",BA1 BA10 BK1 BK10
+protocol,stock,B,mixed,edge,32,1,0,19,0,"{""close_not_confirmed"": 12, ""negative_separation"": 3, ""robot_contact"": 16}",BA2 BA3 BA4 BA5 BA6 BA8 BA9 BB1 BB10 BC1 BC10 BD1 BD10 BE1 BE10 BF1 BF10 BG1 BG10 BH1 BH10 BJ1 BJ10 BK2 BK3 BK4 BK5 BK6 BK7 BK8 BK9
+protocol,stock,B,mixed,middle,64,9,0,9,0,"{""close_not_confirmed"": 46, ""negative_separation"": 9}",BB2 BB3 BB5 BB6 BB7 BB8 BB9 BC2 BC3 BC4 BC6 BC7 BC8 BC9 BD2 BD3 BD5 BD6 BD7 BD8 BD9 BE2 BE3 BE4 BE5 BE6 BE7 BE8 BE9 BF2 BF3 BF4 BF5 BF6 BF7 BF9 BG3 BG4 BG5 BG6 BG8 BG9 BH2 BH4 BH5 BH7 BH8 BJ2 BJ3 BJ4 BJ5 BJ6 BJ7 BJ8 BJ9
+protocol,stock,B,nominal,all,100,1,0,20,0,"{""close_not_confirmed"": 79, ""robot_contact"": 20}",BA1 BA10 BA2 BA3 BA4 BA5 BA6 BA7 BA8 BA9 BB1 BB10 BB2 BB3 BB4 BB5 BB6 BB7 BB8 BB9 BC1 BC10 BC2 BC3 BC4 BC5 BC6 BC7 BC8 BC9 BD1 BD10 BD2 BD3 BD4 BD5 BD6 BD7 BD8 BD9 BE1 BE10 BE2 BE3 BE4 BE5 BE6 BE7 BE8 BE9 BF1 BF10 BF2 BF3 BF4 BF5 BF6 BF7 BF8 BF9 BG1 BG10 BG2 BG3 BG4 BG5 BG6 BG7 BG8 BG9 BH1 BH10 BH2 BH3 BH5 BH6 BH7 BH8 BH9 BJ1 BJ10 BJ2 BJ3 BJ4 BJ5 BJ6 BJ7 BJ8 BJ9 BK1 BK10 BK2 BK3 BK4 BK5 BK6 BK7 BK8 BK9
+protocol,stock,B,nominal,corner,4,0,0,2,0,"{""close_not_confirmed"": 2, ""robot_contact"": 2}",BA1 BA10 BK1 BK10
+protocol,stock,B,nominal,edge,32,0,0,18,0,"{""close_not_confirmed"": 14, ""robot_contact"": 18}",BA2 BA3 BA4 BA5 BA6 BA7 BA8 BA9 BB1 BB10 BC1 BC10 BD1 BD10 BE1 BE10 BF1 BF10 BG1 BG10 BH1 BH10 BJ1 BJ10 BK2 BK3 BK4 BK5 BK6 BK7 BK8 BK9
+protocol,stock,B,nominal,middle,64,1,0,0,0,"{""close_not_confirmed"": 63}",BB2 BB3 BB4 BB5 BB6 BB7 BB8 BB9 BC2 BC3 BC4 BC5 BC6 BC7 BC8 BC9 BD2 BD3 BD4 BD5 BD6 BD7 BD8 BD9 BE2 BE3 BE4 BE5 BE6 BE7 BE8 BE9 BF2 BF3 BF4 BF5 BF6 BF7 BF8 BF9 BG2 BG3 BG4 BG5 BG6 BG7 BG8 BG9 BH2 BH3 BH5 BH6 BH7 BH8 BH9 BJ2 BJ3 BJ4 BJ5 BJ6 BJ7 BJ8 BJ9
+protocol,rims,A,camera,all,100,97,0,3,0,"{""negative_separation"": 3}",AA1 AA7 AA9
+protocol,rims,A,camera,corner,4,3,0,1,0,"{""negative_separation"": 1}",AA1
+protocol,rims,A,camera,edge,32,30,0,2,0,"{""negative_separation"": 2}",AA7 AA9
+protocol,rims,A,camera,middle,64,64,0,0,0,{},
+protocol,rims,A,lighting,all,100,99,0,0,0,"{""close_not_confirmed"": 1}",AA1
+protocol,rims,A,lighting,corner,4,3,0,0,0,"{""close_not_confirmed"": 1}",AA1
+protocol,rims,A,lighting,edge,32,32,0,0,0,{},
+protocol,rims,A,lighting,middle,64,64,0,0,0,{},
+protocol,rims,A,micro,all,100,100,0,0,0,{},
+protocol,rims,A,micro,corner,4,4,0,0,0,{},
+protocol,rims,A,micro,edge,32,32,0,0,0,{},
+protocol,rims,A,micro,middle,64,64,0,0,0,{},
+protocol,rims,A,mixed,all,100,98,0,2,0,"{""negative_separation"": 1, ""robot_contact"": 1}",AA9 AE10
+protocol,rims,A,mixed,corner,4,4,0,0,0,{},
+protocol,rims,A,mixed,edge,32,30,0,2,0,"{""negative_separation"": 1, ""robot_contact"": 1}",AA9 AE10
+protocol,rims,A,mixed,middle,64,64,0,0,0,{},
+protocol,rims,A,nominal,all,100,100,0,0,0,{},
+protocol,rims,A,nominal,corner,4,4,0,0,0,{},
+protocol,rims,A,nominal,edge,32,32,0,0,0,{},
+protocol,rims,A,nominal,middle,64,64,0,0,0,{},
+protocol,rims,A,pad,all,100,100,0,0,0,{},
+protocol,rims,A,pad,corner,4,4,0,0,0,{},
+protocol,rims,A,pad,edge,32,32,0,0,0,{},
+protocol,rims,A,pad,middle,64,64,0,0,0,{},
+protocol,rims,A,register,all,100,100,0,0,0,{},
+protocol,rims,A,register,corner,4,4,0,0,0,{},
+protocol,rims,A,register,edge,32,32,0,0,0,{},
+protocol,rims,A,register,middle,64,64,0,0,0,{},
+protocol,rims,A,tube,all,100,100,0,0,0,{},
+protocol,rims,A,tube,corner,4,4,0,0,0,{},
+protocol,rims,A,tube,edge,32,32,0,0,0,{},
+protocol,rims,A,tube,middle,64,64,0,0,0,{},
+protocol,rims,B,mixed,all,100,97,0,3,0,"{""negative_separation"": 1, ""robot_contact"": 2}",BA10 BA9 BD10
+protocol,rims,B,mixed,corner,4,3,0,1,0,"{""robot_contact"": 1}",BA10
+protocol,rims,B,mixed,edge,32,30,0,2,0,"{""negative_separation"": 1, ""robot_contact"": 1}",BA9 BD10
+protocol,rims,B,mixed,middle,64,64,0,0,0,{},
+protocol,rims,B,nominal,all,100,100,0,0,0,{},
+protocol,rims,B,nominal,corner,4,4,0,0,0,{},
+protocol,rims,B,nominal,edge,32,32,0,0,0,{},
+protocol,rims,B,nominal,middle,64,64,0,0,0,{},
+fresh,stock,A,mixed,all,100,7,0,37,0,"{""close_not_confirmed"": 56, ""negative_separation"": 22, ""robot_contact"": 15}",AA1 AA10 AA2 AA4 AA5 AA6 AA7 AA8 AA9 AB1 AB10 AB2 AB3 AB4 AB5 AB6 AB7 AB8 AB9 AC1 AC10 AC2 AC3 AC4 AC5 AC6 AC7 AC8 AC9 AD1 AD10 AD3 AD4 AD5 AD6 AD7 AD8 AD9 AE1 AE10 AE2 AE3 AE4 AE5 AE8 AE9 AF1 AF10 AF2 AF3 AF4 AF5 AF6 AF8 AF9 AG1 AG10 AG2 AG5 AG6 AG7 AG8 AG9 AH1 AH10 AH2 AH3 AH4 AH5 AH6 AH7 AH8 AH9 AJ1 AJ10 AJ2 AJ3 AJ4 AJ5 AJ6 AJ7 AJ8 AJ9 AK1 AK10 AK2 AK3 AK4 AK5 AK6 AK7 AK8 AK9
+fresh,stock,A,mixed,corner,4,0,0,4,0,"{""negative_separation"": 1, ""robot_contact"": 3}",AA1 AA10 AK1 AK10
+fresh,stock,A,mixed,edge,32,1,0,22,0,"{""close_not_confirmed"": 9, ""negative_separation"": 10, ""robot_contact"": 12}",AA2 AA4 AA5 AA6 AA7 AA8 AA9 AB1 AB10 AC1 AC10 AD1 AD10 AE1 AE10 AF1 AF10 AG1 AG10 AH1 AH10 AJ1 AJ10 AK2 AK3 AK4 AK5 AK6 AK7 AK8 AK9
+fresh,stock,A,mixed,middle,64,6,0,11,0,"{""close_not_confirmed"": 47, ""negative_separation"": 11}",AB2 AB3 AB4 AB5 AB6 AB7 AB8 AB9 AC2 AC3 AC4 AC5 AC6 AC7 AC8 AC9 AD3 AD4 AD5 AD6 AD7 AD8 AD9 AE2 AE3 AE4 AE5 AE8 AE9 AF2 AF3 AF4 AF5 AF6 AF8 AF9 AG2 AG5 AG6 AG7 AG8 AG9 AH2 AH3 AH4 AH5 AH6 AH7 AH8 AH9 AJ2 AJ3 AJ4 AJ5 AJ6 AJ7 AJ8 AJ9
+fresh,stock,B,mixed,all,100,10,0,28,0,"{""close_not_confirmed"": 62, ""negative_separation"": 10, ""robot_contact"": 18}",BA1 BA10 BA2 BA3 BA4 BA5 BA6 BA7 BA8 BA9 BB1 BB10 BB3 BB4 BB6 BB7 BB8 BB9 BC1 BC10 BC2 BC3 BC4 BC6 BC7 BC8 BD1 BD10 BD2 BD3 BD5 BD6 BD7 BD8 BD9 BE1 BE10 BE2 BE3 BE4 BE5 BE6 BE7 BE8 BE9 BF1 BF10 BF2 BF3 BF4 BF5 BF6 BF7 BF8 BF9 BG1 BG10 BG2 BG3 BG4 BG6 BG7 BG8 BH1 BH10 BH2 BH3 BH4 BH5 BH7 BH8 BJ1 BJ10 BJ2 BJ3 BJ5 BJ6 BJ7 BJ8 BJ9 BK1 BK10 BK2 BK3 BK4 BK5 BK6 BK7 BK8 BK9
+fresh,stock,B,mixed,corner,4,0,0,3,0,"{""close_not_confirmed"": 1, ""robot_contact"": 3}",BA1 BA10 BK1 BK10
+fresh,stock,B,mixed,edge,32,0,0,19,0,"{""close_not_confirmed"": 13, ""negative_separation"": 4, ""robot_contact"": 15}",BA2 BA3 BA4 BA5 BA6 BA7 BA8 BA9 BB1 BB10 BC1 BC10 BD1 BD10 BE1 BE10 BF1 BF10 BG1 BG10 BH1 BH10 BJ1 BJ10 BK2 BK3 BK4 BK5 BK6 BK7 BK8 BK9
+fresh,stock,B,mixed,middle,64,10,0,6,0,"{""close_not_confirmed"": 48, ""negative_separation"": 6}",BB3 BB4 BB6 BB7 BB8 BB9 BC2 BC3 BC4 BC6 BC7 BC8 BD2 BD3 BD5 BD6 BD7 BD8 BD9 BE2 BE3 BE4 BE5 BE6 BE7 BE8 BE9 BF2 BF3 BF4 BF5 BF6 BF7 BF8 BF9 BG2 BG3 BG4 BG6 BG7 BG8 BH2 BH3 BH4 BH5 BH7 BH8 BJ2 BJ3 BJ5 BJ6 BJ7 BJ8 BJ9
+fresh,rims,A,mixed,all,100,96,0,4,0,"{""negative_separation"": 3, ""robot_contact"": 1}",AA6 AA7 AA8 AG10
+fresh,rims,A,mixed,corner,4,4,0,0,0,{},
+fresh,rims,A,mixed,edge,32,28,0,4,0,"{""negative_separation"": 3, ""robot_contact"": 1}",AA6 AA7 AA8 AG10
+fresh,rims,A,mixed,middle,64,64,0,0,0,{},
+fresh,rims,B,mixed,all,100,99,0,1,0,"{""robot_contact"": 1}",BA6
+fresh,rims,B,mixed,corner,4,4,0,0,0,{},
+fresh,rims,B,mixed,edge,32,31,0,1,0,"{""robot_contact"": 1}",BA6
+fresh,rims,B,mixed,middle,64,64,0,0,0,{},

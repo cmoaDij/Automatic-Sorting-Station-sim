@@ -1,0 +1,72 @@
+{
+  "affected": 53,
+  "across_batches": 47,
+  "repeated": {
+    "rims_protocol": {
+      "n": 130,
+      "gained": 0,
+      "lost": 0,
+      "same_template": 52,
+      "same_actions": 65,
+      "before": 126,
+      "after": 126,
+      "solver_warnings": 0
+    },
+    "rims_fresh": {
+      "n": 53,
+      "gained": 0,
+      "lost": 0,
+      "same_template": 10,
+      "same_actions": 24,
+      "before": 51,
+      "after": 51,
+      "solver_warnings": 0
+    },
+    "address_protocol": {
+      "n": 24,
+      "gained": 0,
+      "lost": 0,
+      "same_template": 16,
+      "same_actions": 10,
+      "before": 22,
+      "after": 22,
+      "solver_warnings": 0
+    },
+    "address_fresh": {
+      "n": 12,
+      "gained": 0,
+      "lost": 0,
+      "same_template": 4,
+      "same_actions": 4,
+      "before": 10,
+      "after": 10,
+      "solver_warnings": 0
+    }
+  },
+  "original": {
+    "rims_protocol": {
+      "total": 1000,
+      "success": 991,
+      "warnings": 0,
+      "collisions": 8
+    },
+    "rims_fresh": {
+      "total": 200,
+      "success": 195,
+      "warnings": 0,
+      "collisions": 5
+    },
+    "address_protocol": {
+      "total": 200,
+      "success": 173,
+      "warnings": 0,
+      "collisions": 17
+    },
+    "address_fresh": {
+      "total": 40,
+      "success": 33,
+      "warnings": 0,
+      "collisions": 6
+    }
+  }
+}
